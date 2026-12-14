@@ -13,17 +13,17 @@ Un bouton 📘 flotte au-dessus de PokeCatch Online. Il ouvre un panneau qui con
 | 📖 Pokédex | Recherche par nom français ou anglais : types, stats, lieux de capture, évolutions, meilleures attaques, goût conseillé |
 | 📅 Aujourd'hui | L'Arbre à Miel du jour et des 3 jours suivants, le type du Safari des Amis, les raids chromatiques |
 
-Les noms des Pokémon et des attaques sont les noms français officiels (données PokeAPI). Les lieux et les origines des Pokémon restent en anglais, faute de traduction française dans les données du guide. Le panneau mémorise vos derniers choix. Le bouton ⇆ le change de côté, et FR/EN change la langue.
+Les noms des Pokémon et des attaques sont les noms français officiels (données PokeAPI). Les lieux et les origines des Pokémon restent en anglais, faute de traduction française dans les données du guide. Le panneau mémorise vos derniers choix. Le bouton 📘 se déplace en le faisant glisser, le bouton ⇆ change le panneau de côté, et FR/EN change la langue.
 
 ## Installation
 
 ### iPhone / iPad (le plus simple)
 
 1. Installez l'app gratuite **Userscripts** depuis l'App Store.
-2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis choisissez **Autoriser** pour « Tous les sites web » (le panneau ne s'affiche que sur le jeu).
+2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis autorisez-la sur **pokecatch-online.app** (ou « Tous les sites web » : le script ne se charge de toute façon que sur le jeu).
 3. Ouvrez l'app Userscripts et choisissez un dossier pour vos scripts, par exemple dans « Sur mon iPhone ».
 4. Copiez le fichier `dist/pokecatch-guide.user.js` dans ce dossier avec l'app **Fichiers**.
-5. Ouvrez le jeu dans Safari. Si le bouton 📘 n'apparaît pas en bas à droite, ajoutez **`#pcg`** à la fin de l'adresse du jeu et validez (voir ci-dessous).
+5. Ouvrez **https://pokecatch-online.app** dans Safari : l'onglet 📘 apparaît sur le bord droit de l'écran. Faites-le glisser vers le haut ou le bas pour le placer où il ne gêne pas.
 
 ### Mac
 
@@ -38,9 +38,7 @@ Le même script fonctionne aussi avec Tampermonkey ou Violentmonkey dans Chrome 
 
 ## Sur quelles pages il s'active
 
-Le script est chargé sur toutes les pages, mais le panneau ne s'affiche que :
-- si l'adresse ou le titre de la page contient « pokecatch » ;
-- ou si vous l'avez activé pour ce site : ajoutez **`#pcg`** à la fin de l'adresse du jeu (par exemple `https://adresse-du-jeu/#pcg`), validez : le bouton apparaît aussitôt. Le choix est mémorisé pour ce site.
+Uniquement sur **pokecatch-online.app** (et ses sous-domaines) : le script n'est chargé sur aucun autre site. Si le jeu change d'adresse, modifiez les lignes `@match` dans `build/build.mjs`, puis relancez `node build/build.mjs`.
 
 ## Mettre à jour les données
 

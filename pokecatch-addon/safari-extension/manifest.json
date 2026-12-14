@@ -6,7 +6,8 @@
   "content_scripts": [
     {
       "matches": [
-        "*://*/*"
+        "*://pokecatch-online.app/*",
+        "*://*.pokecatch-online.app/*"
       ],
       "js": [
         "content.js"

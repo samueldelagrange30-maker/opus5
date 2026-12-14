@@ -14,7 +14,8 @@ const header = `// ==UserScript==
 // @namespace    pokecatch-guide-overlay
 // @version      ${VERSION}
 // @description  Équipes recommandées (boss légendaires, ligues, méga-raids, progression), Pokédex et infos du jour, directement dans PokeCatch Online. Données du guide communautaire, jeu v${ver}.
-// @match        *://*/*
+// @match        *://pokecatch-online.app/*
+// @match        *://*.pokecatch-online.app/*
 // @run-at       document-idle
 // @noframes
 // @grant        none
@@ -30,7 +31,7 @@ fs.writeFileSync(path.join(ext, 'manifest.json'), JSON.stringify({
   name: 'PokeCatch Guide',
   version: VERSION,
   description: `Recommended teams, Pokédex and daily info inside PokeCatch Online (guide data, game v${ver}).`,
-  content_scripts: [{ matches: ['*://*/*'], js: ['content.js'], run_at: 'document_idle' }],
+  content_scripts: [{ matches: ['*://pokecatch-online.app/*', '*://*.pokecatch-online.app/*'], js: ['content.js'], run_at: 'document_idle' }],
   icons: { 48: 'icon-48.png', 128: 'icon-128.png' }
 }, null, 2));
 for (const f of ['dist/pokecatch-guide.user.js', 'safari-extension/content.js']) console.log(f, (fs.statSync(path.join(ROOT, f)).size / 1024).toFixed(0), 'KB');

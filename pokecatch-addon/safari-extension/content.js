@@ -73,7 +73,19 @@
     applySide();
     let open = S.get('open', false);
     const setOpen = (v) => { open = v; panel.hidden = !v; $('.fab').hidden = v; S.set('open', v); if (v) render(); };
-    $('.fab').onclick = () => setOpen(true);
+    // the button sits on the screen edge; drag it up/down so it never hides game controls
+    const fab = $('.fab');
+    const placeFab = () => { const r = S.get('fabTop', 0.72); fab.style.top = `calc(${(r * 100).toFixed(2)}% - 22px)`; };
+    placeFab();
+    let drag = null;
+    fab.addEventListener('pointerdown', (e) => { drag = { y: e.clientY, moved: false }; fab.setPointerCapture(e.pointerId); });
+    fab.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      if (Math.abs(e.clientY - drag.y) > 6) drag.moved = true;
+      if (drag.moved) { const r = Math.min(0.94, Math.max(0.06, e.clientY / window.innerHeight)); S.set('fabTop', r); placeFab(); }
+    });
+    fab.addEventListener('pointerup', () => { const d = drag; drag = null; if (d && !d.moved) setOpen(true); });
+    fab.addEventListener('pointercancel', () => { drag = null; });
     $('.close').onclick = () => setOpen(false);
     $('.side').onclick = () => { side = side === 'right' ? 'left' : 'right'; S.set('side', side); applySide(); };
     $('.lang').onclick = () => { lang = lang === 'fr' ? 'en' : 'fr'; S.set('lang', lang); render(); };
@@ -288,8 +300,8 @@
   const CSS = `
   :host{all:initial}
   *{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-  .fab{position:fixed;bottom:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#2b59c3;color:#fff;font-size:24px;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer}
-  .fab[data-side=left]{left:16px;right:auto}
+  .fab{position:fixed;right:0;width:44px;height:44px;border-radius:12px 0 0 12px;border:0;background:rgba(43,89,195,.92);color:#fff;font-size:22px;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;padding:0}
+  .fab[data-side=left]{left:0;right:auto;border-radius:0 12px 12px 0}
   .fab[hidden],.panel[hidden]{display:none}
   .panel{position:fixed;bottom:12px;right:12px;width:min(440px,calc(100vw - 24px));height:min(78vh,720px);background:#fff;color:#1d2433;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.4);display:flex;flex-direction:column;overflow:hidden;font-size:13px;line-height:1.4}
   .panel[data-side=left]{left:12px;right:auto}
@@ -327,7 +339,7 @@
   // ---------- activation: only on the game ----------
   const FORCE_KEY = 'pcg-force';
   if (/pcg/i.test(location.hash)) store.set(FORCE_KEY, '1');
-  const looksLikeGame = () => /(^|\.)pokecatch-online\.com$/i.test(location.hostname) || /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
+  const looksLikeGame = () => /(^|\.)pokecatch-online\.app$/i.test(location.hostname) || /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
   function boot() {
     if (window.__pcgLoaded || !looksLikeGame()) return false;
     window.__pcgLoaded = true;
