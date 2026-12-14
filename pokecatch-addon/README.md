@@ -1,0 +1,65 @@
+# PokeCatch Guide — add-on Safari
+
+![Aperçu sur iPhone](docs/iphone-boss.png)
+
+Un bouton 📘 flotte au-dessus de PokeCatch Online. Il ouvre un panneau qui contient les données du guide communautaire (version de jeu 0.6.21), en français ou en anglais :
+
+| Onglet | Contenu |
+|---|---|
+| 🐉 Boss | Les 67 boss légendaires, en Normal et Élite I à V. Pour chaque niveau, le guide indique l'équipe qui gagne le plus, la moins chère à au moins 80 % et à au moins 50 % de victoires, la meilleure sans Méga ou sans légendaire, et le coût minimal. Chaque équipe a son build par membre et un bouton « Copier ». |
+| 🏆 Ligues | Les 6 ligues régionales, de l'Élite I à l'Élite V |
+| 💎 Méga-raids | Les 8 méga-raids légendaires du mardi et les 10 méga-raids de chapitre |
+| 🗺️ Progression | Pour chacun des 102 chapitres et chaque configuration (starter, fossile, mode facile ou complet) : les 3 meilleures équipes, avec leurs niveaux et comment obtenir chaque Pokémon |
+| 📖 Pokédex | Recherche par nom français ou anglais : types, stats, lieux de capture, évolutions, meilleures attaques, goût conseillé |
+| 📅 Aujourd'hui | L'Arbre à Miel du jour et des 3 jours suivants, le type du Safari des Amis, les raids chromatiques |
+
+Les noms des Pokémon et des attaques sont les noms français officiels (données PokeAPI). Les lieux et les origines des Pokémon restent en anglais, faute de traduction française dans les données du guide. Le panneau mémorise vos derniers choix. Le bouton ⇆ le change de côté, et FR/EN change la langue.
+
+## Installation
+
+### iPhone / iPad (le plus simple)
+
+1. Installez l'app gratuite **Userscripts** depuis l'App Store.
+2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis choisissez **Autoriser** pour « Tous les sites web ».
+3. Ouvrez l'app Userscripts et choisissez un dossier pour vos scripts, par exemple dans « Sur mon iPhone ».
+4. Copiez le fichier `dist/pokecatch-guide.user.js` dans ce dossier avec l'app **Fichiers**.
+5. Ouvrez le jeu dans Safari : le bouton 📘 apparaît en bas à droite.
+
+### Mac
+
+- **Option simple :** même principe avec l'app **Userscripts** du Mac App Store. Ajoutez `dist/pokecatch-guide.user.js` dans son dossier de scripts.
+- **Option extension native** (nécessite Xcode) :
+  ```bash
+  xcrun safari-web-extension-converter safari-extension/ --app-name "PokeCatch Guide" --macos-only
+  ```
+  Ouvrez le projet créé dans Xcode et lancez-le (⌘R). Dans Safari, activez ensuite **Réglages → Avancés → Afficher les fonctionnalités pour les développeurs**, puis cochez **Autoriser les extensions non signées** (onglet **Développeur** des réglages de Safari, ou menu **Développement** selon la version). Activez enfin « PokeCatch Guide » dans **Réglages → Extensions**.
+
+Le même script fonctionne aussi avec Tampermonkey ou Violentmonkey dans Chrome et Firefox.
+
+## Sur quelles pages il s'active
+
+Le script est chargé sur tous les sites, mais il ne s'affiche que si l'adresse ou le titre de la page contient « pokecatch ». Si rien n'apparaît sur le jeu, ajoutez **`#pcg`** à la fin de l'adresse du jeu une fois, puis rechargez. Exemple : `https://adresse-du-jeu/#pcg`. Le site est alors mémorisé.
+
+## Mettre à jour les données
+
+Quand le guide est mis à jour :
+
+```bash
+# 1. régénérer la copie du guide (voir ../pokecatch-online-guide/scripts)
+# 2. puis :
+node build/build-data.mjs   # données compactes -> dist/data.json
+node build/build.mjs        # -> dist/pokecatch-guide.user.js et safari-extension/
+```
+
+Les raids chromatiques du jour viennent d'une archive figée au 14/12/2026. Après cette date, l'onglet affiche le dernier jour connu avec un avertissement, jusqu'à la prochaine mise à jour. Le calendrier de l'Arbre à Miel est calculé jusqu'à fin 2030, et la rotation du Safari des Amis est sans limite.
+
+## Fichiers
+
+- `src/addon.js` : interface (JavaScript pur, Shadow DOM pour ne pas toucher au style du jeu)
+- `build/build-data.mjs` : sélection et compactage des données du guide, ajout des noms français
+- `build/build.mjs` : assemblage du script utilisateur et de l'extension
+- `build/fr/` : noms français des Pokémon, types et attaques (CSV PokeAPI)
+- `dist/pokecatch-guide.user.js` : le script à installer (1,8 Mo, données incluses)
+- `safari-extension/` : source de l'extension Safari Web Extension (manifest v3)
+
+L'add-on se contente d'afficher des informations : il ne lit pas votre partie et n'automatise aucune action dans le jeu.
