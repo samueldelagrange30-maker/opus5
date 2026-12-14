@@ -334,6 +334,7 @@
     mount();
     return true;
   }
+  window.addEventListener('hashchange', () => { if (/pcg/i.test(location.hash)) { store.set(FORCE_KEY, '1'); boot(); } });
   if (!boot()) {
     // single-page games may set their title late
     let tries = 0;

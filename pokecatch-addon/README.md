@@ -20,10 +20,10 @@ Les noms des Pokémon et des attaques sont les noms français officiels (donnée
 ### iPhone / iPad (le plus simple)
 
 1. Installez l'app gratuite **Userscripts** depuis l'App Store.
-2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis autorisez-la sur **pokecatch-online.com** (ou « Tous les sites web » ; le script ne se charge de toute façon que sur le jeu).
+2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis choisissez **Autoriser** pour « Tous les sites web » (le panneau ne s'affiche que sur le jeu).
 3. Ouvrez l'app Userscripts et choisissez un dossier pour vos scripts, par exemple dans « Sur mon iPhone ».
 4. Copiez le fichier `dist/pokecatch-guide.user.js` dans ce dossier avec l'app **Fichiers**.
-5. Ouvrez **https://pokecatch-online.com** dans Safari : le bouton 📘 apparaît en bas à droite.
+5. Ouvrez le jeu dans Safari. Si le bouton 📘 n'apparaît pas en bas à droite, ajoutez **`#pcg`** à la fin de l'adresse du jeu et validez (voir ci-dessous).
 
 ### Mac
 
@@ -38,7 +38,9 @@ Le même script fonctionne aussi avec Tampermonkey ou Violentmonkey dans Chrome 
 
 ## Sur quelles pages il s'active
 
-Uniquement sur **pokecatch-online.com** (et ses sous-domaines) : le script n'est chargé nulle part ailleurs. Si le jeu change un jour d'adresse, modifiez les lignes `@match` dans `build/build.mjs`, puis relancez `node build/build.mjs`. En attendant, vous pouvez aussi ajouter `#pcg` à la fin de la nouvelle adresse et recharger.
+Le script est chargé sur toutes les pages, mais le panneau ne s'affiche que :
+- si l'adresse ou le titre de la page contient « pokecatch » ;
+- ou si vous l'avez activé pour ce site : ajoutez **`#pcg`** à la fin de l'adresse du jeu (par exemple `https://adresse-du-jeu/#pcg`), validez : le bouton apparaît aussitôt. Le choix est mémorisé pour ce site.
 
 ## Mettre à jour les données
 

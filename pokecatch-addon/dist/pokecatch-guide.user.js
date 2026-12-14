@@ -3,8 +3,7 @@
 // @namespace    pokecatch-guide-overlay
 // @version      1.0.0621
 // @description  Équipes recommandées (boss légendaires, ligues, méga-raids, progression), Pokédex et infos du jour, directement dans PokeCatch Online. Données du guide communautaire, jeu v0.6.21.
-// @match        *://pokecatch-online.com/*
-// @match        *://*.pokecatch-online.com/*
+// @match        *://*/*
 // @run-at       document-idle
 // @noframes
 // @grant        none
@@ -345,6 +344,7 @@
     mount();
     return true;
   }
+  window.addEventListener('hashchange', () => { if (/pcg/i.test(location.hash)) { store.set(FORCE_KEY, '1'); boot(); } });
   if (!boot()) {
     // single-page games may set their title late
     let tries = 0;
