@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "PokeCatch Guide",
-  "version": "1.0.0621",
-  "description": "Recommended teams, Pokédex and daily info inside PokeCatch Online (guide data, game v0.6.21).",
+  "version": "2.0.0",
+  "description": "Équipes recommandées, Pokédex et infos du jour dans PokeCatch Online (données du guide communautaire, mises à jour automatiquement).",
   "content_scripts": [
     {
       "matches": [
@@ -14,6 +14,9 @@
       ],
       "run_at": "document_idle"
     }
+  ],
+  "host_permissions": [
+    "https://raw.githubusercontent.com/*"
   ],
   "icons": {
     "48": "icon-48.png",

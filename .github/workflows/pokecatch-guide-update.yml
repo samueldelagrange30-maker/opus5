@@ -1,0 +1,46 @@
+# Keeps the PokeCatch guide copy and the add-on data up to date with the community guide
+# (eeeeeeeedison/pokecatch-online-guide). The add-on downloads pokecatch-addon/dist/ from GitHub,
+# so every commit made here reaches the players on their next check.
+name: Mise à jour du guide PokeCatch
+
+on:
+  schedule:
+    - cron: '23 2 * * *'   # after the guide publishes the day's shiny raids (around 01:00 UTC)
+    - cron: '23 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pokecatch-guide-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Pillow (sprite sheet)
+        run: python3 -m pip install --quiet pillow
+
+      - name: Latest guide
+        run: git clone --depth 1 https://github.com/eeeeeeeedison/pokecatch-online-guide.git "$RUNNER_TEMP/upstream"
+
+      - name: Rebuild
+        run: SRC="$RUNNER_TEMP/upstream" node pokecatch-addon/build/update.mjs
+
+      - name: Commit
+        run: |
+          git add -A pokecatch-online-guide pokecatch-addon
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          up=$(git -C "$RUNNER_TEMP/upstream" log -1 --format='%h %s')
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Guide PokeCatch : données à jour (guide $up)"
+          git push

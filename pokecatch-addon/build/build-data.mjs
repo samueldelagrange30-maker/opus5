@@ -41,7 +41,12 @@ const FORM_FR = {
   'Shock Drive': 'Module Choc', 'Burn Drive': 'Module Pyro', 'Chill Drive': 'Module Cryo', Unbound: 'Déchaîné', 'Hoopa Unbound': 'Déchaîné',
   'Zen Mode': 'Mode Transe', 'Blade Forme': 'Forme Assaut', 'Sunny Form': 'Forme Solaire', 'Rainy Form': 'Forme Eau de Pluie', 'Snowy Form': 'Forme Blizzard'
 };
-const frForm = (s) => s.replace(/\(([^)]+)\)/, (m, f) => FORM_FR[f] || m).replace(/ Unbound$/, ' Déchaîné');
+Object.assign(FORM_FR, { 'Heat Form': 'Forme Chaleur', 'Wash Form': 'Forme Lavage', 'Frost Form': 'Forme Froid', 'Fan Form': 'Forme Hélice', 'Mow Form': 'Forme Tonte' });
+// other form names (cloaks, patterns, trims…) from PokeAPI; Arceus' forms are type names
+const formRows = csv('pokemon_form_names');
+const formFrById = new Map(formRows.filter((r) => r[1] === '5' && r[2]).map((r) => [r[0], r[2]]));
+const formFr = new Map(formRows.filter((r) => r[1] === '9' && r[2] && formFrById.has(r[0])).map((r) => [r[2], formFrById.get(r[0])]).reverse());
+const frForm = (s) => s.replace(/\(([^)]+)\)/, (m, f) => { if (FORM_FR[f]) return FORM_FR[f]; const t = formFr.get(f) || typeFr[f.toLowerCase()] || ({ Special: 'Spécial' })[f]; return t ? `(${t})` : m; }).replace(/ Unbound$/, ' Déchaîné');
 function frName(p) {
   const base = frSpecies.get(p.num) || p.baseNameEn || p.nameEn;
   const en = p.nameEn || '';
@@ -163,9 +168,24 @@ const daily = {
   raids: Object.fromEntries(Object.keys(raids.days).sort().reverse().slice(0, 30).map((d) => [d, raids.days[d]]))
 };
 
+// ---------- French texts ----------
+// every English text the add-on shows gets its French version in data.fr (English text -> French)
+const { makeFr } = await import('./fr.mjs');
+const FR = makeFr({ poke, moveFr });
+const texts = [
+  chapters.flatMap((c) => [c.name, c.route, ...c.pool.flatMap((b) => [b.leader, ...b.teams.flatMap((t) => t.tags)])]), srcList,
+  dex.flatMap((p) => [...p.where, ...p.evo.map((e) => e[1]), p.from?.[1], p.legend]),
+  [...megaRaids, ...chapterRaids].flatMap((m) => [m.zone, m.stone, m.trainer, m.burst]), leagues.flatMap((l) => l.members.map((m) => m.name)),
+  daily.honey.locations.map((l) => l[1])
+].flat(Infinity).filter((x) => typeof x === 'string' && x);
+const fr = {};
+for (const t of new Set(texts)) { const f = FR.fr(t); if (f !== t) fr[t] = f; }
+// legend texts are partly Chinese: English gets them cleaned, French is translated from the original
+for (const p of dex) if (p.legend) { const e = FR.en(p.legend), f = FR.fr(p.legend); delete fr[p.legend]; p.legend = e; if (f !== e) fr[e] = f; }
+
 const data = {
   version: lc.gameVersion, generated: lc.generatedAt, typeFr, poke, bosses, leagues, megaRaids, chapterRaids,
-  regionMeta, chapters, src: srcList, dex, daily
+  regionMeta, chapters, src: srcList, dex, daily, fr
 };
 const out = path.join(HERE, '..', 'dist', 'data.json');
 fs.mkdirSync(path.dirname(out), { recursive: true });

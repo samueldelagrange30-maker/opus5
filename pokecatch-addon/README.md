@@ -30,7 +30,7 @@ Toutes les 2 secondes, l'add-on lit le texte affiché par le jeu. S'il voit « Z
 
 Elle repose sur le texte de l'écran : si le jeu dessine ce texte dans une image (canvas) ou change ses libellés, elle ne voit rien.
 
-Les noms des Pokémon et des attaques sont les noms français officiels (données PokeAPI). Les lieux et les origines des Pokémon restent en anglais, faute de traduction française dans les données du guide. Le panneau mémorise vos derniers choix. Le bouton 📘 se déplace en le faisant glisser, le bouton ⇆ change le panneau de côté, et FR/EN change la langue.
+Tout est en français : noms officiels des Pokémon, attaques, objets, lieux et régions (données PokeAPI), noms français des champions et dresseurs, et les textes du guide (où trouver chaque Pokémon, conditions d'évolution, obtention des légendaires, zones et pierres des méga-raids, équipes de progression). Environ 2 700 textes sont traduits à la construction des données par `build/fr.mjs`. Le bouton FR/EN repasse tout en anglais. Le panneau mémorise vos derniers choix. Le bouton 📘 se déplace en le faisant glisser, le bouton ⇆ change le panneau de côté, et FR/EN change la langue.
 
 ## Installation
 
@@ -40,7 +40,7 @@ Les noms des Pokémon et des attaques sont les noms français officiels (donnée
 2. Allez dans **Réglages → (Apps →) Safari → Extensions → Userscripts**, activez l'extension, puis autorisez-la sur **pokecatch-online.app** (ou « Tous les sites web » : le script ne se charge de toute façon que sur le jeu).
 3. Ouvrez l'app Userscripts et choisissez un dossier pour vos scripts, par exemple dans « Sur mon iPhone ».
 4. Copiez le fichier `dist/pokecatch-guide.user.js` dans ce dossier avec l'app **Fichiers**.
-5. Ouvrez **https://pokecatch-online.app** dans Safari : l'onglet 📘 apparaît sur le bord droit de l'écran. Faites-le glisser vers le haut ou le bas pour le placer où il ne gêne pas.
+5. Ouvrez **https://pokecatch-online.app** dans Safari. La première fois, un onglet ⏳ apparaît le temps de télécharger les données du guide (environ 1 Mo compressé, une seule fois). Si Safari demande d'autoriser Userscripts sur **raw.githubusercontent.com**, acceptez : c'est là que sont publiées les données. Ensuite, l'onglet 📘 apparaît sur le bord droit de l'écran. Faites-le glisser vers le haut ou le bas pour le placer où il ne gêne pas.
 
 ### Mac
 
@@ -57,28 +57,39 @@ Le même script fonctionne aussi avec Tampermonkey ou Violentmonkey dans Chrome 
 
 Uniquement sur **pokecatch-online.app** (et ses sous-domaines) : le script n'est chargé sur aucun autre site. Si le jeu change d'adresse, modifiez les lignes `@match` dans `build/build.mjs`, puis relancez `node build/build.mjs`.
 
-## Mettre à jour les données
+## Mises à jour automatiques
 
-Quand le guide est mis à jour :
+Vous n'avez rien à réinstaller quand le guide change :
+
+1. **Chaque jour**, le workflow GitHub `.github/workflows/pokecatch-guide-update.yml` récupère le guide communautaire (`eeeeeeeedison/pokecatch-online-guide`). Il régénère la copie Markdown du guide et les fichiers de `dist/` (`data.json`, `sprite-sheet.json`, `version.json`), puis les publie dans ce dépôt s'ils ont changé. Il tourne à 2 h 23 et 14 h 23 UTC, peu après la publication des raids du jour, et peut aussi se lancer à la main (onglet **Actions → Mise à jour du guide PokeCatch → Run workflow**).
+2. **L'add-on** garde les données sur l'appareil (IndexedDB, à part des sauvegardes du jeu). Toutes les 3 h, il lit `version.json` sur GitHub et ne télécharge que ce qui a changé. Le changement s'applique tout de suite, sans recharger le jeu.
+3. **Les raids chromatiques du jour** sont lus directement dans le guide. Tant que ceux du jour ne sont pas publiés, l'add-on réessaie toutes les 30 min.
+4. Sans réseau, l'add-on continue avec les données en mémoire. **⚙️ Réglages → Données du guide** montre la version, la date des données, la dernière vérification, et un bouton « Vérifier maintenant ».
+
+Les GitHub Actions planifiées ne tournent que sur la branche par défaut du dépôt (`main`) : le workflow démarre seul une fois ce dossier fusionné dans `main`. L'add-on lit `main` et la branche de travail, et garde la version la plus récente des deux.
+
+Le script lui-même (l'interface) se met à jour par l'en-tête `@updateURL` quand le gestionnaire de scripts le permet. Sinon, recopiez `dist/pokecatch-guide.user.js`.
+
+Pour tout reconstruire à la main :
 
 ```bash
-# 1. régénérer la copie du guide (voir ../pokecatch-online-guide/scripts)
-# 2. puis :
-node build/build-data.mjs   # données compactes -> dist/data.json
-python3 build/sprites.py    # planche de sprites -> dist/sprites.png + sprites.json (Pillow requis)
-node build/build.mjs        # -> dist/pokecatch-guide.user.js et safari-extension/
+git clone --depth 1 https://github.com/eeeeeeeedison/pokecatch-online-guide.git /tmp/guide
+SRC=/tmp/guide node pokecatch-addon/build/update.mjs
 ```
 
-Les raids chromatiques du jour viennent d'une archive figée au 14/12/2026. Après cette date, l'onglet affiche le dernier jour connu avec un avertissement, jusqu'à la prochaine mise à jour. Le calendrier de l'Arbre à Miel est calculé jusqu'à fin 2030, et la rotation du Safari des Amis est sans limite.
+Le calendrier de l'Arbre à Miel est calculé jusqu'à fin 2030, et la rotation du Safari des Amis est sans limite.
 
 ## Fichiers
 
 - `src/addon.js` : interface (JavaScript pur, Shadow DOM pour ne pas toucher au style du jeu)
-- `build/build-data.mjs` : sélection et compactage des données du guide, ajout des noms français
-- `build/sprites.py` : regroupe les 906 sprites du guide en une seule image, intégrée au script (fonctionne hors ligne)
-- `build/build.mjs` : assemblage du script utilisateur et de l'extension
-- `build/fr/` : noms français des Pokémon, types et attaques (CSV PokeAPI)
-- `dist/pokecatch-guide.user.js` : le script à installer (2,7 Mo, données et sprites inclus)
+- `build/update.mjs` : mise à jour complète depuis le guide (lancée chaque jour par le workflow)
+- `build/build-data.mjs` : sélection et compactage des données du guide → `dist/data.json`
+- `build/fr.mjs` : traduction française des textes du guide (lieux, personnages, conditions…)
+- `build/sprites.py` : regroupe les 906 sprites du guide en une seule image
+- `build/build.mjs` : script utilisateur, extension, `dist/sprite-sheet.json` et `dist/version.json`
+- `build/fr/` : noms français des Pokémon, types, attaques, objets, lieux et régions (CSV PokeAPI)
+- `dist/pokecatch-guide.user.js` : le script à installer (64 Ko : les données se téléchargent à part)
+- `dist/data.json`, `dist/sprite-sheet.json`, `dist/version.json` : ce que l'add-on télécharge
 - `safari-extension/` : source de l'extension Safari Web Extension (manifest v3)
 
 L'add-on se contente d'afficher des informations : il ne lit pas votre partie et n'automatise aucune action dans le jeu.
