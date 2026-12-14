@@ -3,7 +3,8 @@
 // @namespace    pokecatch-guide-overlay
 // @version      1.0.0621
 // @description  Équipes recommandées (boss légendaires, ligues, méga-raids, progression), Pokédex et infos du jour, directement dans PokeCatch Online. Données du guide communautaire, jeu v0.6.21.
-// @match        *://*/*
+// @match        *://pokecatch-online.com/*
+// @match        *://*.pokecatch-online.com/*
 // @run-at       document-idle
 // @noframes
 // @grant        none
@@ -337,7 +338,7 @@
   // ---------- activation: only on the game ----------
   const FORCE_KEY = 'pcg-force';
   if (/pcg/i.test(location.hash)) store.set(FORCE_KEY, '1');
-  const looksLikeGame = () => /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
+  const looksLikeGame = () => /(^|\.)pokecatch-online\.com$/i.test(location.hostname) || /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
   function boot() {
     if (window.__pcgLoaded || !looksLikeGame()) return false;
     window.__pcgLoaded = true;

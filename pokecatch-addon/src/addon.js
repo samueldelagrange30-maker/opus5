@@ -327,7 +327,7 @@
   // ---------- activation: only on the game ----------
   const FORCE_KEY = 'pcg-force';
   if (/pcg/i.test(location.hash)) store.set(FORCE_KEY, '1');
-  const looksLikeGame = () => /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
+  const looksLikeGame = () => /(^|\.)pokecatch-online\.com$/i.test(location.hostname) || /poke-?catch/i.test(`${location.hostname} ${location.pathname} ${document.title}`) || store.get(FORCE_KEY) === '1';
   function boot() {
     if (window.__pcgLoaded || !looksLikeGame()) return false;
     window.__pcgLoaded = true;
