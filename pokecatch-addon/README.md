@@ -48,6 +48,7 @@ Quand le guide est mis à jour :
 # 1. régénérer la copie du guide (voir ../pokecatch-online-guide/scripts)
 # 2. puis :
 node build/build-data.mjs   # données compactes -> dist/data.json
+python3 build/sprites.py    # planche de sprites -> dist/sprites.png + sprites.json (Pillow requis)
 node build/build.mjs        # -> dist/pokecatch-guide.user.js et safari-extension/
 ```
 
@@ -57,9 +58,10 @@ Les raids chromatiques du jour viennent d'une archive figée au 14/12/2026. Apr�
 
 - `src/addon.js` : interface (JavaScript pur, Shadow DOM pour ne pas toucher au style du jeu)
 - `build/build-data.mjs` : sélection et compactage des données du guide, ajout des noms français
+- `build/sprites.py` : regroupe les 906 sprites du guide en une seule image, intégrée au script (fonctionne hors ligne)
 - `build/build.mjs` : assemblage du script utilisateur et de l'extension
 - `build/fr/` : noms français des Pokémon, types et attaques (CSV PokeAPI)
-- `dist/pokecatch-guide.user.js` : le script à installer (1,8 Mo, données incluses)
+- `dist/pokecatch-guide.user.js` : le script à installer (2,7 Mo, données et sprites inclus)
 - `safari-extension/` : source de l'extension Safari Web Extension (manifest v3)
 
 L'add-on se contente d'afficher des informations : il ne lit pas votre partie et n'automatise aucune action dans le jeu.

@@ -6,7 +6,12 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = fs.readFileSync(path.join(ROOT, 'dist/data.json'), 'utf8');
 const ver = JSON.parse(data).version;
-const code = fs.readFileSync(path.join(ROOT, 'src/addon.js'), 'utf8').replace('/*__DATA__*/ null', data);
+// sprite sheet from build/sprites.py, embedded so it works offline and under any CSP allowing data: images
+const sheet = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist/sprites.json'), 'utf8'));
+sheet.url = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'dist/sprites.png')).toString('base64');
+const code = fs.readFileSync(path.join(ROOT, 'src/addon.js'), 'utf8')
+  .replace('/*__DATA__*/ null', () => data)
+  .replace('/*__SPRITES__*/ null', () => JSON.stringify(sheet));
 const VERSION = `1.0.${ver.replace(/\D/g, '')}`;
 
 const header = `// ==UserScript==

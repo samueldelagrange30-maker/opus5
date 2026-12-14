@@ -3,6 +3,7 @@
   'use strict';
   if (window.__pcgLoaded) return;
   const DATA = /*__DATA__*/ null;
+  const SPR = /*__SPRITES__*/ null;
 
   // ---------- helpers ----------
   const mem = {};
@@ -40,6 +41,24 @@
   const DIFFS = { 0: ['Normal', 'Normal'], 1: ['Élite I', 'Elite I'], 2: ['Élite II', 'Elite II'], 3: ['Élite III', 'Elite III'], 4: ['Élite IV', 'Elite IV'], 5: ['Élite V', 'Elite V'], normal: ['Rencontre normale', 'Normal encounter'], shiny: ['Rencontre chromatique', 'Shiny encounter'] };
   const diffLabel = (k) => DIFFS[k][lang === 'fr' ? 0 : 1];
   const winClass = (w) => (w >= 80 ? 'hi' : w >= 25 ? 'mid' : 'lo');
+  // Pokémon sprite from the embedded sheet, fitted in a size×size box (tiny sprites are not blown up)
+  const spr = (id, size = 32) => {
+    const p = SPR && SPR.pos[id];
+    if (!p) return '';
+    const [x, y, w, h] = p;
+    const k = size / Math.max(w, h, 44);
+    const f = (n) => (n * k).toFixed(1) + 'px';
+    return `<span class="sb" style="width:${size}px;height:${size}px"><i class="spr" style="width:${f(w)};height:${f(h)};background-position:-${f(x)} -${f(y)};background-size:${f(SPR.w)} ${f(SPR.h)}"></i></span>`;
+  };
+  // runs fn on every change of a text field, even if the page swallows input events
+  const onType = (input, fn) => {
+    let last = input.value;
+    const check = () => { if (input.value !== last) { last = input.value; fn(); } };
+    for (const ev of ['input', 'keyup', 'change', 'compositionend', 'search']) input.addEventListener(ev, check);
+    let t = null;
+    input.addEventListener('focus', () => { clearInterval(t); t = setInterval(() => (input.isConnected ? check() : clearInterval(t)), 250); });
+    input.addEventListener('blur', () => { check(); clearInterval(t); });
+  };
   const typePills = (ts) => ts.map((t) => `<span class="type t-${t}">${esc(typeLabel(t))}</span>`).join('');
   const parisDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const dayIndex = (iso) => Math.round(Date.parse(iso + 'T00:00:00Z') / 86400000);
@@ -112,7 +131,7 @@
         <article class="team">
           <div class="tags">${t.tags.map((g) => `<span class="tag tag-${g}">${esc(TAGS[g][lang === 'fr' ? 0 : 1])}</span>`).join('')}
             <span class="win ${winClass(t.win)}">${t.win}%</span></div>
-          <ol>${t.ids.map((id, j) => `<li><span class="mon">${esc(name(id))}</span> <span class="build">${esc(cost(t.b[j] || ''))}</span></li>`).join('')}</ol>
+          <ol>${t.ids.map((id, j) => `<li>${spr(id, 36)}<div><span class="mon">${esc(name(id))}</span> <span class="build">${esc(cost(t.b[j] || ''))}</span></div></li>`).join('')}</ol>
           <div class="meta">${T('K.O. moyens', 'Avg KO')} ${t.ko} · ${T('tours', 'turns')} ${t.turns} · ${esc(cost(t.cost))}</div>
           <button class="copy" data-i="${i}">${T('Copier', 'Copy')}</button>
         </article>`).join('') + `<p class="muted small">${T('Taux de victoire sur 100 combats simulés (graine fixe). Rangs au-delà du palier Élite comptent à 10 %.', 'Win rate over 100 fixed-seed simulated battles. Ranks above the Elite tier count at 10%.')}</p>`;
@@ -140,23 +159,26 @@
         <div class="list"></div><div class="detail"></div>`;
       const input = body.querySelector('.search');
       const list = body.querySelector('.list');
+      const det = body.querySelector('.detail');
       const drawList = () => {
-        const nq = norm(input.value);
+        const nq = norm(input.value.trim());
+        // typing a name always shows the matching bosses, even when one is open
+        list.classList.toggle('collapsed', !!sel && !nq && !showAll);
+        det.hidden = !!nq;
         const hits = DATA.bosses.filter((b) => !nq || norm(DATA.poke[b.id]?.[0] + ' ' + DATA.poke[b.id]?.[1]).includes(nq));
         const by = {};
         hits.forEach((b) => (by[b.region] ||= []).push(b));
-        list.innerHTML = Object.entries(by).map(([r, bs]) => `<div class="group"><h4>${esc(regionLabel(r))}</h4>${bs.map((b) => `<button data-id="${b.id}" class="chip ${b.id === st.bossId ? 'on' : ''}">${esc(name(b.id))}</button>`).join('')}</div>`).join('') || `<p class="muted">${T('Aucun boss.', 'No boss.')}</p>`;
+        list.innerHTML = Object.entries(by).map(([r, bs]) => `<div class="group"><h4>${esc(regionLabel(r))}</h4>${bs.map((b) => `<button data-id="${b.id}" class="chip ${b.id === st.bossId ? 'on' : ''}">${spr(b.id, 24)}${esc(name(b.id))}</button>`).join('')}</div>`).join('') || `<p class="muted">${T('Aucun boss.', 'No boss.')}</p>`;
         list.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { st.bossId = +c.dataset.id; st.bossQ = ''; save(); renderBoss(); }));
       };
-      input.oninput = () => { st.bossQ = input.value; save(); drawList(); };
+      let showAll = false;
+      onType(input, () => { st.bossQ = input.value; save(); drawList(); });
       drawList();
       if (sel) {
-        list.classList.add('collapsed');
         const keys = Object.keys(sel.d);
         let k = keys.includes(st.bossDiff) ? st.bossDiff : keys.includes('3') ? '3' : keys[0];
-        const det = body.querySelector('.detail');
         const when = WHEN[sel.when] ? WHEN[sel.when][lang === 'fr' ? 0 : 1] : '';
-        det.innerHTML = `<h3>${esc(name(sel.id))} ${typePills(types(sel.id))}</h3>
+        det.innerHTML = `<h3 class="hero">${spr(sel.id, 64)}<span>${esc(name(sel.id))} ${typePills(types(sel.id))}</span></h3>
           <p class="muted">${esc(regionLabel(sel.region))} · ${esc(weather(sel.weather))}${when ? ' · ' + esc(when) : ''} · ${sel.kind === 'roam' ? T('Légendaire errant', 'Roaming') : T('Boss de zone', 'Zone boss')}
           · <a href="#" class="showlist">${T('Changer de boss', 'Change boss')}</a></p>
           ${sel.noElite ? `<p class="note">${sel.noElite === 'deoxys' ? T("Les builds Élite sont listés sous Deoxys forme Normale (#386).", 'Elite builds are listed under Normal Forme Deoxys (#386).') : T("Les formes à module n'ont pas de mode Élite propre (battre d'abord Genesect de base en Élite).", 'Drive formes have no separate Elite mode (clear base Genesect Elite first).')}</p>` : ''}`;
@@ -165,7 +187,7 @@
         cards.innerHTML = teamCards(sel.d[k]);
         det.append(cards);
         wireCopy(sel.d[k], `${name(sel.id)} ${diffLabel(k)}`);
-        det.querySelector('.showlist').onclick = (e) => { e.preventDefault(); list.classList.toggle('collapsed'); };
+        det.querySelector('.showlist').onclick = (e) => { e.preventDefault(); showAll = !showAll; drawList(); };
       }
     }
 
@@ -190,10 +212,10 @@
       const id = st.megaId || all[0].id;
       const m = all.find((x) => x.id === id) || all[0];
       body.innerHTML = `<h4>${T('Méga-raids légendaires (rotation du mardi)', 'Legendary Mega Raids (Tuesday rotation)')}</h4>
-        <div class="chips">${DATA.megaRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">#${x.order} ${esc(name(x.id))}</button>`).join('')}</div>
+        <div class="chips">${DATA.megaRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">${spr(x.id, 24)}#${x.order} ${esc(name(x.id))}</button>`).join('')}</div>
         <h4>${T('Méga-raids de chapitre', 'Chapter Mega Raids')}</h4>
-        <div class="chips">${DATA.chapterRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">Ch.${x.ch} ${esc(name(x.id))}</button>`).join('')}</div>
-        <h3>${esc(name(m.id))} ${typePills(types(m.id))}</h3>
+        <div class="chips">${DATA.chapterRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">${spr(x.id, 24)}Ch.${x.ch} ${esc(name(x.id))}</button>`).join('')}</div>
+        <h3 class="hero">${spr(m.id, 64)}<span>${esc(name(m.id))} ${typePills(types(m.id))}</span></h3>
         <p class="muted">${m.kind === 'legend'
           ? `${T('Requiert', 'Requires')} ${esc(name(m.base))} · ${esc(m.zone)} · ${esc(weather(m.weather))} · ${T('Attaque de rage', 'Max-rage move')} : ${esc(m.burst)}`
           : `Ch.${m.ch} · ${esc(m.zone)} · ${esc(weather(m.weather))} · ${T('Lâche', 'Drops')} ${esc(m.stone)} (${m.shinyOnly ? T('100 % chromatique', '100% shiny') : Math.round(m.drop * 100) + ' %'})${m.trainer ? ' · ' + esc(m.trainer) : ''} · ${T('Requiert', 'Requires')} ${esc(name(m.base))}`}</p>
@@ -230,11 +252,11 @@
       if (!b) { det.innerHTML = `<p class="muted">${T('Pas de données.', 'No data.')}</p>`; return; }
       det.innerHTML = `<h3>Ch.${c.no} ${esc(c.name)}</h3>
         <p class="muted">${esc(c.route)} · ${T('Niveau max', 'Level cap')} ${c.cap}${c.league ? ' · ' + T('Ligue', 'League') : ''}</p>
-        <p><b>${esc(b.leader)}</b> ${typePills([b.type])} — ${b.enemy.map(([id, lv]) => `${esc(name(id))} N.${lv}`).join(', ')}</p>
+        <p><b>${esc(b.leader)}</b> ${typePills([b.type])}</p><div class="foes">${b.enemy.map(([id, lv]) => `<span class="foe">${spr(id, 40)}<span>${esc(name(id))}<br><span class="muted">N.${lv}</span></span></span>`).join('')}</div>
         <p class="muted">${T('Faiblesses', 'Weaknesses')} : ${typePills(b.weak)}</p>
         ${b.teams.map((t, i) => `<article class="team">
           <div class="tags"><span class="tag">#${i + 1}</span>${t.easy ? `<span class="tag tag-cheap80">${T('Toujours dispo', 'Anytime')}</span>` : ''}<span class="win ${winClass(t.win)}">${t.win}%</span></div>
-          <ol>${t.ids.map((id, j) => `<li><span class="mon">${esc(name(id))}</span> <span class="build">N.${t.lv[j]}</span><div class="src">${esc(DATA.src[t.src[j]] || '')}</div></li>`).join('')}</ol>
+          <ol>${t.ids.map((id, j) => `<li>${spr(id, 36)}<div><span class="mon">${esc(name(id))}</span> <span class="build">N.${t.lv[j]}</span><div class="src">${esc(DATA.src[t.src[j]] || '')}</div></div></li>`).join('')}</ol>
           <div class="meta">${T('EXP totale', 'Total EXP')} ${t.xp.toLocaleString(lang)}${t.tags.length ? ' · ' + esc(t.tags.join(', ')) : ''}</div></article>`).join('')}`;
     }
 
@@ -249,17 +271,17 @@
         if (nq.length < 2) { res.innerHTML = `<p class="muted">${T('Tapez au moins 2 lettres.', 'Type at least 2 letters.')}</p>`; return; }
         const hits = DATA.dex.filter((p) => norm(DATA.poke[p.id]?.[0] + ' ' + DATA.poke[p.id]?.[1]).includes(nq) || String(p.num) === nq).slice(0, 8);
         res.innerHTML = hits.map((p) => `<article class="team">
-          <h3>#${p.num} ${esc(name(p.id))} ${typePills(types(p.id))}</h3>
+          <h3 class="hero">${spr(p.id, 64)}<span>#${p.num} ${esc(name(p.id))} ${typePills(types(p.id))}</span></h3>
           <p class="muted">${esc(regionLabel(p.region))} · ${T('PV', 'HP')} ${p.st[0]} / Atq ${p.st[1]} / Déf ${p.st[2]} / Atq.Spé ${p.st[3]} / Déf.Spé ${p.st[4]} / Vit ${p.st[5]} · ${T('capture', 'catch')} ${p.catch}%</p>
           ${p.legend ? `<p><b>${T('Légendaire', 'Legendary')} :</b> ${esc(p.legend)}</p>` : ''}
           ${p.where.length ? `<p><b>${T('Où le trouver', 'Where to find')} :</b></p><ul class="where">${p.where.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
-          ${p.from ? `<p><b>${T('Évolue de', 'Evolves from')} :</b> ${esc(name(p.from[0]))} (${esc(p.from[1])})</p>` : ''}
-          ${p.evo.length ? `<p><b>${T('Évolue en', 'Evolves into')} :</b> ${p.evo.map(([id, c]) => `${esc(name(id))} (${esc(c)})`).join(', ')}</p>` : ''}
+          ${p.from ? `<p><b>${T('Évolue de', 'Evolves from')} :</b> ${spr(p.from[0], 24)}${esc(name(p.from[0]))} (${esc(p.from[1])})</p>` : ''}
+          ${p.evo.length ? `<p><b>${T('Évolue en', 'Evolves into')} :</b> ${p.evo.map(([id, c]) => `${spr(id, 24)}${esc(name(id))} (${esc(c)})`).join(', ')}</p>` : ''}
           ${p.moves.length ? `<p><b>${T('Meilleures attaques', 'Top moves')} :</b> ${p.moves.map(([n, t, pw]) => `${esc(n)} <span class="type t-${t}">${esc(typeLabel(t))}</span> ${pw}`).join(' · ')}</p>` : ''}
           ${p.taste ? `<p><b>${T('Goût conseillé', 'Recommended taste')} :</b> ${esc(cost(p.taste))}</p>` : ''}
         </article>`).join('') || `<p class="muted">${T('Aucun résultat.', 'No result.')}</p>`;
       };
-      input.oninput = () => { st.dexQ = input.value; save(); draw(); };
+      onType(input, () => { st.dexQ = input.value; save(); draw(); });
       draw();
       input.focus();
     }
@@ -280,17 +302,17 @@
       const raid = DATA.daily.raids[rd];
       body.innerHTML = `<p class="muted">${T('Date (heure de Paris)', 'Date (Paris time)')} : <b>${date}</b></p>
         <article class="team"><h3>🍯 ${T('Arbre à Miel', 'Honey Tree')}</h3>
-          ${loc ? `<p><b>Ch.${loc[0]} ${esc(loc[1])}</b> — ${esc(name(loc[2]))}</p>
+          ${loc ? `<p class="hero">${spr(loc[2], 48)}<span><b>Ch.${loc[0]} ${esc(loc[1])}</b> — ${esc(name(loc[2]))}</span></p>
             <p class="muted small">${T('Prochains jours', 'Next days')} : ${next.map(([o, l]) => `+${o} : Ch.${l[0]} ${esc(l[1])}`).join(' · ')}</p>
-            <p class="small">${h.pool.map(([id, pc]) => `${esc(name(id))} ${pc} %`).join(' · ')}</p>` : `<p class="muted">${T('Hors calendrier connu.', 'Outside the known schedule.')}</p>`}
+            <div class="foes">${h.pool.map(([id, pc]) => `<span class="foe">${spr(id, 32)}<span>${esc(name(id))}<br><span class="muted">${pc} %</span></span></span>`).join('')}</div>` : `<p class="muted">${T('Hors calendrier connu.', 'Outside the known schedule.')}</p>`}
         </article>
         <article class="team"><h3>🌿 ${T('Safari des Amis (Ch.102)', 'Friend Safari (Ch.102)')} — ${typePills([sType])}</h3>
-          <p class="small">${sf.pools[sType].map(([id, c]) => `${esc(name(id))}${c ? ` <span class="muted">(${esc(cond(c))})</span>` : ''}`).join(' · ')}</p>
+          <div class="foes">${sf.pools[sType].map(([id, c]) => `<span class="foe">${spr(id, 32)}<span>${esc(name(id))}${c ? `<br><span class="muted">${esc(cond(c))}</span>` : ''}</span></span>`).join('')}</div>
           <p class="muted small">${T('Demain', 'Tomorrow')} : ${esc(typeLabel(sf.cycle[(di + 1) % sf.cycle.length]))} · ${T('après-demain', 'day after')} : ${esc(typeLabel(sf.cycle[(di + 2) % sf.cycle.length]))}</p>
         </article>
         <article class="team"><h3>✨ ${T('Raids chromatiques du jour', 'Daily Shiny Raids')}</h3>
           ${raid ? `${rd !== date ? `<p class="note small">${T('Données du', 'Data from')} ${rd} — ${T("l'add-on n'a pas encore les raids d'aujourd'hui (mettez-le à jour).", "the add-on does not have today's raids yet (update it).")}</p>` : ''}
-          <ul>${Object.entries(raid).map(([r, id]) => `<li>${esc(regionLabel(r))} : <b>${esc(name(id))}</b></li>`).join('')}</ul>` : ''}
+          <div class="foes">${Object.entries(raid).map(([r, id]) => `<span class="foe">${spr(id, 40)}<span><b>${esc(name(id))}</b><br><span class="muted">${esc(regionLabel(r))}</span></span></span>`).join('')}</div>` : ''}
         </article>`;
     }
 
@@ -324,7 +346,13 @@
   a{color:#2b59c3}
   .kpis{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0 8px;font-size:12px}
   .team{position:relative;border:1px solid #e1e6ef;background:#f8fafd;border-radius:10px;padding:8px 10px;margin:8px 0}
-  .team ol{margin:6px 0;padding-left:20px}.team li{margin:2px 0}
+  .team ol{margin:6px 0;padding:0;list-style:none}.team li{margin:3px 0;display:flex;align-items:center;gap:8px}
+  .sb{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;vertical-align:middle}
+  .spr{display:block;background-repeat:no-repeat;image-rendering:pixelated}
+  ${SPR ? `.spr{background-image:url("${SPR.url}")}` : ''}
+  .chip{display:inline-flex;align-items:center;gap:3px}.chip .sb{margin:-3px 0 -3px -4px}
+  .hero{display:flex;align-items:center;gap:8px}.hero>span{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+  .foes{display:flex;flex-wrap:wrap;gap:6px 12px;margin:4px 0 6px;font-size:12px}.foe{display:inline-flex;align-items:center;gap:4px;line-height:1.2}
   .mon{font-weight:600}.build{color:#2b59c3;font-size:12px}.src{font-size:11px;opacity:.7}
   .meta{font-size:11.5px;opacity:.8}
   .tags{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding-right:40px}
