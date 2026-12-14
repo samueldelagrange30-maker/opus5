@@ -24,7 +24,7 @@ Recommended teams, minimum first-clear builds, and win rates for 67 Legendary Bo
 - [League Elites — 6 regions](leagues.md)
 - [Legendary Mega Raids — 8 bosses](legendary-mega-raids.md)
 - [Chapter Mega Raids — 10 bosses](chapter-mega-raids.md)
-- `raw/` — the original data files (JSON, Chinese) the page is built from
+- [`raw-data/`](../../raw-data/) — the original data files (JSON, mostly Chinese) the site is built from
 
 ## Boss summary (minimum first-clear build per difficulty)
 

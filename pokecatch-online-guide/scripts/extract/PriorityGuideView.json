@@ -1,0 +1,20 @@
+{
+ "GROWTH_ITEM_EN": {
+  "异色（闪光）": "Shiny",
+  "满口味性格（Taste）": "Max Flavor (Taste)",
+  "地下宝石 Rank 1": "Underground Gem Rank 1",
+  "地下宝石 Rank 2": "Underground Gem Rank 2",
+  "地下宝石 Rank 3": "Underground Gem Rank 3",
+  "地下宝石 Rank 4": "Underground Gem Rank 4",
+  "地下宝石 Rank 5（满阶）": "Underground Gem Rank 5 (Max)"
+ },
+ "GROWTH_EXTRA_EN": {
+  "培育屋产糖果效率 ×10；普通宠孵蛋易获取": "×10 Daycare Candy generation; easy to breed Shiny on non-Legendaries.",
+  "对战塔商店 20 BP 换口味糖，性价比极高": "20 BP Pokéblocks in Battle Tower Shop; highest early cost-efficiency.",
+  "突破精英 I 骑拉帝纳/捷克罗姆硬门槛关键档": "Key threshold for Elite I Giratina / Zekrom prerequisites.",
+  "突破精英 III/IV 盖诺赛克特硬门槛，解锁全卡带": "Required for Elite III/IV Genesect drives & late-stage unlocks.",
+  "终局高层对战塔 / 地下大洞窟深层冲榜": "High-floor Battle Tower & deep Underground pushing.",
+  "高难精英 IV/V 速刷与世界 Boss 冲分": "Elite IV/V farming & World Boss leaderboard pushing.",
+  "全属性直接翻倍；每阶升级经验需求 ×1.5": "Doubles all base stats (EXP requirement scales ×1.5 per rank)."
+ }
+}

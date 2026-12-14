@@ -1,0 +1,34 @@
+{
+ "UNDERGROUND_THEMES": [
+  {
+   "key": "flooded",
+   "zh": "淹没洞窟",
+   "en": "Flooded"
+  },
+  {
+   "key": "volcanic",
+   "zh": "熔岩洞窟",
+   "en": "Volcanic"
+  },
+  {
+   "key": "crystal",
+   "zh": "结晶洞窟",
+   "en": "Crystal"
+  },
+  {
+   "key": "dark",
+   "zh": "幽暗洞窟",
+   "en": "Dark"
+  },
+  {
+   "key": "ancient",
+   "zh": "远古洞窟",
+   "en": "Ancient"
+  },
+  {
+   "key": "galleries",
+   "zh": "普通坑道",
+   "en": "Galleries"
+  }
+ ]
+}

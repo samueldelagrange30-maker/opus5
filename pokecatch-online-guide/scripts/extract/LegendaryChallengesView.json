@@ -1,0 +1,114 @@
+{
+ "WEATHER_LABEL": {
+  "clear": {
+   "zh": "晴朗",
+   "en": "Clear"
+  },
+  "sun": {
+   "zh": "大晴天",
+   "en": "Sunny"
+  },
+  "rain": {
+   "zh": "下雨",
+   "en": "Rain"
+  },
+  "storm": {
+   "zh": "雷暴",
+   "en": "Storm"
+  },
+  "snow": {
+   "zh": "下雪",
+   "en": "Snow"
+  },
+  "blizzard": {
+   "zh": "暴风雪",
+   "en": "Blizzard"
+  },
+  "sand": {
+   "zh": "沙暴",
+   "en": "Sandstorm"
+  },
+  "fog": {
+   "zh": "浓雾",
+   "en": "Fog"
+  },
+  "breeze": {
+   "zh": "微风",
+   "en": "Breeze"
+  },
+  "gale": {
+   "zh": "强风",
+   "en": "Gale"
+  },
+  "ash": {
+   "zh": "火山灰",
+   "en": "Volcanic Ash"
+  }
+ },
+ "DIFF_META": [
+  {
+   "key": "0",
+   "zh": "普通",
+   "en": "Normal"
+  },
+  {
+   "key": "1",
+   "zh": "精英 I",
+   "en": "Elite I"
+  },
+  {
+   "key": "2",
+   "zh": "精英 II",
+   "en": "Elite II"
+  },
+  {
+   "key": "3",
+   "zh": "精英 III",
+   "en": "Elite III"
+  },
+  {
+   "key": "4",
+   "zh": "精英 IV",
+   "en": "Elite IV"
+  },
+  {
+   "key": "5",
+   "zh": "精英 V",
+   "en": "Elite V"
+  }
+ ],
+ "ICON_SIZES": [
+  {
+   "key": "sm",
+   "zh": "小",
+   "en": "Small"
+  },
+  {
+   "key": "md",
+   "zh": "中",
+   "en": "Medium"
+  },
+  {
+   "key": "lg",
+   "zh": "大",
+   "en": "Large"
+  }
+ ],
+ "SORT_OPTIONS": [
+  {
+   "key": "default",
+   "zh": "推荐",
+   "en": "Best"
+  },
+  {
+   "key": "cost",
+   "zh": "最省",
+   "en": "Cost"
+  },
+  {
+   "key": "winRate",
+   "zh": "最稳",
+   "en": "Win%"
+  }
+ ]
+}

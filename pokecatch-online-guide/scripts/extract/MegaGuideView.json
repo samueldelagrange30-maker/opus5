@@ -1,0 +1,396 @@
+{
+ "UNLOCK_STEPS": [
+  {
+   "step": 1,
+   "titleZh": "抵达卡洛斯地区",
+   "titleEn": "Reach Kalos",
+   "descZh": "通关合众主线，前往卡洛斯后即可打开「收藏 › 超级石」。",
+   "descEn": "Clear the Unova story and travel to Kalos to unlock Collection › Mega Stones."
+  },
+  {
+   "step": 2,
+   "titleZh": "剧情必得 4 颗普通超级石",
+   "titleEn": "Get four normal stones in the story",
+   "descZh": "Ch.86 博士研究所选御三家、Ch.87 胜超级大嘴娃、Ch.90 胜可尔妮、Ch.96 胜超级班基拉斯。",
+   "descEn": "Ch.86 Sycamore Lab starter, Ch.87 Mega Mawile, Ch.90 Korrina, and Ch.96 Mega Tyranitar."
+  },
+  {
+   "step": 3,
+   "titleZh": "联盟前限制出身地区",
+   "titleEn": "Before the Kalos League",
+   "descZh": "通关卡洛斯联盟前，卡洛斯超级石仅用于卡洛斯侧宝可梦，已升阶个体可直接进化并保留等阶。",
+   "descEn": "Until the Kalos League is cleared, Kalos Mega Stones only work on Kalos-side Pokémon (ranked Pokémon can Mega Evolve and keep their rank)."
+  },
+  {
+   "step": 4,
+   "titleZh": "通关卡洛斯联盟",
+   "titleEn": "Clear the Kalos League",
+   "descZh": "解除跨区限制，开放其余 80 个超级石收集槽和周二传说超级团体战。至尊晶洞有 10% 的概率掉落超级石。",
+   "descEn": "Lifts region separation and unlocks the remaining 80 stone slots, 10% Supreme Geode stone drops, and Tuesday Legendary Mega Raids."
+  }
+ ],
+ "MODE_RULES": [
+  {
+   "modeZh": "主线冒险",
+   "modeEn": "Adventure",
+   "unlockZh": "默认开放",
+   "unlockEn": "Always open",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "无",
+   "optEn": "No",
+   "noteZh": "隔离期按出身侧；从超级石盒进化会同步清理冲突 Mega。",
+   "noteEn": "Side-locked before League; evolving from Mega Stones enforces the 1-Mega party limit."
+  },
+  {
+   "modeZh": "精英神兽",
+   "modeEn": "Elite Legends",
+   "unlockZh": "地下通道 + 捕获本体",
+   "unlockEn": "Underground + base owned",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "无",
+   "optEn": "No",
+   "noteZh": "传说／原始 Mega 同时占用每队 1 只传说／幻兽席位。",
+   "noteEn": "Legendary/Primal Megas also consume the 1 Legendary/Mythical slot."
+  },
+  {
+   "modeZh": "精英联盟",
+   "modeEn": "Elite Leagues",
+   "unlockZh": "地下通道 + 通关该区联盟",
+   "unlockEn": "Underground + region League",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "无",
+   "optEn": "No",
+   "noteZh": "按地区过滤候选；传说 Mega 同步占 1 传说位。",
+   "noteEn": "Filtered by region; Legendary Megas also count toward the 1-Legendary limit."
+  },
+  {
+   "modeZh": "周二传说超级团体战",
+   "modeEn": "Tuesday Legendary Mega Raid",
+   "unlockZh": "卡洛斯联盟 + 持有基础种",
+   "unlockEn": "Kalos League + base owned",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "无",
+   "optEn": "No",
+   "noteZh": "传说 Mega 同步占 1 传说位；禁止带与首领相同的基础物种。",
+   "noteEn": "Legendary Megas take the 1-Legendary slot; same base species as boss is blocked."
+  },
+  {
+   "modeZh": "对战塔",
+   "modeEn": "Battle Tower",
+   "unlockZh": "丰缘联盟",
+   "unlockEn": "Hoenn League",
+   "limitZh": "可多只同场",
+   "limitEn": "Multiple allowed",
+   "tone": "ok",
+   "optZh": "自动按总面板取前 6",
+   "optEn": "Auto top-6 by stats",
+   "noteZh": "自动从仓库和地下快照取存活前 6；同形态 ID 普通与异色仅留 1 只。",
+   "noteEn": "Auto-picks top 6 living Pokémon; normal & shiny of the same Mega ID share one slot."
+  },
+  {
+   "modeZh": "地下通道",
+   "modeEn": "Underground",
+   "unlockZh": "神奥森林徽章",
+   "unlockEn": "Sinnoh Forest Badge",
+   "limitZh": "每队 1 只（并发各队可各带 1 只）",
+   "limitEn": "1 per expedition (multiple across slots)",
+   "tone": "purple",
+   "optZh": "支持",
+   "optEn": "Yes",
+   "noteZh": "每队恰 3 人，每日最多 10 次；多支远征队可各派 1 只不同 Mega。",
+   "noteEn": "3-slot teams, up to 10 runs/day; concurrent expeditions may each bring a different Mega."
+  },
+  {
+   "modeZh": "世界首领（破盾）",
+   "modeEn": "World Boss (Shield)",
+   "unlockZh": "神奥联盟",
+   "unlockEn": "Sinnoh League",
+   "limitZh": "每波 1 只（日计最多 3 只）",
+   "limitEn": "1 per wave (up to 3/day)",
+   "tone": "purple",
+   "optZh": "自动配队",
+   "optEn": "Auto-team",
+   "noteZh": "每天 3 波 × 6 人，当天出战个体不可复用；异色破盾加成固定 +10%。",
+   "noteEn": "3 waves of 6/day, no same-day reuse; shinies get a flat +10% bonus in shield phase."
+  },
+  {
+   "modeZh": "世界首领（捕捉）",
+   "modeEn": "World Boss (Capture)",
+   "unlockZh": "破盾阶段结束后",
+   "unlockEn": "After shield breaks",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "支持",
+   "optEn": "Yes",
+   "noteZh": "使用常规 6 人事件队。",
+   "noteEn": "Uses standard 6-slot event team."
+  },
+  {
+   "modeZh": "糖果工厂",
+   "modeEn": "Candy Factory",
+   "unlockZh": "丰缘冠军",
+   "unlockEn": "Hoenn Champion",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "无",
+   "optEn": "No",
+   "noteZh": "每日 1 次，最多 6 人，排除隔离侧。",
+   "noteEn": "Once daily, up to 6 slots; excludes separated region side."
+  },
+  {
+   "modeZh": "宝可方块首领",
+   "modeEn": "Pokéblock Boss",
+   "unlockZh": "合众联盟",
+   "unlockEn": "Unova League",
+   "limitZh": "每队 1 只",
+   "limitEn": "1 per team",
+   "tone": "neutral",
+   "optZh": "支持",
+   "optEn": "Yes",
+   "noteZh": "每日 1 次，最多 10 人，排除隔离侧。",
+   "noteEn": "Once daily, up to 10 slots; excludes separated region side."
+  },
+  {
+   "modeZh": "每日异色团体战",
+   "modeEn": "Daily Shiny Raid",
+   "unlockZh": "关都冠军 + 对应区通关",
+   "unlockEn": "Kanto Champ + region clear",
+   "limitZh": "己方 2 人限 1 只",
+   "limitEn": "1 in your 2 slots",
+   "tone": "neutral",
+   "optZh": "支持",
+   "optEn": "Yes",
+   "noteZh": "好友盟友快照若带 Mega 不占己方名额。",
+   "noteEn": "Friend ally snapshots with Megas do not count against your limit."
+  },
+  {
+   "modeZh": "活动传说",
+   "modeEn": "Event Legends",
+   "unlockZh": "当前构建未启用",
+   "unlockEn": "Disabled in current build",
+   "limitZh": "启用时每队 1 只",
+   "limitEn": "1 per team when active",
+   "tone": "neutral",
+   "optZh": "启用时支持",
+   "optEn": "Yes when active",
+   "noteZh": "v0.6.21 中 CONFIG.EVENT.ENABLED = false。",
+   "noteEn": "CONFIG.EVENT.ENABLED = false in v0.6.21."
+  },
+  {
+   "modeZh": "培育屋",
+   "modeEn": "Day Care",
+   "unlockZh": "默认开放",
+   "unlockEn": "Always open",
+   "limitZh": "可入住，禁产蛋",
+   "limitEn": "Allowed; no eggs",
+   "tone": "warn",
+   "optZh": "—",
+   "optEn": "—",
+   "noteZh": "全部 50 只不可产蛋；每 5 分钟产糖并练级，糖果家族与基础种分离。",
+   "noteEn": "None of the 50 forms lay eggs; generates candy & XP every 5 min (separate candy family from base)."
+  },
+  {
+   "modeZh": "玩家交换 / 放生",
+   "modeEn": "Trades / Release",
+   "unlockZh": "—",
+   "unlockEn": "—",
+   "limitZh": "禁止交换 / 非传说可放生",
+   "limitEn": "No trades / non-legend releasable",
+   "tone": "danger",
+   "optZh": "—",
+   "optEn": "—",
+   "noteZh": "所有 Mega 不可交易；放生非传说 Mega 自动返还同色超级石。",
+   "noteEn": "Megas cannot be traded; releasing a non-legendary Mega refunds its matching Mega Stone."
+  }
+ ],
+ "STONE_CATS": [
+  {
+   "key": "all",
+   "zh": "全部",
+   "en": "All"
+  },
+  {
+   "key": "story",
+   "zh": "主线剧情",
+   "en": "Story"
+  },
+  {
+   "key": "milestone",
+   "zh": "里程碑与培育",
+   "en": "Milestones & Day Care"
+  },
+  {
+   "key": "chapter_raid",
+   "zh": "章节团体战",
+   "en": "Chapter Raids"
+  },
+  {
+   "key": "spot",
+   "zh": "带队拾取",
+   "en": "Team Spots"
+  },
+  {
+   "key": "wild",
+   "zh": "野怪掉落",
+   "en": "Wild Drops"
+  },
+  {
+   "key": "geode",
+   "zh": "地下至尊晶洞",
+   "en": "Supreme Geode"
+  },
+  {
+   "key": "casino",
+   "zh": "游戏城推币机",
+   "en": "Coin Pusher"
+  }
+ ],
+ "CHAPTER_WEATHERS": [
+  {
+   "key": "all",
+   "zh": "全部",
+   "en": "All"
+  },
+  {
+   "key": "gale",
+   "zh": "狂风",
+   "en": "Gale"
+  },
+  {
+   "key": "rain",
+   "zh": "下雨",
+   "en": "Rain"
+  },
+  {
+   "key": "storm",
+   "zh": "雷暴",
+   "en": "Storm"
+  },
+  {
+   "key": "snow",
+   "zh": "下雪",
+   "en": "Snow"
+  },
+  {
+   "key": "blizzard",
+   "zh": "暴风雪",
+   "en": "Blizzard"
+  },
+  {
+   "key": "none",
+   "zh": "无天气要求",
+   "en": "Any Weather"
+  }
+ ],
+ "LEGEND_TIERS": [
+  {
+   "tier": "I",
+   "zh": "直获普通 Lv.100 形态",
+   "en": "Direct Normal Lv.100 Form",
+   "tone": "brand"
+  },
+  {
+   "tier": "II",
+   "zh": "主属性至尊宝石 ×1",
+   "en": "Primary Supreme Gem ×1",
+   "tone": "neutral"
+  },
+  {
+   "tier": "III",
+   "zh": "专属动态相框",
+   "en": "Animated Frame",
+   "tone": "purple"
+  },
+  {
+   "tier": "IV",
+   "zh": "主属性至尊宝石 ×1",
+   "en": "Primary Supreme Gem ×1",
+   "tone": "neutral"
+  },
+  {
+   "tier": "V",
+   "zh": "副属性至尊宝石 ×1 + 开 ✦",
+   "en": "Secondary Supreme Gem ×1 + Unlock ✦",
+   "tone": "ok"
+  },
+  {
+   "tier": "✦",
+   "zh": "异色 1% 捕获（无保底）",
+   "en": "1% Shiny Catch (No Pity)",
+   "tone": "warn"
+  }
+ ],
+ "STAT_HEADERS": [
+  {
+   "zh": "HP",
+   "en": "HP"
+  },
+  {
+   "zh": "物攻",
+   "en": "Atk"
+  },
+  {
+   "zh": "防御",
+   "en": "Def"
+  },
+  {
+   "zh": "特攻",
+   "en": "SpA"
+  },
+  {
+   "zh": "特防",
+   "en": "SpD"
+  },
+  {
+   "zh": "速度",
+   "en": "Spe"
+  }
+ ],
+ "RANK_ROWS": [
+  {
+   "rank": 1,
+   "need": 1,
+   "cum": 1,
+   "mult": "×1.150",
+   "xp": "×1.50"
+  },
+  {
+   "rank": 2,
+   "need": 2,
+   "cum": 3,
+   "mult": "×1.323",
+   "xp": "×2.25"
+  },
+  {
+   "rank": 3,
+   "need": 3,
+   "cum": 6,
+   "mult": "×1.521",
+   "xp": "×3.38"
+  },
+  {
+   "rank": 4,
+   "need": 4,
+   "cum": 10,
+   "mult": "×1.749",
+   "xp": "×5.06"
+  },
+  {
+   "rank": 5,
+   "need": 5,
+   "cum": 15,
+   "mult": "×2.011",
+   "xp": "×7.59"
+  }
+ ]
+}

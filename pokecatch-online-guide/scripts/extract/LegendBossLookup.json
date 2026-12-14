@@ -1,0 +1,28 @@
+{
+ "WEATHER_ZH": {
+  "clear": "晴朗",
+  "clear(动态)": "晴朗（动态）",
+  "sun": "大晴天",
+  "rain": "下雨",
+  "storm": "雷暴",
+  "sand": "沙暴",
+  "snow": "下雪",
+  "ash": "火山灰",
+  "fog": "浓雾",
+  "breeze": "微风",
+  "gale": "强风"
+ },
+ "WEATHER_EN": {
+  "clear": "Clear",
+  "clear(动态)": "Clear (Dynamic)",
+  "sun": "Harsh Sunlight",
+  "rain": "Rain",
+  "storm": "Thunderstorm",
+  "sand": "Sandstorm",
+  "snow": "Snow",
+  "ash": "Volcanic Ash",
+  "fog": "Fog",
+  "breeze": "Breeze",
+  "gale": "Strong Winds"
+ }
+}

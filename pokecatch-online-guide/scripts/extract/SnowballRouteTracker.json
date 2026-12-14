@@ -1,0 +1,111 @@
+{
+ "ELITE_PREREQ_SPECS": [
+  {
+   "key": "elite_487_1",
+   "foeId": 487,
+   "diff": "1",
+   "diffLabelZh": "精英 I",
+   "diffLabelEn": "Elite I",
+   "bossNameZh": "骑拉帝纳",
+   "unlockNameZh": "起源骑拉帝纳",
+   "unlockId": 48701,
+   "unlockItemEn": ""
+  },
+  {
+   "key": "elite_644_1",
+   "foeId": 644,
+   "diff": "1",
+   "diffLabelZh": "精英 I",
+   "diffLabelEn": "Elite I",
+   "bossNameZh": "捷克罗姆",
+   "unlockNameZh": "暗黑酋雷姆",
+   "unlockId": 64601,
+   "unlockItemEn": ""
+  },
+  {
+   "key": "elite_643_1",
+   "foeId": 643,
+   "diff": "1",
+   "diffLabelZh": "精英 I",
+   "diffLabelEn": "Elite I",
+   "bossNameZh": "莱希拉姆",
+   "unlockNameZh": "焰白酋雷姆",
+   "unlockId": 64602,
+   "unlockItemEn": ""
+  },
+  {
+   "key": "elite_649_1",
+   "foeId": 649,
+   "diff": "1",
+   "diffLabelZh": "精英 I",
+   "diffLabelEn": "Elite I",
+   "bossNameZh": "盖诺赛克特",
+   "unlockNameZh": "火焰卡带",
+   "unlockId": 64903,
+   "unlockItemEn": "Burn Drive"
+  },
+  {
+   "key": "elite_649_2",
+   "foeId": 649,
+   "diff": "2",
+   "diffLabelZh": "精英 II",
+   "diffLabelEn": "Elite II",
+   "bossNameZh": "盖诺赛克特",
+   "unlockNameZh": "水流卡带",
+   "unlockId": 64901,
+   "unlockItemEn": "Douse Drive"
+  },
+  {
+   "key": "elite_649_3",
+   "foeId": 649,
+   "diff": "3",
+   "diffLabelZh": "精英 III",
+   "diffLabelEn": "Elite III",
+   "bossNameZh": "盖诺赛克特",
+   "unlockNameZh": "闪电卡带",
+   "unlockId": 64902,
+   "unlockItemEn": "Shock Drive"
+  },
+  {
+   "key": "elite_649_4",
+   "foeId": 649,
+   "diff": "4",
+   "diffLabelZh": "精英 IV",
+   "diffLabelEn": "Elite IV",
+   "bossNameZh": "盖诺赛克特",
+   "unlockNameZh": "冰冻卡带",
+   "unlockId": 64904,
+   "unlockItemEn": "Chill Drive"
+  },
+  {
+   "key": "hoopa_720",
+   "foeId": 720,
+   "diff": "0",
+   "diffLabelZh": "高面板壁垒",
+   "diffLabelEn": "Stat Barrier",
+   "bossNameZh": "胡帕（本体）",
+   "unlockNameZh": "精英 I 胡帕",
+   "unlockId": 720,
+   "unlockItemEn": "Unlocks Elite I Hoopa"
+  },
+  {
+   "key": "elite_720_1",
+   "foeId": 720,
+   "diff": "1",
+   "diffLabelZh": "精英 I",
+   "diffLabelEn": "Elite I",
+   "bossNameZh": "胡帕",
+   "unlockNameZh": "解放胡帕",
+   "unlockId": 72001,
+   "unlockItemEn": "Prison Bottle"
+  }
+ ],
+ "REGION_KEYS": [
+  "kanto",
+  "johto",
+  "hoenn",
+  "sinnoh",
+  "unova",
+  "kalos"
+ ]
+}

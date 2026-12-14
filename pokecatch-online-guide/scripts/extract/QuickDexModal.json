@@ -1,0 +1,64 @@
+{
+ "CAT_LABEL": {
+  "regular": {
+   "zh": "常规",
+   "en": "Regular"
+  },
+  "legendary": {
+   "zh": "传说",
+   "en": "Legendary"
+  },
+  "mythical": {
+   "zh": "幻兽",
+   "en": "Mythical"
+  },
+  "mega": {
+   "zh": "超级进化",
+   "en": "Mega"
+  },
+  "form": {
+   "zh": "形态",
+   "en": "Form"
+  },
+  "unown": {
+   "zh": "图腾",
+   "en": "Unown"
+  },
+  "special": {
+   "zh": "特殊",
+   "en": "Special"
+  }
+ },
+ "STAT_META": [
+  {
+   "key": "hp",
+   "zh": "HP",
+   "en": "HP"
+  },
+  {
+   "key": "atk",
+   "zh": "物攻",
+   "en": "Atk"
+  },
+  {
+   "key": "def",
+   "zh": "防御",
+   "en": "Def"
+  },
+  {
+   "key": "spa",
+   "zh": "特攻",
+   "en": "SpA"
+  },
+  {
+   "key": "spd",
+   "zh": "特防",
+   "en": "SpD"
+  },
+  {
+   "key": "spe",
+   "zh": "速度",
+   "en": "Spe"
+  }
+ ]
+}

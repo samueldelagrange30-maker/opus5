@@ -1,0 +1,20 @@
+{
+ "CAT_LABEL_ZH": {
+  "regular": "常规",
+  "legendary": "传说",
+  "mythical": "幻兽",
+  "mega": "超级进化",
+  "form": "形态",
+  "unown": "图腾",
+  "special": "特殊"
+ },
+ "CAT_LABEL_EN": {
+  "regular": "Regular",
+  "legendary": "Legendary",
+  "mythical": "Mythical",
+  "mega": "Mega",
+  "form": "Form",
+  "unown": "Unown",
+  "special": "Special"
+ }
+}
