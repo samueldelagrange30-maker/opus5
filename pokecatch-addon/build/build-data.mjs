@@ -96,24 +96,9 @@ function pick(bucket) {
     teams.push({ k: key, tags: [tag], ids: t.ids, b: t.b, win: t.win, ko: +(+t.ko).toFixed(2), turns: +(+t.turns).toFixed(1), cost: t.cost });
   }
   teams.forEach((t) => delete t.k);
-  // all tested variants (win >= 10%), for teams built from the player's own Pokémon:
-  // sq = distinct squads, all = [squad, win, cost, ...one label per member]
-  const sq = []; const sqKey = new Map(); const all = []; const seenAll = new Set();
-  for (const x of [...c].sort((a, b) => b.win - a.win || a.score - b.score)) {
-    if (x.win < 10) continue;
-    const key = x.ids.join(',') + '|' + x.b.join(',');
-    if (seenAll.has(key)) continue;
-    seenAll.add(key);
-    const k = x.ids.join(',');
-    if (!sqKey.has(k)) { sqKey.set(k, sq.length); sq.push(x.ids); }
-    all.push([sqKey.get(k), x.win, tab(COSTS, x.cost), ...x.b.map((l) => tab(LABELS, l))]);
-  }
-  return { sq, all, hp: bucket.bossHp ?? null, min: tr(bucket.minCostSummary || bucket.minTierLabel || ''), n: c.length, teams };
+  return { hp: bucket.bossHp ?? null, min: tr(bucket.minCostSummary || bucket.minTierLabel || ''), n: c.length, teams };
 }
 
-const LABELS = []; const COSTS = [];
-const tabIdx = new Map();
-function tab(arr, v) { const k = (arr === LABELS ? 'L' : 'C') + v; if (!tabIdx.has(k)) { tabIdx.set(k, arr.length); arr.push(v); } return tabIdx.get(k); }
 const lc = R('legend-challenges.json');
 const bosses = lc.bosses.map((b) => ({
   id: b.foeId, region: b.region, weather: b.weather, when: b.when, kind: b.kind,
@@ -180,9 +165,7 @@ const daily = {
 
 const data = {
   version: lc.gameVersion, generated: lc.generatedAt, typeFr, poke, bosses, leagues, megaRaids, chapterRaids,
-  regionMeta, chapters, src: srcList, dex, daily, labels: LABELS, costs: COSTS,
-  // mega / primal forms -> base Pokémon (they need the base Pokémon plus its Mega Stone)
-  megaBase: Object.fromEntries(Object.values(index).filter((p) => /^(Mega|Primal) /.test(p.nameEn)).map((p) => [p.id, p.num]))
+  regionMeta, chapters, src: srcList, dex, daily
 };
 const out = path.join(HERE, '..', 'dist', 'data.json');
 fs.mkdirSync(path.dirname(out), { recursive: true });

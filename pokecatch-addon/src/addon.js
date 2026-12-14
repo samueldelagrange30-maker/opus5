@@ -37,7 +37,7 @@
       .replace(/Spicy/g, 'Épicé').replace(/Dry/g, 'Sec').replace(/Sweet/g, 'Sucré').replace(/Bitter/g, 'Amer').replace(/Sour/g, 'Acide')
       .replace(/Special/g, 'Spécial').replace(/Physical/g, 'Physique');
   }
-  const TAGS = { best: ['Meilleure', 'Best'], cheap80: ['Moins chère ≥ 80 %', 'Cheapest ≥ 80%'], cheap50: ['Moins chère ≥ 50 %', 'Cheapest ≥ 50%'], noMega: ['Sans Méga', 'No Mega'], noLegend: ['Sans légendaire', 'No legendary'], noMegaNoLegend: ['Sans Méga ni légendaire', 'No Mega, no legendary'], cheapest: ['Coût minimal', 'Lowest cost'], mine: ['Faisable avec tes Pokémon', 'You can build it'], near: ['Il te manque peu', 'Almost there'] };
+  const TAGS = { best: ['Meilleure', 'Best'], cheap80: ['Moins chère ≥ 80 %', 'Cheapest ≥ 80%'], cheap50: ['Moins chère ≥ 50 %', 'Cheapest ≥ 50%'], noMega: ['Sans Méga', 'No Mega'], noLegend: ['Sans légendaire', 'No legendary'], noMegaNoLegend: ['Sans Méga ni légendaire', 'No Mega, no legendary'], cheapest: ['Coût minimal', 'Lowest cost'] };
   const DIFFS = { 0: ['Normal', 'Normal'], 1: ['Élite I', 'Elite I'], 2: ['Élite II', 'Elite II'], 3: ['Élite III', 'Elite III'], 4: ['Élite IV', 'Elite IV'], 5: ['Élite V', 'Elite V'], normal: ['Rencontre normale', 'Normal encounter'], shiny: ['Rencontre chromatique', 'Shiny encounter'] };
   const diffLabel = (k) => DIFFS[k][lang === 'fr' ? 0 : 1];
   const winClass = (w) => (w >= 80 ? 'hi' : w >= 25 ? 'mid' : 'lo');
@@ -62,48 +62,6 @@
   const typePills = (ts) => ts.map((t) => `<span class="type t-${t}">${esc(typeLabel(t))}</span>`).join('');
   const parisDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const dayIndex = (iso) => Math.round(Date.parse(iso + 'T00:00:00Z') / 86400000);
-
-  // ---------- my Pokémon ----------
-  // MY: base Pokémon id -> { s: shiny owned, r: highest rank, m: Mega Stone owned }
-  let MY = S.get('my', {});
-  const saveMy = () => S.set('my', MY);
-  const hasMy = () => Object.keys(MY).length > 0;
-  const HAS_MEGA = new Set(Object.values(DATA.megaBase || {}).map(Number));
-  const reqOf = (id, label) => ({ id: +(DATA.megaBase[id] || id), mega: !!DATA.megaBase[id], shiny: /Shiny/.test(label || ''), rank: +((label || '').match(/R(\d)/)?.[1] || 0) });
-  // what the player is missing to field Pokémon `id` with build `label` ([] = ready)
-  function lacks(id, label) {
-    const q = reqOf(id, label);
-    const m = MY[q.id];
-    if (!m) return [{ k: 'own' }];
-    const out = [];
-    if (q.shiny && !m.s) out.push({ k: 'shiny' });
-    if (q.mega && !m.m) out.push({ k: 'mega' });
-    if (q.rank > (m.r || 0)) out.push({ k: 'rank', need: q.rank, have: m.r || 0 });
-    return out;
-  }
-  const lackText = (l) => ({ own: T('pas dans ta collection', 'not in your collection'), shiny: T('chromatique requis', 'shiny needed'), mega: T('Méga-pierre requise', 'Mega Stone needed'), rank: `R${l.need} ${T('requis', 'needed')} (${T('tu as', 'you have')} R${l.have})` })[l.k];
-  // mark a Pokémon as owned with at least what this build needs
-  function addAsNeeded(id, label) {
-    const q = reqOf(id, label);
-    const m = MY[q.id] || { s: 0, r: 0, m: 0 };
-    MY[q.id] = { s: m.s || (q.shiny ? 1 : 0), r: Math.max(m.r || 0, q.rank), m: m.m || (q.mega ? 1 : 0) };
-    saveMy();
-  }
-  // best teams from every tested variant, given the player's collection
-  function myTeams(bucket) {
-    if (!bucket.all) return [];
-    const cands = bucket.all.map(([sq, win, c, ...ls]) => {
-      const ids = bucket.sq[sq];
-      const b = ls.map((i) => DATA.labels[i]);
-      const miss = ids.map((id, j) => lacks(id, b[j]));
-      return { ids, b, win, cost: DATA.costs[c], miss, n: miss.reduce((a, x) => a + x.length, 0) };
-    });
-    const distinct = (arr, max) => { const seen = new Set(); const o = []; for (const x of arr) { const k = x.ids.join(); if (seen.has(k)) continue; seen.add(k); o.push(x); if (o.length >= max) break; } return o; };
-    const can = distinct(cands.filter((x) => !x.n), 3).map((x) => ({ ...x, tags: ['mine'] }));
-    const top = can[0]?.win ?? -1;
-    const near = distinct(cands.filter((x) => x.n > 0 && x.n <= 3 && x.win > top).sort((a, b) => a.n - b.n || b.win - a.win), 3).map((x) => ({ ...x, tags: ['near'] }));
-    return [...can, ...near];
-  }
 
   // ---------- boss detection (reads the names the game shows on screen) ----------
   const nn = (s) => norm(s).replace(/[-–·'’.,:!?()]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -153,6 +111,45 @@
     return null;
   }
 
+  // ---------- type chart (Gen 6, attacker -> defender multipliers other than ×1) ----------
+  const CHART = {
+    normal: { rock: 0.5, ghost: 0, steel: 0.5 },
+    fire: { fire: 0.5, water: 0.5, grass: 2, ice: 2, bug: 2, rock: 0.5, dragon: 0.5, steel: 2 },
+    water: { fire: 2, water: 0.5, grass: 0.5, ground: 2, rock: 2, dragon: 0.5 },
+    electric: { water: 2, electric: 0.5, grass: 0.5, ground: 0, flying: 2, dragon: 0.5 },
+    grass: { fire: 0.5, water: 2, grass: 0.5, poison: 0.5, ground: 2, flying: 0.5, bug: 0.5, rock: 2, dragon: 0.5, steel: 0.5 },
+    ice: { fire: 0.5, water: 0.5, grass: 2, ice: 0.5, ground: 2, flying: 2, dragon: 2, steel: 0.5 },
+    fighting: { normal: 2, ice: 2, poison: 0.5, flying: 0.5, psychic: 0.5, bug: 0.5, rock: 2, ghost: 0, dark: 2, steel: 2, fairy: 0.5 },
+    poison: { grass: 2, poison: 0.5, ground: 0.5, rock: 0.5, ghost: 0.5, steel: 0, fairy: 2 },
+    ground: { fire: 2, electric: 2, grass: 0.5, poison: 2, flying: 0, bug: 0.5, rock: 2, steel: 2 },
+    flying: { electric: 0.5, grass: 2, fighting: 2, bug: 2, rock: 0.5, steel: 0.5 },
+    psychic: { fighting: 2, poison: 2, psychic: 0.5, dark: 0, steel: 0.5 },
+    bug: { fire: 0.5, grass: 2, fighting: 0.5, poison: 0.5, flying: 0.5, psychic: 2, ghost: 0.5, dark: 2, steel: 0.5, fairy: 0.5 },
+    rock: { fire: 2, ice: 2, fighting: 0.5, ground: 0.5, flying: 2, bug: 2, steel: 0.5 },
+    ghost: { normal: 0, psychic: 2, ghost: 2, dark: 0.5 },
+    dragon: { dragon: 2, steel: 0.5, fairy: 0 },
+    dark: { fighting: 0.5, psychic: 2, ghost: 2, dark: 0.5, fairy: 0.5 },
+    steel: { fire: 0.5, water: 0.5, electric: 0.5, ice: 2, rock: 2, steel: 0.5, fairy: 2 },
+    fairy: { fire: 0.5, fighting: 2, poison: 0.5, dragon: 2, dark: 2, steel: 0.5 }
+  };
+  const ALL_TYPES = Object.keys(CHART);
+  const eff = (atk, defTypes) => defTypes.reduce((m, d) => m * (CHART[atk][d] ?? 1), 1);
+  // weaknesses / resistances of a Pokémon with types `ts`, and which types shrug off its own (STAB) attacks
+  function weakBlock(ts) {
+    if (!ts?.length) return '';
+    const by = {};
+    for (const a of ALL_TYPES) { const m = eff(a, ts); if (m !== 1) (by[m] ||= []).push(a); }
+    const rows = [[4, '×4'], [2, '×2'], [0.5, '×½'], [0.25, '×¼'], [0, '×0']].filter(([m]) => by[m]);
+    const best = by[4] || by[2] || [];
+    const walls = ALL_TYPES.filter((d) => ts.every((a) => (CHART[a][d] ?? 1) <= 0.5));
+    return `<div class="wk">
+      <div class="wk-title">${T('Dégâts reçus selon le type de l’attaque', 'Damage taken by attack type')}</div>
+      ${rows.map(([m, l]) => `<div class="wk-row"><span class="wk-m wk-${String(m).replace('.', '')}">${l}</span><span>${typePills(by[m])}</span></div>`).join('')}
+      ${best.length ? `<p class="small"><b>${T('Meilleurs types pour l’attaquer', 'Best types to attack it')} :</b> ${typePills(best)}</p>` : ''}
+      ${walls.length ? `<p class="small"><b>${T('Types qui résistent à ses attaques', 'Types that resist its attacks')} (${ts.map(typeLabel).join(' / ')}) :</b> ${typePills(walls)}</p>` : ''}
+    </div>`;
+  }
+
   // ---------- UI ----------
   function mount() {
     const host = document.createElement('div');
@@ -163,13 +160,16 @@
     root.innerHTML = `<style>${CSS}</style>
       <button class="fab" part="fab" title="PokeCatch Guide">📘</button>
       <section class="panel" hidden>
+        <div class="grab"><span></span></div>
         <header>
           <strong>PokeCatch Guide</strong>
-          <span class="ver">v${esc(DATA.version)}</span>
+          <span class="ver">v${DATA.version}</span>
           <button class="lang"></button>
+          <button class="gear" title="Réglages">⚙️</button>
           <button class="side" title="Changer de côté">⇆</button>
           <button class="close" title="Fermer">✕</button>
         </header>
+        <div class="top"><input class="gsearch" type="search" autocomplete="off" autocorrect="off" spellcheck="false"></div>
         <nav></nav>
         <div class="body"></div>
       </section>`;
@@ -177,21 +177,36 @@
     const panel = $('.panel');
     const body = $('.body');
     const nav = $('nav');
+    const fab = $('.fab');
+    const gsearch = $('.gsearch');
+    const narrow = () => window.innerWidth < 600;
+
+    // ----- layout: floating / half screen / full screen, side, text size -----
     let side = S.get('side', 'right');
-    const applySide = () => { host.dataset.side = side; root.host.style.left = side === 'left' ? '0' : 'auto'; root.host.style.right = side === 'right' ? '0' : 'auto'; panel.dataset.side = side; $('.fab').dataset.side = side; };
-    applySide();
+    const view = () => S.get('view', narrow() ? 'half' : 'float');
+    const ZOOMS = [0.85, 0.92, 1, 1.1, 1.2, 1.35, 1.5];
+    function applyLayout() {
+      root.host.style.left = side === 'left' ? '0' : 'auto';
+      root.host.style.right = side === 'right' ? '0' : 'auto';
+      panel.dataset.side = side; fab.dataset.side = side;
+      panel.dataset.view = view();
+      $('.side').hidden = view() !== 'float';
+      panel.style.setProperty('--z', S.get('zoom', 1));
+    }
+    applyLayout();
+
     let open = S.get('open', false);
     const setOpen = (v) => {
-      open = v; panel.hidden = !v; $('.fab').hidden = v; S.set('open', v);
+      open = v; panel.hidden = !v; fab.hidden = v; S.set('open', v);
+      panel.style.transform = '';
       if (!v) return;
       if (jumpPending && detected && S.get('auto', true)) { jumpPending = false; jumpTo(detected); } else render();
     };
+
     // the button sits on the screen edge; drag it up/down so it never hides game controls
-    const fab = $('.fab');
     const placeFab = () => { const r = S.get('fabTop', 0.72); fab.style.top = `calc(${(r * 100).toFixed(2)}% - 22px)`; };
     placeFab();
     let drag = null;
-    // fab content is painted by paintFab() (sprite of the detected boss, or 📘)
     fab.addEventListener('pointerdown', (e) => { drag = { y: e.clientY, moved: false }; fab.setPointerCapture(e.pointerId); });
     fab.addEventListener('pointermove', (e) => {
       if (!drag) return;
@@ -200,43 +215,131 @@
     });
     fab.addEventListener('pointerup', () => { const d = drag; drag = null; if (d && !d.moved) setOpen(true); });
     fab.addEventListener('pointercancel', () => { drag = null; });
+
+    // swipe the panel down (from its handle or title bar) to close it
+    let swipe = null;
+    const swipeStart = (e) => { if (e.target.closest('button')) return; swipe = { y: e.clientY, dy: 0 }; e.currentTarget.setPointerCapture(e.pointerId); panel.style.transition = 'none'; };
+    const swipeMove = (e) => { if (!swipe) return; swipe.dy = Math.max(0, e.clientY - swipe.y); panel.style.transform = swipe.dy ? `translateY(${swipe.dy}px)` : ''; };
+    const swipeEnd = () => { if (!swipe) return; const { dy } = swipe; swipe = null; panel.style.transition = ''; if (dy > 90) setOpen(false); else panel.style.transform = ''; };
+    for (const el of [$('.grab'), $('header')]) {
+      el.addEventListener('pointerdown', swipeStart); el.addEventListener('pointermove', swipeMove);
+      el.addEventListener('pointerup', swipeEnd); el.addEventListener('pointercancel', swipeEnd);
+    }
+
     $('.close').onclick = () => setOpen(false);
-    $('.side').onclick = () => { side = side === 'right' ? 'left' : 'right'; S.set('side', side); applySide(); };
+    $('.side').onclick = () => { side = side === 'right' ? 'left' : 'right'; S.set('side', side); applyLayout(); };
     $('.lang').onclick = () => { lang = lang === 'fr' ? 'en' : 'fr'; S.set('lang', lang); render(); };
-    body.addEventListener('click', (e) => {
-      const a = e.target.closest('[data-add]');
-      if (a) { addAsNeeded(+a.dataset.add, a.dataset.lbl); render(); return; }
-      const m = e.target.closest('.mode [data-m]');
-      if (m) { st.teamMode = m.dataset.m; save(); render(); }
-    });
+    $('.gear').onclick = () => { tab = tab === 'settings' ? S.get('lastTab', 'boss') : 'settings'; clearSearch(); render(); };
     // stop the game from reacting to keys typed in the panel
     for (const ev of ['keydown', 'keyup', 'keypress', 'wheel']) panel.addEventListener(ev, (e) => e.stopPropagation());
 
-    const TABS = [['boss', '🐉', 'Boss', 'Bosses'], ['my', '⭐', 'Mes Pokémon', 'My Pokémon'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
+    const TABS = [['fav', '⭐', 'Favoris', 'Favourites'], ['boss', '🐉', 'Boss', 'Bosses'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
     let tab = S.get('tab', 'boss');
+    if (tab === 'my') tab = 'boss';
     const st = S.get('state', {});
     const save = () => S.set('state', st);
+    const go = (t) => { tab = t; if (t !== 'settings') S.set('tab', t); S.set('lastTab', t); };
 
     function render() {
       $('.lang').textContent = lang === 'fr' ? 'FR' : 'EN';
-      nav.innerHTML = TABS.map(([k, i, fr, en]) => `<button data-tab="${k}" class="${k === tab ? 'on' : ''}">${i} ${T(fr, en)}</button>`).join('');
-      nav.querySelectorAll('button').forEach((b) => (b.onclick = () => { tab = b.dataset.tab; S.set('tab', tab); render(); }));
-      ({ boss: renderBoss, my: renderMy, league: renderLeague, mega: renderMega, prog: renderProg, dex: renderDex, today: renderToday })[tab]();
+      gsearch.placeholder = T('🔎 Boss, raid, Pokémon, chapitre…', '🔎 Boss, raid, Pokémon, chapter…');
+      nav.innerHTML = TABS.map(([k, i, fr, en]) => `<button data-tab="${k}" class="${k === tab && !gsearch.value.trim() ? 'on' : ''}">${i} ${T(fr, en)}</button>`).join('');
+      nav.querySelectorAll('button').forEach((b) => (b.onclick = () => { go(b.dataset.tab); clearSearch(); render(); }));
+      if (gsearch.value.trim()) renderSearch();
+      else ({ fav: renderFav, boss: renderBoss, league: renderLeague, mega: renderMega, prog: renderProg, dex: renderDex, today: renderToday, settings: renderSettings })[tab]();
       body.prepend(detectBanner());
+    }
+
+    // ----- favourites -----
+    // items: bosses, raids, leagues, chapters, Pokémon; teams: a saved copy of a team card plus where it came from
+    const fav = S.get('fav', { items: [], teams: [] });
+    const saveFav = () => S.set('fav', fav);
+    const itemKey = (x) => `${x.t}:${x.id ?? x.r ?? x.no}`;
+    const isFav = (x) => fav.items.some((y) => itemKey(y) === itemKey(x));
+    const teamKey = (t) => `${t.title}|${t.ids.join(',')}|${t.b.join(',')}`;
+    const starBtn = (x) => `<button class="star ${isFav(x) ? 'on' : ''}" data-fav='${esc(JSON.stringify(x))}' title="${T('Favori', 'Favourite')}">${isFav(x) ? '★' : '☆'}</button>`;
+    function openItem(x) {
+      clearSearch();
+      if (x.t === 'boss') { go('boss'); st.bossId = x.id; st.bossList = false; if (x.d) st.bossDiff = x.d; }
+      if (x.t === 'mega') { go('mega'); st.megaId = x.id; if (x.d) st.megaDiff = x.d; }
+      if (x.t === 'league') { go('league'); st.league = x.r; if (x.d) st.leagueDiff = x.d; }
+      if (x.t === 'ch') { go('prog'); st.chapter = x.no; }
+      if (x.t === 'dex') { go('dex'); st.dexId = x.id; }
+      save(); render(); body.scrollTop = 0;
+    }
+    const itemLabel = (x) => (x.t === 'league' ? `🏆 ${T('Ligue', 'League')} ${regionLabel(x.r)}` : x.t === 'ch' ? `🗺️ Ch.${x.no} ${DATA.chapters.find((c) => c.no === x.no)?.name || ''}` : name(x.id));
+    const itemSprite = (x) => (x.t === 'league' || x.t === 'ch' ? '' : spr(x.id, 24));
+    body.addEventListener('click', (e) => {
+      const f = e.target.closest('[data-fav]');
+      if (f) {
+        const x = JSON.parse(f.dataset.fav);
+        const i = fav.items.findIndex((y) => itemKey(y) === itemKey(x));
+        if (i >= 0) fav.items.splice(i, 1); else fav.items.push(x);
+        saveFav(); f.classList.toggle('on', i < 0); f.textContent = i < 0 ? '★' : '☆';
+        if (tab === 'fav') render();
+        return;
+      }
+      const ft = e.target.closest('[data-favteam]');
+      if (ft) {
+        const t = shown[+ft.dataset.favteam];
+        const rec = { title: shownCtx.title, go: shownCtx.go, ids: t.ids, b: t.b, win: t.win, tags: t.tags };
+        const i = fav.teams.findIndex((y) => teamKey(y) === teamKey(rec));
+        if (i >= 0) fav.teams.splice(i, 1); else fav.teams.push(rec);
+        saveFav(); ft.classList.toggle('on', i < 0); ft.textContent = i < 0 ? '★' : '☆';
+        return;
+      }
+      const o = e.target.closest('[data-open]');
+      if (o) openItem(JSON.parse(o.dataset.open));
+    });
+    function renderFav() {
+      if (!fav.items.length && !fav.teams.length) {
+        body.innerHTML = `<p class="note">${T('Aucun favori pour l’instant. Touche ☆ à côté d’un boss, d’un raid, d’une ligue, d’un chapitre, d’un Pokémon ou d’une équipe pour l’épingler ici.', 'No favourites yet. Tap ☆ next to a boss, raid, league, chapter, Pokémon or team to pin it here.')}</p>`;
+        return;
+      }
+      body.innerHTML = `${fav.items.length ? `<h4>${T('Épinglés', 'Pinned')}</h4><div class="chips">${fav.items.map((x, i) => `<span class="pin"><button class="chip" data-open='${esc(JSON.stringify(x))}'>${itemSprite(x)}${esc(itemLabel(x))}</button><button class="unpin" data-i="${i}" title="${T('Retirer', 'Remove')}">✕</button></span>`).join('')}</div>` : ''}
+        ${fav.teams.length ? `<h4>${T('Équipes', 'Teams')}</h4>${fav.teams.map((t, i) => `<article class="team">
+          <div class="tags"><b>${esc(t.title)}</b><span class="win ${winClass(t.win)}">${t.win}%</span></div>
+          <ol>${t.ids.map((id, j) => `<li>${spr(id, 36)}<div><span class="mon">${esc(name(id))}</span> <span class="build">${esc(cost(t.b[j] || ''))}</span></div></li>`).join('')}</ol>
+          <button class="copy" data-open='${esc(JSON.stringify(t.go))}'>${T('Ouvrir', 'Open')}</button> <button class="copy unteam" data-i="${i}">${T('Retirer', 'Remove')}</button>
+        </article>`).join('')}` : ''}`;
+      body.querySelectorAll('.unpin').forEach((b) => (b.onclick = () => { fav.items.splice(+b.dataset.i, 1); saveFav(); render(); }));
+      body.querySelectorAll('.unteam').forEach((b) => (b.onclick = () => { fav.teams.splice(+b.dataset.i, 1); saveFav(); render(); }));
+    }
+
+    // ----- one search bar for everything -----
+    const clearSearch = () => { gsearch.value = ''; st.q = ''; save(); };
+    gsearch.value = st.q || '';
+    onType(gsearch, () => { st.q = gsearch.value; save(); render(); });
+    gsearch.addEventListener('search', () => { st.q = gsearch.value; save(); render(); });
+    function renderSearch() {
+      const raw = gsearch.value.trim();
+      const q = norm(raw);
+      const num = (raw.match(/^(?:ch\.?\s*)?#?(\d{1,3})$/i) || [])[1];
+      const hit = (id) => norm(`${DATA.poke[id]?.[0]} ${DATA.poke[id]?.[1]}`).includes(q);
+      const bosses = q.length < 2 ? [] : DATA.bosses.filter((b) => hit(b.id));
+      const raids = q.length < 2 ? [] : [...DATA.megaRaids, ...DATA.chapterRaids].filter((m) => hit(m.id) || hit(m.base));
+      const leagues = q.length < 2 ? [] : DATA.leagues.filter((l) => norm(`${regionLabel(l.region)} ${l.region} ${T('ligue', 'league')} ${l.members.map((m) => m.name).join(' ')}`).includes(q));
+      const chapters = DATA.chapters.filter((c) => (num && c.no === +num) || (q.length >= 3 && norm(`${c.name} ${c.route} ${c.pool.map((b) => b.leader).join(' ')}`).includes(q))).slice(0, 8);
+      const mons = DATA.dex.filter((p) => (num && p.num === +num) || (q.length >= 2 && hit(p.id))).slice(0, 10);
+      const grp = (title, items) => (items.length ? `<h4>${title}</h4><div class="chips">${items.join('')}</div>` : '');
+      const btn = (x, inner) => `<button class="chip" data-open='${esc(JSON.stringify(x))}'>${inner}</button>`;
+      const html = grp(`🐉 ${T('Boss', 'Bosses')}`, bosses.map((b) => btn({ t: 'boss', id: b.id }, `${spr(b.id, 24)}${esc(name(b.id))}`)))
+        + grp(`💎 ${T('Méga-raids', 'Mega raids')}`, raids.map((m) => btn({ t: 'mega', id: m.id }, `${spr(m.id, 24)}${m.ch ? `Ch.${m.ch} ` : ''}${esc(name(m.id))}`)))
+        + grp(`🏆 ${T('Ligues', 'Leagues')}`, leagues.map((l) => btn({ t: 'league', r: l.region }, esc(regionLabel(l.region)))))
+        + grp(`🗺️ ${T('Chapitres', 'Chapters')}`, chapters.map((c) => btn({ t: 'ch', no: c.no }, `Ch.${c.no} ${esc(c.name)}`)))
+        + grp(`📖 Pokémon`, mons.map((p) => btn({ t: 'dex', id: p.id }, `${spr(p.id, 24)}#${p.num} ${esc(name(p.id))}`)));
+      body.innerHTML = html || `<p class="muted">${q.length < 2 && !num ? T('Tape au moins 2 lettres, ou un numéro (Pokédex ou chapitre).', 'Type at least 2 letters, or a number (Pokédex or chapter).') : T('Aucun résultat.', 'No result.')}</p>`;
     }
 
     // ----- detection: button shows the boss, panel jumps to it -----
     let detected = null; let misses = 0; let jumpPending = false;
     const detKey = (d) => (d ? d.kind + d.id : '');
-    const showing = (d) => d && ((d.kind === 'boss' && tab === 'boss' && st.bossId === d.id && !st.bossQ) || (d.kind === 'mega' && tab === 'mega' && st.megaId === d.id));
-    function jumpTo(d) {
-      if (d.kind === 'boss') { tab = 'boss'; st.bossId = d.id; st.bossQ = ''; } else { tab = 'mega'; st.megaId = d.id; }
-      S.set('tab', tab); save(); render();
-    }
+    const showing = (d) => d && ((d.kind === 'boss' && tab === 'boss' && st.bossId === d.id) || (d.kind === 'mega' && tab === 'mega' && st.megaId === d.id));
+    function jumpTo(d) { openItem({ t: d.kind === 'boss' ? 'boss' : 'mega', id: d.id }); }
     function detectBanner() {
       const el = document.createElement('div');
       el.className = 'nobanner';
-      if (!detected || showing(detected)) return el;
+      if (!detected || showing(detected) || gsearch.value.trim()) return el;
       el.className = 'banner';
       el.innerHTML = `📍 ${T('En jeu', 'In game')} : ${spr(detected.id, 28)}<b>${esc(name(detected.id))}</b> <button>${T('Voir les équipes', 'Show teams')}</button>`;
       el.querySelector('button').onclick = () => jumpTo(detected);
@@ -254,7 +357,7 @@
       misses = 0;
       if (detKey(d) === detKey(detected)) return;
       detected = d;
-      S.set('lastDetect', d ? { ...d, at: Date.now() } : S.get('lastDetect', null));
+      if (d) S.set('lastDetect', { ...d, at: Date.now() });
       paintFab();
       if (d) jumpPending = true;
       const old = open && body.querySelector(':scope > .banner, :scope > .nobanner');
@@ -264,33 +367,28 @@
     setTimeout(tick, 600);
 
     // ----- team cards -----
-    let shown = [];
-    function teamCards(bucket, label) {
+    let shown = []; let shownCtx = null;
+    function teamCards(bucket, ctx) {
       if (!bucket) return `<p class="muted">${T('Pas de données pour ce niveau.', 'No data for this tier.')}</p>`;
-      const mine = st.teamMode === 'mine' && bucket.all;
-      shown = mine ? myTeams(bucket) : bucket.teams;
-      const modes = bucket.all ? `<div class="mode"><button data-m="rec" class="${mine ? '' : 'on'}">${T('Conseillées', 'Recommended')}</button><button data-m="mine" class="${mine ? 'on' : ''}">⭐ ${T('Avec mes Pokémon', 'With my Pokémon')}</button></div>` : '';
-      const empty = mine && !shown.length ? `<p class="note">${hasMy() ? T('Aucune équipe testée ne correspond à ta collection pour ce niveau. Essaie un niveau plus bas, ou ajoute des Pokémon (bouton ＋ dans « Conseillées »).', 'No tested team matches your collection at this tier. Try a lower tier, or add Pokémon (＋ button in "Recommended").') : T('Ta collection est vide : ajoute tes Pokémon dans l’onglet ⭐ Mes Pokémon, ou touche ＋ à côté d’un Pokémon dans « Conseillées ».', 'Your collection is empty: add your Pokémon in the ⭐ My Pokémon tab, or tap ＋ next to a Pokémon in "Recommended".')}</p>` : '';
-      const member = (t, id, j) => {
-        const l = t.miss ? t.miss[j] : hasMy() ? lacks(id, t.b[j]) : null;
-        const status = !l ? '' : l.length ? `<div class="lack">${l.map(lackText).join(' · ')} <button class="add" data-add="${id}" data-lbl="${esc(t.b[j] || '')}" title="${T('Je l’ai comme ça', 'I have it like this')}">＋</button></div>` : `<span class="ok">✓</span>`;
-        const plus = !l ? ` <button class="add" data-add="${id}" data-lbl="${esc(t.b[j] || '')}" title="${T('Ajouter à mes Pokémon', 'Add to my Pokémon')}">＋</button>` : '';
-        return `<li>${spr(id, 36)}<div><span class="mon">${esc(name(id))}</span> <span class="build">${esc(cost(t.b[j] || ''))}</span>${plus}${status}</div></li>`;
-      };
-      const head = modes + empty + `<div class="kpis">${bucket.hp ? `<span>${T('PV du boss', 'Boss HP')} <b>${bucket.hp.toLocaleString(lang)}</b></span>` : ''}<span>${T('Premier passage minimum', 'Min first clear')} <b>${esc(cost(bucket.min))}</b></span><span class="muted">${bucket.n} ${T('builds testés', 'builds tested')}</span></div>`;
-      return head + shown.map((t, i) => `
-        <article class="team">
+      shown = bucket.teams; shownCtx = ctx;
+      const favd = new Set(fav.teams.map(teamKey));
+      const head = `<div class="kpis">${bucket.hp ? `<span>${T('PV du boss', 'Boss HP')} <b>${bucket.hp.toLocaleString(lang)}</b></span>` : ''}<span>${T('Premier passage minimum', 'Min first clear')} <b>${esc(cost(bucket.min))}</b></span><span class="muted">${bucket.n} ${T('builds testés', 'builds tested')}</span></div>`;
+      return head + shown.map((t, i) => {
+        const on = favd.has(teamKey({ title: ctx.title, ids: t.ids, b: t.b }));
+        return `<article class="team">
           <div class="tags">${t.tags.map((g) => `<span class="tag tag-${g}">${esc(TAGS[g][lang === 'fr' ? 0 : 1])}</span>`).join('')}
             <span class="win ${winClass(t.win)}">${t.win}%</span></div>
-          <ol>${t.ids.map((id, j) => member(t, id, j)).join('')}</ol>
-          <div class="meta">${t.ko !== undefined ? `${T('K.O. moyens', 'Avg KO')} ${t.ko} · ${T('tours', 'turns')} ${t.turns} · ` : ''}${esc(cost(t.cost))}</div>
+          <ol>${t.ids.map((id, j) => `<li>${spr(id, 36)}<div><span class="mon">${esc(name(id))}</span> <span class="build">${esc(cost(t.b[j] || ''))}</span></div></li>`).join('')}</ol>
+          <div class="meta">${T('K.O. moyens', 'Avg KO')} ${t.ko} · ${T('tours', 'turns')} ${t.turns} · ${esc(cost(t.cost))}</div>
           <button class="copy" data-i="${i}">${T('Copier', 'Copy')}</button>
-        </article>`).join('') + `<p class="muted small">${T('Taux de victoire sur 100 combats simulés (graine fixe). Rangs au-delà du palier Élite comptent à 10 %.', 'Win rate over 100 fixed-seed simulated battles. Ranks above the Elite tier count at 10%.')}</p>`;
+          <button class="star small ${on ? 'on' : ''}" data-favteam="${i}" title="${T('Épingler cette équipe', 'Pin this team')}">${on ? '★' : '☆'}</button>
+        </article>`;
+      }).join('') + `<p class="muted small">${T('Taux de victoire sur 100 combats simulés (graine fixe). Rangs au-delà du palier Élite comptent à 10 %.', 'Win rate over 100 fixed-seed simulated battles. Ranks above the Elite tier count at 10%.')}</p>`;
     }
-    function wireCopy(bucket, title) {
-      body.querySelectorAll('.copy').forEach((b) => (b.onclick = async () => {
+    function wireCopy() {
+      body.querySelectorAll('.copy[data-i]').forEach((b) => (b.onclick = async () => {
         const t = shown[+b.dataset.i];
-        const text = `${title} — ${t.win}% : ` + t.ids.map((id, j) => `${name(id)} (${cost(t.b[j] || '')})`).join(' / ');
+        const text = `${shownCtx.title} — ${t.win}% : ` + t.ids.map((id, j) => `${name(id)} (${cost(t.b[j] || '')})`).join(' / ');
         try { await navigator.clipboard.writeText(text); b.textContent = T('Copié ✓', 'Copied ✓'); } catch { b.textContent = T('Copie impossible', 'Copy failed'); }
       }));
     }
@@ -301,45 +399,34 @@
       bar.querySelectorAll('button').forEach((b) => (b.onclick = () => onPick(b.dataset.k)));
       return bar;
     }
+    // folded "weaknesses" section, remembered open/closed
+    const wkFold = (ts) => `<details class="wkd" ${st.wkOpen ? 'open' : ''}><summary>🛡️ ${T('Faiblesses et résistances', 'Weaknesses and resistances')}</summary>${weakBlock(ts)}</details>`;
+    const wireFold = () => body.querySelectorAll('.wkd').forEach((d) => d.addEventListener('toggle', () => { st.wkOpen = d.open; save(); }));
 
     // ----- Boss tab -----
     function renderBoss() {
-      const q = st.bossQ || '';
       const sel = DATA.bosses.find((b) => b.id === st.bossId) || null;
-      body.innerHTML = `<input class="search" placeholder="${T('Chercher un boss…', 'Search a boss…')}" value="${esc(q)}">
-        <div class="list"></div><div class="detail"></div>`;
-      const input = body.querySelector('.search');
-      const list = body.querySelector('.list');
+      const by = {};
+      DATA.bosses.forEach((b) => (by[b.region] ||= []).push(b));
+      const showList = !sel || st.bossList;
+      body.innerHTML = `<div class="list ${showList ? '' : 'collapsed'}">${Object.entries(by).map(([r, bs]) => `<div class="group"><h4>${esc(regionLabel(r))}</h4>${bs.map((b) => `<button data-id="${b.id}" class="chip ${b.id === st.bossId ? 'on' : ''}">${spr(b.id, 24)}${esc(name(b.id))}</button>`).join('')}</div>`).join('')}</div><div class="detail"></div>`;
+      body.querySelectorAll('.list .chip').forEach((c) => (c.onclick = () => { st.bossId = +c.dataset.id; st.bossList = false; save(); renderBoss(); body.scrollTop = 0; }));
+      if (!sel) return;
+      const keys = Object.keys(sel.d);
+      const k = keys.includes(st.bossDiff) ? st.bossDiff : keys.includes('3') ? '3' : keys[0];
+      const when = WHEN[sel.when] ? WHEN[sel.when][lang === 'fr' ? 0 : 1] : '';
       const det = body.querySelector('.detail');
-      const drawList = () => {
-        const nq = norm(input.value.trim());
-        // typing a name always shows the matching bosses, even when one is open
-        list.classList.toggle('collapsed', !!sel && !nq && !showAll);
-        det.hidden = !!nq;
-        const hits = DATA.bosses.filter((b) => !nq || norm(DATA.poke[b.id]?.[0] + ' ' + DATA.poke[b.id]?.[1]).includes(nq));
-        const by = {};
-        hits.forEach((b) => (by[b.region] ||= []).push(b));
-        list.innerHTML = Object.entries(by).map(([r, bs]) => `<div class="group"><h4>${esc(regionLabel(r))}</h4>${bs.map((b) => `<button data-id="${b.id}" class="chip ${b.id === st.bossId ? 'on' : ''}">${spr(b.id, 24)}${esc(name(b.id))}</button>`).join('')}</div>`).join('') || `<p class="muted">${T('Aucun boss.', 'No boss.')}</p>`;
-        list.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { st.bossId = +c.dataset.id; st.bossQ = ''; save(); renderBoss(); }));
-      };
-      let showAll = false;
-      onType(input, () => { st.bossQ = input.value; save(); drawList(); });
-      drawList();
-      if (sel) {
-        const keys = Object.keys(sel.d);
-        let k = keys.includes(st.bossDiff) ? st.bossDiff : keys.includes('3') ? '3' : keys[0];
-        const when = WHEN[sel.when] ? WHEN[sel.when][lang === 'fr' ? 0 : 1] : '';
-        det.innerHTML = `<h3 class="hero">${spr(sel.id, 64)}<span>${esc(name(sel.id))} ${typePills(types(sel.id))}</span></h3>
-          <p class="muted">${esc(regionLabel(sel.region))} · ${esc(weather(sel.weather))}${when ? ' · ' + esc(when) : ''} · ${sel.kind === 'roam' ? T('Légendaire errant', 'Roaming') : T('Boss de zone', 'Zone boss')}
-          · <a href="#" class="showlist">${T('Changer de boss', 'Change boss')}</a></p>
-          ${sel.noElite ? `<p class="note">${sel.noElite === 'deoxys' ? T("Les builds Élite sont listés sous Deoxys forme Normale (#386).", 'Elite builds are listed under Normal Forme Deoxys (#386).') : T("Les formes à module n'ont pas de mode Élite propre (battre d'abord Genesect de base en Élite).", 'Drive formes have no separate Elite mode (clear base Genesect Elite first).')}</p>` : ''}`;
-        det.append(diffBar(keys, k, (nk) => { st.bossDiff = nk; save(); renderBoss(); }));
-        const cards = document.createElement('div');
-        cards.innerHTML = teamCards(sel.d[k]);
-        det.append(cards);
-        wireCopy(sel.d[k], `${name(sel.id)} ${diffLabel(k)}`);
-        det.querySelector('.showlist').onclick = (e) => { e.preventDefault(); showAll = !showAll; drawList(); };
-      }
+      det.innerHTML = `<h3 class="hero">${spr(sel.id, 64)}<span>${esc(name(sel.id))} ${typePills(types(sel.id))}</span>${starBtn({ t: 'boss', id: sel.id })}</h3>
+        <p class="muted">${esc(regionLabel(sel.region))} · ${esc(weather(sel.weather))}${when ? ' · ' + esc(when) : ''} · ${sel.kind === 'roam' ? T('Légendaire errant', 'Roaming') : T('Boss de zone', 'Zone boss')}
+        · <a href="#" class="showlist">${showList ? T('Masquer la liste', 'Hide list') : T('Changer de boss', 'Change boss')}</a></p>
+        ${sel.noElite ? `<p class="note">${sel.noElite === 'deoxys' ? T("Les builds Élite sont listés sous Deoxys forme Normale (#386).", 'Elite builds are listed under Normal Forme Deoxys (#386).') : T("Les formes à module n'ont pas de mode Élite propre (battre d'abord Genesect de base en Élite).", 'Drive formes have no separate Elite mode (clear base Genesect Elite first).')}</p>` : ''}
+        ${wkFold(types(sel.id))}`;
+      det.append(diffBar(keys, k, (nk) => { st.bossDiff = nk; save(); renderBoss(); }));
+      const cards = document.createElement('div');
+      cards.innerHTML = teamCards(sel.d[k], { title: `${name(sel.id)} ${diffLabel(k)}`, go: { t: 'boss', id: sel.id, d: k } });
+      det.append(cards);
+      wireCopy(); wireFold();
+      det.querySelector('.showlist').onclick = (e) => { e.preventDefault(); st.bossList = !showList; save(); renderBoss(); };
     }
 
     // ----- League tab -----
@@ -347,14 +434,17 @@
       const r = st.league || 'kanto';
       const l = DATA.leagues.find((x) => x.region === r);
       body.innerHTML = `<div class="diffs">${DATA.leagues.map((x) => `<button data-r="${x.region}" class="${x.region === r ? 'on' : ''}">${esc(regionLabel(x.region))}</button>`).join('')}</div>
+        <h3>🏆 ${T('Ligue', 'League')} ${esc(regionLabel(r))} ${starBtn({ t: 'league', r })}</h3>
         <p class="muted">${l.battles} ${T('combats', 'battles')} : ${l.members.map((m) => `${esc(m.name)} (${esc(typeLabel(m.type))}${m.champion ? T(', Maître', ', Champion') : ''})`).join(' → ')}</p>
         <p class="note small">${T("1 légendaire/fabuleux et 1 Méga max par équipe · l'équipe est soignée avant chaque combat · pas de jeu en arrière-plan (gel ≤ 15 min, expulsion au-delà).", 'Max 1 legendary/mythical and 1 Mega per team · team healed before each battle · no background play (≤15 min freeze, kicked after).')}</p>`;
       body.querySelectorAll('[data-r]').forEach((b) => (b.onclick = () => { st.league = b.dataset.r; save(); renderLeague(); }));
       const keys = Object.keys(l.d);
       const k = keys.includes(st.leagueDiff) ? st.leagueDiff : keys[0];
       body.append(diffBar(keys, k, (nk) => { st.leagueDiff = nk; save(); renderLeague(); }));
-      const c = document.createElement('div'); c.innerHTML = teamCards(l.d[k]); body.append(c);
-      wireCopy(l.d[k], `${T('Ligue', 'League')} ${regionLabel(r)} ${diffLabel(k)}`);
+      const c = document.createElement('div');
+      c.innerHTML = teamCards(l.d[k], { title: `${T('Ligue', 'League')} ${regionLabel(r)} ${diffLabel(k)}`, go: { t: 'league', r, d: k } });
+      body.append(c);
+      wireCopy();
     }
 
     // ----- Mega raids tab -----
@@ -366,17 +456,20 @@
         <div class="chips">${DATA.megaRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">${spr(x.id, 24)}#${x.order} ${esc(name(x.id))}</button>`).join('')}</div>
         <h4>${T('Méga-raids de chapitre', 'Chapter Mega Raids')}</h4>
         <div class="chips">${DATA.chapterRaids.map((x) => `<button data-id="${x.id}" class="chip ${x.id === m.id ? 'on' : ''}">${spr(x.id, 24)}Ch.${x.ch} ${esc(name(x.id))}</button>`).join('')}</div>
-        <h3 class="hero">${spr(m.id, 64)}<span>${esc(name(m.id))} ${typePills(types(m.id))}</span></h3>
+        <h3 class="hero">${spr(m.id, 64)}<span>${esc(name(m.id))} ${typePills(types(m.id))}</span>${starBtn({ t: 'mega', id: m.id })}</h3>
         <p class="muted">${m.kind === 'legend'
           ? `${T('Requiert', 'Requires')} ${esc(name(m.base))} · ${esc(m.zone)} · ${esc(weather(m.weather))} · ${T('Attaque de rage', 'Max-rage move')} : ${esc(m.burst)}`
           : `Ch.${m.ch} · ${esc(m.zone)} · ${esc(weather(m.weather))} · ${T('Lâche', 'Drops')} ${esc(m.stone)} (${m.shinyOnly ? T('100 % chromatique', '100% shiny') : Math.round(m.drop * 100) + ' %'})${m.trainer ? ' · ' + esc(m.trainer) : ''} · ${T('Requiert', 'Requires')} ${esc(name(m.base))}`}</p>
-        ${m.kind === 'chapter' ? `<p class="note small">${T('Aura de rang : les rangs R1–R5 non chromatiques augmentent les PV et l’attaque du boss. Utilisez des équipes R0 ; les chromatiques ignorent la pénalité.', 'Rank aura: non-shiny R1–R5 boost the boss HP and Attack. Use R0 teams; shinies ignore the penalty.')}</p>` : ''}`;
-      body.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { st.megaId = +c.dataset.id; save(); renderMega(); }));
+        ${m.kind === 'chapter' ? `<p class="note small">${T('Aura de rang : les rangs R1–R5 non chromatiques augmentent les PV et l’attaque du boss. Utilisez des équipes R0 ; les chromatiques ignorent la pénalité.', 'Rank aura: non-shiny R1–R5 boost the boss HP and Attack. Use R0 teams; shinies ignore the penalty.')}</p>` : ''}
+        ${wkFold(types(m.id))}`;
+      body.querySelectorAll('.chips .chip').forEach((c) => (c.onclick = () => { st.megaId = +c.dataset.id; save(); renderMega(); }));
       const keys = Object.keys(m.d);
       const k = keys.includes(st.megaDiff) ? st.megaDiff : keys[0];
       body.append(diffBar(keys, k, (nk) => { st.megaDiff = nk; save(); renderMega(); }));
-      const c = document.createElement('div'); c.innerHTML = teamCards(m.d[k]); body.append(c);
-      wireCopy(m.d[k], `${name(m.id)} ${diffLabel(k)}`);
+      const c = document.createElement('div');
+      c.innerHTML = teamCards(m.d[k], { title: `${name(m.id)} ${diffLabel(k)}`, go: { t: 'mega', id: m.id, d: k } });
+      body.append(c);
+      wireCopy(); wireFold();
     }
 
     // ----- Progression tab -----
@@ -401,7 +494,7 @@
       const b = c.pool[cur ? cur.i : 0];
       const det = body.querySelector('.detail');
       if (!b) { det.innerHTML = `<p class="muted">${T('Pas de données.', 'No data.')}</p>`; return; }
-      det.innerHTML = `<h3>Ch.${c.no} ${esc(c.name)}</h3>
+      det.innerHTML = `<h3>Ch.${c.no} ${esc(c.name)} ${starBtn({ t: 'ch', no: c.no })}</h3>
         <p class="muted">${esc(c.route)} · ${T('Niveau max', 'Level cap')} ${c.cap}${c.league ? ' · ' + T('Ligue', 'League') : ''}</p>
         <p><b>${esc(b.leader)}</b> ${typePills([b.type])}</p><div class="foes">${b.enemy.map(([id, lv]) => `<span class="foe">${spr(id, 40)}<span>${esc(name(id))}<br><span class="muted">N.${lv}</span></span></span>`).join('')}</div>
         <p class="muted">${T('Faiblesses', 'Weaknesses')} : ${typePills(b.weak)}</p>
@@ -411,106 +504,51 @@
           <div class="meta">${T('EXP totale', 'Total EXP')} ${t.xp.toLocaleString(lang)}${t.tags.length ? ' · ' + esc(t.tags.join(', ')) : ''}</div></article>`).join('')}`;
     }
 
-    // ----- Pokédex tab -----
+    // ----- Pokédex tab: one Pokémon card, picked from the search bar -----
     function renderDex() {
-      const q = st.dexQ || '';
-      body.innerHTML = `<input class="search" placeholder="${T('Nom du Pokémon (FR ou EN)…', 'Pokémon name (FR or EN)…')}" value="${esc(q)}"><div class="results"></div>`;
-      const input = body.querySelector('.search');
-      const res = body.querySelector('.results');
-      const draw = () => {
-        const nq = norm(input.value.trim());
-        if (nq.length < 2) { res.innerHTML = `<p class="muted">${T('Tapez au moins 2 lettres.', 'Type at least 2 letters.')}</p>`; return; }
-        const hits = DATA.dex.filter((p) => norm(DATA.poke[p.id]?.[0] + ' ' + DATA.poke[p.id]?.[1]).includes(nq) || String(p.num) === nq).slice(0, 8);
-        res.innerHTML = hits.map((p) => `<article class="team">
-          <h3 class="hero">${spr(p.id, 64)}<span>#${p.num} ${esc(name(p.id))} ${typePills(types(p.id))}</span></h3>
+      const p = DATA.dex.find((x) => x.id === st.dexId);
+      if (!p) { body.innerHTML = `<p class="note">${T('Cherche un Pokémon dans la barre 🔎 en haut (nom français ou anglais, ou numéro du Pokédex).', 'Search a Pokémon in the 🔎 bar at the top (French or English name, or Pokédex number).')}</p>`; return; }
+      const link = (id) => `<button class="lnk" data-open='${esc(JSON.stringify({ t: 'dex', id }))}'>${spr(id, 24)}${esc(name(id))}</button>`;
+      const boss = DATA.bosses.find((b) => b.id === p.id);
+      const raid = [...DATA.megaRaids, ...DATA.chapterRaids].filter((m) => m.base === p.id);
+      body.innerHTML = `<article class="team">
+          <h3 class="hero">${spr(p.id, 72)}<span>#${p.num} ${esc(name(p.id))} ${typePills(types(p.id))}</span>${starBtn({ t: 'dex', id: p.id })}</h3>
           <p class="muted">${esc(regionLabel(p.region))} · ${T('PV', 'HP')} ${p.st[0]} / Atq ${p.st[1]} / Déf ${p.st[2]} / Atq.Spé ${p.st[3]} / Déf.Spé ${p.st[4]} / Vit ${p.st[5]} · ${T('capture', 'catch')} ${p.catch}%</p>
+          ${boss || raid.length ? `<p>${boss ? `<button class="chip" data-open='${esc(JSON.stringify({ t: 'boss', id: p.id }))}'>🐉 ${T('Équipes contre ce boss', 'Teams against this boss')}</button> ` : ''}${raid.map((m) => `<button class="chip" data-open='${esc(JSON.stringify({ t: 'mega', id: m.id }))}'>💎 ${esc(name(m.id))}</button>`).join(' ')}</p>` : ''}
           ${p.legend ? `<p><b>${T('Légendaire', 'Legendary')} :</b> ${esc(p.legend)}</p>` : ''}
           ${p.where.length ? `<p><b>${T('Où le trouver', 'Where to find')} :</b></p><ul class="where">${p.where.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
-          ${p.from ? `<p><b>${T('Évolue de', 'Evolves from')} :</b> ${spr(p.from[0], 24)}${esc(name(p.from[0]))} (${esc(p.from[1])})</p>` : ''}
-          ${p.evo.length ? `<p><b>${T('Évolue en', 'Evolves into')} :</b> ${p.evo.map(([id, c]) => `${spr(id, 24)}${esc(name(id))} (${esc(c)})`).join(', ')}</p>` : ''}
+          ${p.from ? `<p><b>${T('Évolue de', 'Evolves from')} :</b> ${link(p.from[0])} (${esc(p.from[1])})</p>` : ''}
+          ${p.evo.length ? `<p><b>${T('Évolue en', 'Evolves into')} :</b> ${p.evo.map(([id, c]) => `${link(id)} (${esc(c)})`).join(', ')}</p>` : ''}
           ${p.moves.length ? `<p><b>${T('Meilleures attaques', 'Top moves')} :</b> ${p.moves.map(([n, t, pw]) => `${esc(n)} <span class="type t-${t}">${esc(typeLabel(t))}</span> ${pw}`).join(' · ')}</p>` : ''}
           ${p.taste ? `<p><b>${T('Goût conseillé', 'Recommended taste')} :</b> ${esc(cost(p.taste))}</p>` : ''}
-        </article>`).join('') || `<p class="muted">${T('Aucun résultat.', 'No result.')}</p>`;
-      };
-      onType(input, () => { st.dexQ = input.value; save(); draw(); });
-      draw();
-      input.focus();
+          ${weakBlock(types(p.id))}
+        </article>`;
     }
 
-    // ----- My Pokémon tab -----
-    function renderMy() {
-      const q = st.myQ || '';
-      const owned = Object.keys(MY).map(Number).filter((id) => DATA.poke[id]).sort((a, b) => (DATA.dex.find((p) => p.id === a)?.num || a) - (DATA.dex.find((p) => p.id === b)?.num || b) || a - b);
+    // ----- Settings -----
+    function renderSettings() {
+      const v = view();
+      const z = S.get('zoom', 1);
       const last = S.get('lastDetect', null);
-      body.innerHTML = `<p class="small muted">${T('Coche les Pokémon que tu as : les équipes « ⭐ Avec mes Pokémon » n’utiliseront que ceux-là, avec le bon rang. Astuce : dans les équipes conseillées, le bouton ＋ ajoute un Pokémon directement.', 'Tick the Pokémon you own: "⭐ With my Pokémon" teams only use those, at the right rank. Tip: in recommended teams, the ＋ button adds a Pokémon directly.')}</p>
-        <input class="search" placeholder="${T('Ajouter un Pokémon (nom FR ou EN)…', 'Add a Pokémon (FR or EN name)…')}" value="${esc(q)}">
-        <div class="results"></div>
-        <h4>${T('Ma collection', 'My collection')} (${owned.length})</h4>
-        <div class="mine">${owned.map((id) => { const m = MY[id]; return `<div class="row" data-id="${id}">${spr(id, 32)}<span class="nm">${esc(name(id))}</span>
-          <button class="tg ${m.s ? 'on' : ''}" data-f="s" title="${T('Chromatique', 'Shiny')}">✨</button>
-          ${HAS_MEGA.has(id) ? `<button class="tg ${m.m ? 'on' : ''}" data-f="m" title="${T('Méga-pierre', 'Mega Stone')}">Méga</button>` : ''}
-          <select data-f="r">${[0, 1, 2, 3, 4, 5].map((r) => `<option value="${r}" ${r === (m.r || 0) ? 'selected' : ''}>R${r}</option>`).join('')}</select>
-          <button class="tg del" data-f="x" title="${T('Retirer', 'Remove')}">✕</button></div>`; }).join('') || `<p class="muted">${T('Vide pour l’instant.', 'Empty for now.')}</p>`}</div>
-        <h4>${T('Sauvegarde', 'Backup')}</h4>
-        <div class="chips"><button class="chip" data-a="export">📋 ${T('Copier ma collection', 'Copy my collection')}</button><button class="chip" data-a="import">📥 ${T('Coller une collection', 'Paste a collection')}</button>${owned.length ? `<button class="chip" data-a="clear">🗑️ ${T('Tout effacer', 'Clear all')}</button>` : ''}</div>
+      body.innerHTML = `<h3>⚙️ ${T('Réglages', 'Settings')}</h3>
+        <h4>${T('Affichage du panneau', 'Panel layout')}</h4>
+        <div class="diffs">${[['half', T('Demi-écran', 'Half screen')], ['full', T('Plein écran', 'Full screen')], ['float', T('Fenêtre', 'Window')]].map(([k, l]) => `<button data-view="${k}" class="${k === v ? 'on' : ''}">${l}</button>`).join('')}</div>
+        <p class="small muted">${T('Pour fermer : ✕, ou fais glisser la barre du haut vers le bas.', 'To close: ✕, or swipe the top bar down.')}</p>
+        <h4>${T('Taille du texte', 'Text size')}</h4>
+        <div class="zoom"><button data-z="-1">A−</button><b>${Math.round(z * 100)} %</b><button data-z="1">A+</button></div>
+        <h4>${T('Langue', 'Language')}</h4>
+        <div class="diffs"><button data-lang="fr" class="${lang === 'fr' ? 'on' : ''}">Français</button><button data-lang="en" class="${lang === 'en' ? 'on' : ''}">English</button></div>
         <h4>${T('Détection automatique du boss', 'Automatic boss detection')}</h4>
-        <label class="inline"><input type="checkbox" class="auto" ${S.get('auto', true) ? 'checked' : ''}> ${T('Afficher le boss affiché dans le jeu', 'Show the boss the game is showing')}</label>
-        <p class="small muted">${T('Dernière détection', 'Last detection')} : ${last ? `<b>${esc(name(last.id))}</b> (${new Date(last.at).toLocaleTimeString(lang)})` : T('rien pour l’instant', 'nothing yet')}</p>
-        <details><summary class="small">${T('Infos pour importer la sauvegarde du jeu', 'Info to import the game save')}</summary><div class="diag small"></div></details>`;
-      const input = body.querySelector('.search');
-      const res = body.querySelector('.results');
-      const draw = () => {
-        const nq = norm(input.value.trim());
-        if (nq.length < 2) { res.innerHTML = ''; return; }
-        const hits = DATA.dex.filter((p) => !DATA.megaBase[p.id] && (norm(DATA.poke[p.id]?.[0] + ' ' + DATA.poke[p.id]?.[1]).includes(nq) || String(p.num) === nq)).slice(0, 8);
-        res.innerHTML = hits.map((p) => `<div class="row">${spr(p.id, 32)}<span class="nm">#${p.num} ${esc(name(p.id))}</span>${MY[p.id] ? `<span class="ok">✓ ${T('déjà', 'owned')}</span>` : `<button class="chip" data-new="${p.id}">＋ ${T('Ajouter', 'Add')}</button>`}</div>`).join('') || `<p class="muted">${T('Aucun résultat.', 'No result.')}</p>`;
-      };
-      onType(input, () => { st.myQ = input.value; save(); draw(); });
-      draw();
-      res.addEventListener('click', (e) => { const b = e.target.closest('[data-new]'); if (!b) return; MY[+b.dataset.new] = { s: 0, r: 0, m: 0 }; saveMy(); st.myQ = ''; save(); renderMy(); });
-      body.querySelector('.mine').addEventListener('click', (e) => {
-        const b = e.target.closest('button[data-f]'); if (!b) return;
-        const id = +b.closest('.row').dataset.id; const f = b.dataset.f;
-        if (f === 'x') delete MY[id]; else MY[id][f] = MY[id][f] ? 0 : 1;
-        saveMy(); renderMy();
-      });
-      body.querySelector('.mine').addEventListener('change', (e) => { const sel = e.target.closest('select[data-f=r]'); if (!sel) return; MY[+sel.closest('.row').dataset.id].r = +sel.value; saveMy(); });
-      body.querySelector('[data-a=export]').onclick = async (e) => {
-        const code = 'PCG1:' + Object.entries(MY).map(([id, m]) => `${id}.${m.s ? 1 : 0}${m.r || 0}${m.m ? 1 : 0}`).join(',');
-        try { await navigator.clipboard.writeText(code); e.target.textContent = T('Copié ✓', 'Copied ✓'); } catch { prompt(T('Copie ce texte :', 'Copy this text:'), code); }
-      };
-      body.querySelector('[data-a=import]').onclick = () => {
-        const code = prompt(T('Colle ici le texte copié (PCG1:…)', 'Paste the copied text here (PCG1:…)'));
-        if (!code) return;
-        const m = code.trim().match(/^PCG1:(.*)$/);
-        if (!m) { alert(T('Texte non reconnu.', 'Unrecognised text.')); return; }
-        for (const e of m[1].split(',').filter(Boolean)) { const [id, f] = e.split('.'); if (DATA.poke[id] && /^\d{3}$/.test(f)) MY[+id] = { s: +f[0], r: +f[1], m: +f[2] }; }
-        saveMy(); renderMy();
-      };
-      const clr = body.querySelector('[data-a=clear]');
-      if (clr) clr.onclick = () => { if (confirm(T('Effacer toute ta collection ?', 'Clear your whole collection?'))) { MY = {}; saveMy(); renderMy(); } };
+        <label class="inline"><input type="checkbox" class="auto" ${S.get('auto', true) ? 'checked' : ''}> ${T('Ouvrir le boss affiché dans le jeu', 'Open the boss the game is showing')}</label>
+        <p class="small muted">${T('Dernière détection', 'Last detection')} : ${last ? `<b>${esc(name(last.id))}</b> (${new Date(last.at).toLocaleString(lang)})` : T('rien pour l’instant', 'nothing yet')}</p>`;
+      body.querySelectorAll('[data-view]').forEach((b) => (b.onclick = () => { S.set('view', b.dataset.view); applyLayout(); renderSettings(); }));
+      body.querySelectorAll('[data-z]').forEach((b) => (b.onclick = () => {
+        const i = ZOOMS.indexOf(S.get('zoom', 1));
+        const n = ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, (i < 0 ? 2 : i) + +b.dataset.z))];
+        S.set('zoom', n); applyLayout(); renderSettings();
+      }));
+      body.querySelectorAll('[data-lang]').forEach((b) => (b.onclick = () => { lang = b.dataset.lang; S.set('lang', lang); render(); }));
       body.querySelector('.auto').onchange = (e) => { S.set('auto', e.target.checked); if (!e.target.checked) { detected = null; paintFab(); } };
-      body.querySelector('details').addEventListener('toggle', async () => {
-        const box = body.querySelector('.diag');
-        box.innerHTML = saveDiag();
-        const idb = box.querySelector('.idb');
-        if (idb) try { const dbs = await indexedDB.databases(); idb.textContent = 'IndexedDB : ' + (dbs.map((d) => `${d.name} (v${d.version})`).join(', ') || T('aucune', 'none')); } catch { idb.textContent = ''; }
-      }, { once: true });
-    }
-    // describes (without values) what the game keeps in this browser, to write an importer later
-    function saveDiag() {
-      const rows = [];
-      try {
-        for (let i = 0; i < localStorage.length; i++) {
-          const k = localStorage.key(i);
-          if (k.startsWith('pcg-')) continue;
-          const v = localStorage.getItem(k) || '';
-          let shape = '';
-          try { const j = JSON.parse(v); shape = Array.isArray(j) ? `[${j.length}]` : j && typeof j === 'object' ? `{${Object.keys(j).slice(0, 12).join(', ')}${Object.keys(j).length > 12 ? ', …' : ''}}` : typeof j; } catch { shape = /^[A-Za-z0-9+/=]{40,}$/.test(v) ? 'base64?' : 'texte'; }
-          rows.push(`<li><b>${esc(k)}</b> · ${(v.length / 1024).toFixed(1)} Ko · ${esc(shape)}</li>`);
-        }
-      } catch { rows.push(`<li>${T('localStorage inaccessible', 'localStorage not available')}</li>`); }
-      return `<p>${T('Fais une capture de cette liste et envoie-la : elle montre seulement les noms des données du jeu, pas leur contenu.', 'Screenshot this list and send it: it only shows the names of the game data, not their content.')}</p><ul>${rows.join('') || `<li>${T('Rien dans localStorage (le jeu utilise peut-être IndexedDB).', 'Nothing in localStorage (the game may use IndexedDB).')}</li>`}</ul>${window.indexedDB?.databases ? '<p class="idb"></p>' : ''}`;
     }
 
     // ----- Today tab -----
@@ -579,28 +617,39 @@
   ${SPR ? `.spr{background-image:url("${SPR.url}")}` : ''}
   .chip{display:inline-flex;align-items:center;gap:3px}.chip .sb{margin:-3px 0 -3px -4px}
   .hero{display:flex;align-items:center;gap:8px}.hero>span{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-  .mode{display:flex;gap:4px;margin:4px 0 6px}.mode button{flex:1;border:1px solid #2b59c3;background:transparent;color:#2b59c3;border-radius:8px;padding:6px;font-size:12px;cursor:pointer}.mode button.on{background:#2b59c3;color:#fff}
-  .lack{font-size:11px;color:#d9480f}.ok{color:#2e7d32;font-weight:700;margin-left:4px;font-size:12px}
-  .add{border:0;background:#2b59c3;color:#fff;border-radius:6px;font-size:11px;line-height:1;padding:3px 6px;margin-left:4px;cursor:pointer;vertical-align:middle}
   .banner{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:rgba(43,89,195,.14);border:1px solid rgba(43,89,195,.45);border-radius:10px;padding:6px 8px;margin:0 0 8px;font-size:12.5px}
   .banner button{margin-left:auto;border:0;background:#2b59c3;color:#fff;border-radius:6px;padding:4px 8px;font-size:12px;cursor:pointer}
   .fab .sb{pointer-events:none}.fab .dot{position:absolute;top:5px;left:5px;width:9px;height:9px;border-radius:50%;background:#ff5252;box-shadow:0 0 0 2px #fff;pointer-events:none}
-  .row{display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid rgba(127,127,127,.15)}.row .nm{flex:1;font-weight:600}
-  .row select{width:auto;margin:0;padding:3px 4px;font-size:12px}
-  .tg{border:1px solid #cfd6e4;background:transparent;color:inherit;border-radius:6px;padding:3px 6px;font-size:12px;cursor:pointer;opacity:.45}.tg.on{opacity:1;background:#ffd54f;color:#1d2433;border-color:#ffd54f}.tg.del{opacity:.7}
-  label.inline{display:flex;align-items:center;gap:6px;font-weight:400}
-  details{margin-top:8px}.diag ul{padding-left:16px;margin:4px 0}
   .foes{display:flex;flex-wrap:wrap;gap:6px 12px;margin:4px 0 6px;font-size:12px}.foe{display:inline-flex;align-items:center;gap:4px;line-height:1.2}
   .mon{font-weight:600}.build{color:#2b59c3;font-size:12px}.src{font-size:11px;opacity:.7}
   .meta{font-size:11.5px;opacity:.8}
   .tags{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding-right:40px}
   .tag{font-size:11px;padding:2px 7px;border-radius:999px;background:#e3e8f4;color:#1d2433}
-  .tag-best{background:#ffd54f}.tag-cheap80{background:#a5d6a7}.tag-cheap50{background:#c5e1a5}.tag-noMega,.tag-noLegend,.tag-noMegaNoLegend{background:#b3e5fc}.tag-cheapest{background:#e0e0e0}.tag-mine{background:#81c784}.tag-near{background:#ffb74d}
+  .tag-best{background:#ffd54f}.tag-cheap80{background:#a5d6a7}.tag-cheap50{background:#c5e1a5}.tag-noMega,.tag-noLegend,.tag-noMegaNoLegend{background:#b3e5fc}.tag-cheapest{background:#e0e0e0}
   .win{position:absolute;top:8px;right:10px;font-weight:700;font-size:13px}.win.hi{color:#2e7d32}.win.mid{color:#ef6c00}.win.lo{color:#c62828}
   .copy{margin-top:4px;border:1px solid #2b59c3;color:#2b59c3;background:transparent;border-radius:6px;padding:3px 8px;font-size:11px;cursor:pointer}
   .type{display:inline-block;font-size:10.5px;padding:1px 6px;border-radius:4px;color:#fff;font-weight:600;background:#888}
   .where{margin:2px 0 4px;padding-left:18px;font-size:12px}
   .t-normal{background:#A8A77A}.t-fire{background:#EE8130}.t-water{background:#6390F0}.t-grass{background:#7AC74C}.t-electric{background:#F7D02C;color:#333}.t-ice{background:#96D9D6;color:#333}.t-fighting{background:#C22E28}.t-poison{background:#A33EA1}.t-ground{background:#E2BF65;color:#333}.t-flying{background:#A98FF3}.t-psychic{background:#F95587}.t-bug{background:#A6B91A}.t-rock{background:#B6A136}.t-ghost{background:#735797}.t-dragon{background:#6F35FC}.t-dark{background:#705746}.t-steel{background:#B7B7CE;color:#333}.t-fairy{background:#D685AD}
+  .panel{zoom:1}.body{zoom:var(--z,1)}
+  .panel[data-view=half]{left:0!important;right:0!important;bottom:0;width:100%;height:62vh;height:62dvh;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+  .panel[data-view=full]{left:0!important;right:0!important;top:0;bottom:0;width:100%;height:100%;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+  .panel{transition:transform .2s}
+  .grab{display:flex;justify-content:center;padding:6px 0 2px;background:#2b59c3;touch-action:none;cursor:grab}.grab span{width:40px;height:5px;border-radius:3px;background:rgba(255,255,255,.6)}
+  .panel[data-view=float] .grab{display:none}
+  header{touch-action:none}
+  .top{padding:8px 8px 0;flex-shrink:0}.top .gsearch{width:100%;padding:9px 12px;border:1px solid #cfd6e4;border-radius:10px;font-size:16px;margin:0;-webkit-appearance:none;appearance:none;background:#fff;color:#1d2433}
+  .star{-webkit-tap-highlight-color:transparent;outline:none;border:0;background:transparent;color:#f5a623;font-size:22px;line-height:1;cursor:pointer;padding:0 4px;margin-left:auto}.star.small{font-size:18px;position:absolute;right:8px;bottom:6px}
+  h3 .star{margin-left:auto}
+  .pin{display:inline-flex;align-items:center}.unpin{border:0;background:transparent;color:inherit;opacity:.5;cursor:pointer;font-size:12px;padding:0 4px}
+  .lnk{border:0;background:transparent;color:#2b59c3;font:inherit;font-weight:600;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:2px}
+  .wkd{margin:6px 0}.wkd summary{cursor:pointer;font-weight:600;font-size:12.5px;padding:4px 0}
+  .wk{border:1px solid rgba(127,127,127,.25);border-radius:10px;padding:6px 8px;margin:6px 0}.wk-title{font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.7;margin-bottom:4px}
+  .wk-row{display:flex;gap:6px;align-items:flex-start;margin:3px 0}.wk-row>span:last-child{display:flex;flex-wrap:wrap;gap:3px}
+  .wk-m{min-width:30px;text-align:center;font-weight:700;border-radius:4px;padding:1px 4px;font-size:11.5px;color:#fff}.wk-4{background:#c62828}.wk-2{background:#ef6c00}.wk-05{background:#2e7d32}.wk-025{background:#1b5e20}.wk-0{background:#455a64}
+  .zoom{display:flex;align-items:center;gap:12px}.zoom button{border:0;border-radius:8px;padding:6px 14px;background:#eef1f7;color:#1d2433;font-size:15px;cursor:pointer}
+  label.inline{display:flex;align-items:center;gap:6px;font-weight:400}
+  @media (prefers-color-scheme:dark){.top .gsearch{background:#232838;color:#e8ecf4;border-color:#3a4258}.zoom button{background:#2a3042;color:#e8ecf4}.lnk{color:#8fb0ff}}
   `;
   // ---------- activation: only on the game ----------
   const FORCE_KEY = 'pcg-force';
