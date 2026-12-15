@@ -2,6 +2,8 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/secrets — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
+> Find tablet solutions, quest encounters and Shiny forms. Check Vivillon patterns, World Trainer trades, Mega Stone pity and Legendary Mega Raid catch requirements.
+
 ## Tablet door riddles
 
 ### Regirock (#377) Tablet Door

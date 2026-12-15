@@ -10,6 +10,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game dat
 
 | Date | Kanto | Johto | Hoenn | Sinnoh | Unova | Kalos |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Zubat (#41) | Natu (#177) | Taillow (#276) | Drifloon (#425) | Sigilyph (#561) | Fletchling (#661) |
 | 2026-12-14 | Farfetch’d (#83) | Stantler (#234) | Zangoose (#335) | Bidoof (#399) | Pidove (#519) | Bunnelby (#659) |
 | 2026-12-13 | Charizard (#6) | Typhlosion (#157) | Blaziken (#257) | Infernape (#392) | Emboar (#500) | Delphox (#655) |
 | 2026-12-12 | Alakazam (#65) | Espeon (#196) | Gardevoir (#282) | Gallade (#475) | Braviary (#628) | Malamar (#687) |
@@ -83,36 +84,2683 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 
 | Type | Pokemon |
 |---|---|
-| Grass | Nuzleaf, Gloom, Breloom, Gogoat, Paras (Day), Tangela (Day), Maractus (Day), Seedot (Day), Cacnea (Day), Sunkern (Night), Tropius (Night), Snover (Night), Shroomish (Night), Deerling (Night), Oddish (Sunny), Cacturne (Rain), Phantump (Rain), Pumpkaboo (Sunny), Pansage (Rain), Petilil (Storm), Ferroseed (Rain), Bulbasaur (Rain), Ivysaur (Rain), Sewaddle (Sunny), Swadloon (Storm), Sawsbuck (Rain), Chespin (Rain), Quilladin (Sunny), Skiddo (Storm) |
-| Fire | Growlithe, Charmeleon, Ninetales, Pyroar, Houndour (Day), Magmar (Day), Larvesta (Day), Vulpix (Day), Ponyta (Night), Slugma (Night), Charmander (Night), Fennekin (Night), Litwick (Rain), Lampent (Sunny), Fletchinder (Rain), Magcargo (Rain), Pansear (Sunny), Numel (Rain), Camerupt (Rain), Braixen (Rain), Litleo (Sunny) |
-| Water | Dewgong, Cloyster, Lapras, Froakie, Barbaracle, Squirtle (Day), Wartortle (Day), Poliwag (Day), Krabby (Day), Spheal (Day), Buizel (Day), Frogadier (Day), Poliwhirl (Night), Magikarp (Night), Marill (Night), Wooper (Night), Floatzel (Night), Gastrodon (Night), Seel (Storm), Shellder (Storm), Gyarados (Sunny), Azumarill (Rain), Quagsire (Rain), Corsola (Rain), Remoraid (Rain), Octillery (Storm), Surskit (Rain), Corphish (Storm), Crawdaunt (Rain), Bibarel (Rain), Shellos (Rain), Panpour (Rain), Tympole (Sunny), Palpitoad (Sunny), Ducklett (Rain), Swanna (Sunny), Binacle (Sunny) |
+| Grass | Nuzleaf, Gloom, Breloom, Gogoat, Paras (Day), Tangela (Day), Maractus (Day), Seedot (Day), Cacnea (Day), Sunkern (Night), Tropius (Night), Snover (Night), Shroomish (Night), Deerling (Night), Oddish (Sunny), Cacturne (Rain), Phantump (Rain), Pumpkaboo (Sunny), Pansage (Rain), Petilil (Storm), Ferroseed (Storm), Bulbasaur (Rain), Ivysaur (Rain), Sewaddle (Sunny), Swadloon (Storm), Sawsbuck (Rain), Chespin (Rain), Quilladin (Sunny), Skiddo (Storm) |
+| Fire | Growlithe, Charmeleon, Ninetales, Pyroar, Houndour (Day), Magmar (Day), Larvesta (Day), Vulpix (Day), Ponyta (Night), Slugma (Night), Charmander (Night), Fennekin (Night), Litwick (Storm), Lampent (Sunny), Fletchinder (Rain), Magcargo (Rain), Pansear (Sunny), Numel (Storm), Camerupt (Rain), Braixen (Rain), Litleo (Sunny) |
+| Water | Dewgong, Cloyster, Lapras, Froakie, Barbaracle, Squirtle (Day), Wartortle (Day), Poliwag (Day), Krabby (Day), Spheal (Day), Buizel (Day), Frogadier (Day), Poliwhirl (Night), Magikarp (Night), Marill (Night), Wooper (Night), Floatzel (Night), Gastrodon (Night), Seel (Storm), Shellder (Storm), Gyarados (Sunny), Azumarill (Rain), Quagsire (Rain), Corsola (Storm), Remoraid (Rain), Octillery (Storm), Surskit (Rain), Corphish (Storm), Crawdaunt (Rain), Bibarel (Rain), Shellos (Rain), Panpour (Rain), Tympole (Sunny), Palpitoad (Sunny), Ducklett (Rain), Swanna (Sunny), Binacle (Sunny) |
 | Bug | Venomoth, Pinsir, Shuckle, Forretress, Larvesta (Day), Paras (Day), Venonat (Day), Combee (Day), Butterfree (Day), Vivillon (Day), Heracross (Night), Cascoon (Night), Weedle (Night), Kakuna (Night), Pineco (Night), Skorupi (Night), Surskit (Rain), Ledyba (Rain), Nincada (Storm), Volbeat (Rain), Illumise (Sunny), Dwebble (Rain), Caterpie (Rain), Spinarak (Rain), Ariados (Sunny), Wurmple (Rain), Beautifly (Sunny), Masquerain (Storm), Sewaddle (Sunny), Swadloon (Storm), Venipede (Rain), Whirlipede (Rain), Joltik (Rain), Galvantula (Sunny), Scatterbug (Storm) |
 | Electric | Pikachu, Helioptile, Magneton, Electrode, Electabuzz (Day), Magnemite (Day), Blitzle (Day), Manectric (Night), Voltorb (Night), Zebstrika (Night), Dedenne (Sunny), Pachirisu (Sunny), Emolga (Rain), Stunfisk (Storm), Electrike (Storm), Shinx (Rain), Luxio (Rain), Joltik (Rain), Galvantula (Sunny) |
-| Rock | Barbaracle, Onix, Shuckle, Rhydon, Rhyhorn (Day), Roggenrola (Day), Larvitar (Night), Pupitar (Night), Corsola (Rain), Binacle (Sunny), Magcargo (Rain), Nosepass (Sunny), Dwebble (Rain), Boldore (Rain) |
-| Fairy | Clefairy, Jigglypuff, Snubbull, Spritzee (Day), Swirlix (Day), Marill (Night), Mawile (Night), Azumarill (Rain), Dedenne (Sunny), Ralts (Rain), Kirlia (Sunny), Flabébé (Rain), Floette (Rain) |
-| Ground | Sandshrew, Onix, Rhydon, Gabite, Golett (Day), Trapinch (Day), Marowak (Day), Rhyhorn (Day), Swinub (Day), Wooper (Night), Gastrodon (Night), Diglett (Night), Larvitar (Night), Pupitar (Night), Quagsire (Rain), Palpitoad (Sunny), Sandile (Sunny), Golurk (Rain), Stunfisk (Storm), Phanpy (Sunny), Nincada (Storm), Dugtrio (Rain), Cubone (Sunny), Piloswine (Rain), Numel (Rain), Camerupt (Rain), Gible (Rain), Drilbur (Rain), Excadrill (Rain), Diggersby (Storm) |
-| Ghost | Dusclops, Drifblim, Spiritomb, Duskull (Day), Golett (Day), Sableye (Night), Shuppet (Night), Drifloon (Rain), Litwick (Rain), Lampent (Sunny), Golurk (Rain), Phantump (Rain), Pumpkaboo (Sunny) |
-| Flying | Drifblim, Farfetch’d, Skarmory, Xatu, Fletchling, Pidgey (Day), Spearow (Day), Combee (Day), Sigilyph (Day), Butterfree (Day), Vivillon (Day), Hoothoot (Night), Doduo (Night), Tropius (Night), Natu (Night), Pidove (Night), Gyarados (Sunny), Drifloon (Rain), Ducklett (Rain), Swanna (Sunny), Vullaby (Storm), Fletchinder (Rain), Emolga (Rain), Ledyba (Rain), Delibird (Rain), Woobat (Storm), Rufflet (Storm), Hawlucha (Sunny), Noibat (Rain), Beautifly (Sunny), Masquerain (Storm), Tranquill (Rain) |
-| Ice | Dewgong, Cloyster, Lapras, Spheal (Day), Swinub (Day), Sneasel (Night), Snover (Night), Delibird (Rain), Snorunt (Sunny), Bergmite (Sunny), Piloswine (Rain), Cubchoo (Rain), Beartic (Rain) |
-| Fighting | Mankey, Machoke, Breloom, Sawk (Day), Machop (Day), Croagunk (Day), Heracross (Night), Throh (Night), Toxicroak (Night), Meditite (Sunny), Mienfoo (Rain), Pancham (Rain), Hawlucha (Sunny), Makuhita (Rain), Hariyama (Rain) |
-| Psychic | Drowzee, Abra, Xatu, Wobbuffet (Day), Sigilyph (Day), Spoink (Day), Bronzong (Day), Girafarig (Night), Natu (Night), Grumpig (Night), Gothita (Night), Inkay (Storm), Meditite (Sunny), Munna (Rain), Woobat (Storm), Espurr (Storm), Ralts (Rain), Kirlia (Sunny), Beldum (Rain), Metang (Rain), Bronzor (Sunny), Gothorita (Rain), Solosis (Rain), Duosion (Storm) |
+| Rock | Barbaracle, Onix, Shuckle, Rhydon, Rhyhorn (Day), Roggenrola (Day), Larvitar (Night), Pupitar (Night), Corsola (Storm), Binacle (Sunny), Magcargo (Rain), Nosepass (Sunny), Dwebble (Rain), Boldore (Storm) |
+| Fairy | Clefairy, Jigglypuff, Snubbull, Spritzee (Day), Swirlix (Day), Marill (Night), Mawile (Night), Azumarill (Rain), Dedenne (Sunny), Ralts (Storm), Kirlia (Sunny), Flabébé (Storm), Floette (Rain) |
+| Ground | Sandshrew, Onix, Rhydon, Gabite, Golett (Day), Trapinch (Day), Marowak (Day), Rhyhorn (Day), Swinub (Day), Wooper (Night), Gastrodon (Night), Diglett (Night), Larvitar (Night), Pupitar (Night), Quagsire (Rain), Palpitoad (Sunny), Sandile (Sunny), Golurk (Rain), Stunfisk (Storm), Phanpy (Sunny), Nincada (Storm), Dugtrio (Rain), Cubone (Sunny), Piloswine (Rain), Numel (Storm), Camerupt (Rain), Gible (Rain), Drilbur (Rain), Excadrill (Rain), Diggersby (Storm) |
+| Ghost | Dusclops, Drifblim, Spiritomb, Duskull (Day), Golett (Day), Sableye (Night), Shuppet (Night), Drifloon (Storm), Litwick (Storm), Lampent (Sunny), Golurk (Rain), Phantump (Rain), Pumpkaboo (Sunny) |
+| Flying | Drifblim, Farfetch’d, Skarmory, Xatu, Fletchling, Pidgey (Day), Spearow (Day), Combee (Day), Sigilyph (Day), Butterfree (Day), Vivillon (Day), Hoothoot (Night), Doduo (Night), Tropius (Night), Natu (Night), Pidove (Night), Gyarados (Sunny), Drifloon (Storm), Ducklett (Rain), Swanna (Sunny), Vullaby (Storm), Fletchinder (Rain), Emolga (Rain), Ledyba (Rain), Delibird (Rain), Woobat (Storm), Rufflet (Storm), Hawlucha (Sunny), Noibat (Storm), Beautifly (Sunny), Masquerain (Storm), Tranquill (Rain) |
+| Ice | Dewgong, Cloyster, Lapras, Spheal (Day), Swinub (Day), Sneasel (Night), Snover (Night), Delibird (Rain), Snorunt (Sunny), Bergmite (Sunny), Piloswine (Rain), Cubchoo (Storm), Beartic (Storm) |
+| Fighting | Mankey, Machoke, Breloom, Sawk (Day), Machop (Day), Croagunk (Day), Heracross (Night), Throh (Night), Toxicroak (Night), Meditite (Sunny), Mienfoo (Rain), Pancham (Rain), Hawlucha (Sunny), Makuhita (Storm), Hariyama (Storm) |
+| Psychic | Drowzee, Abra, Xatu, Wobbuffet (Day), Sigilyph (Day), Spoink (Day), Bronzong (Day), Girafarig (Night), Natu (Night), Grumpig (Night), Gothita (Night), Inkay (Storm), Meditite (Sunny), Munna (Rain), Woobat (Storm), Espurr (Storm), Ralts (Storm), Kirlia (Sunny), Beldum (Rain), Metang (Storm), Bronzor (Sunny), Gothorita (Rain), Solosis (Rain), Duosion (Storm) |
 | Poison | Venomoth, Gloom, Muk, Drapion (Day), Venonat (Day), Swalot (Day), Croagunk (Day), Weedle (Night), Kakuna (Night), Skorupi (Night), Toxicroak (Night), Oddish (Sunny), Seviper (Storm), Bulbasaur (Rain), Ivysaur (Rain), Grimer (Rain), Spinarak (Rain), Ariados (Sunny), Gulpin (Storm), Venipede (Rain), Whirlipede (Rain), Trubbish (Sunny), Garbodor (Storm) |
-| Dragon | Dragonair, Shelgon, Gabite, Druddigon (Day), Dratini (Day), Bagon (Night), Goomy (Night), Noibat (Rain), Gible (Rain), Axew (Rain), Fraxure (Sunny), Sliggoo (Rain) |
+| Dragon | Dragonair, Shelgon, Gabite, Druddigon (Day), Dratini (Day), Bagon (Night), Goomy (Night), Noibat (Storm), Gible (Rain), Axew (Rain), Fraxure (Sunny), Sliggoo (Storm) |
 | Normal | Helioptile, Jigglypuff, Farfetch’d, Fletchling, Pyroar, Tauros (Day), Pidgey (Day), Spearow (Day), Eevee (Day), Teddiursa (Day), Kecleon (Day), Hoothoot (Night), Girafarig (Night), Doduo (Night), Bidoof (Night), Pidove (Night), Deerling (Night), Bibarel (Rain), Chansey (Rain), Ditto (Sunny), Aipom (Rain), Dunsparce (Sunny), Smeargle (Rain), Lillipup (Rain), Audino (Sunny), Minccino (Storm), Rufflet (Storm), Whismur (Rain), Loudred (Sunny), Tranquill (Rain), Sawsbuck (Rain), Bunnelby (Storm), Diggersby (Storm), Litleo (Sunny) |
-| Steel | Skarmory, Magneton, Forretress, Klang, Magnemite (Day), Bronzong (Day), Pawniard (Night), Mawile (Night), Ferroseed (Rain), Beldum (Rain), Metang (Rain), Bronzor (Sunny), Excadrill (Rain), Klink (Sunny) |
+| Steel | Skarmory, Magneton, Forretress, Klang, Magnemite (Day), Bronzong (Day), Pawniard (Night), Mawile (Night), Ferroseed (Storm), Beldum (Rain), Metang (Storm), Bronzor (Sunny), Excadrill (Rain), Klink (Sunny) |
 | Dark | Mightyena, Nuzleaf, Spiritomb, Poochyena (Day), Drapion (Day), Houndour (Day), Sneasel (Night), Sableye (Night), Pawniard (Night), Cacturne (Rain), Crawdaunt (Rain), Absol (Sunny), Purrloin (Rain), Liepard (Rain), Sandile (Sunny), Vullaby (Storm), Inkay (Storm) |
 
 ## Chapter Mega Raid schedule (weather slots)
 
-| Key | Mega Id | Base Id | Name | Stone | Chapter | Region | Place | Extra Weather Places | Weather | Trainer | Shiny Only | Drop Rate | Power | Hp Mult | Normal Hp | Shiny Hp | Has Intro Cutscene |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| pidgeotite | 70181 | 18 | Mega Pidgeot | Pidgeotite | 1 | Kanto | Kanto Route 1 | Kanto Route 2 | Gale |  | false | 0.03 | 1.138 | 7.56 | 25821 | 28347 | false |
-| slowbronite | 70801 | 80 | Mega Slowbro | Slowbronite | 5 | Kanto | Kanto Routes 12–13 |  | Rain |  | false | 0.03 | 0.6 | 7.2 | 26730 | 29403 | false |
-| gyaradosite | 71301 | 130 | Mega Gyarados | Gyaradosite | 21 | Johto | Lake of Rage |  | Storm |  | false | 0.03 | 0.419 | 5.07 | 18822 | 20704 | false |
-| manectite | 73101 | 310 | Mega Manectric | Manectite | 34 | Hoenn | Hoenn Route 110 |  | Storm |  | false | 0.03 | 2.15 | 7.27 | 22491 | 24740 | false |
-| altarianite | 73341 | 334 | Mega Altaria | Altarianite | 36 | Hoenn | Hoenn Route 114 |  | Gale |  | false | 0.03 | 0.82 | 5.2 | 16731 | 18404 | false |
-| absolite | 73591 | 359 | Mega Absol | Absolite | 38 | Hoenn | Hoenn Route 120 |  | Storm |  | false | 0.03 | 0.575 | 10.35 | 30739 | 33813 | false |
-| glalitite | 73621 | 362 | Mega Glalie | Glalitite | 39 | Hoenn | Mt. Pyre Summit |  | Snow |  | false | 0.03 | 0.635 | 10.21 | 34114 | 37525 | false |
-| sharpedonite | 73191 | 319 | Mega Sharpedo | Sharpedonite | 40 | Hoenn | Hoenn Route 124 |  | Rain |  | false | 0.03 | 0.43 | 12.19 | 37712 | 41484 | false |
-| abomasite | 74601 | 460 | Mega Abomasnow | Abomasite | 56 | Sinnoh | Sinnoh Route 216 | Sinnoh Route 217 | Blizzard |  | false | 0.03 | 0.5 | 14.68 | 52682 | 57951 | false |
-| lucarionite | 74481 | 448 | Mega Lucario | Lucarionite | 90 | Kalos | Tower of Mastery |  | Any weather | Korrina | true | 1 | 0.42 | 10 |  | 34031 | false |
+### Mega Pidgeot
+
+- **Key:** pidgeotite
+- **Chapter:** 1
+- **Battle At:** Route 1
+- **Weather Only At:** Route 2
+- **Weather:** Gale
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 70181
+- **Base Id:** 18
+- **Name:** Mega Pidgeot
+- **Stone:** Pidgeotite
+- **Region:** Kanto
+- **Place:** Kanto Route 1
+- **Extra Weather Places:** Kanto Route 2
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 1.138
+- **Hp Mult:** 7.56
+- **Normal Hp:** 25821
+- **Shiny Hp:** 28347
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Slowbro
+
+- **Key:** slowbronite
+- **Chapter:** 5
+- **Battle At:** Route 12-13
+- **Weather Only At:** 
+- **Weather:** Rain
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 70801
+- **Base Id:** 80
+- **Name:** Mega Slowbro
+- **Stone:** Slowbronite
+- **Region:** Kanto
+- **Place:** Kanto Routes 12–13
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.6
+- **Hp Mult:** 7.2
+- **Normal Hp:** 26730
+- **Shiny Hp:** 29403
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Gyarados
+
+- **Key:** gyaradosite
+- **Chapter:** 21
+- **Battle At:** Lac Colère
+- **Weather Only At:** 
+- **Weather:** Storm
+- **Off Window Weather:** rain
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 71301
+- **Base Id:** 130
+- **Name:** Mega Gyarados
+- **Stone:** Gyaradosite
+- **Region:** Johto
+- **Place:** Lake of Rage
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.419
+- **Hp Mult:** 5.07
+- **Normal Hp:** 18822
+- **Shiny Hp:** 20704
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Manectric
+
+- **Key:** manectite
+- **Chapter:** 34
+- **Battle At:** Route 110
+- **Weather Only At:** 
+- **Weather:** Storm
+- **Off Window Weather:** rain
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 73101
+- **Base Id:** 310
+- **Name:** Mega Manectric
+- **Stone:** Manectite
+- **Region:** Hoenn
+- **Place:** Hoenn Route 110
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 2.15
+- **Hp Mult:** 7.27
+- **Normal Hp:** 22491
+- **Shiny Hp:** 24740
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Altaria
+
+- **Key:** altarianite
+- **Chapter:** 36
+- **Battle At:** Route 114
+- **Weather Only At:** 
+- **Weather:** Gale
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 73341
+- **Base Id:** 334
+- **Name:** Mega Altaria
+- **Stone:** Altarianite
+- **Region:** Hoenn
+- **Place:** Hoenn Route 114
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.82
+- **Hp Mult:** 5.2
+- **Normal Hp:** 16731
+- **Shiny Hp:** 18404
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Absol
+
+- **Key:** absolite
+- **Chapter:** 38
+- **Battle At:** Route 120
+- **Weather Only At:** 
+- **Weather:** Storm
+- **Off Window Weather:** rain
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 73591
+- **Base Id:** 359
+- **Name:** Mega Absol
+- **Stone:** Absolite
+- **Region:** Hoenn
+- **Place:** Hoenn Route 120
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.575
+- **Hp Mult:** 10.35
+- **Normal Hp:** 30739
+- **Shiny Hp:** 33813
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Glalie
+
+- **Key:** glalitite
+- **Chapter:** 39
+- **Battle At:** Sommet du Mont Mémoria
+- **Weather Only At:** 
+- **Weather:** Snow
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 73621
+- **Base Id:** 362
+- **Name:** Mega Glalie
+- **Stone:** Glalitite
+- **Region:** Hoenn
+- **Place:** Mt. Pyre Summit
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.635
+- **Hp Mult:** 10.21
+- **Normal Hp:** 34114
+- **Shiny Hp:** 37525
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Sharpedo
+
+- **Key:** sharpedonite
+- **Chapter:** 40
+- **Battle At:** Route 124
+- **Weather Only At:** 
+- **Weather:** Rain
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 73191
+- **Base Id:** 319
+- **Name:** Mega Sharpedo
+- **Stone:** Sharpedonite
+- **Region:** Hoenn
+- **Place:** Hoenn Route 124
+- **Extra Weather Places:** 
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.43
+- **Hp Mult:** 12.19
+- **Normal Hp:** 37712
+- **Shiny Hp:** 41484
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Abomasnow
+
+- **Key:** abomasite
+- **Chapter:** 56
+- **Battle At:** Route 216
+- **Weather Only At:** Route 217
+- **Weather:** Blizzard
+- **Off Window Weather:** snow
+- **Threshold:** 0.075
+- **Drop Rate:** 0.03
+- **Drop Policy:** perColor
+- **Mega Id:** 74601
+- **Base Id:** 460
+- **Name:** Mega Abomasnow
+- **Stone:** Abomasite
+- **Region:** Sinnoh
+- **Place:** Sinnoh Route 216
+- **Extra Weather Places:** Sinnoh Route 217
+- **Trainer:** 
+- **Shiny Only:** false
+- **Power:** 0.5
+- **Hp Mult:** 14.68
+- **Normal Hp:** 52682
+- **Shiny Hp:** 57951
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** false
+- **Shiny Before Normal:** 0.1
+- **Shiny After Normal:** 1
+
+#### Migration
+
+- **Missing Only:** true
+- **Shiny Share:** 0.1
+
+#### Pity
+
+##### Normal
+
+- **After:** 30
+- **Step:** 0.01
+- **Guarantee:** 127
+- **Expected Wins:** 23.908
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.04 | 0.615 |
+| 32 | 0.05 | 0.634 |
+| 33 | 0.06 | 0.656 |
+| 34 | 0.07 | 0.68 |
+| 35 | 0.08 | 0.706 |
+| 36 | 0.09 | 0.732 |
+| 37 | 0.1 | 0.759 |
+| 38 | 0.11 | 0.786 |
+| 39 | 0.12 | 0.811 |
+| 40 | 0.13 | 0.836 |
+| 41 | 0.14 | 0.859 |
+| 42 | 0.15 | 0.88 |
+| 43 | 0.16 | 0.899 |
+| 44 | 0.17 | 0.916 |
+| 45 | 0.18 | 0.931 |
+| 46 | 0.19 | 0.944 |
+| 47 | 0.2 | 0.956 |
+| 48 | 0.21 | 0.965 |
+| 49 | 0.22 | 0.973 |
+| 50 | 0.23 | 0.979 |
+| 51 | 0.24 | 0.984 |
+| 52 | 0.25 | 0.988 |
+| 53 | 0.26 | 0.991 |
+| 54 | 0.27 | 0.994 |
+| 55 | 0.28 | 0.995 |
+| 56 | 0.29 | 0.997 |
+| 57 | 0.3 | 0.998 |
+| 58 | 0.31 | 0.998 |
+| 59 | 0.32 | 0.999 |
+| 60 | 0.33 | 0.999 |
+| 61 | 0.34 | 1 |
+| 62 | 0.35 | 1 |
+| 63 | 0.36 | 1 |
+| 64 | 0.37 | 1 |
+| 65 | 0.38 | 1 |
+| 66 | 0.39 | 1 |
+| 67 | 0.4 | 1 |
+| 68 | 0.41 | 1 |
+| 69 | 0.42 | 1 |
+| 70 | 0.43 | 1 |
+| 71 | 0.44 | 1 |
+| 72 | 0.45 | 1 |
+| 73 | 0.46 | 1 |
+| 74 | 0.47 | 1 |
+| 75 | 0.48 | 1 |
+| 76 | 0.49 | 1 |
+| 77 | 0.5 | 1 |
+| 78 | 0.51 | 1 |
+| 79 | 0.52 | 1 |
+| 80 | 0.53 | 1 |
+| 81 | 0.54 | 1 |
+| 82 | 0.55 | 1 |
+| 83 | 0.56 | 1 |
+| 84 | 0.57 | 1 |
+| 85 | 0.58 | 1 |
+| 86 | 0.59 | 1 |
+| 87 | 0.6 | 1 |
+| 88 | 0.61 | 1 |
+| 89 | 0.62 | 1 |
+| 90 | 0.63 | 1 |
+| 91 | 0.64 | 1 |
+| 92 | 0.65 | 1 |
+| 93 | 0.66 | 1 |
+| 94 | 0.67 | 1 |
+| 95 | 0.68 | 1 |
+| 96 | 0.69 | 1 |
+| 97 | 0.7 | 1 |
+| 98 | 0.71 | 1 |
+| 99 | 0.72 | 1 |
+| 100 | 0.73 | 1 |
+| 101 | 0.74 | 1 |
+| 102 | 0.75 | 1 |
+| 103 | 0.76 | 1 |
+| 104 | 0.77 | 1 |
+| 105 | 0.78 | 1 |
+| 106 | 0.79 | 1 |
+| 107 | 0.8 | 1 |
+| 108 | 0.81 | 1 |
+| 109 | 0.82 | 1 |
+| 110 | 0.83 | 1 |
+| 111 | 0.84 | 1 |
+| 112 | 0.85 | 1 |
+| 113 | 0.86 | 1 |
+| 114 | 0.87 | 1 |
+| 115 | 0.88 | 1 |
+| 116 | 0.89 | 1 |
+| 117 | 0.9 | 1 |
+| 118 | 0.91 | 1 |
+| 119 | 0.92 | 1 |
+| 120 | 0.93 | 1 |
+| 121 | 0.94 | 1 |
+| 122 | 0.95 | 1 |
+| 123 | 0.96 | 1 |
+| 124 | 0.97 | 1 |
+| 125 | 0.98 | 1 |
+| 126 | 0.99 | 1 |
+| 127 | 1 | 1 |
+
+##### Shiny
+
+- **After:** 5
+- **Step:** 0.01
+- **Guarantee:** 102
+- **Expected Wins:** 13.149
+
+###### Rows
+
+| Win | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.04 | 0.176 |
+| 7 | 0.05 | 0.217 |
+| 8 | 0.06 | 0.264 |
+| 9 | 0.07 | 0.315 |
+| 10 | 0.08 | 0.37 |
+| 11 | 0.09 | 0.427 |
+| 12 | 0.1 | 0.484 |
+| 13 | 0.11 | 0.541 |
+| 14 | 0.12 | 0.596 |
+| 15 | 0.13 | 0.648 |
+| 16 | 0.14 | 0.698 |
+| 17 | 0.15 | 0.743 |
+| 18 | 0.16 | 0.784 |
+| 19 | 0.17 | 0.821 |
+| 20 | 0.18 | 0.853 |
+| 21 | 0.19 | 0.881 |
+| 22 | 0.2 | 0.905 |
+| 23 | 0.21 | 0.925 |
+| 24 | 0.22 | 0.941 |
+| 25 | 0.23 | 0.955 |
+| 26 | 0.24 | 0.966 |
+| 27 | 0.25 | 0.974 |
+| 28 | 0.26 | 0.981 |
+| 29 | 0.27 | 0.986 |
+| 30 | 0.28 | 0.99 |
+| 31 | 0.29 | 0.993 |
+| 32 | 0.3 | 0.995 |
+| 33 | 0.31 | 0.997 |
+| 34 | 0.32 | 0.998 |
+| 35 | 0.33 | 0.998 |
+| 36 | 0.34 | 0.999 |
+| 37 | 0.35 | 0.999 |
+| 38 | 0.36 | 1 |
+| 39 | 0.37 | 1 |
+| 40 | 0.38 | 1 |
+| 41 | 0.39 | 1 |
+| 42 | 0.4 | 1 |
+| 43 | 0.41 | 1 |
+| 44 | 0.42 | 1 |
+| 45 | 0.43 | 1 |
+| 46 | 0.44 | 1 |
+| 47 | 0.45 | 1 |
+| 48 | 0.46 | 1 |
+| 49 | 0.47 | 1 |
+| 50 | 0.48 | 1 |
+| 51 | 0.49 | 1 |
+| 52 | 0.5 | 1 |
+| 53 | 0.51 | 1 |
+| 54 | 0.52 | 1 |
+| 55 | 0.53 | 1 |
+| 56 | 0.54 | 1 |
+| 57 | 0.55 | 1 |
+| 58 | 0.56 | 1 |
+| 59 | 0.57 | 1 |
+| 60 | 0.58 | 1 |
+| 61 | 0.59 | 1 |
+| 62 | 0.6 | 1 |
+| 63 | 0.61 | 1 |
+| 64 | 0.62 | 1 |
+| 65 | 0.63 | 1 |
+| 66 | 0.64 | 1 |
+| 67 | 0.65 | 1 |
+| 68 | 0.66 | 1 |
+| 69 | 0.67 | 1 |
+| 70 | 0.68 | 1 |
+| 71 | 0.69 | 1 |
+| 72 | 0.7 | 1 |
+| 73 | 0.71 | 1 |
+| 74 | 0.72 | 1 |
+| 75 | 0.73 | 1 |
+| 76 | 0.74 | 1 |
+| 77 | 0.75 | 1 |
+| 78 | 0.76 | 1 |
+| 79 | 0.77 | 1 |
+| 80 | 0.78 | 1 |
+| 81 | 0.79 | 1 |
+| 82 | 0.8 | 1 |
+| 83 | 0.81 | 1 |
+| 84 | 0.82 | 1 |
+| 85 | 0.83 | 1 |
+| 86 | 0.84 | 1 |
+| 87 | 0.85 | 1 |
+| 88 | 0.86 | 1 |
+| 89 | 0.87 | 1 |
+| 90 | 0.88 | 1 |
+| 91 | 0.89 | 1 |
+| 92 | 0.9 | 1 |
+| 93 | 0.91 | 1 |
+| 94 | 0.92 | 1 |
+| 95 | 0.93 | 1 |
+| 96 | 0.94 | 1 |
+| 97 | 0.95 | 1 |
+| 98 | 0.96 | 1 |
+| 99 | 0.97 | 1 |
+| 100 | 0.98 | 1 |
+| 101 | 0.99 | 1 |
+| 102 | 1 | 1 |
+
+### Mega Lucario
+
+- **Key:** lucarionite
+- **Chapter:** 90
+- **Battle At:** Tour Maîtrise
+- **Weather Only At:** 
+- **Weather:** Any weather
+- **Off Window Weather:** 
+- **Threshold:** 0.075
+- **Drop Rate:** 1
+- **Drop Policy:** fixed
+- **Migration:** 
+- **Pity:** 
+- **Mega Id:** 74481
+- **Base Id:** 448
+- **Name:** Mega Lucario
+- **Stone:** Lucarionite
+- **Region:** Kalos
+- **Place:** Tower of Mastery
+- **Extra Weather Places:** 
+- **Trainer:** Korrina
+- **Shiny Only:** true
+- **Power:** 0.42
+- **Hp Mult:** 10
+- **Normal Hp:** 
+- **Shiny Hp:** 34031
+- **Has Intro Cutscene:** false
+
+#### Boss Color Rule
+
+- **Shiny Only:** true

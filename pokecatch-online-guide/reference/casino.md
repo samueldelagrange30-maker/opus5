@@ -2,19 +2,36 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/casino — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
+> PokeCatch Online v0.6.245 Game Corner: 32 regular prizes at six locations, Coin budgets, unlocks and costs for all five shiny Pachinko tiers, and how the Coin Pusher awards Alakazite.
+
 ## Notes shown on the page
 
 - Use the highest bet that allows 200 spins. Short runs are more likely to miss the 7-7-7 or BAR jackpot.
 - At ×10 and above, reels run 2–5 times faster and skip the Pikachu intro. For example, a budget of 150M Gold allows ×250.
 - Pachinko costs 5 Coins/ball and never refunds Coins. Farm Coins in Slots (use Auto or click Spin mid-roll to stop reels).
 - The unit cost is fixed. ×‹q› is fastest: ‹c› Coins per batch, ‹ms› ms between balls.
-- Coins spent carry over across regions. Each milestone sends a shiny Pokémon to your party or PC.
-- If you are missing either color and no stone is on the tray or in the queue, the 2,000th eligible drop adds an Alakazite to the center display.
-- Every 100th coin triggers a regular sky drop instead and does not advance the counter.
+- Each tier has its own Coin target. Progress carries across regions. Each reward is granted automatically once. Extra Coins count toward the next tier only if it is already unlocked.
+- Eligible drop ‹n› queues Alakazite at center and resets the counter. This is not a payout.
+- Every ‹n›th drop triggers a regular sky prize first and does not count. Counting also pauses while a stone is on the tray, airborne, queued or being awarded.
 - Only a prize slot awards the stone. If both colors are missing, the odds are 90% normal and 10% shiny. If you have one color, you get the other.
-- A side loss returns the stone. The counter restarts after a 1,400 ms cooldown.
+- Stones in use count as owned. Counting stops once you own both colors. Redemptions and Pachinko do not advance this counter.
 
 ## Data
+
+### Coin Pusher
+
+- **Cost:** 10
+- **Sky Every:** 100
+- **Eligible Threshold:** 3300
+- **Slot:** 2
+- **Award On:** prizeSlot
+- **Blocked States:** sky, bothOwned, board, air, queued, awarding
+
+#### Color Policy
+
+- **Shiny First:** 0.1
+- **Fill Missing:** true
+- **Stop When Complete:** true
 
 ### Slots
 
@@ -206,12 +223,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 
 #### Shiny Pity
 
-| At | Id | Name | Unlock | Est Gold |
-|---|---|---|---|---|
-| 25000 | 137 | Porygon | After Kanto League | 27048959 |
-| 50000 | 233 | Porygon2 | After Kanto League | 54097917 |
-| 100000 | 474 | Porygon-Z | After reaching Sinnoh | 108195834 |
-| 150000 | 556 | Maractus | After reaching Unova | 162293752 |
+| At | Id | Name | Unlock | Unlock Region | Unlock Kind | Est Gold |
+|---|---|---|---|---|---|---|
+| 25000 | 137 | Porygon | Clear the Kanto League | kanto | league | 27048959 |
+| 50000 | 233 | Porygon2 | Clear the Kanto League | kanto | league | 54097917 |
+| 100000 | 474 | Porygon-Z | Reach Sinnoh | sinnoh | reach | 108195834 |
+| 150000 | 556 | Maractus | Reach Unova | unova | reach | 162293752 |
+| 200000 | 707 | Klefki | Reach Kalos | kalos | reach | 216391669 |
 
 #### Hole Drops
 
