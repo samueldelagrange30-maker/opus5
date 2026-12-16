@@ -10,6 +10,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game dat
 
 | Date | Kanto | Johto | Hoenn | Sinnoh | Unova | Kalos |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Metapod (#11) | Ledian (#166) | Dustox (#269) | Kricketune (#402) | Accelgor (#617) | Vivillon (#666) |
 | 2026-12-15 | Zubat (#41) | Natu (#177) | Taillow (#276) | Drifloon (#425) | Sigilyph (#561) | Fletchling (#661) |
 | 2026-12-14 | Farfetch’d (#83) | Stantler (#234) | Zangoose (#335) | Bidoof (#399) | Pidove (#519) | Bunnelby (#659) |
 | 2026-12-13 | Charizard (#6) | Typhlosion (#157) | Blaziken (#257) | Infernape (#392) | Emboar (#500) | Delphox (#655) |
