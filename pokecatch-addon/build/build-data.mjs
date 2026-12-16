@@ -183,12 +183,32 @@ for (const t of new Set(texts)) { const f = FR.fr(t); if (f !== t) fr[t] = f; }
 // legend texts are partly Chinese: English gets them cleaned, French is translated from the original
 for (const p of dex) if (p.legend) { const e = FR.en(p.legend), f = FR.fr(p.legend); delete fr[p.legend]; p.legend = e; if (f !== e) fr[e] = f; }
 
+// ---------- gem tier list (../../gemmes-tierlist/raw, copied from the community site) ----------
+// list[rarity][activity][type] = [S, A, B, C] Pokémon ids; rar[id] = gem rarity of the Pokémon
+function gemData() {
+  const dir = path.resolve(HERE, '../../gemmes-tierlist/raw');
+  try {
+    const G = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const room = G('room.json');
+    const list = {};
+    for (const p of room.placements) {
+      if (!poke[p.id]) continue;
+      const row = ((list[p.rarity] ||= {})[p.activity] ||= {})[p.type] ||= [0, 0, 0, 0];
+      row['SABC'.indexOf(p.tier)] = p.id;
+    }
+    const rar = {};
+    for (const r of G('dex.json')) if (poke[r[0]] && r[7] && r[3] <= room.maximumGeneration) rar[r[0]] = r[7];
+    return { url: 'https://gemmes-pokecatch-tierlist.fabledavocet7.chatgpt.site/?lang=fr&liste=f7a4d579ce59b2d2bfb597a335fb411b', date: fs.readFileSync(path.join(dir, 'date.txt'), 'utf8').trim(), weights: room.weights, list, rar };
+  } catch (e) { console.warn('gems:', e.message); return null; }
+}
+const gems = gemData();
+
 const data = {
   version: lc.gameVersion, generated: lc.generatedAt, typeFr, poke, bosses, leagues, megaRaids, chapterRaids,
-  regionMeta, chapters, src: srcList, dex, daily, fr
+  regionMeta, chapters, src: srcList, dex, daily, gems, fr
 };
 const out = path.join(HERE, '..', 'dist', 'data.json');
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, JSON.stringify(data));
 const kb = (o) => (JSON.stringify(o).length / 1024).toFixed(0) + ' KB';
-console.log('data.json', kb(data), { poke: kb(poke), bosses: kb(bosses), leagues: kb(leagues), megaRaids: kb(megaRaids), chapterRaids: kb(chapterRaids), chapters: kb(chapters), src: kb(srcList), dex: kb(dex), daily: kb(daily) });
+console.log('data.json', kb(data), { poke: kb(poke), bosses: kb(bosses), leagues: kb(leagues), megaRaids: kb(megaRaids), chapterRaids: kb(chapterRaids), chapters: kb(chapters), src: kb(srcList), dex: kb(dex), daily: kb(daily), gems: kb(gems) });

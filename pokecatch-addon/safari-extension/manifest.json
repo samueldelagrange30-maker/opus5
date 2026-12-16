@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PokeCatch Guide",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Équipes recommandées, Pokédex et infos du jour dans PokeCatch Online (données du guide communautaire, mises à jour automatiquement).",
   "content_scripts": [
     {

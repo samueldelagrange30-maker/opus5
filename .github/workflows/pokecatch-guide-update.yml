@@ -38,7 +38,7 @@ jobs:
 
       - name: Commit
         run: |
-          git add -A pokecatch-online-guide pokecatch-addon
+          git add -A pokecatch-online-guide pokecatch-addon gemmes-tierlist
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           up=$(git -C "$RUNNER_TEMP/upstream" log -1 --format='%h %s')
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \

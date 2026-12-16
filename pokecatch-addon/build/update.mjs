@@ -1,5 +1,5 @@
-// Daily refresh: copies the community guide's latest data into this repo, regenerates the
-// Markdown guide and rebuilds every file the add-on downloads.
+// Daily refresh: copies the community guide's latest data and the gem tier list into this repo,
+// regenerates the Markdown copies and rebuilds every file the add-on downloads.
 //   SRC=/path/to/eeeeeeeedison/pokecatch-online-guide node pokecatch-addon/build/update.mjs
 import fs from 'node:fs';
 import os from 'node:os';
@@ -32,7 +32,10 @@ run('node', [path.join(GUIDE, 'scripts/legendary-challenges.mjs'), SRC, tmp]);
 for (const f of fs.readdirSync(tmp).filter((f) => f.endsWith('.md') && f !== 'README.md')) fs.copyFileSync(path.join(tmp, f), path.join(GUIDE, 'guide/legendary-challenges', f));
 fs.rmSync(tmp, { recursive: true, force: true });
 
-// 3. add-on data; the sprite sheet only when the list of Pokémon changed
+// 3. gem tier list from its community site (kept as it is if the site does not answer)
+run('node', [path.resolve(HERE, '../../gemmes-tierlist/build.mjs'), '--fetch']);
+
+// 4. add-on data; the sprite sheet only when the list of Pokémon changed
 const pokeKeys = () => { try { return Object.keys(JSON.parse(fs.readFileSync(path.join(ADDON, 'dist/data.json'), 'utf8')).poke).join(); } catch { return ''; } };
 const before = pokeKeys();
 run('node', [path.join(HERE, 'build-data.mjs')]);

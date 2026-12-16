@@ -10,8 +10,9 @@ Un bouton 📘 flotte au-dessus de PokeCatch Online. Il ouvre un panneau qui con
 | 🐉 Boss | Les 67 boss légendaires, en Normal et Élite I à V. Pour chaque niveau, le guide indique l'équipe qui gagne le plus, la moins chère à au moins 80 % et à au moins 50 % de victoires, la meilleure sans Méga ou sans légendaire, et le coût minimal. Chaque équipe a son build par membre et un bouton « Copier ». |
 | 🏆 Ligues | Les 6 ligues régionales, de l'Élite I à l'Élite V |
 | 💎 Méga-raids | Les 8 méga-raids légendaires du mardi et les 10 méga-raids de chapitre |
+| 💠 Gemmes | La tier list collaborative des gemmes (gemmes-pokecatch-tierlist) : pour chaque rareté (Légendaire, Méga, Rare, Peu commune, Commune) et chaque contenu (Boss, Souterrain, Tour), le Pokémon classé S, A, B et C pour chacune des 18 gemmes de type. Touchez un Pokémon pour ouvrir sa fiche ; cherchez un type (« feu ») pour aller à sa ligne. |
 | 🗺️ Progression | Pour chacun des 102 chapitres et chaque configuration (starter, fossile, mode facile ou complet) : les 3 meilleures équipes, avec leurs niveaux et comment obtenir chaque Pokémon |
-| 📖 Pokédex | La fiche du Pokémon choisi dans la recherche : types, stats, lieux de capture, évolutions (cliquables), meilleures attaques, goût conseillé, faiblesses |
+| 📖 Pokédex | La fiche du Pokémon choisi dans la recherche : types, stats, lieux de capture, évolutions (cliquables), meilleures attaques, goût conseillé, rareté de gemme et rangs dans la tier list des gemmes, faiblesses |
 | 📅 Aujourd'hui | L'Arbre à Miel du jour et des 3 jours suivants, le type du Safari des Amis, les raids chromatiques |
 
 ### Recherche, favoris, faiblesses
@@ -61,7 +62,7 @@ Uniquement sur **pokecatch-online.app** (et ses sous-domaines) : le script n'est
 
 Vous n'avez rien à réinstaller quand le guide change :
 
-1. **Chaque jour**, le workflow GitHub `.github/workflows/pokecatch-guide-update.yml` récupère le guide communautaire (`eeeeeeeedison/pokecatch-online-guide`). Il régénère la copie Markdown du guide et les fichiers de `dist/` (`data.json`, `sprite-sheet.json`, `version.json`), puis les publie dans ce dépôt s'ils ont changé. Il tourne à 2 h 23 et 14 h 23 UTC, peu après la publication des raids du jour, et peut aussi se lancer à la main (onglet **Actions → Mise à jour du guide PokeCatch → Run workflow**).
+1. **Chaque jour**, le workflow GitHub `.github/workflows/pokecatch-guide-update.yml` récupère le guide communautaire (`eeeeeeeedison/pokecatch-online-guide`). Il récupère aussi la tier list des gemmes (copie dans `gemmes-tierlist/`, gardée telle quelle si le site ne répond pas), régénère les copies Markdown et les fichiers de `dist/` (`data.json`, `sprite-sheet.json`, `version.json`), puis les publie dans ce dépôt s'ils ont changé. Il tourne à 2 h 23 et 14 h 23 UTC, peu après la publication des raids du jour, et peut aussi se lancer à la main (onglet **Actions → Mise à jour du guide PokeCatch → Run workflow**).
 2. **L'add-on** garde les données sur l'appareil (IndexedDB, à part des sauvegardes du jeu). Toutes les 3 h, il lit `version.json` sur GitHub et ne télécharge que ce qui a changé. Le changement s'applique tout de suite, sans recharger le jeu.
 3. **Les raids chromatiques du jour** sont lus directement dans le guide. Tant que ceux du jour ne sont pas publiés, l'add-on réessaie toutes les 30 min.
 4. Sans réseau, l'add-on continue avec les données en mémoire. **⚙️ Réglages → Données du guide** montre la version, la date des données, la dernière vérification, et un bouton « Vérifier maintenant ».

@@ -2,7 +2,7 @@
 
 Copie de la liste « Tier list des gemmes » : https://gemmes-pokecatch-tierlist.fabledavocet7.chatgpt.site/?lang=fr&liste=f7a4d579ce59b2d2bfb597a335fb411b&rarete=rare
 
-Récupéré le 2026-12-16. 810 classements, Pokédex de 879 Pokémon (générations 1 à 6).
+Données du 2026-12-16. 810 classements, Pokédex de 879 Pokémon (générations 1 à 6).
 
 Le site sert à choisir dans quels Pokémon investir ses **gemmes** et ses **opales**. Pour chaque rareté de Pokémon et chaque contenu (Boss, Souterrain, Tour), la liste place un Pokémon par rang S, A, B, C pour chacune des 18 gemmes de type.
 

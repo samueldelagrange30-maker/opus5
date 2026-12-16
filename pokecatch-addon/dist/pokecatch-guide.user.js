@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokeCatch Guide (overlay)
 // @namespace    pokecatch-guide-overlay
-// @version      2.0.0
+// @version      2.1.0
 // @description  Équipes recommandées (boss légendaires, ligues, méga-raids, progression), Pokédex et infos du jour, directement dans PokeCatch Online. Données du guide communautaire, mises à jour automatiquement.
 // @match        *://pokecatch-online.app/*
 // @match        *://*.pokecatch-online.app/*
@@ -151,6 +151,10 @@
     fairy: { fire: 0.5, fighting: 2, poison: 0.5, dragon: 2, dark: 2, steel: 0.5 }
   };
   const ALL_TYPES = Object.keys(CHART);
+  // gem tier list: rarities, contents, and the gem order used by the community site
+  const GEM_RARS = [['legendary', 'Légendaire', 'Legendary'], ['mega', 'Méga', 'Mega'], ['rare', 'Rare', 'Rare'], ['uncommon', 'Peu commune', 'Uncommon'], ['common', 'Commune', 'Common']];
+  const GEM_ACTS = [['boss', 'Boss', 'Boss'], ['underground', 'Souterrain', 'Underground'], ['tower', 'Tour', 'Tower']];
+  const GEM_TYPES = ['poison', 'electric', 'bug', 'fairy', 'steel', 'psychic', 'ghost', 'water', 'ground', 'dark', 'fighting', 'flying', 'grass', 'dragon', 'fire', 'ice', 'normal', 'rock'];
   const eff = (atk, defTypes) => defTypes.reduce((m, d) => m * (CHART[atk][d] ?? 1), 1);
   // weaknesses / resistances of a Pokémon with types `ts`, and which types shrug off its own (STAB) attacks
   function weakBlock(ts) {
@@ -251,7 +255,7 @@
     // stop the game from reacting to keys typed in the panel
     for (const ev of ['keydown', 'keyup', 'keypress', 'wheel']) panel.addEventListener(ev, (e) => e.stopPropagation());
 
-    const TABS = [['fav', '⭐', 'Favoris', 'Favourites'], ['boss', '🐉', 'Boss', 'Bosses'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
+    const TABS = [['fav', '⭐', 'Favoris', 'Favourites'], ['boss', '🐉', 'Boss', 'Bosses'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['gems', '💠', 'Gemmes', 'Gems'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
     let tab = S.get('tab', 'boss');
     if (tab === 'my') tab = 'boss';
     const st = S.get('state', {});
@@ -264,7 +268,7 @@
       nav.innerHTML = TABS.map(([k, i, fr, en]) => `<button data-tab="${k}" class="${k === tab && !gsearch.value.trim() ? 'on' : ''}">${i} ${T(fr, en)}</button>`).join('');
       nav.querySelectorAll('button').forEach((b) => (b.onclick = () => { go(b.dataset.tab); clearSearch(); render(); }));
       if (gsearch.value.trim()) renderSearch();
-      else ({ fav: renderFav, boss: renderBoss, league: renderLeague, mega: renderMega, prog: renderProg, dex: renderDex, today: renderToday, settings: renderSettings })[tab]();
+      else ({ fav: renderFav, boss: renderBoss, league: renderLeague, mega: renderMega, gems: renderGems, prog: renderProg, dex: renderDex, today: renderToday, settings: renderSettings })[tab]();
       body.prepend(detectBanner());
     }
 
@@ -283,6 +287,7 @@
       if (x.t === 'league') { go('league'); st.league = x.r; if (x.d) st.leagueDiff = x.d; }
       if (x.t === 'ch') { go('prog'); st.chapter = x.no; }
       if (x.t === 'dex') { go('dex'); st.dexId = x.id; }
+      if (x.t === 'gem') { go('gems'); if (x.r) st.gemR = x.r; if (x.a) st.gemA = x.a; st.gemT = x.type || null; }
       save(); render(); body.scrollTop = 0;
     }
     const itemLabel = (x) => (x.t === 'league' ? `🏆 ${T('Ligue', 'League')} ${regionLabel(x.r)}` : x.t === 'ch' ? `🗺️ Ch.${x.no} ${L(DATA.chapters.find((c) => c.no === x.no)?.name)}` : name(x.id));
@@ -338,6 +343,7 @@
       const raids = q.length < 2 ? [] : [...DATA.megaRaids, ...DATA.chapterRaids].filter((m) => hit(m.id) || hit(m.base));
       const leagues = q.length < 2 ? [] : DATA.leagues.filter((l) => norm(`${regionLabel(l.region)} ${l.region} ${T('ligue', 'league')} ${l.members.map((m) => m.name + ' ' + L(m.name)).join(' ')}`).includes(q));
       const chapters = DATA.chapters.filter((c) => (num && c.no === +num) || (q.length >= 3 && norm(`${c.name} ${L(c.name)} ${c.route} ${L(c.route)} ${c.pool.map((b) => b.leader + ' ' + L(b.leader)).join(' ')}`).includes(q))).slice(0, 8);
+      const gemTypes = !DATA.gems || q.length < 3 ? [] : GEM_TYPES.filter((t) => norm(`${typeLabel(t)} ${t} ${T('gemme', 'gem')}`).includes(q) || norm(T('gemmes', 'gems')).startsWith(q));
       const mons = DATA.dex.filter((p) => (num && p.num === +num) || (q.length >= 2 && hit(p.id))).slice(0, 10);
       const grp = (title, items) => (items.length ? `<h4>${title}</h4><div class="chips">${items.join('')}</div>` : '');
       const btn = (x, inner) => `<button class="chip" data-open='${esc(JSON.stringify(x))}'>${inner}</button>`;
@@ -345,6 +351,7 @@
         + grp(`💎 ${T('Méga-raids', 'Mega raids')}`, raids.map((m) => btn({ t: 'mega', id: m.id }, `${spr(m.id, 24)}${m.ch ? `Ch.${m.ch} ` : ''}${esc(name(m.id))}`)))
         + grp(`🏆 ${T('Ligues', 'Leagues')}`, leagues.map((l) => btn({ t: 'league', r: l.region }, esc(regionLabel(l.region)))))
         + grp(`🗺️ ${T('Chapitres', 'Chapters')}`, chapters.map((c) => btn({ t: 'ch', no: c.no }, `Ch.${c.no} ${esc(L(c.name))}`)))
+        + grp(`💠 ${T('Gemmes', 'Gems')}`, gemTypes.map((t) => btn({ t: 'gem', type: t }, `<span class="type t-${t}">${esc(typeLabel(t))}</span>`)))
         + grp(`📖 Pokémon`, mons.map((p) => btn({ t: 'dex', id: p.id }, `${spr(p.id, 24)}#${p.num} ${esc(name(p.id))}`)));
       body.innerHTML = html || `<p class="muted">${q.length < 2 && !num ? T('Tape au moins 2 lettres, ou un numéro (Pokédex ou chapitre).', 'Type at least 2 letters, or a number (Pokédex or chapter).') : T('Aucun résultat.', 'No result.')}</p>`;
     }
@@ -490,6 +497,43 @@
       wireCopy(); wireFold();
     }
 
+    // ----- Gems tab: community tier list of which Pokémon to spend gems and opals on -----
+    function renderGems() {
+      const g = DATA.gems;
+      if (!g) { body.innerHTML = `<p class="note">${T('La tier list des gemmes n’est pas encore dans les données. Touche ⚙️ puis « Vérifier maintenant ».', 'The gem tier list is not in the data yet. Tap ⚙️ then “Check now”.')}</p>`; return; }
+      const r = g.list[st.gemR] ? st.gemR : 'rare';
+      const a = GEM_ACTS.some(([k]) => k === st.gemA) ? st.gemA : 'boss';
+      const board = g.list[r]?.[a] || {};
+      const w = g.weights?.[a] || [];
+      const cell = (id) => (id ? `<button class="gm" data-open='${esc(JSON.stringify({ t: 'dex', id }))}'>${spr(id, 34)}<span>${esc(name(id))}</span></button>` : '<span class="muted">—</span>');
+      body.innerHTML = `<p class="small muted">${T('Dans quels Pokémon investir tes gemmes et tes opales : pour chaque gemme de type, le meilleur Pokémon (S) puis les suivants (A, B, C).', 'Which Pokémon to spend your gems and opals on: for each type gem, the best Pokémon (S) then the next ones (A, B, C).')}</p>
+        <div class="diffs gr">${GEM_RARS.map(([k, fr, en]) => `<button data-k="${k}" class="${k === r ? 'on' : ''}">${T(fr, en)}</button>`).join('')}</div>
+        <div class="diffs ga">${GEM_ACTS.map(([k, fr, en]) => `<button data-k="${k}" class="${k === a ? 'on' : ''}">${T(fr, en)}</button>`).join('')}</div>
+        <table class="gems"><thead><tr><th>${T('Gemme', 'Gem')}</th>${'SABC'.split('').map((t) => `<th class="tier t${t}">${t}</th>`).join('')}</tr></thead>
+        <tbody>${GEM_TYPES.map((t) => `<tr data-t="${t}" class="${t === st.gemT ? 'hl' : ''}"><th><span class="type t-${t}">${esc(typeLabel(t))}</span></th>${[0, 1, 2, 3].map((i) => `<td>${cell(board[t]?.[i])}</td>`).join('')}</tr>`).join('')}</tbody></table>
+        <p class="small muted">${T('Stats prises en compte', 'Stats counted')} : ${[T('PV', 'HP'), T('Atq', 'Atk'), T('Déf', 'Def'), T('Atq.Spé', 'SpA'), T('Déf.Spé', 'SpD'), T('Vit', 'Spe')].map((l, i) => `${l} ×${w[i] ?? '?'}`).join(' · ')}<br>
+          ${T('Tier list collaborative', 'Community tier list')} « ${T('Tier list des gemmes', 'Gem tier list')} » ${T('du', 'of')} ${esc(g.date)} · <a href="${esc(g.url + (r === 'legendary' ? '' : '&rarete=' + r))}" target="_blank" rel="noopener">${T('voir le site', 'open the site')}</a></p>`;
+      body.querySelectorAll('.gr button').forEach((b) => (b.onclick = () => { st.gemR = b.dataset.k; st.gemT = null; save(); renderGems(); }));
+      body.querySelectorAll('.ga button').forEach((b) => (b.onclick = () => { st.gemA = b.dataset.k; save(); renderGems(); }));
+      const hl = st.gemT && body.querySelector(`tr[data-t="${st.gemT}"]`);
+      if (hl) setTimeout(() => hl.scrollIntoView({ block: 'center' }), 0);
+    }
+    // where a Pokémon sits in the gem tier list (Pokédex card)
+    function gemBlock(id) {
+      const g = DATA.gems;
+      if (!g) return '';
+      const r = g.rar[id];
+      const ranks = [];
+      for (const [rk, acts] of Object.entries(g.list)) for (const [a, fr, en] of GEM_ACTS) {
+        const hits = GEM_TYPES.flatMap((t) => (acts[a]?.[t] || []).map((x, i) => (x === id ? `<span class="type t-${t}">${esc(typeLabel(t))}</span> <b class="tier t${'SABC'[i]}">${'SABC'[i]}</b>` : null)).filter(Boolean));
+        if (hits.length) ranks.push([rk, a, `${T(fr, en)} : ${hits.join(' ')}`]);
+      }
+      if (!r && !ranks.length) return '';
+      const rl = GEM_RARS.find(([k]) => k === (r || ranks[0][0]));
+      return `<p><b>💠 ${T('Gemmes', 'Gems')} :</b> ${T('rareté', 'rarity')} ${esc(T(rl[1], rl[2]))}${ranks.length ? '' : ` · ${T('pas classé dans la tier list', 'not ranked in the tier list')}`}</p>
+        ${ranks.length ? `<ul class="where">${ranks.map(([rk, a, h]) => `<li><button class="lnk" data-open='${esc(JSON.stringify({ t: 'gem', r: rk, a }))}'>${h}</button></li>`).join('')}</ul>` : ''}`;
+    }
+
     // ----- Progression tab -----
     function renderProg() {
       const no = st.chapter || 1;
@@ -539,6 +583,7 @@
           ${p.evo.length ? `<p><b>${T('Évolue en', 'Evolves into')} :</b> ${p.evo.map(([id, c]) => `${link(id)} (${esc(L(c))})`).join(', ')}</p>` : ''}
           ${p.moves.length ? `<p><b>${T('Meilleures attaques', 'Top moves')} :</b> ${p.moves.map(([n, t, pw]) => `${esc(n)} <span class="type t-${t}">${esc(typeLabel(t))}</span> ${pw}`).join(' · ')}</p>` : ''}
           ${p.taste ? `<p><b>${T('Goût conseillé', 'Recommended taste')} :</b> ${esc(cost(p.taste))}</p>` : ''}
+          ${gemBlock(p.id)}
           ${weakBlock(types(p.id))}
         </article>`;
     }
@@ -660,6 +705,12 @@
   .type{display:inline-block;font-size:10.5px;padding:1px 6px;border-radius:4px;color:#fff;font-weight:600;background:#888}
   .err{color:#c0392b}
   .where{margin:2px 0 4px;padding-left:18px;font-size:12px}
+  table.gems{width:100%;border-collapse:collapse;table-layout:fixed;margin:4px 0 6px;font-size:10.5px}
+  table.gems th,table.gems td{border-bottom:1px solid rgba(127,127,127,.2);padding:3px 1px;text-align:center;vertical-align:middle}
+  table.gems thead th{font-size:12px}table.gems tbody th{width:64px;text-align:left}
+  table.gems tr.hl{background:rgba(43,89,195,.14)}
+  .gm{border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0;display:flex;flex-direction:column;align-items:center;gap:1px;width:100%;line-height:1.15;overflow-wrap:anywhere}
+  .tier{font-weight:800}.tS{color:#e0a100}.tA{color:#2e9d4f}.tB{color:#2b78c3}.tC{color:#8a8f9c}
   .t-normal{background:#A8A77A}.t-fire{background:#EE8130}.t-water{background:#6390F0}.t-grass{background:#7AC74C}.t-electric{background:#F7D02C;color:#333}.t-ice{background:#96D9D6;color:#333}.t-fighting{background:#C22E28}.t-poison{background:#A33EA1}.t-ground{background:#E2BF65;color:#333}.t-flying{background:#A98FF3}.t-psychic{background:#F95587}.t-bug{background:#A6B91A}.t-rock{background:#B6A136}.t-ghost{background:#735797}.t-dragon{background:#6F35FC}.t-dark{background:#705746}.t-steel{background:#B7B7CE;color:#333}.t-fairy{background:#D685AD}
   .panel{zoom:1}.body{zoom:var(--z,1)}
   .panel[data-view=half]{left:0!important;right:0!important;bottom:0;width:100%;height:62vh;height:62dvh;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}

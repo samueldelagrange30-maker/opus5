@@ -1,6 +1,6 @@
 # Tier list des gemmes · Commune
 
-Source : [Tier list des gemmes](https://gemmes-pokecatch-tierlist.fabledavocet7.chatgpt.site/?lang=fr&liste=f7a4d579ce59b2d2bfb597a335fb411b&rarete=common) (liste en lecture seule, générations 1 à 6). Récupéré le 2026-12-16.
+Source : [Tier list des gemmes](https://gemmes-pokecatch-tierlist.fabledavocet7.chatgpt.site/?lang=fr&liste=f7a4d579ce59b2d2bfb597a335fb411b&rarete=common) (liste en lecture seule, générations 1 à 6). Données du 2026-12-16.
 
 Chaque case = le Pokémon que la liste classe à ce rang pour cette gemme.
 
