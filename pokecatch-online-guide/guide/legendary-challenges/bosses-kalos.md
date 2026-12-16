@@ -1531,363 +1531,973 @@ Kalos · Clear · All day · Zone boss · ID #720
 
 ### Normal
 
-**Minimum first-clear build:** All Bare R0 · **Boss HP:** 63,301 · **Best win rate:** 0%
+**Minimum first-clear build:** 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · **Boss HP:** 64,884 · **Best win rate:** 100%
 
-#### Top teams (10)
+#### Squads (19) — every tested build variant
 
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.78 | 10.8 | 1 Mega · All Bare R0 |
-| 2 | Mega Rayquaza (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.85 | 8.2 | 1 Mega · All Bare R0 |
-| 3 | Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0)<br>Honchkrow (Bare R0)<br>_0-Legend_ | 0% | 5.85 | 8.3 | All Bare R0 |
-| 4 | Zekrom (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.9 | 8.3 | All Bare R0 |
-| 5 | Giratina (Origin Forme) (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.9 | 8.7 | All Bare R0 |
-| 6 | Mega Garchomp (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0)<br>_0-Legend_ | 0% | 5.95 | 8.7 | 1 Mega · All Bare R0 |
-| 7 | Zekrom (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.95 | 9.3 | 1 Mega · All Bare R0 |
-| 8 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.95 | 10.3 | All Bare R0 |
-| 9 | Mega Tyranitar (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0)<br>Honchkrow (Bare R0)<br>Umbreon (Bare R0)<br>_0-Legend_ | 0% | 5.95 | 12.1 | 1 Mega · All Bare R0 |
-| 10 | Regigigas (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 0% | 5.97 | 8.4 | All Bare R0 |
-
-### Elite I
-
-**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · **Boss HP:** 39,548 · **Best win rate:** 100%
-
-#### Squads (6) — every tested build variant
-
-**Squad 1: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Pangoro** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (Spicy+16.2%·R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 14% | 5.73 | 8 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · tier Taste·R0 |
-| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (R1) | 14% | 5.71 | 8.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 3 | Darkrai (R1)<br>Mega Tyranitar (R1)<br>Pangoro (Shiny +8%·R1 [Kalos Shiny Dex ≥40%])<br>Weavile (Shiny +2%·R1 [Sinnoh Shiny Dex ≥10%])<br>Krookodile (R1)<br>Scrafty (R1) | 60% | 3.43 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 10% / Kalos Shiny Dex 40%) · 0 Taste · tier R1 |
-| 4 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (Bare R0) | 25% | 5.55 | 9.7 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 100%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-| 5 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 100% | 1.46 | 6.5 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Shiny +4%·Spicy+20%·R1 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0) | 86% | 4.41 | 11.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0) | 100% | 5 | 19 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0) | 84% | 4.5 | 11.9 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 70%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
 
-**Squad 2: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 59% · cheapest: 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Bisharp** — max win 99% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 11% | 5.55 | 7.4 | 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 2 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (Bare R0)<br>Scrafty (R1) | 8% | 5.7 | 8.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Darkrai (Dry+10%·R1)<br>Tyranitar (R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 59% | 3.46 | 7.7 | 8 Ranks / 10 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · tier R2 |
-| 4 | Darkrai (R1)<br>Tyranitar (Shiny +4%·R1 [Johto Shiny Dex ≥20%])<br>Pangoro (Shiny +4%·R1 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R1)<br>Scrafty (R1) | 56% | 3.76 | 8.3 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 20% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 20%) · 0 Taste · tier R1 |
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Shiny +4%·Spicy+20%·R1 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0) | 82% | 4.62 | 11.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Bisharp (Bare R0) | 99% | 5.01 | 19.5 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
 
-**Squad 3: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 3: Yveltal / Darkrai / Giratina (Origin Forme) / Zekrom / Mega Tyranitar / Tyranitar** — max win 99% · cheapest: 1 Mega · 3 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (20 cubes) · 3 Bare R0 · _4 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R0) | 14% | 5.73 | 8.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 2 | Yveltal (R1)<br>Mega Tyranitar (R1)<br>Pangoro (Bare R0)<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 18% | 5.73 | 9.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 100% | 3.03 | 7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·Spicy+20%·R0 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 30% | 5.59 | 9.2 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 1 | Yveltal (Spicy+10%·R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Zekrom (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+13.4%·R0) | 86% | 4.38 | 13.3 | 1 Mega · 3 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (20 cubes) · 3 Bare R0 · tier R3 |
+| 2 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Zekrom (Bare R0)<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 90% | 3.61 | 12.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Zekrom (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0) | 99% | 4.86 | 17 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
+| 4 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Zekrom (Spicy+20%·R0)<br>Mega Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%]) | 85% | 3.18 | 11.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 3 Taste (48 cubes) · 3 Bare R0 · tier Shiny·R0 |
 
-**Squad 4: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 63% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Bare R0)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+10%·R1)<br>Bisharp (Spicy+10%·R1) | 2% | 5.93 | 8.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1) | 63% | 4.94 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 3 | Mega Tyranitar (R1)<br>Pangoro (Shiny +18%·R1 [Kalos Shiny Dex ≥90%])<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 6% | 5.91 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 0 Taste · tier R1 |
-| 4 | Mega Tyranitar (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +10%·Spicy+20%·R0 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%])<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0) | 5% | 5.92 | 9.1 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 90% / Sinnoh Shiny Dex 80% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
-
-**Squad 5: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 71% · cheapest: 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 4: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Pangoro / Bisharp** — max win 99% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 4% | 5.8 | 8.7 | 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
-| 2 | Yveltal (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (Shiny +14%·R1 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (R1)<br>Scrafty (R1) | 6% | 5.92 | 9 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 70%) · 0 Taste · tier R1 |
-| 3 | Yveltal (R1)<br>Tyranitar (R1)<br>Pangoro (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +18%·R1 [Sinnoh Shiny Dex ≥90%])<br>Krookodile (R1)<br>Scrafty (R1) | 71% | 4.52 | 8.6 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · tier R1 |
-| 4 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·Spicy+20%·R0 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 7% | 5.8 | 8.4 | 0 Gems · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Shiny +6%·Spicy+20%·R1 [Johto Shiny Dex ≥30%])<br>Weavile (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0) | 89% | 4.4 | 11.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 99% | 5.01 | 19.5 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
 
-**Squad 6: Mega Tyranitar / Pangoro / Weavile / Scrafty / Bisharp / Honchkrow** — max win 100% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has R0 build_
+**Squad 5: Yveltal / Darkrai / Mega Tyranitar / Pangoro / Weavile / Tyranitar** — max win 85% · cheapest: 1 Mega · 4 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _2 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>Honchkrow (Spicy+20%·R5) | 100% | 2.98 | 6.8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 2 | Mega Tyranitar (Spicy+20%·R0)<br>Pangoro (Shiny +20%·Spicy+20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Honchkrow (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%]) | 3% | 5.92 | 7.5 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 1 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Mega Tyranitar (R4)<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Tyranitar (Bare R0) | 85% | 4.94 | 16.1 | 1 Mega · 4 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R4 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R0 [Johto Shiny Dex ≥50%])<br>Pangoro (Spicy+10%·R0)<br>Weavile (Spicy+20%·R0)<br>Tyranitar (Shiny +10%·Spicy+20%·R0 [Johto Shiny Dex ≥50%]) | 81% | 2.96 | 10.4 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 50%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
 
-#### Top teams (3)
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (Spicy+16.2%·R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 14% | 5.73 | 8 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 |
-| 2 | Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>_0-Legend_ | 63% | 4.94 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 3 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 100% | 3.03 | 7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-
-### Elite II
-
-**Minimum first-clear build:** 6 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 · **Boss HP:** 45,544 · **Best win rate:** 100%
-
-#### Squads (6) — every tested build variant
-
-**Squad 1: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 6 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+**Squad 6: Yveltal / Darkrai / Mega Tyranitar / Tyranitar / Weavile / Krookodile** — max win 84% · cheapest: 1 Mega · 4 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _2 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (R1)<br>Tyranitar (Spicy+10%·R1)<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+10%·R2)<br>Scrafty (R2) | 3% | 5.88 | 9.2 | 6 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 · tier R2 |
-| 2 | Darkrai (R2)<br>Tyranitar (Bare R0)<br>Pangoro (R2)<br>Weavile (Bare R0)<br>Krookodile (R2)<br>Scrafty (R2) | 4% | 5.67 | 10.1 | 8 Ranks / 12 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
-| 3 | Darkrai (Dry+20%·R0)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Shiny +20%·Spicy+20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 68% | 3.33 | 8.5 | 10 Ranks / 15 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R2 |
-| 4 | Darkrai (R2)<br>Tyranitar (Shiny +20%·R2 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R2 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R2 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R2 [Unova Shiny Dex ≥100%]) | 100% | 0.92 | 7.9 | 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 1 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Mega Tyranitar (R4)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0) | 84% | 5.01 | 16 | 1 Mega · 4 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R4 |
+| 2 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Weavile (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Krookodile (Bare R0) | 80% | 3.29 | 11.4 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 90% / Sinnoh Shiny Dex 40%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
 
-**Squad 2: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build_
+**Squad 7: Yveltal / Mega Tyranitar / Weavile / Krookodile / Pangoro / Bisharp** — max win 100% · cheapest: 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 9% | 5.85 | 9.7 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R2 |
-| 2 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 100% | 3.23 | 8.3 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Pangoro (Shiny +2%·R2 [Kalos Shiny Dex ≥10%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 16% | 5.74 | 10.7 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 10%) · 0 Taste · tier R2 |
-| 4 | Yveltal (R4)<br>Mega Tyranitar (R5)<br>Pangoro (R2)<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5) | 78% | 4.64 | 10.1 | 1 Mega · 26 Ranks / 73 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 100% | 5 | 20.4 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
 
-**Squad 3: Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 100% · cheapest: 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 8: Yveltal / Mega Tyranitar / Tyranitar / Krookodile / Pangoro / Bisharp** — max win 99% · cheapest: 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Skuntank (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R2) | 13% | 5.75 | 8.9 | 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 2 | Tyranitar (Shiny +16%·Spicy+20%·R2 [Johto Shiny Dex ≥80%])<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Skuntank (Spicy+20%·R0)<br>Shiftry (Spicy+20%·R2) | 46% | 5.32 | 9.9 | 10 Ranks / 15 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 80%) · 6 Taste (96 cubes) · tier R2 |
-| 3 | Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Skuntank (R2)<br>Shiftry (R2) | 23% | 5.51 | 9.6 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
-| 4 | Tyranitar (Shiny +20%·R2 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R2 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R2 [Unova Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Skuntank (Shiny +20%·R2 [Sinnoh Shiny Dex ≥100%])<br>Shiftry (Shiny +20%·R2 [Hoenn Shiny Dex ≥100%]) | 100% | 1.14 | 7.6 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 99% | 5.01 | 19.5 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
 
-**Squad 4: Mega Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp / Honchkrow** — max win 61% · cheapest: 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 9: Giratina (Origin Forme) / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Pangoro** — max win 98% · cheapest: 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R2)<br>Honchkrow (Spicy+20%·R2) | 4% | 5.94 | 9.6 | 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R2)<br>Honchkrow (Spicy+20%·R2) | 61% | 5 | 9.3 | 1 Mega · 17 Ranks / 37 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 3 | Mega Tyranitar (Shiny +18%·R2 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +12%·R2 [Kalos Shiny Dex ≥60%])<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2)<br>Honchkrow (R2) | 59% | 5.28 | 11.8 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90% / Kalos Shiny Dex 60%) · 0 Taste · tier R2 |
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0) | 94% | 5.06 | 20.2 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
+| 2 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 98% | 4.09 | 11.4 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
 
-**Squad 5: Yveltal / Mega Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 70% · cheapest: 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R2) | 10% | 5.88 | 9.9 | 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 2 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 70% | 4.66 | 9.2 | 1 Mega · 11 Ranks / 16 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 5% | 5.88 | 10.7 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
-
-**Squad 6: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 99% · cheapest: 1 Mega · 14 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 10: Mega Tyranitar / Tyranitar / Weavile / Pangoro / Bisharp / Honchkrow** — max win 97% · cheapest: 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R2) | 49% | 5.18 | 9.4 | 1 Mega · 14 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 2 | Mega Tyranitar (R4)<br>Pangoro (R5)<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (R2) | 2% | 5.91 | 10.5 | 1 Mega · 23 Ranks / 58 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
-| 3 | Mega Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 6% | 5.81 | 10.4 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
-| 4 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 99% | 3.81 | 8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0)<br>Honchkrow (Bare R0) | 97% | 5.03 | 21 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
+| 2 | Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Pangoro (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Bisharp (Bare R0)<br>Honchkrow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%]) | 82% | 4.73 | 13.2 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
 
-#### Top teams (5)
+**Squad 11: Mega Tyranitar / Tyranitar / Weavile / Krookodile / Pangoro / Bisharp** — max win 94% · cheapest: 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (R1)<br>Tyranitar (Spicy+10%·R1)<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+10%·R2)<br>Scrafty (R2) | 3% | 5.88 | 9.2 | 6 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 |
-| 2 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 9% | 5.85 | 9.7 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) |
-| 3 | Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Skuntank (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R2)<br>_0-Legend_ | 13% | 5.75 | 8.9 | 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 4 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 70% | 4.66 | 9.2 | 1 Mega · 11 Ranks / 16 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 5 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 100% | 3.23 | 8.3 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>Bisharp (Bare R0) | 94% | 5.06 | 21 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R5 |
 
-### Elite III
-
-**Minimum first-clear build:** 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · **Boss HP:** 52,305 · **Best win rate:** 100%
-
-#### Squads (6) — every tested build variant
-
-**Squad 1: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 65% · cheapest: 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+**Squad 12: Tyranitar / Weavile / Krookodile / Scrafty / Bisharp / Honchkrow** — max win 100% · cheapest: 12 Ranks / 18 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 10% / Sinnoh Shiny Dex 10% / Unova Shiny Dex 10%) · 0 Taste · _0-Legend, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R3) | 5% | 5.93 | 12.5 | 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
-| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R1)<br>Krookodile (R3)<br>Scrafty (R3) | 5% | 5.87 | 12.1 | 1 Mega · 13 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
-| 3 | Darkrai (R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 65% | 3.83 | 10.4 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R3 |
-| 4 | Darkrai (R3)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +14%·R3 [Kalos Shiny Dex ≥70%])<br>Weavile (Bare R0)<br>Krookodile (R3)<br>Scrafty (R3) | 48% | 4.61 | 12 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 70%) · 0 Taste · 1 Bare R0 · tier R3 |
+| 1 | Tyranitar (Shiny +2%·R2 [Johto Shiny Dex ≥10%])<br>Weavile (Shiny +2%·R2 [Sinnoh Shiny Dex ≥10%])<br>Krookodile (Shiny +2%·R2 [Unova Shiny Dex ≥10%])<br>Scrafty (Shiny +2%·R2 [Unova Shiny Dex ≥10%])<br>Bisharp (Shiny +2%·R2 [Unova Shiny Dex ≥10%])<br>Honchkrow (Shiny +2%·R2 [Sinnoh Shiny Dex ≥10%]) | 100% | 1.93 | 9.6 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 10% / Sinnoh Shiny Dex 10% / Unova Shiny Dex 10%) · 0 Taste · tier R2 |
 
-**Squad 2: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 57% · cheapest: 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+**Squad 13: Weavile / Krookodile / Scrafty / Bisharp / Honchkrow / Pangoro** — max win 100% · cheapest: 12 Ranks / 18 Gems (0 Legendary Ranks) · 6 Shiny (Sinnoh Shiny Dex 20% / Unova Shiny Dex 20% / Kalos Shiny Dex 20%) · 0 Taste · _0-Legend, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Tyranitar (R3)<br>Pangoro (Spicy+10%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R3) | 2% | 5.97 | 10.9 | 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 1 Bare R0 · tier R3 |
-| 2 | Darkrai (Dry+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +4%·Spicy+20%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 53% | 3.94 | 9.9 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R3 |
-| 3 | Darkrai (R3)<br>Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·R3 [Kalos Shiny Dex ≥50%])<br>Weavile (Bare R0)<br>Krookodile (R3)<br>Scrafty (R3) | 57% | 4.56 | 13 | 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R3 |
+| 1 | Weavile (Shiny +4%·R2 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (Shiny +4%·R2 [Unova Shiny Dex ≥20%])<br>Scrafty (Shiny +4%·R2 [Unova Shiny Dex ≥20%])<br>Bisharp (Shiny +4%·R2 [Unova Shiny Dex ≥20%])<br>Honchkrow (Shiny +4%·R2 [Sinnoh Shiny Dex ≥20%])<br>Pangoro (Shiny +4%·R2 [Kalos Shiny Dex ≥20%]) | 100% | 2.07 | 9.5 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 6 Shiny (Sinnoh Shiny Dex 20% / Unova Shiny Dex 20% / Kalos Shiny Dex 20%) · 0 Taste · tier R2 |
 
-**Squad 3: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+**Squad 14: Yveltal / Darkrai / Mega Tyranitar / Pangoro / Tyranitar / Tyranitar** — max win 83% · cheapest: 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 0 Taste · 4 Bare R0 · _2 Legendary, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 8% | 5.86 | 11.2 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
-| 2 | Yveltal (Spicy+20%·R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 100% | 3.64 | 9.4 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
-| 3 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R3) | 12% | 5.74 | 12.1 | 1 Mega · 20 Ranks / 44 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
-| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +4%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +14%·R3 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (R3)<br>Scrafty (R3) | 46% | 5.2 | 11.6 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 20%) · 0 Taste · tier R3 |
+| 1 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Pangoro (Bare R0)<br>Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Bare R0) | 83% | 2.94 | 11.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
 
-**Squad 4: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 88% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+**Squad 15: Yveltal / Darkrai / Giratina (Origin Forme) / Tyranitar / Mega Tyranitar / Tyranitar** — max win 83% · cheapest: 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 0 Taste · 4 Bare R0 · _3 Legendary, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R3) | 3% | 5.95 | 11.4 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
-| 2 | Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +8%·Spicy+20%·R3 [Kalos Shiny Dex ≥40%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3) | 66% | 4.99 | 10.3 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 40%) · 6 Taste (96 cubes) · tier R3 |
-| 3 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 88% | 4.45 | 10.1 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Mega Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Bare R0) | 83% | 2.92 | 11.2 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
 
-**Squad 5: Zekrom / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+**Squad 16: Mega Tyranitar / Weavile / Krookodile / Bisharp / Honchkrow / Umbreon** — max win 80% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 4 Shiny (Johto Shiny Dex 70% / Sinnoh Shiny Dex 10%) · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Zekrom (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 7% | 5.88 | 11.3 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
-| 2 | Zekrom (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +4%·Spicy+20%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +8%·Spicy+20%·R3 [Sinnoh Shiny Dex ≥40%])<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 25% | 5.61 | 11.2 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 40% / Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R3 |
-| 3 | Zekrom (Bare R0)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R3 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R3)<br>Scrafty (R3) | 2% | 5.93 | 12.1 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R3 |
-| 4 | Zekrom (R3)<br>Mega Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R3 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R3 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R3 [Unova Shiny Dex ≥100%]) | 100% | 2.23 | 9.5 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+| 1 | Mega Tyranitar (Shiny +14%·R1 [Johto Shiny Dex ≥70%])<br>Weavile (Shiny +2%·R1 [Sinnoh Shiny Dex ≥10%])<br>Krookodile (Bare R0)<br>Bisharp (Bare R0)<br>Honchkrow (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%])<br>Umbreon (Shiny +14%·R1 [Johto Shiny Dex ≥70%]) | 80% | 4.64 | 18.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 4 Shiny (Johto Shiny Dex 70% / Sinnoh Shiny Dex 10%) · 0 Taste · 2 Bare R0 · tier R1 |
 
-**Squad 6: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 74% · cheapest: 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+**Squad 17: Yveltal / Skuntank / Pangoro / Krookodile / Scrafty / Weavile** — max win 85% · cheapest: 5 Ranks / 5 Gems (0 Legendary Ranks) · 3 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · _1 Legendary_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 8% | 5.8 | 10 | 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
-| 2 | Yveltal (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +4%·Spicy+20%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 74% | 4.63 | 10.3 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R3 |
-| 3 | Yveltal (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5) | 73% | 4.59 | 10.3 | 21 Ranks / 49 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 4 | Yveltal (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R3 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R3)<br>Scrafty (R3) | 12% | 5.61 | 11.6 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+| 1 | Yveltal (Spicy+20%·R0)<br>Skuntank (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Pangoro (Shiny +18%·Spicy+20%·R1 [Kalos Shiny Dex ≥90%])<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1)<br>Weavile (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 85% | 2.8 | 9.7 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 3 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier R1 |
 
-#### Top teams (5)
+**Squad 18: Yveltal / Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile** — max win 100% · cheapest: 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · _2 Legendary, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R3) | 5% | 5.93 | 12.5 | 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
-| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 8% | 5.86 | 11.2 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
-| 3 | Zekrom (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +4%·Spicy+20%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +8%·Spicy+20%·R3 [Sinnoh Shiny Dex ≥40%])<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 25% | 5.61 | 11.2 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 40% / Kalos Shiny Dex 20%) · 6 Taste (96 cubes) |
-| 4 | Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +8%·Spicy+20%·R3 [Kalos Shiny Dex ≥40%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3)<br>_0-Legend_ | 66% | 4.99 | 10.3 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 40%) · 6 Taste (96 cubes) |
-| 5 | Yveltal (Spicy+20%·R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 100% | 3.64 | 9.4 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Yveltal (Spicy+20%·R0)<br>Darkrai (Dry+20%·R0)<br>Mega Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·Spicy+20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%]) | 100% | 1.43 | 8.8 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
 
-### Elite IV
-
-**Minimum first-clear build:** 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · **Boss HP:** 60,215 · **Best win rate:** 100%
-
-#### Squads (7) — every tested build variant
-
-**Squad 1: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 100% · cheapest: 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 19: Darkrai / Tyranitar / Weavile / Krookodile / Pangoro / Bisharp** — max win 86% · cheapest: 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · _1 Legendary, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 8% | 5.82 | 12.7 | 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 33% | 5.65 | 12.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 3 | Mega Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (R4) | 18% | 5.71 | 13.4 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-| 4 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%]) | 100% | 1.55 | 9.7 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-
-**Squad 2: Mega Tyranitar / Weavile / Krookodile / Scrafty / Bisharp / Honchkrow** — max win 100% · cheapest: 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4) | 12% | 5.86 | 12.7 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 2 | Mega Tyranitar (Shiny +4%·Spicy+20%·R4 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4) | 35% | 5.52 | 13.1 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · tier R4 |
-| 3 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Honchkrow (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%]) | 100% | 2.36 | 10 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · tier R4 |
-
-**Squad 3: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 83% · cheapest: 1 Mega · 22 Ranks / 53 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 17% | 5.76 | 12.5 | 1 Mega · 22 Ranks / 53 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 2 | Yveltal (Spicy+20%·R4)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 80% | 4.69 | 12.8 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 3 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R4) | 24% | 5.55 | 13.7 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
-| 4 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4) | 83% | 4.03 | 12.4 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-
-**Squad 4: Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 71% · cheapest: 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 40%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Tyranitar (Shiny +8%·Spicy+20%·R4 [Johto Shiny Dex ≥40%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R4)<br>Shiftry (Spicy+20%·R4) | 46% | 5.21 | 11.7 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 40%) · 6 Taste (96 cubes) · tier R4 |
-| 2 | Tyranitar (R4)<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Skuntank (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Shiftry (R4) | 71% | 3.93 | 11.9 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 3 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-
-**Squad 5: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 77% · cheapest: 23 Ranks / 56 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 4% | 5.89 | 11.6 | 23 Ranks / 56 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-| 2 | Yveltal (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +6%·Spicy+20%·R4 [Kalos Shiny Dex ≥30%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 77% | 4.65 | 11.6 | 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 30%) · 6 Taste (96 cubes) · tier R4 |
-| 3 | Yveltal (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5) | 58% | 5.03 | 12 | 26 Ranks / 70 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-
-**Squad 6: Mega Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp / Honchkrow** — max win 100% · cheapest: 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +16%·Spicy+20%·R4 [Kalos Shiny Dex ≥80%])<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4) | 84% | 4.44 | 11.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · tier R4 |
-| 2 | Mega Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (R4)<br>Honchkrow (Shiny +4%·R4 [Sinnoh Shiny Dex ≥20%]) | 3% | 5.95 | 13.5 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-| 3 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Honchkrow (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%]) | 100% | 1.99 | 9.7 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
-
-**Squad 7: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 5% · cheapest: 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 20%) · 0 Taste · 2 Bare R0 · _has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Shiny +4%·R5 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +14%·R5 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (Bare R0)<br>Scrafty (R5) | 5% | 5.9 | 14.6 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 20%) · 0 Taste · 2 Bare R0 · tier R5 |
-
-#### Top teams (7)
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>_0-Legend_ | 8% | 5.82 | 12.7 | 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>_0-Legend_ | 33% | 5.65 | 12.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 3 | Mega Tyranitar (Shiny +4%·Spicy+20%·R4 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4)<br>_0-Legend_ | 35% | 5.52 | 13.1 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) |
-| 4 | Tyranitar (Shiny +8%·Spicy+20%·R4 [Johto Shiny Dex ≥40%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R4)<br>Shiftry (Spicy+20%·R4)<br>_0-Legend_ | 46% | 5.21 | 11.7 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 40%) · 6 Taste (96 cubes) |
-| 5 | Yveltal (Spicy+20%·R4)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 80% | 4.69 | 12.8 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 6 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +16%·Spicy+20%·R4 [Kalos Shiny Dex ≥80%])<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4)<br>_0-Legend_ | 84% | 4.44 | 11.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) |
-| 7 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Honchkrow (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>_0-Legend_ | 100% | 2.36 | 10 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste |
-
-### Elite V
-
-**Minimum first-clear build:** 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · **Boss HP:** 69,273 · **Best win rate:** 100%
-
-#### Squads (6) — every tested build variant
-
-**Squad 1: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 96% · cheapest: 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 6% | 5.9 | 15.6 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · tier R5 |
-| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Shiny +4%·R5 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +14%·R5 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (Bare R0)<br>Scrafty (R5) | 4% | 5.89 | 16.1 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 20%) · 0 Taste · 2 Bare R0 · tier R5 |
-| 3 | Darkrai (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +10%·Spicy+20%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +16%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥80%])<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 73% | 4.05 | 13.6 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R5 |
-| 4 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 96% | 4.19 | 15.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
-
-**Squad 2: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 20 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 10%) · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +2%·Spicy+20%·R5 [Kalos Shiny Dex ≥10%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R0) | 3% | 5.96 | 13.8 | 20 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 10%) · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
-| 2 | Darkrai (R4)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5) | 3% | 5.89 | 14.6 | 23 Ranks / 65 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R5 |
-| 3 | Darkrai (Bare R0)<br>Tyranitar (R5)<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +4%·R5 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (R5)<br>Scrafty (R5) | 8% | 5.8 | 14.7 | 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
-| 4 | Darkrai (R5)<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R5 [Unova Shiny Dex ≥100%]) | 100% | 1.33 | 12.2 | 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
-
-**Squad 3: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 75% · cheapest: 1 Mega · 24 Ranks / 70 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R4)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 4% | 5.93 | 15.2 | 1 Mega · 24 Ranks / 70 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 2 | Yveltal (Spicy+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R5) | 72% | 4.8 | 15.3 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 75% | 5.15 | 18.3 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R5 |
-
-**Squad 4: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 92% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +16%·Spicy+20%·R5 [Kalos Shiny Dex ≥80%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 92% | 4.24 | 13 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · tier R5 |
-| 2 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (Bare R0) | 13% | 5.86 | 19.9 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R5 |
-| 3 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (R5) | 90% | 4.97 | 17 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
-
-**Squad 5: Mega Tyranitar / Pangoro / Weavile / Scrafty / Bisharp / Honchkrow** — max win 87% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +18%·Spicy+20%·R5 [Kalos Shiny Dex ≥90%])<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>Honchkrow (Spicy+20%·R5) | 87% | 4.36 | 13.4 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier R5 |
-| 2 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (R5)<br>Scrafty (R5)<br>Bisharp (R5)<br>Honchkrow (R5) | 81% | 5.08 | 17.7 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
-
-**Squad 6: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 74% · cheapest: 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +18%·Spicy+20%·R5 [Kalos Shiny Dex ≥90%])<br>Weavile (Shiny +10%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 6% | 5.8 | 13.9 | 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier R5 |
-| 2 | Yveltal (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 31% | 5.54 | 14.1 | 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-| 3 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Shiny +18%·Spicy+20%·R5 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +18%·Spicy+20%·R5 [Kalos Shiny Dex ≥90%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 74% | 4.97 | 15.4 | 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier R5 |
-| 4 | Yveltal (R5)<br>Tyranitar (R5)<br>Pangoro (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 6% | 5.85 | 15 | 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · tier R5 |
+| 1 | Darkrai (Dry+20%·R0)<br>Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·Spicy+20%·R0 [Kalos Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%]) | 86% | 2.22 | 9.4 | 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
 
 #### Top teams (4)
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 6% | 5.9 | 15.6 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 |
-| 2 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +16%·Spicy+20%·R5 [Kalos Shiny Dex ≥80%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>_0-Legend_ | 92% | 4.24 | 13 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) |
-| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 96% | 4.19 | 15.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 |
-| 4 | Darkrai (R5)<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R5 [Unova Shiny Dex ≥100%]) | 100% | 1.33 | 12.2 | 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste |
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Shiny +4%·Spicy+20%·R1 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>_1 Legendary_ | 86% | 4.41 | 11.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Shiny +6%·Spicy+20%·R1 [Johto Shiny Dex ≥30%])<br>Weavile (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>_1 Legendary_ | 89% | 4.4 | 11.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) |
+| 3 | Yveltal (Bare R0)<br>Darkrai (Bare R0)<br>Giratina (Origin Forme) (Bare R0)<br>Zekrom (Bare R0)<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>_4 Legendary_ | 90% | 3.61 | 12.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 4 Bare R0 |
+| 4 | Yveltal (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Pangoro (Bare R0)<br>_1 Legendary_ | 100% | 5 | 19 | 1 Mega · 5 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 |
+
+### Elite I
+
+**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · **Boss HP:** 39,548 · **Best win rate:** 100%
+
+#### Squads (16) — every tested build variant
+
+**Squad 1: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (Spicy+16.2%·R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 16% | 5.61 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (R1) | 16% | 5.65 | 8.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R2) | 52% | 3.95 | 7.7 | 1 Mega · 5 Ranks / 7 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R2 |
+| 4 | Darkrai (R1)<br>Mega Tyranitar (R1)<br>Pangoro (Shiny +2%·R1 [Kalos Shiny Dex ≥10%])<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 59% | 3.21 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 10%) · 0 Taste · tier R1 |
+| 5 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (Bare R0) | 22% | 5.61 | 9.8 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 100%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 6 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 100% | 1.52 | 6.6 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 2: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 58% · cheapest: 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 10% | 5.52 | 7.4 | 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 16% | 5.55 | 8.3 | 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 27% | 5.1 | 8.1 | 6 Ranks / 9 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 3 Bare R0 · tier R2 |
+| 4 | Darkrai (R1)<br>Tyranitar (R1)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 58% | 3.92 | 8.2 | 6 Ranks / 7 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · tier R2 |
+| 5 | Darkrai (Bare R0)<br>Tyranitar (Shiny +14%·R1 [Johto Shiny Dex ≥70%])<br>Pangoro (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (R1) | 55% | 4.26 | 9 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 70% / Kalos Shiny Dex 100%) · 0 Taste · 3 Bare R0 · tier R1 |
+| 6 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 21% | 5.41 | 8.6 | 0 Gems · 4 Shiny (Sinnoh Shiny Dex 20% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 3: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty** — max win 42% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+10%·R0)<br>Scrafty (Spicy+20%·R1) | 2% | 5.7 | 8.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+10%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 42% | 5.42 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Weavile (Bare R0)<br>Krookodile (R1)<br>Scrafty (R1) | 11% | 5.84 | 9.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%])<br>Krookodile (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Scrafty (Shiny +8%·R0 [Unova Shiny Dex ≥40%]) | 38% | 5.39 | 9.7 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 80% / Unova Shiny Dex 40%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 4: Darkrai / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 69% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1) | 29% | 4.84 | 8.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 69% | 3.25 | 7.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 3 | Darkrai (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1) | 60% | 3.22 | 8 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 4 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Shiny +12%·Spicy+20%·R0 [Kalos Shiny Dex ≥60%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0) | 35% | 4.75 | 7.1 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 60%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 5 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +14%·R0 [Johto Shiny Dex ≥70%])<br>Tyranitar (Bare R0)<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Krookodile (Bare R0) | 35% | 5 | 8.9 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 70%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 5: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty** — max win 49% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+10%·R1)<br>Weavile (Spicy+10%·R1)<br>Scrafty (Spicy+20%·R1) | 7% | 5.76 | 8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (R1)<br>Scrafty (R1) | 24% | 5.6 | 9.1 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Shiny +8%·Spicy+20%·R0 [Johto Shiny Dex ≥40%])<br>Tyranitar (Shiny +8%·Spicy+20%·R0 [Johto Shiny Dex ≥40%])<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 11% | 5.77 | 8.6 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 40%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 4 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 49% | 5.21 | 8.6 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 70%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Pangoro (Bare R0)<br>Weavile (Bare R0)<br>Scrafty (Bare R0) | 6% | 5.88 | 9.7 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 90%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 6: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty** — max win 68% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 9% | 5.58 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 4% | 5.96 | 8.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+10%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 68% | 4.83 | 7.8 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Pangoro (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 21% | 5.67 | 8.9 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 60%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Pangoro (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (Bare R0) | 4% | 5.95 | 9.7 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 90%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 7: Giratina / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 62% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+10%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 4% | 5.89 | 8.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 62% | 5.04 | 8.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 3 | Giratina (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (Bare R0)<br>Krookodile (R1) | 3% | 5.9 | 9.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Giratina (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (Shiny +6%·R1 [Kalos Shiny Dex ≥30%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R1) | 55% | 5.07 | 8.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 30%) · 0 Taste · tier R1 |
+| 5 | Giratina (Bare R0)<br>Mega Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Pangoro (Bare R0)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+20%·R0) | 29% | 5.59 | 9.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 8: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty / Bisharp** — max win 71% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R0) | 5% | 5.86 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R1)<br>Weavile (R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1) | 45% | 5.4 | 8.7 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 3 | Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 7% | 5.91 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 71% | 4.76 | 8.9 | 1 Mega · 0 Gems · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 9: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 72% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+10%·R0)<br>Tyranitar (Spicy+10%·R1)<br>Pangoro (R1)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 2% | 5.77 | 8.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 72% | 4.68 | 7.7 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 3 | Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R5) | 20% | 5.67 | 9.3 | 1 Mega · 10 Ranks / 20 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Mega Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Shiny +16%·Spicy+10%·R0 [Johto Shiny Dex ≥80%])<br>Pangoro (Bare R0)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+13.4%·R0)<br>Scrafty (Bare R0) | 5% | 5.8 | 9.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 4 Taste (20 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 5 | Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (Shiny +6%·R1 [Kalos Shiny Dex ≥30%])<br>Weavile (Shiny +20%·R1 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R1)<br>Scrafty (R1) | 70% | 4.55 | 8.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 30%) · 0 Taste · tier R1 |
+
+**Squad 10: Giratina (Origin Forme) / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 53% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+10%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 53% | 5.12 | 8.4 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Giratina (Origin Forme) (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (Bare R0)<br>Weavile (R1)<br>Krookodile (R1) | 9% | 5.83 | 9.2 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (Shiny +14%·R1 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (R1) | 31% | 5.5 | 8.9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 70%) · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 11: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 46% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 32% | 5.53 | 8.5 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Yveltal (R1)<br>Mega Tyranitar (R1)<br>Pangoro (Bare R0)<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 17% | 5.72 | 9.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Yveltal (R1)<br>Mega Tyranitar (R1)<br>Pangoro (Shiny +8%·R1 [Kalos Shiny Dex ≥40%])<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1) | 46% | 5.19 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 40%) · 0 Taste · tier R1 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·Spicy+20%·R0 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 27% | 5.64 | 9.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 12: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 100% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 77% | 4.2 | 7.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1) | 26% | 5.58 | 8.9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2) | 100% | 3.1 | 7 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 4 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Tyranitar (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0) | 76% | 4.72 | 8.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 80%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +6%·R0 [Kalos Shiny Dex ≥30%])<br>Weavile (Bare R0)<br>Krookodile (Bare R0) | 8% | 5.88 | 9.8 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 30%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 51% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1) | 20% | 5.61 | 8.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R0)<br>Krookodile (R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1) | 51% | 5.12 | 8.3 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · tier R1 |
+| 3 | Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 4% | 5.9 | 9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 14: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 81% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (12 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+10%·R1)<br>Pangoro (Spicy+10%·R0)<br>Weavile (Spicy+10%·R1)<br>Krookodile (Spicy+10%·R1)<br>Scrafty (Spicy+18.4%·R1)<br>Bisharp (Spicy+10%·R1) | 4% | 5.88 | 8.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (12 cubes) · tier R1 |
+| 2 | Mega Tyranitar (R1)<br>Pangoro (Shiny +16%·R1 [Kalos Shiny Dex ≥80%])<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 5% | 5.88 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 0 Taste · tier R1 |
+| 3 | Mega Tyranitar (Shiny +16%·R1 [Johto Shiny Dex ≥80%])<br>Pangoro (Shiny +16%·R1 [Kalos Shiny Dex ≥80%])<br>Weavile (R1)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 81% | 5.01 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 80% / Kalos Shiny Dex 80%) · 0 Taste · tier R1 |
+| 4 | Mega Tyranitar (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +10%·Spicy+20%·R0 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%])<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0) | 3% | 5.95 | 9.1 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 90% / Sinnoh Shiny Dex 80% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 5 | Mega Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Pangoro (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Scrafty (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Bisharp (Shiny +18%·R0 [Unova Shiny Dex ≥90%]) | 2% | 5.92 | 9 | 1 Mega · 0 Gems · 6 Shiny (Johto Shiny Dex 80% / Sinnoh Shiny Dex 20% / Unova Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 15: Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp** — max win 70% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1) | 70% | 4.78 | 8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R2) | 12% | 5.81 | 9.2 | 1 Mega · 7 Ranks / 8 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
+| 3 | Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Pangoro (Bare R0)<br>Krookodile (R1)<br>Scrafty (R1)<br>Bisharp (R1) | 70% | 4.93 | 9.7 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 16: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 76% · cheapest: 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+10%·R1)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 9% | 5.73 | 8.7 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Yveltal (R1)<br>Tyranitar (R1)<br>Pangoro (R1)<br>Weavile (Shiny +14%·R1 [Sinnoh Shiny Dex ≥70%])<br>Krookodile (R1)<br>Scrafty (R1) | 6% | 5.92 | 9.1 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 70%) · 0 Taste · tier R1 |
+| 3 | Yveltal (R1)<br>Tyranitar (R1)<br>Pangoro (R5)<br>Weavile (R1)<br>Krookodile (R5)<br>Scrafty (R5) | 15% | 5.77 | 9.1 | 18 Ranks / 48 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·Spicy+20%·R0 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%]) | 76% | 4.48 | 7.4 | 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+#### Top teams (6)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Pangoro (Spicy+16.2%·R0)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R0) | 16% | 5.61 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (R1)<br>Krookodile (R1) | 29% | 4.84 | 8.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
+| 3 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+10%·R0)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 42% | 5.42 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) |
+| 4 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 69% | 3.25 | 7.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 5 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 77% | 4.2 | 7.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 6 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2) | 100% | 3.1 | 7 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+
+### Elite II
+
+**Minimum first-clear build:** 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · **Boss HP:** 45,544 · **Best win rate:** 100%
+
+#### Squads (16) — every tested build variant
+
+**Squad 1: Darkrai / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 7% | 5.85 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Darkrai (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (Bare R0)<br>Pangoro (R1)<br>Weavile (Bare R0)<br>Krookodile (R2) | 2% | 5.94 | 9 | 1 Mega · 5 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
+| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·Spicy+20%·R0 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+20%·R0) | 3% | 5.94 | 9.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 100%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 4 | Darkrai (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +4%·R2 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (R2) | 86% | 2.24 | 8.6 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 5 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 100% | 1.47 | 7.2 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 2: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 97% · cheapest: 1 Mega · 5 Ranks / 7 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R2) | 3% | 5.91 | 8.7 | 1 Mega · 5 Ranks / 7 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R2 |
+| 2 | Darkrai (R2)<br>Mega Tyranitar (Bare R0)<br>Pangoro (R2)<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 19% | 5.21 | 9.3 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 3 | Darkrai (R2)<br>Mega Tyranitar (R2)<br>Pangoro (R2)<br>Weavile (Bare R0)<br>Krookodile (R2)<br>Scrafty (R2) | 55% | 4.38 | 10.4 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 4 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 97% | 1.63 | 7.8 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 3: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 84% · cheapest: 6 Ranks / 9 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 3 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Tyranitar (Bare R0)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 4% | 5.93 | 9 | 6 Ranks / 9 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 3 Bare R0 · tier R2 |
+| 2 | Darkrai (R2)<br>Tyranitar (Bare R0)<br>Pangoro (R2)<br>Weavile (Bare R0)<br>Krookodile (R2)<br>Scrafty (R2) | 6% | 5.64 | 10.1 | 8 Ranks / 12 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
+| 3 | Darkrai (Dry+20%·R2)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Shiny +20%·Spicy+20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 58% | 4.23 | 9.6 | 8 Ranks / 12 Gems (incl. 2 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R2 |
+| 4 | Darkrai (R1)<br>Tyranitar (Shiny +20%·R2 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R2 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R2)<br>Scrafty (R2) | 84% | 3.29 | 9.4 | 11 Ranks / 16 Gems (incl. 1 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+**Squad 4: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 70% · cheapest: 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2) | 8% | 5.87 | 9.5 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2) | 57% | 5.05 | 9.4 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R2 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (Bare R0)<br>Weavile (R2)<br>Krookodile (R1) | 8% | 5.89 | 11.1 | 1 Mega · 9 Ranks / 13 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 4 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (R2)<br>Weavile (R5)<br>Krookodile (R5) | 70% | 4.57 | 9.5 | 1 Mega · 18 Ranks / 42 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 5: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 67% · cheapest: 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 11% | 5.82 | 9.7 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R2 |
+| 2 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 67% | 4.74 | 9.3 | 1 Mega · 11 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Pangoro (R2)<br>Weavile (R2)<br>Krookodile (R4)<br>Scrafty (R2) | 14% | 5.77 | 10.5 | 1 Mega · 14 Ranks / 25 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 67% | 4.82 | 9.7 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 5 | Yveltal (R4)<br>Mega Tyranitar (R3)<br>Pangoro (R2)<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5) | 61% | 4.96 | 10.2 | 1 Mega · 24 Ranks / 64 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 6: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty / Bisharp** — max win 95% · cheapest: 1 Mega · 9 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R1) | 5% | 5.94 | 9.3 | 1 Mega · 9 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 95% | 3.97 | 8.4 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +14%·R2 [Sinnoh Shiny Dex ≥70%])<br>Scrafty (R2)<br>Bisharp (R2) | 76% | 4.42 | 9.3 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+**Squad 7: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 70% · cheapest: 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R2) | 11% | 5.85 | 10 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 62% | 4.94 | 9.3 | 1 Mega · 11 Ranks / 16 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (R4)<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 5% | 5.88 | 10.4 | 1 Mega · 14 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R2 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R2)<br>Scrafty (R2) | 70% | 4.7 | 9.2 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+**Squad 8: Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 78% · cheapest: 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R0) | 4% | 5.89 | 9.2 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R2 |
+| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 55% | 5.17 | 9.3 | 1 Mega · 11 Ranks / 16 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R4)<br>Scrafty (R2)<br>Bisharp (R2) | 3% | 5.87 | 10.3 | 1 Mega · 14 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Mega Tyranitar (Shiny +10%·R2 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R2 [Johto Shiny Dex ≥50%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 78% | 4.85 | 10.6 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · tier R2 |
+
+**Squad 9: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty** — max win 84% · cheapest: 1 Mega · 8 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R2) | 54% | 5.18 | 10.3 | 1 Mega · 8 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R2 |
+| 2 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (Bare R0)<br>Weavile (R2)<br>Scrafty (R2) | 22% | 5.64 | 10.9 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (R5)<br>Weavile (R1)<br>Scrafty (R5) | 49% | 5.09 | 10.4 | 1 Mega · 17 Ranks / 40 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Shiny +18%·Spicy+20%·R1 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·Spicy+20%·R1 [Johto Shiny Dex ≥90%])<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R1) | 84% | 4.38 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 10: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 99% · cheapest: 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 6% | 5.89 | 9.8 | 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Mega Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 4% | 5.87 | 10.3 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 3 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 99% | 3.73 | 8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 11: Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp** — max win 81% · cheapest: 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 4% | 5.94 | 8.9 | 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R2) | 49% | 5.26 | 9.7 | 1 Mega · 10 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (R2)<br>Krookodile (R4)<br>Scrafty (R5)<br>Bisharp (R2) | 9% | 5.8 | 10.5 | 1 Mega · 17 Ranks / 37 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Mega Tyranitar (Shiny +10%·R2 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R2 [Johto Shiny Dex ≥50%])<br>Pangoro (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 81% | 4.7 | 10.7 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · tier R2 |
+
+**Squad 12: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty** — max win 68% · cheapest: 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 68% | 4.74 | 9.6 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R2 |
+| 2 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R1)<br>Pangoro (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 9% | 5.78 | 10.6 | 1 Mega · 11 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Tyranitar (R2)<br>Pangoro (R5)<br>Krookodile (R2)<br>Scrafty (R5) | 65% | 4.67 | 9.9 | 1 Mega · 18 Ranks / 42 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 13: Yveltal / Mega Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 58% · cheapest: 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R2) | 7% | 5.92 | 9.8 | 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2) | 58% | 4.98 | 10.3 | 1 Mega · 9 Ranks / 13 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (R2) | 5% | 5.81 | 10.8 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
+| 4 | Yveltal (R2)<br>Mega Tyranitar (Shiny +20%·R2 [Johto Shiny Dex ≥100%])<br>Weavile (Bare R0)<br>Krookodile (R2)<br>Scrafty (R2)<br>Bisharp (Bare R0) | 50% | 5.42 | 12.8 | 1 Mega · 8 Ranks / 12 Gems (incl. 2 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R2 |
+| 5 | Yveltal (R2)<br>Mega Tyranitar (R4)<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (R5) | 39% | 5.3 | 10.4 | 1 Mega · 26 Ranks / 73 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 14: Mega Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 77% · cheapest: 1 Mega · 15 Ranks / 27 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R3)<br>Pangoro (R3)<br>Skuntank (R2)<br>Shiftry (R3) | 20% | 5.68 | 10.2 | 1 Mega · 15 Ranks / 27 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+| 2 | Mega Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R3) | 77% | 4.33 | 8.2 | 1 Mega · 17 Ranks / 35 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (R2)<br>Weavile (R2)<br>Krookodile (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Skuntank (R2)<br>Shiftry (R2) | 56% | 4.75 | 9.8 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+**Squad 15: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 79% · cheapest: 11 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 16% | 5.72 | 9.8 | 11 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Yveltal (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 73% | 4.48 | 9.3 | 13 Ranks / 21 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R2)<br>Tyranitar (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +4%·R2 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (R2)<br>Scrafty (R2) | 11% | 5.75 | 10 | 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+| 4 | Yveltal (R2)<br>Tyranitar (Shiny +16%·R2 [Johto Shiny Dex ≥80%])<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Weavile (R2)<br>Krookodile (R2)<br>Scrafty (R2) | 79% | 4.51 | 10 | 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 80% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+**Squad 16: Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 71% · cheapest: 10 Ranks / 15 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 70%) · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Tyranitar (Shiny +14%·R2 [Johto Shiny Dex ≥70%])<br>Weavile (R2)<br>Krookodile (Bare R0)<br>Pangoro (R2)<br>Skuntank (R2)<br>Shiftry (R2) | 4% | 5.95 | 11 | 10 Ranks / 15 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 70%) · 0 Taste · 1 Bare R0 · tier R2 |
+| 2 | Tyranitar (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Pangoro (Shiny +20%·Spicy+20%·R2 [Kalos Shiny Dex ≥100%])<br>Skuntank (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R2) | 71% | 4.22 | 8.2 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R2 |
+| 3 | Tyranitar (Shiny +16%·R2 [Johto Shiny Dex ≥80%])<br>Weavile (R2)<br>Krookodile (R2)<br>Pangoro (Shiny +20%·R2 [Kalos Shiny Dex ≥100%])<br>Skuntank (R2)<br>Shiftry (R2) | 58% | 4.8 | 10.2 | 12 Ranks / 18 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 80% / Kalos Shiny Dex 100%) · 0 Taste · tier R2 |
+
+#### Top teams (9)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 7% | 5.85 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2) | 8% | 5.87 | 9.5 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 3 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 11% | 5.82 | 9.7 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) |
+| 4 | Darkrai (R1)<br>Mega Tyranitar (Spicy+20%·R2)<br>Pangoro (R2)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R0) | 47% | 5.01 | 9.9 | 1 Mega · 7 Ranks / 10 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 1 Bare R0 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R2) | 54% | 5.18 | 10.3 | 1 Mega · 8 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 6 | Yveltal (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2) | 68% | 4.74 | 9.6 | 1 Mega · 9 Ranks / 13 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) |
+| 7 | Mega Tyranitar (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R2)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R2)<br>Bisharp (Spicy+20%·R2)<br>_0-Legend_ | 95% | 3.97 | 8.4 | 1 Mega · 12 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>_0-Legend_ | 99% | 3.73 | 8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 9 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 100% | 1.47 | 7.2 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+
+### Elite III
+
+**Minimum first-clear build:** 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · **Boss HP:** 52,305 · **Best win rate:** 100%
+
+#### Squads (16) — every tested build variant
+
+**Squad 1: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 92% · cheapest: 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R3) | 7% | 5.91 | 12.4 | 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R1)<br>Krookodile (R3)<br>Scrafty (R3) | 7% | 5.83 | 11.9 | 1 Mega · 13 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
+| 3 | Darkrai (R3)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +10%·R3 [Kalos Shiny Dex ≥50%])<br>Weavile (Bare R0)<br>Krookodile (R3)<br>Scrafty (R3) | 45% | 4.77 | 11.9 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 92% | 2.39 | 9.3 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 2: Darkrai / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 91% · cheapest: 1 Mega · 9 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R3)<br>Tyranitar (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+20%·R3) | 14% | 5.78 | 11.6 | 1 Mega · 9 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (Bare R0)<br>Krookodile (Bare R0) | 7% | 5.91 | 12.7 | 1 Mega · 9 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R3 |
+| 3 | Darkrai (R2)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +10%·R3 [Kalos Shiny Dex ≥50%])<br>Weavile (R3)<br>Krookodile (R3) | 56% | 4.1 | 10.8 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R3 |
+| 4 | Darkrai (Dry+20%·R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3) | 91% | 2.27 | 8.8 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+
+**Squad 3: Giratina (Origin Forme) / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 73% · cheapest: 1 Mega · 11 Ranks / 21 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R0) | 3% | 5.94 | 12.1 | 1 Mega · 11 Ranks / 21 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Giratina (Origin Forme) (Dry+20%·R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R3) | 73% | 4.99 | 10.6 | 1 Mega · 17 Ranks / 33 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Giratina (Origin Forme) (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +4%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (R3)<br>Krookodile (R3) | 16% | 5.79 | 11.5 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · tier R3 |
+| 4 | Giratina (Origin Forme) (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R3)<br>Krookodile (R5) | 12% | 5.83 | 11.5 | 1 Mega · 20 Ranks / 45 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Giratina (Origin Forme) (R5)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (R3)<br>Weavile (R5)<br>Krookodile (R5) | 51% | 5.22 | 11.6 | 1 Mega · 28 Ranks / 81 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 4: Giratina / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 70% · cheapest: 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+10%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3) | 3% | 5.92 | 12 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R3 |
+| 2 | Giratina (Dry+20%·R2)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3) | 70% | 5.01 | 10.4 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Giratina (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R3)<br>Krookodile (R5) | 8% | 5.91 | 11.6 | 1 Mega · 20 Ranks / 45 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Giratina (R2)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +14%·R3 [Kalos Shiny Dex ≥70%])<br>Weavile (Shiny +4%·R3 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (R3) | 23% | 5.63 | 11.7 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 70%) · 0 Taste · tier R3 |
+
+**Squad 5: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 86% · cheapest: 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R0) | 15% | 5.74 | 11.8 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3) | 63% | 5.18 | 10.5 | 1 Mega · 15 Ranks / 28 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R3)<br>Krookodile (R3) | 10% | 5.85 | 11.7 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R3)<br>Krookodile (R5) | 66% | 4.59 | 11.4 | 1 Mega · 20 Ranks / 45 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +10%·R3 [Kalos Shiny Dex ≥50%])<br>Weavile (R3)<br>Krookodile (R3) | 86% | 4.07 | 10.8 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R3 |
+
+**Squad 6: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 83% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 9% | 5.84 | 11.3 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Yveltal (Spicy+20%·R3)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 83% | 4.44 | 10.9 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R3) | 16% | 5.67 | 12.2 | 1 Mega · 20 Ranks / 44 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +4%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Shiny +20%·R3 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R3)<br>Scrafty (R3) | 71% | 4.72 | 11.2 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 20%) · 0 Taste · tier R3 |
+
+**Squad 7: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty** — max win 79% · cheapest: 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 19% | 5.72 | 11.7 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R3) | 51% | 5.12 | 11.4 | 1 Mega · 13 Ranks / 24 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Weavile (R3)<br>Krookodile (R3)<br>Scrafty (Bare R0) | 15% | 5.76 | 12.6 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R5) | 61% | 4.94 | 11.5 | 1 Mega · 22 Ranks / 53 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Weavile (Shiny +16%·R3 [Sinnoh Shiny Dex ≥80%])<br>Krookodile (R3)<br>Scrafty (R3) | 79% | 4.42 | 10.8 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 80%) · 0 Taste · tier R3 |
+
+**Squad 8: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty** — max win 65% · cheapest: 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 15% | 5.75 | 11.9 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 65% | 4.96 | 10.8 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Weavile (Bare R0)<br>Scrafty (R3) | 10% | 5.79 | 12.8 | 1 Mega · 15 Ranks / 30 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R5)<br>Weavile (R3)<br>Scrafty (R5) | 65% | 4.94 | 11.6 | 1 Mega · 22 Ranks / 54 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 9: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 93% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 10% | 5.8 | 11.3 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 93% | 4.1 | 9.7 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Mega Tyranitar (R4)<br>Tyranitar (R3)<br>Pangoro (R5)<br>Weavile (R3)<br>Krookodile (R2)<br>Scrafty (R5) | 4% | 5.92 | 12.1 | 1 Mega · 22 Ranks / 55 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (R3)<br>Krookodile (Bare R0)<br>Scrafty (R3) | 15% | 5.64 | 12.3 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R3 |
+
+**Squad 10: Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 85% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3) | 4% | 5.89 | 11.5 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3) | 85% | 4.37 | 10.1 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Mega Tyranitar (Shiny +10%·R3 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R3 [Johto Shiny Dex ≥50%])<br>Weavile (R3)<br>Krookodile (R3)<br>Scrafty (R3)<br>Bisharp (Bare R0) | 52% | 5.29 | 13.6 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R3 |
+
+**Squad 11: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty / Bisharp** — max win 72% · cheapest: 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3) | 8% | 5.84 | 11.6 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R3) | 44% | 5.35 | 11.1 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (R3)<br>Scrafty (R3)<br>Bisharp (Bare R0) | 10% | 5.83 | 12.6 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Mega Tyranitar (R3)<br>Tyranitar (R5)<br>Pangoro (R5)<br>Weavile (R5)<br>Scrafty (R5)<br>Bisharp (R5) | 20% | 5.64 | 11.9 | 1 Mega · 28 Ranks / 81 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R3 [Sinnoh Shiny Dex ≥50%])<br>Scrafty (R3)<br>Bisharp (R3) | 72% | 4.4 | 11.2 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+
+**Squad 12: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty** — max win 76% · cheapest: 1 Mega · 13 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R1)<br>Scrafty (Spicy+20%·R3) | 19% | 5.72 | 11.7 | 1 Mega · 13 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R3 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 76% | 4.65 | 10.4 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Yveltal (R2)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Krookodile (R3)<br>Scrafty (R3) | 4% | 5.89 | 11.9 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+| 4 | Yveltal (R3)<br>Mega Tyranitar (R3)<br>Tyranitar (R3)<br>Pangoro (R3)<br>Krookodile (R3)<br>Scrafty (R3) | 44% | 5.31 | 12 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+
+**Squad 13: Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp** — max win 83% · cheapest: 1 Mega · 14 Ranks / 27 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R2)<br>Scrafty (Spicy+20%·R3)<br>Bisharp (Spicy+20%·R3) | 19% | 5.65 | 11.8 | 1 Mega · 14 Ranks / 27 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R3) | 43% | 5.37 | 11 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 3 | Mega Tyranitar (Shiny +10%·R3 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R3 [Johto Shiny Dex ≥50%])<br>Pangoro (R3)<br>Krookodile (R3)<br>Scrafty (R3)<br>Bisharp (R3) | 83% | 4.54 | 12.4 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · tier R3 |
+| 4 | Mega Tyranitar (R3)<br>Tyranitar (R4)<br>Pangoro (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (R5) | 10% | 5.82 | 12.1 | 1 Mega · 27 Ranks / 76 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 14: Darkrai / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 16 Ranks / 30 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (R2)<br>Tyranitar (R2)<br>Pangoro (R3)<br>Weavile (R3)<br>Krookodile (R3)<br>Scrafty (R3) | 5% | 5.8 | 10.4 | 16 Ranks / 30 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+| 2 | Darkrai (Dry+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +4%·Spicy+20%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 59% | 3.71 | 9.8 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R3 |
+| 3 | Darkrai (R3)<br>Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +4%·R3 [Kalos Shiny Dex ≥20%])<br>Weavile (R3)<br>Krookodile (R3)<br>Scrafty (R3) | 64% | 4.3 | 11.8 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 20%) · 0 Taste · tier R3 |
+| 4 | Darkrai (R3)<br>Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R3 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R3 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R3 [Unova Shiny Dex ≥100%]) | 100% | 0.98 | 9.1 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+
+**Squad 15: Zekrom / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 100% · cheapest: 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 10% | 5.88 | 11.4 | 1 Mega · 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Zekrom (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Shiny +18%·Spicy+20%·R3 [Kalos Shiny Dex ≥90%])<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 57% | 5.14 | 11.1 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier R3 |
+| 3 | Zekrom (Bare R0)<br>Mega Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R3 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R3)<br>Scrafty (R3) | 2% | 5.95 | 11.9 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Zekrom (R3)<br>Mega Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R3 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R3 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R3 [Unova Shiny Dex ≥100%]) | 100% | 2.23 | 9.5 | 1 Mega · 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+
+**Squad 16: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 84% · cheapest: 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R2)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 7% | 5.87 | 10.2 | 17 Ranks / 33 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R3 |
+| 2 | Yveltal (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R3) | 69% | 4.82 | 10.7 | 20 Ranks / 45 Gems (incl. 3 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Yveltal (R3)<br>Tyranitar (R3)<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R3 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R3)<br>Scrafty (R3) | 15% | 5.57 | 11.6 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+| 4 | Yveltal (R3)<br>Tyranitar (Shiny +18%·R3 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (R3)<br>Krookodile (R3)<br>Scrafty (R3) | 84% | 4.45 | 11.6 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · tier R3 |
+
+#### Top teams (6)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R2)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R3) | 7% | 5.91 | 12.4 | 1 Mega · 8 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R3)<br>Tyranitar (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+10%·R0)<br>Krookodile (Spicy+20%·R3) | 14% | 5.78 | 11.6 | 1 Mega · 9 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 19% | 5.72 | 11.7 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3) | 76% | 4.65 | 10.4 | 1 Mega · 15 Ranks / 30 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 5 | Mega Tyranitar (Spicy+20%·R3)<br>Tyranitar (Spicy+20%·R3)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R3)<br>Scrafty (Spicy+20%·R3)<br>_0-Legend_ | 93% | 4.1 | 9.7 | 1 Mega · 18 Ranks / 36 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 6 | Darkrai (R3)<br>Tyranitar (Shiny +20%·R3 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R3 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R3 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R3 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R3 [Unova Shiny Dex ≥100%]) | 100% | 0.98 | 9.1 | 18 Ranks / 36 Gems (incl. 3 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste |
+
+### Elite IV
+
+**Minimum first-clear build:** 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · **Boss HP:** 60,215 · **Best win rate:** 100%
+
+#### Squads (17) — every tested build variant
+
+**Squad 1: Darkrai / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 97% · cheapest: 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R4)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 20% | 5.74 | 13.1 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R4 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R3)<br>Weavile (R4)<br>Krookodile (R4) | 16% | 5.73 | 13.8 | 1 Mega · 19 Ranks / 46 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R4 |
+| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (R4)<br>Krookodile (Bare R0) | 20% | 5.54 | 14.3 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R4 |
+| 4 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 97% | 2.4 | 10.3 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 2: Mega Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 68% · cheapest: 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (R4)<br>Weavile (R4)<br>Krookodile (R4)<br>Pangoro (Bare R0)<br>Skuntank (R4)<br>Shiftry (R4) | 2% | 5.97 | 13.3 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R4 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R3)<br>Shiftry (Spicy+20%·R2) | 35% | 5.46 | 12.4 | 1 Mega · 21 Ranks / 49 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R4)<br>Shiftry (Spicy+20%·R4) | 68% | 4.6 | 11.3 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 4 | Mega Tyranitar (Shiny +18%·R4 [Johto Shiny Dex ≥90%])<br>Weavile (R3)<br>Krookodile (R4)<br>Pangoro (R4)<br>Skuntank (R4)<br>Shiftry (Bare R0) | 30% | 5.67 | 16.7 | 1 Mega · 19 Ranks / 46 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 90%) · 0 Taste · 1 Bare R0 · tier R4 |
+
+**Squad 3: Giratina / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 78% · cheapest: 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R0) | 12% | 5.78 | 13.7 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 2 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 50% | 5.29 | 13 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 3 | Giratina (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (R4) | 11% | 5.84 | 13.3 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+| 4 | Giratina (R5)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R4)<br>Weavile (R5)<br>Krookodile (R5) | 11% | 5.87 | 13.3 | 1 Mega · 27 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Giratina (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4) | 78% | 4.33 | 12.1 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 4: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty** — max win 70% · cheapest: 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R4) | 5% | 5.87 | 14.1 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +4%·Spicy+20%·R4 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 68% | 4.83 | 12.2 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R4 |
+| 3 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 70% | 4.92 | 12.1 | 1 Mega · 21 Ranks / 51 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 4 | Yveltal (Bare R0)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +18%·R4 [Kalos Shiny Dex ≥90%])<br>Weavile (R4)<br>Scrafty (R4) | 6% | 5.89 | 13.8 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 0 Taste · 1 Bare R0 · tier R4 |
+| 5 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R4)<br>Weavile (Bare R0)<br>Scrafty (R4) | 5% | 5.88 | 14.7 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R4 |
+
+**Squad 5: Mega Tyranitar / Weavile / Krookodile / Scrafty / Bisharp / Tyranitar** — max win 66% · cheapest: 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Bare R0)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4) | 2% | 5.95 | 13.8 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R3)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4) | 66% | 4.89 | 12.2 | 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (Shiny +16%·R4 [Johto Shiny Dex ≥80%])<br>Weavile (R4)<br>Krookodile (Bare R0)<br>Scrafty (R4)<br>Bisharp (Bare R0)<br>Tyranitar (Shiny +16%·R4 [Johto Shiny Dex ≥80%]) | 64% | 5.18 | 17.5 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 80%) · 0 Taste · 2 Bare R0 · tier R4 |
+| 4 | Mega Tyranitar (R5)<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (R5)<br>Tyranitar (R4) | 2% | 5.95 | 13.6 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 6: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty** — max win 87% · cheapest: 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 7% | 5.88 | 14.1 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 66% | 5.03 | 12.8 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +18%·R4 [Kalos Shiny Dex ≥90%])<br>Krookodile (Bare R0)<br>Scrafty (R4) | 67% | 4.64 | 14 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 90%) · 0 Taste · 1 Bare R0 · tier R4 |
+| 4 | Yveltal (R5)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (R5)<br>Krookodile (R5)<br>Scrafty (R5) | 87% | 4.35 | 12.9 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 7: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 69% · cheapest: 1 Mega · 18 Ranks / 43 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R2)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 11% | 5.86 | 13.9 | 1 Mega · 18 Ranks / 43 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R4) | 59% | 4.98 | 13 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R4) | 8% | 5.87 | 13.3 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+| 4 | Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R4)<br>Scrafty (R4) | 69% | 4.68 | 12.7 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+
+**Squad 8: Giratina (Origin Forme) / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 81% · cheapest: 1 Mega · 19 Ranks / 46 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 20% | 5.73 | 13.4 | 1 Mega · 19 Ranks / 46 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 2 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 49% | 5.28 | 12.9 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R4 |
+| 3 | Giratina (Origin Forme) (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R4)<br>Weavile (R4)<br>Krookodile (R4) | 7% | 5.9 | 13.3 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Giratina (Origin Forme) (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4) | 81% | 4.39 | 12 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 9: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 100% · cheapest: 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 10% | 5.82 | 12.8 | 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 36% | 5.59 | 12.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (R4) | 11% | 5.78 | 13.2 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+| 4 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%]) | 100% | 1.54 | 9.8 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 10: Mega Tyranitar / Weavile / Krookodile / Scrafty / Bisharp / Honchkrow** — max win 78% · cheapest: 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Shiny +4%·Spicy+20%·R4 [Johto Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R4) | 6% | 5.92 | 13.8 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 6 Taste (96 cubes) · tier R4 |
+| 2 | Mega Tyranitar (Shiny +10%·Spicy+20%·R4 [Johto Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>Honchkrow (Spicy+20%·R4) | 78% | 5.03 | 13.2 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 50%) · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (R4)<br>Honchkrow (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%]) | 71% | 5.26 | 15.7 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 50%) · 0 Taste · tier R4 |
+
+**Squad 11: Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp** — max win 90% · cheapest: 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R0) | 56% | 5.08 | 13.2 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 90% | 4.24 | 11.4 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Mega Tyranitar (Shiny +10%·R4 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R4 [Johto Shiny Dex ≥50%])<br>Pangoro (R4)<br>Krookodile (R4)<br>Scrafty (R4)<br>Bisharp (Bare R0) | 44% | 5.39 | 16.2 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R4 |
+
+**Squad 12: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 73% · cheapest: 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +4%·Spicy+20%·R4 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 70% | 4.78 | 12.2 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 73% | 4.74 | 12 | 1 Mega · 21 Ranks / 51 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R4)<br>Weavile (R4)<br>Krookodile (Bare R0) | 16% | 5.79 | 14.7 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R4 |
+| 4 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (R4)<br>Weavile (R4)<br>Krookodile (R5) | 61% | 4.91 | 13.4 | 1 Mega · 25 Ranks / 65 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 13: Tyranitar / Weavile / Krookodile / Pangoro / Skuntank / Shiftry** — max win 100% · cheapest: 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 0 Taste · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Tyranitar (Shiny +4%·R4 [Johto Shiny Dex ≥20%])<br>Weavile (R4)<br>Krookodile (R4)<br>Pangoro (R4)<br>Skuntank (R4)<br>Shiftry (R4) | 4% | 5.93 | 12.1 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 20%) · 0 Taste · tier R4 |
+| 2 | Tyranitar (Shiny +6%·Spicy+20%·R4 [Johto Shiny Dex ≥30%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R4)<br>Shiftry (Spicy+20%·R4) | 42% | 5.25 | 11.7 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · tier R4 |
+| 3 | Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Skuntank (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Shiftry (Shiny +20%·R4 [Hoenn Shiny Dex ≥100%]) | 100% | 1.42 | 9.9 | 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 14: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 86% · cheapest: 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +10%·Spicy+20%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 24% | 5.64 | 12.8 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 12% | 5.83 | 12.4 | 1 Mega · 22 Ranks / 53 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 3 | Yveltal (Spicy+20%·R4)<br>Mega Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 81% | 4.73 | 12.9 | 1 Mega · 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 4 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R4) | 25% | 5.58 | 13.9 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+| 5 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4) | 86% | 3.92 | 12.4 | 1 Mega · 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 15: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty / Bisharp** — max win 82% · cheapest: 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R3)<br>Weavile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4) | 66% | 4.84 | 12.6 | 1 Mega · 23 Ranks / 56 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +16%·R4 [Sinnoh Shiny Dex ≥80%])<br>Scrafty (R4)<br>Bisharp (R4) | 82% | 4.3 | 12.6 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 100%) · 0 Taste · tier R4 |
+
+**Squad 16: Yveltal / Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty** — max win 83% · cheapest: 1 Mega · 22 Ranks / 53 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R2)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 83% | 4.62 | 11.6 | 1 Mega · 22 Ranks / 53 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (R3)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Weavile (Shiny +10%·R4 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (R4)<br>Scrafty (R4) | 12% | 5.79 | 13.3 | 1 Mega · 23 Ranks / 56 Gems (incl. 3 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · tier R4 |
+| 3 | Yveltal (R4)<br>Mega Tyranitar (R4)<br>Tyranitar (R4)<br>Weavile (R3)<br>Krookodile (R4)<br>Scrafty (R4) | 18% | 5.65 | 14.2 | 1 Mega · 23 Ranks / 56 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Yveltal (R4)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R4) | 73% | 4.69 | 13.3 | 1 Mega · 28 Ranks / 80 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+**Squad 17: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 80% · cheapest: 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R4) | 6% | 5.83 | 13.5 | 20 Ranks / 50 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +8%·Spicy+20%·R4 [Kalos Shiny Dex ≥40%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4) | 80% | 4.61 | 11.5 | 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 40%) · 6 Taste (96 cubes) · tier R4 |
+| 3 | Yveltal (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 69% | 4.79 | 11.7 | 28 Ranks / 80 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 4 | Yveltal (R4)<br>Tyranitar (R4)<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +18%·R4 [Sinnoh Shiny Dex ≥90%])<br>Krookodile (R4)<br>Scrafty (R4) | 9% | 5.77 | 13.2 | 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 90% / Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+| 5 | Yveltal (R4)<br>Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·R4 [Kalos Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (R4)<br>Scrafty (R4) | 60% | 5.11 | 14.4 | 24 Ranks / 60 Gems (incl. 4 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · tier R4 |
+
+#### Top teams (10)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R4)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 20% | 5.74 | 13.1 | 1 Mega · 16 Ranks / 40 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 |
+| 2 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R3)<br>Shiftry (Spicy+20%·R2)<br>_0-Legend_ | 35% | 5.46 | 12.4 | 1 Mega · 21 Ranks / 49 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R1)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 37% | 5.16 | 12.9 | 1 Mega · 17 Ranks / 41 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 4 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 50% | 5.29 | 13 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 5 | Mega Tyranitar (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Skuntank (Spicy+20%·R4)<br>Shiftry (Spicy+20%·R4)<br>_0-Legend_ | 68% | 4.6 | 11.3 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 6 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Shiny +4%·Spicy+20%·R4 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 70% | 4.78 | 12.2 | 1 Mega · 20 Ranks / 50 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) |
+| 7 | Yveltal (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4) | 73% | 4.74 | 12 | 1 Mega · 21 Ranks / 51 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Mega Tyranitar (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R4)<br>Bisharp (Spicy+20%·R4)<br>_0-Legend_ | 90% | 4.24 | 11.4 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 9 | Darkrai (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 97% | 2.4 | 10.3 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 10 | Mega Tyranitar (Shiny +20%·R4 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R4 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R4 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R4 [Unova Shiny Dex ≥100%])<br>_0-Legend_ | 100% | 1.54 | 9.8 | 1 Mega · 24 Ranks / 60 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste |
+
+### Elite V
+
+**Minimum first-clear build:** 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · **Boss HP:** 69,273 · **Best win rate:** 100%
+
+#### Squads (16) — every tested build variant
+
+**Squad 1: Darkrai / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 82% · cheapest: 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R5)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 15% | 5.75 | 15 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R5 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (R3)<br>Weavile (R4)<br>Krookodile (R5) | 4% | 5.9 | 16.2 | 1 Mega · 22 Ranks / 61 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+| 3 | Darkrai (R4)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R5) | 32% | 5.43 | 16.3 | 1 Mega · 20 Ranks / 56 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R5 |
+| 4 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Weavile (R4)<br>Krookodile (R5) | 82% | 4.67 | 19.4 | 1 Mega · 19 Ranks / 55 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R5 |
+
+**Squad 2: Darkrai / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 97% · cheapest: 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Bare R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 7% | 5.89 | 15.7 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · tier R5 |
+| 2 | Darkrai (Bare R0)<br>Mega Tyranitar (R5)<br>Pangoro (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Shiny +4%·R5 [Sinnoh Shiny Dex ≥20%])<br>Krookodile (R4)<br>Scrafty (R5) | 8% | 5.86 | 15.6 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 20% / Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 3 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 97% | 4.09 | 15.6 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 3: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 85% · cheapest: 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R5) | 3% | 5.95 | 16.1 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +10%·Spicy+20%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 85% | 4.53 | 13.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Weavile (R5)<br>Krookodile (R4) | 76% | 4.85 | 20.4 | 1 Mega · 19 Ranks / 55 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R5 |
+| 4 | Yveltal (Spicy+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 68% | 4.9 | 14.8 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 4: Mega Tyranitar / Tyranitar / Weavile / Krookodile / Scrafty / Bisharp** — max win 92% · cheapest: 1 Mega · 22 Ranks / 63 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Weavile (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R2) | 2% | 5.98 | 16.2 | 1 Mega · 22 Ranks / 63 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 56% | 5.14 | 14.6 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Mega Tyranitar (Shiny +10%·R5 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R5 [Johto Shiny Dex ≥50%])<br>Weavile (R4)<br>Krookodile (Bare R0)<br>Scrafty (R5)<br>Bisharp (R5) | 4% | 5.93 | 18.7 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 4 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Weavile (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (R5)<br>Bisharp (R5) | 92% | 4.62 | 20.1 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R5 |
+
+**Squad 5: Yveltal / Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 96% · cheapest: 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +4%·Spicy+20%·R5 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 4% | 5.95 | 15.3 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R5 |
+| 2 | Yveltal (Spicy+20%·R4)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 3% | 5.94 | 15.3 | 1 Mega · 24 Ranks / 70 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Yveltal (Spicy+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R0)<br>Scrafty (Spicy+20%·R5) | 71% | 4.78 | 15.3 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 4 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5) | 42% | 5.51 | 18.9 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 96% | 4.66 | 16.3 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 6: Zekrom / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 100% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 2% | 5.98 | 14.7 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
+| 2 | Zekrom (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +4%·Spicy+20%·R5 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 49% | 5.26 | 14.7 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Zekrom (Bare R0)<br>Mega Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Pangoro (Bare R0)<br>Weavile (R5)<br>Krookodile (R5) | 72% | 5.04 | 20 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90%) · 0 Taste · 2 Bare R0 · tier R5 |
+| 4 | Zekrom (R5)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%]) | 100% | 1.86 | 11.5 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 7: Giratina (Origin Forme) / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 86% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 2% | 5.98 | 14.8 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
+| 2 | Giratina (Origin Forme) (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +10%·Spicy+20%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 86% | 4.53 | 14 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Giratina (Origin Forme) (Bare R0)<br>Mega Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Pangoro (Bare R0)<br>Weavile (R5)<br>Krookodile (R5) | 77% | 4.89 | 19.7 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90%) · 0 Taste · 2 Bare R0 · tier R5 |
+| 4 | Giratina (Origin Forme) (Dry+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R5) | 50% | 5.23 | 14.4 | 1 Mega · 29 Ranks / 85 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 8: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 89% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R4)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 2% | 5.97 | 15.2 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 73% | 4.77 | 13.8 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Bare R0)<br>Krookodile (R5)<br>Scrafty (R5) | 5% | 5.86 | 15.7 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 4 | Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 89% | 3.7 | 13.5 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 9: Giratina / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Krookodile** — max win 100% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Bare R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R4)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 8% | 5.9 | 15.5 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
+| 2 | Giratina (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +10%·Spicy+20%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 83% | 4.56 | 13.9 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Giratina (Bare R0)<br>Mega Tyranitar (Shiny +8%·R5 [Johto Shiny Dex ≥40%])<br>Tyranitar (Shiny +8%·R5 [Johto Shiny Dex ≥40%])<br>Pangoro (R5)<br>Weavile (R5)<br>Krookodile (R5) | 12% | 5.85 | 17.9 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 40%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 4 | Giratina (R5)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%]) | 100% | 1.11 | 10.8 | 1 Mega · 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 10: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty** — max win 79% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5) | 12% | 5.79 | 15.7 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R5 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +4%·Spicy+20%·R5 [Kalos Shiny Dex ≥20%])<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 57% | 5.02 | 14.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Yveltal (R4)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R0) | 37% | 5.46 | 15.3 | 1 Mega · 24 Ranks / 70 Gems (incl. 4 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R5 |
+| 4 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Krookodile (R4)<br>Scrafty (R5) | 79% | 4.89 | 20.5 | 1 Mega · 19 Ranks / 55 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R5 |
+| 5 | Yveltal (R5)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (R5)<br>Krookodile (R5)<br>Scrafty (Bare R0) | 8% | 5.84 | 16.6 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 11: Mega Tyranitar / Tyranitar / Pangoro / Krookodile / Scrafty / Bisharp** — max win 89% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 8% | 5.9 | 15.9 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R4) | 73% | 4.73 | 14.2 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Bare R0)<br>Krookodile (Bare R0)<br>Scrafty (R5)<br>Bisharp (R5) | 89% | 4.7 | 19.9 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier R5 |
+
+**Squad 12: Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty / Bisharp** — max win 82% · cheapest: 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R0)<br>Weavile (Spicy+20%·R4)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 8% | 5.89 | 15.8 | 1 Mega · 24 Ranks / 70 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R4) | 80% | 4.62 | 14.1 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Scrafty (R5)<br>Bisharp (R5) | 82% | 4.19 | 14.1 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 13: Yveltal / Mega Tyranitar / Tyranitar / Pangoro / Weavile / Scrafty** — max win 80% · cheapest: 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +4%·Spicy+20%·R5 [Kalos Shiny Dex ≥20%])<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 54% | 5.22 | 14.9 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R5 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Tyranitar (Shiny +18%·R5 [Johto Shiny Dex ≥90%])<br>Pangoro (Bare R0)<br>Weavile (R5)<br>Scrafty (R5) | 79% | 4.9 | 20.1 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 90%) · 0 Taste · 2 Bare R0 · tier R5 |
+| 3 | Yveltal (Spicy+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 80% | 4.67 | 15 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 4 | Yveltal (R5)<br>Mega Tyranitar (R5)<br>Tyranitar (R5)<br>Pangoro (R5)<br>Weavile (Bare R0)<br>Scrafty (R5) | 2% | 5.94 | 16.6 | 1 Mega · 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 14: Mega Tyranitar / Pangoro / Weavile / Krookodile / Scrafty / Bisharp** — max win 100% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +16%·Spicy+20%·R5 [Kalos Shiny Dex ≥80%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5) | 93% | 4.27 | 12.9 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (Bare R0) | 11% | 5.89 | 19.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 3 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5)<br>Bisharp (R5) | 84% | 5.04 | 17.2 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+| 4 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R5 [Unova Shiny Dex ≥100%]) | 100% | 1.7 | 11.1 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 15: Yveltal / Tyranitar / Pangoro / Weavile / Krookodile / Scrafty** — max win 91% · cheapest: 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · _has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +20%·Spicy+20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +10%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥50%])<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 22% | 5.67 | 14.3 | 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R5 |
+| 2 | Yveltal (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R4)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 10% | 5.81 | 14.6 | 29 Ranks / 85 Gems (incl. 5 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 3 | Yveltal (Spicy+20%·R0)<br>Tyranitar (Shiny +16%·Spicy+20%·R5 [Johto Shiny Dex ≥80%])<br>Pangoro (Shiny +20%·Spicy+20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 73% | 4.92 | 15.3 | 25 Ranks / 75 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 80% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R5 |
+| 4 | Yveltal (R5)<br>Tyranitar (R5)<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Bare R0)<br>Scrafty (R5) | 3% | 5.97 | 15.8 | 25 Ranks / 75 Gems (incl. 5 Legendary Ranks) · 2 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier R5 |
+| 5 | Yveltal (R5)<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (R5)<br>Krookodile (R5)<br>Scrafty (R5) | 91% | 4.53 | 15.6 | 30 Ranks / 90 Gems (incl. 5 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+**Squad 16: Mega Garchomp / Tyranitar / Pangoro / Weavile / Krookodile / Garchomp** — max win 95% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 100%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Garchomp (Spicy+20%·R5)<br>Tyranitar (Shiny +20%·Spicy+20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Garchomp (Spicy+20%·R5) | 2% | 5.98 | 16.4 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 100%) · 6 Taste (96 cubes) · tier R5 |
+| 2 | Mega Garchomp (Shiny +20%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +20%·Spicy+20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Spicy+20%·R5)<br>Garchomp (Shiny +20%·Spicy+20%·R5 [Sinnoh Shiny Dex ≥100%]) | 87% | 4.07 | 12.4 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 4 Shiny (Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier R5 |
+| 3 | Mega Garchomp (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Tyranitar (Shiny +10%·R5 [Johto Shiny Dex ≥50%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Garchomp (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%]) | 7% | 5.88 | 14.9 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+| 4 | Mega Garchomp (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Garchomp (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%]) | 95% | 3.87 | 13.8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R5 |
+
+#### Top teams (7)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Darkrai (Bare R0)<br>Mega Tyranitar (Spicy+10%·R5)<br>Tyranitar (Bare R0)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 15% | 5.75 | 15 | 1 Mega · 20 Ranks / 60 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +4%·Spicy+20%·R5 [Kalos Shiny Dex ≥20%])<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5) | 57% | 5.02 | 14.8 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) |
+| 3 | Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R4)<br>_0-Legend_ | 80% | 4.62 | 14.1 | 1 Mega · 29 Ranks / 85 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 4 | Giratina (Origin Forme) (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +10%·Spicy+20%·R5 [Kalos Shiny Dex ≥50%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5) | 86% | 4.53 | 14 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 6 Taste (96 cubes) |
+| 5 | Mega Tyranitar (Spicy+20%·R5)<br>Pangoro (Shiny +16%·Spicy+20%·R5 [Kalos Shiny Dex ≥80%])<br>Weavile (Spicy+20%·R5)<br>Krookodile (Spicy+20%·R5)<br>Scrafty (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>_0-Legend_ | 93% | 4.27 | 12.9 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 80%) · 6 Taste (96 cubes) |
+| 6 | Darkrai (Bare R0)<br>Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (R5)<br>Scrafty (R5) | 97% | 4.09 | 15.6 | 1 Mega · 25 Ranks / 75 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 |
+| 7 | Mega Tyranitar (Shiny +20%·R5 [Johto Shiny Dex ≥100%])<br>Pangoro (Shiny +20%·R5 [Kalos Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R5 [Sinnoh Shiny Dex ≥100%])<br>Krookodile (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Scrafty (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R5 [Unova Shiny Dex ≥100%])<br>_0-Legend_ | 100% | 1.7 | 11.1 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste |
 
 
 ---

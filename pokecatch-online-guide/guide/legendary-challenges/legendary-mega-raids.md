@@ -18,69 +18,405 @@ Tuesday Rotation #1 / 8 · Requires Mewtwo · Location · Cerulean Cave · Weath
 
 ### Elite I
 
-**Minimum first-clear build:** 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · **Boss HP:** 14,985 · **Best win rate:** 100%
+**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · **Boss HP:** 14,985 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (44) — every tested build variant
 
-**Squad 1: Lugia / Gardevoir / Spiritomb / Florges / Mr. Mime / Sylveon** — max win 100% · cheapest: 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Florges (Bare R0)<br>Mr. Mime (Dry+13.4%·R0)<br>Sylveon (Bare R0) | 2% | 5.94 | 14.9 | 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · tier Taste·R0 |
-| 2 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (R1)<br>Florges (R1)<br>Mr. Mime (Bare R0)<br>Sylveon (Bare R0) | 9% | 5.79 | 15.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 3 | Lugia (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1) | 100% | 2.53 | 11.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-
-**Squad 2: Lugia / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Lugia / Spiritomb / Gardevoir / Golurk / Mega Banette / Exeggutor** — max win 98% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Lugia (Dry+10%·R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Charizard Y (Dry+20%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R0) | 9% | 5.78 | 14.7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 2 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Charizard Y (R1)<br>Florges (Bare R0)<br>Mr. Mime (Bare R0) | 8% | 5.87 | 14.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | Lugia (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1) | 100% | 2.13 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Charizard Y (Bare R0)<br>Florges (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Mr. Mime (Bare R0) | 11% | 5.86 | 14.7 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Spicy+10%·R0)<br>Exeggutor (Dry+10%·R0) | 32% | 5.26 | 14.9 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Mega Banette (R1)<br>Exeggutor (Bare R0) | 42% | 4.85 | 13.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Mega Banette (R1)<br>Exeggutor (R1) | 98% | 2.52 | 11.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Lugia (Bare R0)<br>Spiritomb (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Exeggutor (Bare R0) | 34% | 5.24 | 15 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
 
-**Squad 3: Delphox / Musharna / Florges / Sylveon / Gardevoir / Spiritomb** — max win 82% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Delphox (Bare R0)<br>Musharna (Bare R0)<br>Florges (Dry+20%·R0)<br>Sylveon (Dry+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1) | 29% | 5.32 | 14.6 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
-| 2 | Delphox (R1)<br>Musharna (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1) | 82% | 3.28 | 12.6 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R1 |
-| 3 | Delphox (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Musharna (Bare R0)<br>Florges (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Sylveon (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Gardevoir (Shiny +8%·R0 [Hoenn Shiny Dex ≥40%])<br>Spiritomb (Bare R0) | 3% | 5.82 | 13.1 | 0 Gems · 4 Shiny (Hoenn Shiny Dex 40% / Kalos Shiny Dex 80%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
-
-**Squad 4: Gardevoir / Mega Charizard Y / Florges / Mr. Mime / Sylveon / Darmanitan (Zen Mode)** — max win 76% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 2: Lugia / Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode)** — max win 97% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Gardevoir (Bare R0)<br>Mega Charizard Y (Dry+10%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1) | 7% | 5.83 | 12.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Gardevoir (R1)<br>Mega Charizard Y (R1)<br>Florges (Bare R0)<br>Mr. Mime (R1)<br>Sylveon (R1)<br>Darmanitan (Zen Mode) (R1) | 14% | 5.68 | 13.1 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Gardevoir (Dry+20%·R1)<br>Mega Charizard Y (Dry+20%·R4)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R5) | 76% | 3.65 | 11.3 | 1 Mega · 13 Ranks / 29 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 25% | 5.47 | 14.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 25% | 5.46 | 14.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Lugia (Dry+10%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R0)<br>Darmanitan (Zen Mode) (Bare R0) | 43% | 4.94 | 13.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Lugia (Dry+10%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Bare R0) | 41% | 4.89 | 13.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 5 | Lugia (Bare R0)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (R1) | 73% | 3.76 | 14.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 6 | Lugia (Bare R0)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (R1) | 61% | 4.23 | 14.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 7 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Mega Banette (R1)<br>Darmanitan (Zen Mode) (R1) | 97% | 2.79 | 12.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 8 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Mega Banette (R1)<br>Darmanitan (Zen Mode) (R1) | 96% | 2.65 | 12.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 9 | Lugia (Bare R0)<br>Spiritomb (Shiny +2%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥10%])<br>Gardevoir (Dry+20%·R0)<br>Golurk (Shiny +6%·Spicy+20%·R0 [Unova Shiny Dex ≥30%])<br>Mega Banette (Spicy+20%·R0)<br>Darmanitan (Zen Mode) (Shiny +6%·Dry+20%·R0 [Unova Shiny Dex ≥30%]) | 54% | 4.38 | 13.5 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 10% / Unova Shiny Dex 30%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
 
-**Squad 5: Hoopa / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 55% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Hoopa (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R0) | 23% | 5.31 | 11.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Hoopa (R1)<br>Gardevoir (R1)<br>Spiritomb (R1)<br>Mega Charizard Y (Bare R0)<br>Florges (R2)<br>Mr. Mime (R1) | 55% | 4.46 | 13.6 | 1 Mega · 6 Ranks / 7 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
-| 3 | Hoopa (Dry+20%·R0)<br>Gardevoir (Shiny +6%·Dry+20%·R0 [Hoenn Shiny Dex ≥30%])<br>Spiritomb (Shiny +2%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥10%])<br>Mega Charizard Y (Dry+20%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R0) | 23% | 5.48 | 12.4 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 30% / Sinnoh Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
-
-**Squad 6: Ho-Oh / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 73% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 3: Lugia / Spiritomb / Gardevoir / Golurk / Mega Banette / Honchkrow** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Ho-Oh (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+10%·R1)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R1) | 51% | 4.44 | 11.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Ho-Oh (R1)<br>Gardevoir (R1)<br>Spiritomb (R1)<br>Mega Charizard Y (R1)<br>Florges (R1)<br>Mr. Mime (R1) | 73% | 3.68 | 12.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
-| 3 | Ho-Oh (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Charizard Y (Shiny +10%·Dry+20%·R0 [Kanto Shiny Dex ≥50%])<br>Florges (Shiny +20%·Dry+20%·R0 [Kalos Shiny Dex ≥100%])<br>Mr. Mime (Dry+20%·R0) | 40% | 4.62 | 10.5 | 1 Mega · 0 Gems · 2 Shiny (Kanto Shiny Dex 50% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Honchkrow (Bare R0) | 11% | 5.78 | 15.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Honchkrow (Spicy+20%·R0) | 14% | 5.66 | 14.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Lugia (Bare R0)<br>Spiritomb (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Mega Banette (R1)<br>Honchkrow (R1) | 36% | 5.11 | 14.7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1) | 99% | 2.86 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-#### Top teams (6)
+**Squad 4: Lugia / Spiritomb / Gardevoir / Golurk / Mega Banette / Unfezant** — max win 85% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Florges (Bare R0)<br>Mr. Mime (Dry+13.4%·R0)<br>Sylveon (Bare R0) | 2% | 5.94 | 14.9 | 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 |
-| 2 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (R1)<br>Florges (R1)<br>Mr. Mime (Bare R0)<br>Sylveon (Bare R0) | 9% | 5.79 | 15.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 |
-| 3 | Delphox (Bare R0)<br>Musharna (Bare R0)<br>Florges (Dry+20%·R0)<br>Sylveon (Dry+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>_0-Legend_ | 29% | 5.32 | 14.6 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 |
-| 4 | Ho-Oh (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+10%·R1)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R1) | 51% | 4.44 | 11.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
-| 5 | Delphox (R1)<br>Musharna (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>_0-Legend_ | 82% | 3.28 | 12.6 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) |
-| 6 | Lugia (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1) | 100% | 2.53 | 11.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Unfezant (Bare R0) | 9% | 5.81 | 15 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Dry+20%·R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Dry+13.4%·R0)<br>Golurk (Spicy+20%·R0)<br>Mega Banette (Bare R0)<br>Unfezant (Spicy+20%·R0) | 25% | 5.5 | 14.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (R1)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Unfezant (Bare R0) | 19% | 5.56 | 15.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Mega Banette (R1)<br>Unfezant (R1) | 85% | 3.83 | 13.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 5: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Darmanitan (Zen Mode)** — max win 93% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Dry+10%·R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Darmanitan (Zen Mode) (Dry+10%·R0) | 5% | 5.86 | 12.6 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Spicy+10%·R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Darmanitan (Zen Mode) (Spicy+10%·R0) | 3% | 5.89 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (R1)<br>Darmanitan (Zen Mode) (Bare R0) | 7% | 5.85 | 14.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Darmanitan (Zen Mode) (R1) | 4% | 5.9 | 14.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 5 | Spiritomb (Bare R0)<br>Gardevoir (R1)<br>Mega Banette (Spicy+10%·R1)<br>Golurk (Spicy+16.2%·R1)<br>Sableye (R1)<br>Darmanitan (Zen Mode) (Spicy+10%·R1) | 46% | 4.73 | 13.1 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (8 cubes) · 1 Bare R0 · tier R1 |
+| 6 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Darmanitan (Zen Mode) (Bare R0) | 2% | 5.89 | 13.4 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 7 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Sableye (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Spicy+20%·R1) | 93% | 2.89 | 11.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 8 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Sableye (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1) | 85% | 3.26 | 11.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 6: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Honchkrow** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Dry+10%·R0)<br>Honchkrow (Spicy+10%·R0) | 3% | 5.93 | 13 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (R1)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Honchkrow (Bare R0) | 6% | 5.85 | 13.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Honchkrow (Spicy+20%·R1) | 87% | 3.11 | 10.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Spiritomb (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Honchkrow (Bare R0) | 3% | 5.93 | 13.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | Spiritomb (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·Spicy+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Darmanitan (Zen Mode) (Shiny +10%·Dry+20%·R1 [Unova Shiny Dex ≥50%])<br>Honchkrow (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 100% | 2.17 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 7: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Unfezant** — max win 94% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Unfezant (Spicy+10%·R0) | 2% | 5.95 | 12.9 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Unfezant (R1) | 2% | 5.94 | 12.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Unfezant (Bare R0) | 2% | 5.92 | 13.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Darmanitan (Zen Mode) (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Unfezant (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 94% | 2.98 | 11.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 8: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Musharna** — max win 90% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (4 cubes) · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Musharna (Dry+13.4%·R0) | 2% | 5.93 | 13.5 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (4 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (Bare R0)<br>Musharna (Bare R0) | 2% | 5.95 | 13.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Sableye (Spicy+20%·R1)<br>Musharna (Dry+20%·R1) | 90% | 2.94 | 11.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Spiritomb (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Musharna (Bare R0) | 4% | 5.85 | 14.6 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 9: Lugia / Spiritomb / Gardevoir / Mega Banette / Golurk / Trevenant** — max win 91% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Spicy+16.2%·R0)<br>Trevenant (Bare R0) | 8% | 5.78 | 14.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Trevenant (R1) | 20% | 5.56 | 14.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Mega Banette (R1)<br>Golurk (R1)<br>Trevenant (R1) | 91% | 3.68 | 13.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Trevenant (Shiny +10%·R0 [Kalos Shiny Dex ≥50%]) | 15% | 5.7 | 14.9 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Dragonite** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Spicy+16.2%·R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Dragonite (Bare R0) | 2% | 5.92 | 12.2 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (R1)<br>Golurk (R1)<br>Sableye (R1)<br>Dragonite (Bare R0) | 14% | 5.56 | 12.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Spiritomb (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·Spicy+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·Spicy+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Dragonite (Shiny +10%·Spicy+20%·R1 [Kanto Shiny Dex ≥50%]) | 100% | 1.52 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 11: Lugia / Spiritomb / Gardevoir / Golurk / Mega Banette / Sableye** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (16 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Sableye (Spicy+20%·R0) | 33% | 5.26 | 14.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (16 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Sableye (Spicy+20%·R0) | 22% | 5.54 | 14.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (16 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Mega Banette (Bare R0)<br>Sableye (R1) | 29% | 5.4 | 14.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (R1)<br>Sableye (R1) | 25% | 5.57 | 14.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Mega Banette (Bare R0)<br>Sableye (Bare R0) | 20% | 5.6 | 14.9 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 6 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Sableye (Bare R0) | 14% | 5.7 | 14.8 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 7 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Sableye (Spicy+20%·R1) | 100% | 2.24 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 8 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Sableye (Spicy+20%·R1) | 99% | 2.31 | 10.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 12: Lugia / Spiritomb / Gardevoir / Mega Banette / Golurk / Braviary** — max win 99% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Braviary (Bare R0) | 21% | 5.54 | 14.5 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (R1)<br>Golurk (R1)<br>Braviary (Bare R0) | 17% | 5.62 | 14.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Braviary (Spicy+20%·R1) | 99% | 2.62 | 10.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Braviary (Shiny +4%·R0 [Unova Shiny Dex ≥20%]) | 12% | 5.78 | 15.1 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Braviary** — max win 93% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (16 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Spicy+10%·R0)<br>Braviary (Spicy+20%·R0) | 6% | 5.85 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (16 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (Bare R0)<br>Braviary (Bare R0) | 4% | 5.89 | 12.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Braviary (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 93% | 2.87 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 14: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Exeggutor** — max win 99% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Dry+13.4%·R0)<br>Exeggutor (Dry+20%·R0) | 11% | 5.73 | 13.4 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (R1) | 12% | 5.6 | 14.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%])<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (Bare R0) | 8% | 5.74 | 13.8 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1) | 99% | 2.26 | 10.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 15: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Chandelure** — max win 93% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Spicy+20%·R0)<br>Golurk (Bare R0)<br>Sableye (Spicy+10%·R0)<br>Chandelure (Dry+16.2%·R0) | 4% | 5.91 | 12.2 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (R1)<br>Chandelure (R1) | 3% | 5.89 | 12.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Sableye (Bare R0)<br>Chandelure (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 2% | 5.93 | 11.8 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 4 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Chandelure (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 93% | 3.11 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 16: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Aerodactyl** — max win 85% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Mega Banette (Spicy+20%·R0)<br>Darmanitan (Zen Mode) (Dry+20%·R0)<br>Aerodactyl (Spicy+10%·R0) | 5% | 5.88 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (R1)<br>Aerodactyl (Bare R0) | 8% | 5.82 | 14.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Aerodactyl (Spicy+20%·R1) | 85% | 3.49 | 11.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 17: Lugia / Spiritomb / Gardevoir / Mega Banette / Golurk / Chandelure** — max win 100% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Chandelure (R1) | 16% | 5.76 | 14.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Chandelure (R1) | 11% | 5.73 | 15 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Lugia (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Bare R0)<br>Golurk (Spicy+20%·R1)<br>Chandelure (Dry+20%·R1) | 63% | 4.33 | 13.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Chandelure (Dry+20%·R1) | 100% | 2.69 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Chandelure (Dry+20%·R1) | 97% | 2.82 | 10.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Lugia (Bare R0)<br>Spiritomb (Shiny +8%·Spicy+10%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gardevoir (Dry+20%·R0)<br>Mega Banette (Bare R0)<br>Golurk (Spicy+20%·R0)<br>Chandelure (Dry+20%·R0) | 26% | 5.34 | 15.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 40%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 7 | Lugia (Bare R0)<br>Spiritomb (Shiny +8%·Spicy+10%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gardevoir (Dry+20%·R0)<br>Mega Banette (Spicy+20%·R0)<br>Golurk (Bare R0)<br>Chandelure (Dry+20%·R0) | 23% | 5.46 | 14.9 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 40%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 8 | Lugia (Bare R0)<br>Spiritomb (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gardevoir (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Chandelure (Bare R0) | 15% | 5.67 | 15.8 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 10% / Sinnoh Shiny Dex 40%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Lugia / Gardevoir / Spiritomb / Florges / Mr. Mime / Sylveon** — max win 99% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (R1)<br>Florges (R1)<br>Mr. Mime (Bare R0)<br>Sylveon (Bare R0) | 6% | 5.83 | 16.2 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Lugia (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1) | 99% | 2.49 | 11.5 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 19: Lugia / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Dry+10%·R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Charizard Y (Dry+20%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R0) | 17% | 5.71 | 14.7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Charizard Y (R1)<br>Florges (Bare R0)<br>Mr. Mime (Bare R0) | 10% | 5.79 | 14.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Lugia (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1) | 100% | 2.03 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Charizard Y (Bare R0)<br>Florges (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Mr. Mime (Bare R0) | 4% | 5.93 | 14.7 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 20: Delphox / Musharna / Florges / Sylveon / Gardevoir / Spiritomb** — max win 87% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Delphox (Bare R0)<br>Musharna (Bare R0)<br>Florges (Dry+20%·R0)<br>Sylveon (Dry+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1) | 22% | 5.58 | 14.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Delphox (R1)<br>Musharna (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1) | 87% | 3.13 | 12.1 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R1 |
+| 3 | Delphox (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Musharna (Bare R0)<br>Florges (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Sylveon (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Gardevoir (Shiny +8%·R0 [Hoenn Shiny Dex ≥40%])<br>Spiritomb (Bare R0) | 6% | 5.72 | 13.1 | 0 Gems · 4 Shiny (Hoenn Shiny Dex 40% / Kalos Shiny Dex 80%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 21: Lugia / Spiritomb / Gardevoir / Mega Banette / Golurk / Dusknoir** — max win 99% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (R1)<br>Golurk (Bare R0)<br>Dusknoir (R1) | 21% | 5.48 | 14.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Dusknoir (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%]) | 10% | 5.78 | 14.9 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 3 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Dusknoir (Spicy+20%·R1) | 99% | 2.83 | 9.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 22: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Trevenant** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (R1)<br>Trevenant (Bare R0) | 15% | 5.65 | 12.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Sableye (Spicy+20%·R0)<br>Trevenant (Shiny +6%·Spicy+20%·R0 [Kalos Shiny Dex ≥30%]) | 16% | 5.62 | 12.2 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 30%) · 5 Taste (48 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 3 | Spiritomb (Shiny +14%·R0 [Sinnoh Shiny Dex ≥70%])<br>Gardevoir (Bare R0)<br>Mega Banette (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0)<br>Trevenant (Shiny +18%·R0 [Kalos Shiny Dex ≥90%]) | 16% | 5.62 | 13.7 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 70% / Kalos Shiny Dex 90%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 4 | Spiritomb (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·Spicy+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·Spicy+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%]) | 100% | 1.93 | 8.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 23: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Dragonite** — max win 85% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (R1)<br>Darmanitan (Zen Mode) (R1)<br>Dragonite (Bare R0) | 5% | 5.84 | 13.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Dragonite (Bare R0) | 5% | 5.83 | 12.9 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 3 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Dragonite (Spicy+20%·R1) | 85% | 3.32 | 11.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 24: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Aegislash (Blade Forme)** — max win 97% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (R1)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (R1)<br>Aegislash (Blade Forme) (Bare R0) | 7% | 5.85 | 13.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Spiritomb (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Sableye (Spicy+20%·R0)<br>Aegislash (Blade Forme) (Shiny +6%·Dry+20%·R0 [Kalos Shiny Dex ≥30%]) | 8% | 5.84 | 12.1 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 30%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 3 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Aegislash (Blade Forme) (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 97% | 3.08 | 11.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 25: Spiritomb / Gardevoir / Mega Banette / Golurk / Sableye / Dusknoir** — max win 96% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (R1)<br>Mega Banette (Bare R0)<br>Golurk (R1)<br>Sableye (R1)<br>Dusknoir (R1) | 29% | 5.2 | 12.6 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Sableye (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Dusknoir (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 96% | 2.83 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 26: Hoopa / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 56% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R0) | 30% | 5.23 | 11.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Hoopa (R1)<br>Gardevoir (R1)<br>Spiritomb (R1)<br>Mega Charizard Y (Bare R0)<br>Florges (R2)<br>Mr. Mime (R1) | 56% | 4.53 | 13.6 | 1 Mega · 6 Ranks / 7 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 3 | Hoopa (Dry+20%·R0)<br>Gardevoir (Shiny +6%·Dry+20%·R0 [Hoenn Shiny Dex ≥30%])<br>Spiritomb (Shiny +2%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥10%])<br>Mega Charizard Y (Dry+20%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R0) | 24% | 5.43 | 12.3 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 30% / Sinnoh Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 27: Gardevoir / Mega Charizard Y / Florges / Mr. Mime / Sylveon / Darmanitan (Zen Mode)** — max win 62% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Gardevoir (Bare R0)<br>Mega Charizard Y (Dry+10%·R0)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1) | 8% | 5.86 | 12.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Gardevoir (R1)<br>Mega Charizard Y (R1)<br>Florges (Bare R0)<br>Mr. Mime (R1)<br>Sylveon (R1)<br>Darmanitan (Zen Mode) (R1) | 10% | 5.72 | 13.2 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Gardevoir (Dry+20%·R1)<br>Mega Charizard Y (Dry+20%·R4)<br>Florges (Dry+20%·R1)<br>Mr. Mime (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R5) | 62% | 4.1 | 11.5 | 1 Mega · 13 Ranks / 29 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 28: Ho-Oh / Gardevoir / Spiritomb / Mega Charizard Y / Florges / Mr. Mime** — max win 70% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ho-Oh (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Spiritomb (Spicy+10%·R1)<br>Mega Charizard Y (Dry+20%·R1)<br>Florges (Dry+20%·R0)<br>Mr. Mime (Dry+20%·R1) | 61% | 4.17 | 11.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Ho-Oh (R1)<br>Gardevoir (R1)<br>Spiritomb (R1)<br>Mega Charizard Y (R1)<br>Florges (R1)<br>Mr. Mime (R1) | 70% | 3.72 | 11.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 3 | Ho-Oh (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Charizard Y (Shiny +10%·Dry+20%·R0 [Kanto Shiny Dex ≥50%])<br>Florges (Shiny +20%·Dry+20%·R0 [Kalos Shiny Dex ≥100%])<br>Mr. Mime (Dry+20%·R0) | 46% | 4.42 | 10.7 | 1 Mega · 0 Gems · 2 Shiny (Kanto Shiny Dex 50% / Kalos Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 29: Spiritomb / Gardevoir / Golurk / Mega Banette / Darmanitan (Zen Mode) / Chandelure** — max win 97% · cheapest: 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 0 Taste · 5 Bare R0 · _0-Legend, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Chandelure (Bare R0) | 4% | 5.89 | 12.8 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 2 | Spiritomb (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Banette (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Darmanitan (Zen Mode) (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Chandelure (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 97% | 2.82 | 11.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 30: Lugia / Mega Sableye / Gardevoir / Golurk / Darmanitan (Zen Mode) / Exeggutor** — max win 93% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (Bare R0) | 26% | 5.32 | 15.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (R1)<br>Golurk (R1)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (R1) | 71% | 3.82 | 13.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Lugia (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Darmanitan (Zen Mode) (R1)<br>Exeggutor (R1) | 93% | 2.48 | 13 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 31: Lugia / Spiritomb / Gardevoir / Golurk / Mega Aerodactyl / Darmanitan (Zen Mode)** — max win 92% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Aerodactyl (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 21% | 5.64 | 15.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Mega Aerodactyl (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 29% | 5.39 | 14.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Lugia (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Mega Aerodactyl (R1)<br>Darmanitan (Zen Mode) (R1) | 92% | 2.79 | 12.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 32: Lugia / Spiritomb / Mega Sableye / Gardevoir / Golurk / Sableye** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0) | 17% | 5.63 | 16.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Sableye (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Sableye (Spicy+20%·R0) | 63% | 4.35 | 14.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Lugia (R1)<br>Spiritomb (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Sableye (R1) | 99% | 2.34 | 13 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 33: Hoopa / Spiritomb / Mega Sableye / Gardevoir / Golurk / Darmanitan (Zen Mode)** — max win 93% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 14% | 5.56 | 13.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Sableye (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Darmanitan (Zen Mode) (Dry+20%·R0) | 53% | 4.19 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 3 | Hoopa (R1)<br>Spiritomb (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Darmanitan (Zen Mode) (R1) | 93% | 2.06 | 12.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 34: Hoopa / Spiritomb / Mega Sableye / Gardevoir / Golurk / Sableye** — max win 93% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Sableye (Bare R0) | 12% | 5.74 | 13.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa (R1)<br>Spiritomb (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Sableye (R1) | 93% | 2.7 | 12.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 35: Lugia / Mega Sableye / Gardevoir / Golurk / Darmanitan (Zen Mode) / Dragonite** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Dragonite (Bare R0) | 4% | 5.93 | 15.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Lugia (Bare R0)<br>Mega Sableye (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Darmanitan (Zen Mode) (R1)<br>Dragonite (Bare R0) | 35% | 5.18 | 15.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Lugia (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Darmanitan (Zen Mode) (R1)<br>Dragonite (R1) | 85% | 3.44 | 14.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Lugia (Dry+20%·R1)<br>Mega Sableye (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Dragonite (Spicy+20%·R1) | 100% | 2.09 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 36: Spiritomb / Mega Sableye / Gardevoir / Darmanitan (Zen Mode) / Exeggutor / Honchkrow** — max win 99% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Mega Sableye (Bare R0)<br>Gardevoir (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (Bare R0)<br>Honchkrow (Bare R0) | 4% | 5.83 | 14.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Spiritomb (Spicy+20%·R0)<br>Mega Sableye (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Darmanitan (Zen Mode) (Dry+20%·R0)<br>Exeggutor (Dry+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 44% | 4.81 | 13.5 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Spiritomb (R1)<br>Mega Sableye (R1)<br>Gardevoir (R1)<br>Darmanitan (Zen Mode) (R1)<br>Exeggutor (R1)<br>Honchkrow (R1) | 84% | 2.9 | 14 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Spiritomb (Spicy+20%·R1)<br>Mega Sableye (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1)<br>Honchkrow (Spicy+20%·R1) | 99% | 1.51 | 11.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 37: Lugia / Spiritomb / Gardevoir / Golurk / Mega Gardevoir / Darmanitan (Zen Mode)** — max win 78% · cheapest: 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Gardevoir (R1)<br>Darmanitan (Zen Mode) (Bare R0) | 71% | 3.82 | 14.1 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0) | 37% | 5.02 | 14.7 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 3 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Gardevoir (R1)<br>Darmanitan (Zen Mode) (R1) | 78% | 3.58 | 14 | 1 Mega · 2 Ranks / 16 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+
+**Squad 38: Lugia / Spiritomb / Gardevoir / Mega Gardevoir / Golurk / Dragonite** — max win 81% · cheapest: 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 54% | 4.57 | 15.1 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 28% | 5.36 | 15.2 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 3 | Lugia (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Mega Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Dragonite (Spicy+20%·R0) | 81% | 3.42 | 12.1 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 39: Lugia / Spiritomb / Golurk / Mega Gardevoir / Darmanitan (Zen Mode) / Exeggutor** — max win 83% · cheapest: 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Golurk (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>Exeggutor (Bare R0) | 47% | 4.74 | 14.8 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 2 | Lugia (Dry+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Mega Gardevoir (Dry+20%·R0)<br>Darmanitan (Zen Mode) (Dry+20%·R0)<br>Exeggutor (Dry+20%·R0) | 83% | 3.28 | 12.7 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 40: Ho-Oh / Spiritomb / Gardevoir / Mega Gardevoir / Golurk / Dragonite** — max win 94% · cheapest: 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ho-Oh (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 38% | 4.98 | 13.4 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Ho-Oh (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 21% | 5.4 | 12.9 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 3 | Ho-Oh (R1)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Mega Gardevoir (R1)<br>Golurk (R1)<br>Dragonite (R1) | 94% | 2.31 | 11.1 | 1 Mega · 6 Ranks / 20 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 41: Lugia / Gardevoir / Mega Gardevoir / Golurk / Dragonite / Sableye** — max win 41% · cheapest: 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (Bare R0)<br>Dragonite (Bare R0)<br>Sableye (Bare R0) | 30% | 5.4 | 15.4 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0)<br>Sableye (Bare R0) | 9% | 5.86 | 15.3 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 3 | Lugia (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (R1)<br>Dragonite (Bare R0)<br>Sableye (Bare R0) | 41% | 4.98 | 14.7 | 1 Mega · 2 Ranks / 16 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+
+**Squad 42: Hoopa / Spiritomb / Gardevoir / Mega Gardevoir / Golurk / Dragonite** — max win 100% · cheapest: 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 26% | 5.3 | 13.1 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 2 | Hoopa (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Mega Gardevoir (R1)<br>Golurk (Spicy+10%·R0)<br>Dragonite (Spicy+20%·R0) | 38% | 5.03 | 13.5 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (32 cubes) · 2 Bare R0 · tier R1 |
+| 3 | Hoopa (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Dragonite (Spicy+20%·R1) | 100% | 1.29 | 9 | 1 Mega · 6 Ranks / 20 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 43: Yveltal / Spiritomb / Gardevoir / Mega Gardevoir / Golurk / Dragonite** — max win 77% · cheapest: 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 23% | 5.42 | 14.1 | 1 Mega · 1 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Yveltal (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0) | 9% | 5.76 | 13 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 3 | Yveltal (Bare R0)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Mega Gardevoir (R1)<br>Golurk (Bare R0)<br>Dragonite (R1) | 77% | 3.72 | 13.3 | 1 Mega · 4 Ranks / 18 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+
+**Squad 44: Spiritomb / Gardevoir / Mega Gardevoir / Golurk / Dragonite / Sableye** — max win 99% · cheapest: 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Dragonite (Bare R0)<br>Sableye (Bare R0) | 6% | 5.76 | 13.2 | 1 Mega · 0 Ranks / 15 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 6 Bare R0 · tier Bare R0 |
+| 2 | Spiritomb (R1)<br>Gardevoir (Bare R0)<br>Mega Gardevoir (R1)<br>Golurk (R1)<br>Dragonite (R1)<br>Sableye (R1) | 63% | 4.12 | 13.7 | 1 Mega · 5 Ranks / 19 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Mega Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Dragonite (Spicy+20%·R1)<br>Sableye (Spicy+20%·R1) | 99% | 1.82 | 10.1 | 1 Mega · 6 Ranks / 20 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+#### Top teams (8)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Lugia (Bare R0)<br>Spiritomb (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Mega Banette (Spicy+10%·R0)<br>Exeggutor (Dry+10%·R0)<br>_1 Legendary_ | 32% | 5.26 | 14.9 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 |
+| 2 | Lugia (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Mega Banette (Spicy+10%·R0)<br>Sableye (Spicy+20%·R0)<br>_1 Legendary_ | 33% | 5.26 | 14.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (16 cubes) · 1 Bare R0 |
+| 3 | Lugia (Dry+10%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Mega Banette (Spicy+20%·R1)<br>Golurk (Spicy+20%·R0)<br>Darmanitan (Zen Mode) (Bare R0)<br>_1 Legendary_ | 43% | 4.94 | 13.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
+| 4 | Lugia (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Bare R0)<br>Mega Banette (Spicy+20%·R1)<br>Chandelure (Dry+20%·R1)<br>_1 Legendary_ | 63% | 4.33 | 13.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 |
+| 5 | Lugia (Bare R0)<br>Spiritomb (R1)<br>Gardevoir (R1)<br>Golurk (Bare R0)<br>Mega Banette (Bare R0)<br>Darmanitan (Zen Mode) (R1)<br>_1 Legendary_ | 73% | 3.76 | 14.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
+| 6 | Delphox (R1)<br>Musharna (Dry+20%·R1)<br>Florges (Dry+20%·R1)<br>Sylveon (Dry+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>_0-Legend_ | 87% | 3.13 | 12.1 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) |
+| 7 | Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Darmanitan (Zen Mode) (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1)<br>_0-Legend_ | 99% | 2.26 | 10.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Lugia (Dry+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Mega Banette (Spicy+20%·R1)<br>Chandelure (Dry+20%·R1)<br>_1 Legendary_ | 100% | 2.69 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -356,73 +692,422 @@ Tuesday Rotation #2 / 8 · Requires Latias · Location · Southern Island · Wea
 
 ### Elite I
 
-**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · **Boss HP:** 15,693 · **Best win rate:** 94%
+**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · **Boss HP:** 15,693 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (45) — every tested build variant
 
-**Squad 1: Dialga / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 60% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Spicy+10%·R0) | 6% | 5.86 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
-| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 7% | 5.82 | 12.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0) | 28% | 5.34 | 13.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 1 Bare R0 · tier R1 |
-| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%]) | 3% | 5.88 | 12.8 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-| 5 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (Bare R0) | 60% | 4.31 | 13.9 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
-
-**Squad 2: Black Kyurem / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 94% · cheapest: 1 Mega · All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Dialga / Escavalier / Mega Tyranitar / Bisharp / Golurk / Gardevoir** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Bare R0) | 3% | 5.89 | 11.9 | 1 Mega · All Bare R0 · tier Bare R0 |
-| 2 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (R1) | 16% | 5.6 | 13.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 94% | 2.7 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Black Kyurem (Spicy+10%·R0)<br>Escavalier (Shiny +14%·Spicy+20%·R0 [Unova Shiny Dex ≥70%])<br>Mega Tyranitar (Shiny +4%·Spicy+20%·R0 [Johto Shiny Dex ≥20%])<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Shiny +14%·Spicy+20%·R0 [Unova Shiny Dex ≥70%])<br>Weavile (Spicy+20%·R0) | 50% | 4.63 | 11.9 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 20% / Unova Shiny Dex 70%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0) | 9% | 5.78 | 13 | 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0) | 13% | 5.54 | 13.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 95% | 1.99 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Bisharp (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0) | 10% | 5.75 | 12.9 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
 
-**Squad 3: Black Kyurem / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 87% · cheapest: 0 Gems · 0 Shiny · 2 Taste (28 cubes) · 4 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Spicy+18.4%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Bare R0) | 2% | 5.85 | 11.5 | 0 Gems · 0 Shiny · 2 Taste (28 cubes) · 4 Bare R0 · tier Taste·R0 |
-| 2 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Tyranitar (R1)<br>Weavile (R1) | 5% | 5.84 | 12.4 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 87% | 3.09 | 10.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Weavile (Bare R0) | 3% | 5.91 | 12.1 | 0 Gems · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-
-**Squad 4: Dialga / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 67% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (36 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Dialga / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Dialga (Dry+10%·R0)<br>Escavalier (R1)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Weavile (Spicy+13.4%·R0) | 11% | 5.76 | 13.9 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (36 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Weavile (R1) | 11% | 5.66 | 13.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Dialga (Bare R0)<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Gardevoir (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%]) | 67% | 3.9 | 13.5 | 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Spicy+10%·R0) | 3% | 5.91 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 4% | 5.86 | 12.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 4% | 5.82 | 12.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0) | 34% | 5.24 | 13.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 5 | Dialga (Bare R0)<br>Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Spicy+10%·R0)<br>Bisharp (Dry+10%·R0)<br>Weavile (Spicy+13.4%·R1) | 57% | 4.39 | 12.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (20 cubes) · 1 Bare R0 · tier R1 |
+| 6 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (Bare R0) | 50% | 4.63 | 14.3 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 7 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%]) | 6% | 5.81 | 12.7 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 8 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Spicy+20%·R1)<br>Bisharp (Dry+20%·R1)<br>Weavile (Spicy+20%·R1) | 95% | 2.16 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 9 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Bare R0) | 7% | 5.81 | 12.7 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
 
-**Squad 5: Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile / Scizor** — max win 56% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1)<br>Scizor (Bare R0) | 7% | 5.86 | 13.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 2 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+10%·R1)<br>Scizor (Spicy+20%·R1) | 56% | 4.31 | 12 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
-| 3 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (Shiny +4%·R1 [Sinnoh Shiny Dex ≥20%])<br>Scizor (R1) | 56% | 4 | 13.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · tier R1 |
-
-**Squad 6: Yveltal / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 45% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _has 0-Shiny build, has 0-Taste build_
+**Squad 3: Black Kyurem / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Gardevoir (R1)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0) | 6% | 5.88 | 15.5 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 2 | Yveltal (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 45% | 4.7 | 12.8 | 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 3 | Yveltal (R1)<br>Escavalier (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Tyranitar (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Weavile (R1) | 44% | 4.84 | 13.9 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · tier R1 |
+| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Bare R0) | 3% | 5.91 | 11.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Bare R0) | 3% | 5.87 | 11.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 3 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 12% | 5.72 | 13 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 9% | 5.78 | 13.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 5 | Black Kyurem (Bare R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R0) | 56% | 4.38 | 11.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 6 | Black Kyurem (Bare R0)<br>Escavalier (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 6% | 5.81 | 12.4 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 7 | Black Kyurem (Bare R0)<br>Escavalier (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 5% | 5.8 | 12.3 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 8 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 95% | 2.14 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 9 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 93% | 2.12 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-#### Top teams (7)
+**Squad 4: Escavalier / Mega Tyranitar / Bisharp / Golurk / Gardevoir / Weavile** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Spicy+10%·R0) | 6% | 5.86 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 |
-| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 7% | 5.82 | 12.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 |
-| 3 | Dialga (Dry+10%·R0)<br>Escavalier (R1)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Weavile (Spicy+13.4%·R0) | 11% | 5.76 | 13.9 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (36 cubes) · 1 Bare R0 |
-| 4 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0) | 28% | 5.34 | 13.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 1 Bare R0 |
-| 5 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+10%·R1)<br>Scizor (Spicy+20%·R1)<br>_0-Legend_ | 56% | 4.31 | 12 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
-| 6 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (Bare R0) | 60% | 4.31 | 13.9 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 |
-| 7 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 94% | 2.7 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>Weavile (Spicy+10%·R0) | 2% | 5.89 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Golurk (R1)<br>Gardevoir (Bare R0)<br>Weavile (R1) | 7% | 5.76 | 12.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (R1)<br>Weavile (R1) | 5% | 5.86 | 12.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Bisharp (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (Bare R0) | 2% | 5.92 | 12.4 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 96% | 2.3 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 6 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 93% | 2.42 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 7 | Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Golurk (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Gardevoir (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 81% | 3.24 | 11.9 | 1 Mega · 0 Gems · 6 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 5: Dialga / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir** — max win 97% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Gardevoir (Bare R0) | 3% | 5.91 | 12.6 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+16.2%·R0)<br>Gardevoir (Dry+20%·R0) | 17% | 5.63 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 3 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0) | 21% | 5.41 | 13.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (R1)<br>Gardevoir (Bare R0) | 19% | 5.6 | 13.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 97% | 1.72 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 95% | 1.69 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 6: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Golurk / Gardevoir** — max win 60% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+16.2%·R0) | 11% | 5.63 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Golurk (R1)<br>Gardevoir (Bare R0) | 24% | 5.47 | 13.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Golurk (R1)<br>Gardevoir (R1) | 60% | 3.82 | 12.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Golurk (Bare R0)<br>Gardevoir (Bare R0) | 5% | 5.86 | 13 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 40%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 7: White Kyurem / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+16.2%·R0) | 8% | 5.8 | 11.8 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+16.2%·R0) | 6% | 5.84 | 11.7 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 17% | 5.67 | 12.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | White Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 15% | 5.67 | 12.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 5 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Shiny +2%·R0 [Unova Shiny Dex ≥10%])<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 4% | 5.88 | 11.7 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 6 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Shiny +2%·R0 [Unova Shiny Dex ≥10%])<br>Gardevoir (Bare R0) | 3% | 5.86 | 11.6 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 7 | White Kyurem (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 96% | 2.4 | 9.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 8 | White Kyurem (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 93% | 2.45 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 8: Xerneas / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir** — max win 73% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Xerneas (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0) | 3% | 5.89 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Xerneas (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R3)<br>Bisharp (R5)<br>Tyranitar (R1)<br>Gardevoir (R1) | 73% | 3.41 | 12.1 | 1 Mega · 12 Ranks / 25 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 3 | Xerneas (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R4)<br>Tyranitar (R1)<br>Gardevoir (R1) | 68% | 3.46 | 12.3 | 1 Mega · 12 Ranks / 24 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 4 | Xerneas (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R5)<br>Tyranitar (Bare R0)<br>Gardevoir (R1) | 70% | 3.81 | 12.9 | 1 Mega · 12 Ranks / 28 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 9: Escavalier / Mega Tyranitar / Tyranitar / Golurk / Gardevoir / Weavile** — max win 91% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (20 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Weavile (Spicy+13.4%·R0) | 2% | 5.85 | 12 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (20 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (R1)<br>Golurk (R1)<br>Gardevoir (Bare R0)<br>Weavile (Bare R0) | 9% | 5.76 | 12.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 91% | 2.45 | 10.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 10: Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir / Scizor** — max win 98% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+16.2%·R0)<br>Scizor (Spicy+20%·R0) | 7% | 5.73 | 12.1 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Scizor (R1) | 21% | 5.41 | 13.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 98% | 1.1 | 10.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 11: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor / Dusknoir** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (24 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Scizor (Spicy+16.2%·R0)<br>Dusknoir (Bare R0) | 2% | 5.88 | 12.7 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (24 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Dusknoir (R1) | 8% | 5.73 | 12.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Escavalier (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Mega Tyranitar (Bare R0)<br>Bisharp (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Dusknoir (Bare R0) | 2% | 5.88 | 12.8 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 4 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Dusknoir (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 100% | 1.42 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 12: Black Kyurem / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 82% · cheapest: 0 Gems · 0 Shiny · 2 Taste (28 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Spicy+18.4%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Bare R0) | 5% | 5.83 | 12.3 | 0 Gems · 0 Shiny · 2 Taste (28 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Tyranitar (R1)<br>Weavile (R1) | 9% | 5.77 | 12.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 82% | 3.31 | 11 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 13: Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk / Gardevoir** — max win 73% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Golurk (Spicy+18.4%·R0)<br>Gardevoir (Dry+20%·R0) | 8% | 5.74 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Golurk (Dry+10%·R0)<br>Gardevoir (Spicy+20%·R0) | 7% | 5.66 | 12.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (R1) | 16% | 5.67 | 13.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Golurk (R1)<br>Gardevoir (Bare R0) | 12% | 5.71 | 13.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Escavalier (R1)<br>Mega Tyranitar (R3)<br>Bisharp (R1)<br>Tyranitar (R5)<br>Golurk (R1)<br>Gardevoir (R1) | 70% | 3.7 | 12.5 | 1 Mega · 12 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 6 | Escavalier (R1)<br>Mega Tyranitar (R3)<br>Bisharp (R5)<br>Tyranitar (R1)<br>Golurk (R1)<br>Gardevoir (R1) | 60% | 4.11 | 12.7 | 1 Mega · 12 Ranks / 25 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 7 | Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R1)<br>Tyranitar (R4)<br>Golurk (R1)<br>Gardevoir (R1) | 73% | 3.59 | 12.2 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 8 | Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R4)<br>Tyranitar (R1)<br>Golurk (R1)<br>Gardevoir (R1) | 72% | 3.42 | 12.1 | 1 Mega · 12 Ranks / 24 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 9 | Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R1)<br>Tyranitar (R5)<br>Golurk (R1)<br>Gardevoir (Bare R0) | 70% | 3.82 | 13.1 | 1 Mega · 12 Ranks / 28 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+| 10 | Escavalier (R1)<br>Mega Tyranitar (R4)<br>Bisharp (R5)<br>Tyranitar (R1)<br>Golurk (Bare R0)<br>Gardevoir (R1) | 68% | 4.03 | 13 | 1 Mega · 12 Ranks / 28 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R5 |
+
+**Squad 14: Genesect (Shock Drive) / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir** — max win 94% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Genesect (Shock Drive) (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Gardevoir (Dry+20%·R0) | 7% | 5.79 | 12.4 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Genesect (Shock Drive) (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 94% | 1.75 | 11 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 15: Genesect (Douse Drive) / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Genesect (Douse Drive) (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Gardevoir (Dry+20%·R0) | 5% | 5.84 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Genesect (Douse Drive) (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0) | 5% | 5.8 | 13.2 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Genesect (Douse Drive) (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 96% | 1.61 | 10.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 16: Genesect / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir** — max win 98% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Genesect (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Gardevoir (Dry+20%·R0) | 3% | 5.81 | 12.6 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (36 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Genesect (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0) | 9% | 5.67 | 13.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Genesect (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 98% | 1.75 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 17: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0) | 18% | 5.52 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0) | 19% | 5.38 | 13.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1) | 95% | 1.45 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Shiny +8%·R0 [Johto Shiny Dex ≥40%]) | 5% | 5.75 | 12.7 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Metagross** — max win 86% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Metagross (Spicy+10%·R0) | 12% | 5.66 | 13.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Metagross (Bare R0) | 12% | 5.67 | 14.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1) | 86% | 2.55 | 11.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Escavalier (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Bisharp (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Metagross (Bare R0) | 9% | 5.69 | 14.6 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 40% / Unova Shiny Dex 30%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 19: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Volcarona** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Volcarona (Dry+20%·R0) | 5% | 5.8 | 12.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 2 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Volcarona (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 95% | 2.57 | 11.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 20: Yveltal / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+10%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0) | 19% | 5.46 | 11.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 69% | 3.75 | 11.7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 66% | 3.98 | 11.8 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Yveltal (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%]) | 100% | 0.97 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 5 | Yveltal (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%]) | 100% | 0.87 | 8.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 21: Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Golurk / Scizor** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 17% | 5.45 | 12.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 15% | 5.58 | 12.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Scizor (R1) | 10% | 5.8 | 13.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Scizor (Bare R0) | 8% | 5.8 | 13.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 96% | 1.98 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 6 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 95% | 2.05 | 11.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 22: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor / Golurk** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 14% | 5.54 | 12.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 2 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 11% | 5.7 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Golurk (R1) | 14% | 5.59 | 13.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (R1)<br>Golurk (Bare R0) | 9% | 5.7 | 13.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 96% | 1.71 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 6 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 95% | 1.74 | 10.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 23: Hoopa Unbound / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 93% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 3% | 5.93 | 14.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0) | 2% | 5.93 | 12.8 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 3 | Hoopa Unbound (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 93% | 2.34 | 11.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 24: Escavalier / Bisharp / Tyranitar / Mega Scizor / Golurk / Gardevoir** — max win 84% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Tyranitar (Bare R0)<br>Mega Scizor (Spicy+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0) | 6% | 5.79 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (R1)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Mega Scizor (Bare R0)<br>Golurk (R1)<br>Gardevoir (R1) | 19% | 5.57 | 14.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 84% | 2.58 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 25: Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir / Weavile** — max win 96% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (16 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Tyranitar (Spicy+13.4%·R0)<br>Gardevoir (Dry+16.2%·R0)<br>Weavile (Spicy+13.4%·R1) | 10% | 5.7 | 11.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (16 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%]) | 3% | 5.9 | 12.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 3 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 96% | 1.95 | 10.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 26: Dialga / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 74% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (36 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Escavalier (R1)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Weavile (Spicy+13.4%·R0) | 18% | 5.66 | 14 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (36 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Weavile (R1) | 18% | 5.6 | 13.7 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Dialga (Bare R0)<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Gardevoir (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%]) | 74% | 3.7 | 13 | 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 27: Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile / Scizor** — max win 88% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1)<br>Scizor (Bare R0) | 12% | 5.72 | 13.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1)<br>Scizor (Bare R0) | 11% | 5.78 | 13.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+10%·R1)<br>Scizor (Spicy+20%·R1) | 56% | 4.45 | 12.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Spicy+20%·R1)<br>Bisharp (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 88% | 2.42 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (Shiny +4%·R1 [Sinnoh Shiny Dex ≥20%])<br>Scizor (R1) | 55% | 4.1 | 12.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · tier R1 |
+
+**Squad 28: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor / Pangoro** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Pangoro (R1) | 3% | 5.91 | 12.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%])<br>Scizor (Spicy+10%·R0)<br>Pangoro (Spicy+20%·R0) | 7% | 5.74 | 13.1 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 20%) · 4 Taste (48 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 3 | Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Pangoro (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%]) | 100% | 1.19 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 29: Dialga / Escavalier / Tyranitar / Bisharp / Mega Scizor / Gardevoir** — max win 99% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0) | 42% | 4.74 | 12.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0) | 26% | 5.18 | 12.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 99% | 1.44 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 95% | 1.62 | 10.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Dialga (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Gardevoir (Shiny +6%·Dry+20%·R0 [Hoenn Shiny Dex ≥30%]) | 40% | 4.95 | 12.7 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 30%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 6 | Dialga (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Gardevoir (Shiny +6%·Dry+20%·R0 [Hoenn Shiny Dex ≥30%]) | 40% | 4.76 | 12.5 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 30%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 7 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Tyranitar (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Bisharp (Bare R0)<br>Mega Scizor (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Gardevoir (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%]) | 11% | 5.67 | 13.7 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 20% / Hoenn Shiny Dex 20%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 30: Black Kyurem / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 90% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (R1) | 16% | 5.68 | 13.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 90% | 2.68 | 10.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Black Kyurem (Spicy+10%·R0)<br>Escavalier (Shiny +14%·Spicy+20%·R0 [Unova Shiny Dex ≥70%])<br>Mega Tyranitar (Shiny +4%·Spicy+20%·R0 [Johto Shiny Dex ≥20%])<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Shiny +14%·Spicy+20%·R0 [Unova Shiny Dex ≥70%])<br>Weavile (Spicy+20%·R0) | 48% | 4.73 | 12.2 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 20% / Unova Shiny Dex 70%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+
+**Squad 31: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Weavile / Dusknoir** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Weavile (R1)<br>Dusknoir (R1) | 8% | 5.8 | 12.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Weavile (Shiny +4%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥20%])<br>Dusknoir (Spicy+20%·R0) | 5% | 5.83 | 12.1 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 3 Taste (48 cubes) · 3 Bare R0 · tier Shiny·R0 |
+| 3 | Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·Dry+20%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Dusknoir (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 100% | 1.19 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 32: Yveltal / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 46% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Gardevoir (R1)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0) | 3% | 5.94 | 15.2 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 46% | 4.57 | 12.2 | 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Yveltal (R1)<br>Escavalier (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Tyranitar (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Weavile (R1) | 41% | 4.68 | 13.3 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · tier R1 |
+
+**Squad 33: Escavalier / Mega Tyranitar / Tyranitar / Golurk / Gardevoir / Honchkrow** — max win 91% · cheapest: 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 3 Taste (16 cubes) · 3 Bare R0 · _0-Legend, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Honchkrow (Shiny +2%·Spicy+10%·R0 [Sinnoh Shiny Dex ≥10%]) | 2% | 5.91 | 12.4 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 3 Taste (16 cubes) · 3 Bare R0 · tier Shiny·R0 |
+| 2 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Honchkrow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 91% | 2.78 | 11.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 34: Black Kyurem / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+10%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 10% | 5.81 | 11.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Black Kyurem (Spicy+20%·R0)<br>Escavalier (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Bisharp (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Golurk (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%]) | 18% | 5.62 | 10.4 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 60% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 100% | 2.03 | 8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 35: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Weavile / Pangoro** — max win 98% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Weavile (Bare R0)<br>Pangoro (R1) | 22% | 5.58 | 15.6 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Escavalier (Spicy+20%·R5)<br>Mega Tyranitar (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>Gardevoir (Dry+20%·R5)<br>Weavile (Spicy+20%·R5)<br>Pangoro (Spicy+20%·R5) | 98% | 2.05 | 9.7 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 36: White Kyurem / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 100% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Dry+20%·R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R1) | 18% | 5.69 | 10.8 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | White Kyurem (Dry+20%·R0)<br>Escavalier (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Bisharp (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +12%·Spicy+20%·R0 [Johto Shiny Dex ≥60%])<br>Golurk (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%]) | 9% | 5.89 | 10.2 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 60% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 3 | White Kyurem (Dry+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 100% | 2.29 | 8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 37: Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir / Dusknoir** — max win 99% · cheapest: 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 20%) · 0 Taste · 5 Bare R0 · _0-Legend, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Dusknoir (Bare R0) | 2% | 5.92 | 12.1 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 2 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Dusknoir (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 99% | 1.79 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 38: Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir / Krookodile** — max win 95% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Krookodile (Spicy+20%·R1) | 86% | 2.61 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Krookodile (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 95% | 2.28 | 11.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 39: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Scizor** — max win 100% · cheapest: 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (R1)<br>Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Scizor (Spicy+20%·R0) | 17% | 5.65 | 11.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · tier R1 |
+| 2 | Dialga (Dry+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Scizor (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%]) | 100% | 2.05 | 8.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 40: Dialga / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 100% · cheapest: 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Shiny +2%·Spicy+20%·R0 [Johto Shiny Dex ≥10%])<br>Golurk (Spicy+20%·R1) | 31% | 5.45 | 11.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Dialga (R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R5) | 35% | 5.41 | 11.3 | 1 Mega · 10 Ranks / 20 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R5 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 100% | 1.83 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 41: Yveltal / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Scizor** — max win 99% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 2 Shiny (Unova Shiny Dex 20%) · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Shiny +4%·Spicy+20%·R1 [Unova Shiny Dex ≥20%])<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Shiny +4%·Spicy+20%·R1 [Unova Shiny Dex ≥20%])<br>Tyranitar (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 9% | 5.78 | 11.4 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 2 Shiny (Unova Shiny Dex 20%) · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Scizor (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%]) | 99% | 2.87 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 42: Yveltal / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Krookodile** — max win 97% · cheapest: 1 Mega · 9 Ranks / 15 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R4)<br>Tyranitar (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 3% | 5.91 | 11.1 | 1 Mega · 9 Ranks / 15 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Krookodile (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 97% | 3.8 | 9.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 43: Yveltal / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 99% · cheapest: 1 Mega · 9 Ranks / 15 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R4) | 7% | 5.8 | 10.8 | 1 Mega · 9 Ranks / 15 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+| 2 | Yveltal (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 99% | 3.16 | 9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 3 | Yveltal (Spicy+20%·R0)<br>Escavalier (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%])<br>Mega Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Bisharp (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%])<br>Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Golurk (Shiny +20%·Spicy+20%·R0 [Unova Shiny Dex ≥100%]) | 9% | 5.85 | 11.4 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 70% / Unova Shiny Dex 100%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 44: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Honchkrow** — max win 97% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Honchkrow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 97% | 2.68 | 11.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 45: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Weavile** — max win 76% · cheapest: 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Gardevoir (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Weavile (Shiny +20%·R0 [Sinnoh Shiny Dex ≥100%]) | 76% | 3.29 | 12.2 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+#### Top teams (10)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>_1 Legendary_ | 9% | 5.78 | 13 | 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Golurk (Spicy+10%·R0)<br>Gardevoir (Dry+16.2%·R0)<br>_1 Legendary_ | 11% | 5.63 | 12.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 |
+| 3 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Bisharp (Spicy+16.2%·R0)<br>Gardevoir (Dry+20%·R0)<br>_1 Legendary_ | 17% | 5.63 | 12.5 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (40 cubes) · 3 Bare R0 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>_1 Legendary_ | 18% | 5.52 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 |
+| 5 | Yveltal (Spicy+10%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>_1 Legendary_ | 19% | 5.46 | 11.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) |
+| 6 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>_1 Legendary_ | 34% | 5.24 | 13.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 1 Bare R0 |
+| 7 | Dialga (Bare R0)<br>Escavalier (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>_1 Legendary_ | 42% | 4.74 | 12.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 8 | Dialga (Bare R0)<br>Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+10%·R0)<br>Weavile (Spicy+13.4%·R1)<br>_1 Legendary_ | 57% | 4.39 | 12.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (20 cubes) · 1 Bare R0 |
+| 9 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+10%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>_1 Legendary_ | 69% | 3.75 | 11.7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
+| 10 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1)<br>_0-Legend_ | 88% | 2.42 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -699,93 +1384,403 @@ Tuesday Rotation #3 / 8 · Requires Kyogre · Location · Cave of Origin · Weat
 
 ### Elite I
 
-**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · **Boss HP:** 18,022 · **Best win rate:** 100%
+**Minimum first-clear build:** 1 Mega · All Bare R0 · **Boss HP:** 18,022 · **Best win rate:** 100%
 
-#### Squads (8) — every tested build variant
+#### Squads (41) — every tested build variant
 
-**Squad 1: Ferrothorn / Trevenant / Chesnaught / Mega Venusaur / Shiftry / Gourgeist (Super Size)** — max win 74% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Ferrothorn (Spicy+10%·R0)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Spicy+20%·R0) | 9% | 5.71 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 2 | Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1)<br>Gourgeist (Super Size) (Bare R0) | 5% | 5.85 | 11 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 61% | 3.87 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Ferrothorn (R1)<br>Trevenant (Shiny +4%·R1 [Kalos Shiny Dex ≥20%])<br>Chesnaught (R1)<br>Mega Venusaur (R1)<br>Shiftry (R1)<br>Gourgeist (Super Size) (Bare R0) | 31% | 5.14 | 12.2 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 1 Bare R0 · tier R1 |
-| 5 | Ferrothorn (R2)<br>Trevenant (R2)<br>Chesnaught (R2)<br>Mega Venusaur (Bare R0)<br>Shiftry (R2)<br>Gourgeist (Super Size) (Bare R0) | 26% | 5.32 | 11.6 | 1 Mega · 8 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
-| 6 | Ferrothorn (Spicy+20%·R2)<br>Trevenant (Shiny +8%·Spicy+20%·R2 [Kalos Shiny Dex ≥40%])<br>Chesnaught (Shiny +8%·Spicy+20%·R2 [Kalos Shiny Dex ≥40%])<br>Mega Venusaur (Dry+20%·R1)<br>Shiftry (Spicy+20%·R2)<br>Gourgeist (Super Size) (Spicy+20%·R2) | 74% | 2.9 | 10.3 | 1 Mega · 11 Ranks / 16 Gems (0 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 40%) · 6 Taste (96 cubes) · tier R2 |
-| 7 | Ferrothorn (Bare R0)<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Mega Venusaur (Bare R0)<br>Shiftry (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Gourgeist (Super Size) (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 20% | 5.41 | 11.4 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 10% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
-
-**Squad 2: Zekrom / Ferrothorn / Trevenant / Chesnaught / Mega Venusaur / Shiftry** — max win 73% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Zekrom / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Trevenant** — max win 91% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1) | 11% | 5.63 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 2 | Zekrom (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Trevenant (Shiny +2%·Spicy+20%·R0 [Kalos Shiny Dex ≥10%])<br>Chesnaught (Spicy+20%·R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0) | 20% | 5.39 | 10.4 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
-| 3 | Zekrom (R1)<br>Ferrothorn (Spicy+10%·R1)<br>Trevenant (Spicy+10%·R1)<br>Chesnaught (Spicy+13.4%·R1)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1) | 50% | 4.2 | 10.6 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 3 Taste (4 cubes) · 1 Bare R0 · tier R1 |
-| 4 | Zekrom (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Chesnaught (R1)<br>Mega Venusaur (R1)<br>Shiftry (R1) | 66% | 3.76 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
-| 5 | Zekrom (R2)<br>Ferrothorn (Spicy+20%·R2)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R2)<br>Shiftry (Spicy+20%·R3) | 73% | 3.29 | 10.3 | 1 Mega · 10 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R3 |
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Trevenant (Bare R0) | 28% | 5.09 | 11.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Trevenant (R1) | 57% | 4.04 | 11.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Meganium (Dry+20%·R1)<br>Trevenant (Spicy+20%·R1) | 91% | 1.82 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Zekrom (Bare R0)<br>Venusaur (Shiny +10%·R0 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Trevenant (Shiny +12%·R0 [Kalos Shiny Dex ≥60%]) | 39% | 4.71 | 11.6 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Kalos Shiny Dex 60%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 5 | Zekrom (Spicy+20%·R0)<br>Venusaur (Shiny +10%·Dry+20%·R0 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Spicy+20%·R0)<br>Mega Venusaur (Dry+20%·R0)<br>Meganium (Shiny +10%·Dry+20%·R0 [Johto Shiny Dex ≥50%])<br>Trevenant (Shiny +12%·Spicy+20%·R0 [Kalos Shiny Dex ≥60%]) | 50% | 4.11 | 11.3 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Kalos Shiny Dex 60%) · 6 Taste (96 cubes) · tier Shiny·R0 |
 
-**Squad 3: Zekrom / Mega Abomasnow / Meganium / Trevenant / Ferrothorn / Goodra** — max win 76% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Meganium (Bare R0)<br>Trevenant (R1)<br>Ferrothorn (R1)<br>Goodra (Bare R0) | 13% | 5.67 | 11.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Meganium (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Trevenant (R1)<br>Ferrothorn (R1)<br>Goodra (R1) | 48% | 4.54 | 12 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+10%·R0)<br>Meganium (Dry+10%·R1)<br>Trevenant (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Goodra (Dry+20%·R1) | 64% | 4.23 | 11.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
-| 4 | Zekrom (Bare R0)<br>Mega Abomasnow (R2)<br>Meganium (R2)<br>Trevenant (Bare R0)<br>Ferrothorn (R2)<br>Goodra (R1) | 48% | 4.62 | 12.3 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
-| 5 | Zekrom (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R2)<br>Meganium (Dry+20%·R0)<br>Trevenant (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R2)<br>Goodra (Dry+20%·R2) | 76% | 3.61 | 10.8 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 6 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Meganium (Shiny +14%·R0 [Johto Shiny Dex ≥70%])<br>Trevenant (Bare R0)<br>Ferrothorn (Bare R0)<br>Goodra (Bare R0) | 6% | 5.86 | 11.1 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 70%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-
-**Squad 4: Zekrom / Ferrothorn / Trevenant / Chesnaught / Shiftry / Gourgeist (Super Size)** — max win 72% · cheapest: 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Zekrom / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Exeggutor** — max win 94% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+10%·R0)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R0)<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R0) | 7% | 5.77 | 10.2 | 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
-| 2 | Zekrom (R1)<br>Ferrothorn (R3)<br>Trevenant (R1)<br>Chesnaught (Bare R0)<br>Shiftry (R1)<br>Gourgeist (Super Size) (R1) | 8% | 5.83 | 11.2 | 7 Ranks / 10 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
-| 3 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Chesnaught (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 72% | 4.23 | 9.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R1 |
-| 4 | Zekrom (Spicy+10%·R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Chesnaught (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%]) | 3% | 5.85 | 9.8 | 0 Gems · 3 Shiny (Kalos Shiny Dex 90%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (Bare R0) | 18% | 5.54 | 11.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (R1)<br>Exeggutor (Bare R0) | 47% | 4.54 | 12.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Zekrom (R1)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (R1)<br>Exeggutor (R1) | 87% | 2.06 | 10.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Zekrom (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Meganium (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1) | 94% | 1.92 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Shiny +2%·R0 [Unova Shiny Dex ≥10%])<br>Mega Venusaur (Bare R0)<br>Meganium (Shiny +14%·R0 [Johto Shiny Dex ≥70%])<br>Exeggutor (Bare R0) | 28% | 5.2 | 11.9 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 70% / Unova Shiny Dex 10%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
 
-**Squad 5: Zekrom / Ferrothorn / Trevenant / Mega Abomasnow / Chesnaught / Shiftry** — max win 95% · cheapest: 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _has 0-Shiny build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R2)<br>Chesnaught (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R0) | 59% | 4.56 | 10.4 | 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
-| 2 | Zekrom (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R4)<br>Trevenant (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R4)<br>Chesnaught (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R4) | 95% | 3.12 | 9.1 | 1 Mega · 18 Ranks / 39 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
-
-**Squad 6: Zekrom / Meganium / Trevenant / Ferrothorn / Goodra / Gogoat** — max win 43% · cheapest: 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · _has 0-Taste build, has R0 build_
+**Squad 3: Virizion / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Exeggutor** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Zekrom (Spicy+20%·R1)<br>Meganium (Shiny +6%·Dry+20%·R0 [Johto Shiny Dex ≥30%])<br>Trevenant (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Goodra (Dry+20%·R1)<br>Gogoat (Dry+20%·R1) | 43% | 4.89 | 12.1 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · tier R1 |
-| 2 | Zekrom (Bare R0)<br>Meganium (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Ferrothorn (Bare R0)<br>Goodra (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Gogoat (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 8% | 5.81 | 12.4 | 0 Gems · 4 Shiny (Johto Shiny Dex 40% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+| 1 | Virizion (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (Bare R0) | 17% | 5.59 | 13.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Virizion (Spicy+10%·R0)<br>Venusaur (Dry+10%·R0)<br>Ferrothorn (Spicy+18.4%·R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Dry+10%·R0)<br>Exeggutor (Bare R0) | 16% | 5.61 | 13.1 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (12 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Virizion (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (R1) | 47% | 4.68 | 12.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Virizion (R1)<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Meganium (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%]) | 100% | 0.59 | 10.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
 
-**Squad 7: Black Kyurem / Ferrothorn / Trevenant / Mega Ampharos / Chesnaught / Shiftry** — max win 76% · cheapest: 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes)
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Black Kyurem (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R2)<br>Trevenant (Shiny +4%·Spicy+20%·R2 [Kalos Shiny Dex ≥20%])<br>Mega Ampharos (Dry+20%·R2)<br>Chesnaught (Shiny +4%·Spicy+20%·R2 [Kalos Shiny Dex ≥20%])<br>Shiftry (Spicy+20%·R2) | 76% | 3.83 | 10.8 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R2 |
-
-**Squad 8: Ferrothorn / Trevenant / Mega Abomasnow / Chesnaught / Shiftry / Gourgeist (Super Size)** — max win 100% · cheapest: 1 Mega · 0 Gems · 4 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · _0-Legend, has 0-Taste build, has R0 build_
+**Squad 4: Zekrom / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Tangrowth** — max win 98% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Ferrothorn (Spicy+20%·R0)<br>Trevenant (Shiny +16%·Spicy+20%·R0 [Kalos Shiny Dex ≥80%])<br>Mega Abomasnow (Shiny +16%·Dry+20%·R0 [Sinnoh Shiny Dex ≥80%])<br>Chesnaught (Shiny +16%·Spicy+20%·R0 [Kalos Shiny Dex ≥80%])<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Shiny +16%·Spicy+20%·R0 [Kalos Shiny Dex ≥80%]) | 2% | 5.94 | 10.4 | 1 Mega · 0 Gems · 4 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 80%) · 6 Taste (96 cubes) · tier Shiny·R0 |
-| 2 | Ferrothorn (Shiny +20%·R1 [Unova Shiny Dex ≥100%])<br>Trevenant (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Mega Abomasnow (Shiny +20%·R1 [Sinnoh Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Shiftry (Shiny +20%·R1 [Hoenn Shiny Dex ≥100%])<br>Gourgeist (Super Size) (Shiny +20%·R1 [Kalos Shiny Dex ≥100%]) | 100% | 1.95 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R1 |
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Tangrowth (Bare R0) | 17% | 5.47 | 11.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Tangrowth (R1) | 53% | 4.12 | 11.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+10%·R1)<br>Venusaur (Bare R0)<br>Ferrothorn (Spicy+10%·R1)<br>Mega Venusaur (Bare R0)<br>Meganium (Dry+10%·R0)<br>Tangrowth (R1) | 69% | 3.53 | 11.1 | 1 Mega · 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 3 Natural Taste (0 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Mega Venusaur (Bare R0)<br>Meganium (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Tangrowth (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%]) | 36% | 5.01 | 12.2 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 80% / Sinnoh Shiny Dex 20% / Unova Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 5 | Zekrom (R1)<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Meganium (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Tangrowth (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 98% | 1.23 | 9.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 5: Black Kyurem / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Exeggutor** — max win 98% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Spicy+10%·R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Spicy+10%·R0)<br>Mega Venusaur (Dry+10%·R0)<br>Meganium (Dry+10%·R0)<br>Exeggutor (Bare R0) | 14% | 5.54 | 12.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Black Kyurem (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (R1) | 24% | 5.46 | 12.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Black Kyurem (R1)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (R1)<br>Exeggutor (R1) | 76% | 3.68 | 12.4 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Black Kyurem (Bare R0)<br>Venusaur (Shiny +2%·R0 [Kanto Shiny Dex ≥10%])<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Exeggutor (Bare R0) | 9% | 5.77 | 12.5 | 1 Mega · 0 Gems · 2 Shiny (Kanto Shiny Dex 10% / Johto Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 5 | Black Kyurem (R1)<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Meganium (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%]) | 98% | 0.86 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 6: Zekrom / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Roserade** — max win 91% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Roserade (Bare R0) | 12% | 5.67 | 11.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Roserade (Bare R0) | 72% | 3.65 | 12.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+18.4%·R0)<br>Venusaur (R1)<br>Ferrothorn (Spicy+10%·R0)<br>Mega Venusaur (Dry+10%·R1)<br>Meganium (Bare R0)<br>Roserade (Dry+10%·R1) | 65% | 3.81 | 11.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (12 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Zekrom (R1)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (R1)<br>Roserade (R1) | 91% | 1.88 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Zekrom (Spicy+20%·R0)<br>Venusaur (Dry+20%·R0)<br>Ferrothorn (Shiny +4%·Spicy+20%·R0 [Unova Shiny Dex ≥20%])<br>Mega Venusaur (Dry+20%·R0)<br>Meganium (Shiny +14%·Dry+20%·R0 [Johto Shiny Dex ≥70%])<br>Roserade (Shiny +16%·Dry+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 49% | 4.39 | 11.4 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 70% / Sinnoh Shiny Dex 80% / Unova Shiny Dex 20%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 7: Zekrom / Venusaur / Ferrothorn / Mega Venusaur / Meganium / Abomasnow** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Abomasnow (Bare R0) | 12% | 5.6 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Venusaur (R1)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Abomasnow (R1) | 60% | 3.64 | 11.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Zekrom (Bare R0)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Abomasnow (Dry+10%·R1) | 65% | 3.34 | 12 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 1 Natural Taste (0 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Zekrom (Spicy+20%·R1)<br>Venusaur (Shiny +10%·Dry+20%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Venusaur (Shiny +10%·Dry+20%·R1 [Kanto Shiny Dex ≥50%])<br>Meganium (Shiny +10%·Dry+20%·R1 [Johto Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 99% | 0.8 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 5 | Zekrom (Bare R0)<br>Venusaur (Shiny +14%·R0 [Kanto Shiny Dex ≥70%])<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Shiny +14%·R0 [Kanto Shiny Dex ≥70%])<br>Meganium (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Abomasnow (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%]) | 66% | 3.55 | 11.5 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 70% / Johto Shiny Dex 80% / Sinnoh Shiny Dex 20%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 8: Mega Venusaur / Ferrothorn / Exeggutor / Abomasnow / Trevenant / Meganium** — max win 89% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Exeggutor (Bare R0)<br>Abomasnow (Bare R0)<br>Trevenant (Bare R0)<br>Meganium (Bare R0) | 8% | 5.76 | 11.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Exeggutor (R1)<br>Abomasnow (R1)<br>Trevenant (Bare R0)<br>Meganium (R1) | 61% | 3.94 | 12.6 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Mega Venusaur (R5)<br>Ferrothorn (R5)<br>Exeggutor (R5)<br>Abomasnow (R5)<br>Trevenant (R5)<br>Meganium (R5) | 89% | 2.29 | 11 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 4 | Mega Venusaur (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Ferrothorn (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Exeggutor (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Abomasnow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Meganium (Bare R0) | 68% | 3.59 | 11.9 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Sinnoh Shiny Dex 90% / Unova Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 9: Mega Venusaur / Ferrothorn / Venusaur / Exeggutor / Abomasnow / Tangrowth** — max win 98% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0)<br>Abomasnow (Bare R0)<br>Tangrowth (Bare R0) | 8% | 5.81 | 12.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Venusaur (R1)<br>Exeggutor (R1)<br>Abomasnow (Bare R0)<br>Tangrowth (R1) | 75% | 3.38 | 12.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Tangrowth (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 98% | 1.2 | 10.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 4 | Mega Venusaur (Shiny +18%·R0 [Kanto Shiny Dex ≥90%])<br>Ferrothorn (Bare R0)<br>Venusaur (Shiny +18%·R0 [Kanto Shiny Dex ≥90%])<br>Exeggutor (Bare R0)<br>Abomasnow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Tangrowth (Bare R0) | 48% | 4.62 | 13.6 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 90% / Sinnoh Shiny Dex 90%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: Mega Venusaur / Ferrothorn / Venusaur / Exeggutor / Abomasnow / Gourgeist (Super Size)** — max win 88% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0)<br>Abomasnow (Bare R0)<br>Gourgeist (Super Size) (Bare R0) | 8% | 5.68 | 12.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Venusaur (Bare R0)<br>Exeggutor (R1)<br>Abomasnow (R1)<br>Gourgeist (Super Size) (R1) | 46% | 4.37 | 12.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Mega Venusaur (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1)<br>Abomasnow (Dry+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 88% | 2.49 | 12.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Mega Venusaur (Shiny +18%·R0 [Kanto Shiny Dex ≥90%])<br>Ferrothorn (Bare R0)<br>Venusaur (Shiny +18%·R0 [Kanto Shiny Dex ≥90%])<br>Exeggutor (Bare R0)<br>Abomasnow (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gourgeist (Super Size) (Bare R0) | 44% | 4.46 | 13.2 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 90% / Sinnoh Shiny Dex 40%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 5 | Mega Venusaur (Shiny +18%·Dry+10%·R0 [Kanto Shiny Dex ≥90%])<br>Ferrothorn (Spicy+10%·R0)<br>Venusaur (Shiny +18%·Dry+10%·R0 [Kanto Shiny Dex ≥90%])<br>Exeggutor (Dry+20%·R0)<br>Abomasnow (Shiny +8%·Dry+20%·R0 [Sinnoh Shiny Dex ≥40%])<br>Gourgeist (Super Size) (Spicy+20%·R0) | 26% | 5.35 | 14.5 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 90% / Sinnoh Shiny Dex 40%) · 6 Taste (48 cubes) · tier Shiny·R0 |
+
+**Squad 11: Mega Venusaur / Ferrothorn / Venusaur / Exeggutor / Abomasnow / Trevenant** — max win 94% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0)<br>Abomasnow (Bare R0)<br>Trevenant (Bare R0) | 6% | 5.83 | 12.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (R1)<br>Abomasnow (R1)<br>Trevenant (R1) | 38% | 4.79 | 11.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Mega Venusaur (Dry+10%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Venusaur (R1)<br>Exeggutor (R1)<br>Abomasnow (Dry+10%·R2)<br>Trevenant (Spicy+20%·R1) | 74% | 2.87 | 11.7 | 1 Mega · 7 Ranks / 8 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · tier R2 |
+| 4 | Mega Venusaur (Dry+10%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Venusaur (Bare R0)<br>Exeggutor (R1)<br>Abomasnow (Dry+10%·R3)<br>Trevenant (Spicy+20%·R1) | 68% | 3.43 | 12 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 1 Bare R0 · tier R3 |
+| 5 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Venusaur (R1)<br>Exeggutor (Bare R0)<br>Abomasnow (R1)<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 78% | 3.19 | 12 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 6 | Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 94% | 1.1 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 12: Mega Venusaur / Ferrothorn / Venusaur / Exeggutor / Abomasnow / Victreebel** — max win 100% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0)<br>Abomasnow (Bare R0)<br>Victreebel (Bare R0) | 5% | 5.81 | 11.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Venusaur (R1)<br>Exeggutor (R1)<br>Abomasnow (R1)<br>Victreebel (R1) | 56% | 3.91 | 12.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 3 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Venusaur (R1)<br>Exeggutor (Shiny +4%·R1 [Kanto Shiny Dex ≥20%])<br>Abomasnow (Shiny +2%·R1 [Sinnoh Shiny Dex ≥10%])<br>Victreebel (Shiny +4%·R1 [Kanto Shiny Dex ≥20%]) | 70% | 3.17 | 12 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Kanto Shiny Dex 20% / Sinnoh Shiny Dex 10%) · 0 Taste · tier R1 |
+| 4 | Mega Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Victreebel (Shiny +10%·R1 [Kanto Shiny Dex ≥50%]) | 92% | 1.37 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 5 | Mega Venusaur (Shiny +10%·R5 [Kanto Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R5 [Unova Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R5 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R5 [Kanto Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R5 [Sinnoh Shiny Dex ≥50%])<br>Victreebel (Shiny +10%·R5 [Kanto Shiny Dex ≥50%]) | 100% | 0.8 | 10.1 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R5 |
+
+**Squad 13: Zekrom / Ferrothorn / Mega Venusaur / Trevenant / Chesnaught / Roserade** — max win 51% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Dry+10%·R0)<br>Trevenant (Spicy+10%·R0)<br>Chesnaught (Spicy+10%·R0)<br>Roserade (Dry+16.2%·R0) | 7% | 5.74 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Roserade (R1) | 15% | 5.62 | 11.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Trevenant (Shiny +2%·R0 [Kalos Shiny Dex ≥10%])<br>Chesnaught (Bare R0)<br>Roserade (Bare R0) | 12% | 5.65 | 10.8 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Zekrom (R1)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (R1)<br>Trevenant (R1)<br>Chesnaught (Bare R0)<br>Roserade (R1) | 51% | 4.3 | 11.2 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+
+**Squad 14: Ferrothorn / Trevenant / Chesnaught / Mega Venusaur / Shiftry / Gourgeist (Super Size)** — max win 73% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ferrothorn (Spicy+10%·R0)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Spicy+20%·R0) | 5% | 5.82 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1)<br>Gourgeist (Super Size) (Bare R0) | 3% | 5.86 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 67% | 3.52 | 10.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Ferrothorn (R1)<br>Trevenant (Shiny +4%·R1 [Kalos Shiny Dex ≥20%])<br>Chesnaught (R1)<br>Mega Venusaur (R1)<br>Shiftry (R1)<br>Gourgeist (Super Size) (Bare R0) | 36% | 4.9 | 12.2 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Ferrothorn (R2)<br>Trevenant (R2)<br>Chesnaught (R2)<br>Mega Venusaur (Bare R0)<br>Shiftry (R2)<br>Gourgeist (Super Size) (Bare R0) | 19% | 5.43 | 11.7 | 1 Mega · 8 Ranks / 12 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
+| 6 | Ferrothorn (Spicy+20%·R2)<br>Trevenant (Shiny +8%·Spicy+20%·R2 [Kalos Shiny Dex ≥40%])<br>Chesnaught (Shiny +8%·Spicy+20%·R2 [Kalos Shiny Dex ≥40%])<br>Mega Venusaur (Dry+20%·R1)<br>Shiftry (Spicy+20%·R2)<br>Gourgeist (Super Size) (Spicy+20%·R2) | 73% | 2.84 | 10.1 | 1 Mega · 11 Ranks / 16 Gems (0 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 40%) · 6 Taste (96 cubes) · tier R2 |
+| 7 | Ferrothorn (Bare R0)<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Mega Venusaur (Bare R0)<br>Shiftry (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Gourgeist (Super Size) (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 18% | 5.42 | 11.2 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 10% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 15: Zekrom / Ferrothorn / Trevenant / Chesnaught / Mega Venusaur / Shiftry** — max win 79% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1) | 6% | 5.85 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Zekrom (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Trevenant (Shiny +2%·Spicy+20%·R0 [Kalos Shiny Dex ≥10%])<br>Chesnaught (Spicy+20%·R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0) | 18% | 5.5 | 10.2 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 3 | Zekrom (R1)<br>Ferrothorn (Spicy+10%·R1)<br>Trevenant (Spicy+10%·R1)<br>Chesnaught (Spicy+13.4%·R1)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1) | 54% | 4.23 | 10.8 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 3 Taste (4 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Zekrom (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Chesnaught (R1)<br>Mega Venusaur (R1)<br>Shiftry (R1) | 59% | 3.92 | 10.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Zekrom (R2)<br>Ferrothorn (Spicy+20%·R2)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R2)<br>Shiftry (Spicy+20%·R3) | 79% | 3.2 | 10.1 | 1 Mega · 10 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R3 |
+
+**Squad 16: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Exeggutor** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0) | 24% | 5.22 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0) | 22% | 5.41 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Zekrom (Spicy+10%·R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0) | 54% | 4.01 | 11.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 1 Natural Taste (0 cubes) · 3 Bare R0 · tier R1 |
+| 4 | Zekrom (Spicy+10%·R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Trevenant (Spicy+10%·R0)<br>Venusaur (R1)<br>Exeggutor (Bare R0) | 54% | 4.19 | 11.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 · tier R1 |
+| 5 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (R1)<br>Venusaur (R1)<br>Exeggutor (Bare R0) | 52% | 3.99 | 10.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 6 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (R1)<br>Exeggutor (R1) | 51% | 4.1 | 11.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 7 | Zekrom (Bare R0)<br>Mega Abomasnow (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Shiny +14%·R0 [Kanto Shiny Dex ≥70%])<br>Exeggutor (Bare R0) | 29% | 5.08 | 11.2 | 1 Mega · 0 Gems · 2 Shiny (Kanto Shiny Dex 70% / Sinnoh Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 8 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%]) | 99% | 0.98 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+| 9 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 98% | 1.1 | 9.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 17: Zekrom / Mega Abomasnow / Ferrothorn / Meganium / Exeggutor / Venusaur** — max win 72% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (Bare R0)<br>Venusaur (Bare R0) | 19% | 5.26 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Spicy+20%·R0)<br>Mega Abomasnow (Dry+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Meganium (Dry+20%·R0)<br>Exeggutor (Dry+20%·R0)<br>Venusaur (Dry+20%·R0) | 22% | 5.23 | 11 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Meganium (Bare R0)<br>Exeggutor (R1)<br>Venusaur (R1) | 72% | 3.02 | 10.8 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+
+**Squad 18: Zekrom / Mega Abomasnow / Ferrothorn / Abomasnow / Trevenant / Venusaur** — max win 69% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Abomasnow (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0) | 18% | 5.46 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Spicy+20%·R0)<br>Mega Abomasnow (Dry+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Abomasnow (Dry+20%·R0)<br>Trevenant (Spicy+20%·R0)<br>Venusaur (Dry+20%·R0) | 15% | 5.28 | 10.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Zekrom (Spicy+10%·R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Abomasnow (R1)<br>Trevenant (Spicy+10%·R0)<br>Venusaur (Dry+10%·R1) | 50% | 4.11 | 11 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 3 Natural Taste (0 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Abomasnow (Dry+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1) | 69% | 3.08 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 19: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Carnivine** — max win 97% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Carnivine (Bare R0) | 18% | 5.31 | 10.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Carnivine (R1) | 41% | 4.35 | 11.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Zekrom (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Carnivine (R1) | 60% | 3.66 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Carnivine (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 97% | 1.88 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+| 5 | Zekrom (Bare R0)<br>Mega Abomasnow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Shiny +18%·R0 [Kanto Shiny Dex ≥90%])<br>Carnivine (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%]) | 49% | 4.23 | 11.1 | 1 Mega · 0 Gems · 3 Shiny (Kanto Shiny Dex 90% / Sinnoh Shiny Dex 90%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 20: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Meganium** — max win 93% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Meganium (Dry+10%·R0) | 15% | 5.56 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Meganium (Bare R0) | 23% | 5.21 | 11.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Meganium (Dry+20%·R1) | 93% | 2.08 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Venusaur (Bare R0)<br>Meganium (Shiny +6%·R0 [Johto Shiny Dex ≥30%]) | 17% | 5.52 | 11 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 30% / Kalos Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 21: Black Kyurem / Mega Abomasnow / Ferrothorn / Meganium / Exeggutor / Venusaur** — max win 91% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (Bare R0)<br>Venusaur (Bare R0) | 15% | 5.6 | 11.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Black Kyurem (Spicy+10%·R0)<br>Mega Abomasnow (Dry+10%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Meganium (Bare R0)<br>Exeggutor (Bare R0)<br>Venusaur (Dry+20%·R0) | 11% | 5.62 | 11.9 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Black Kyurem (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Meganium (R1)<br>Exeggutor (R1)<br>Venusaur (R1) | 91% | 1.99 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 22: Zekrom / Ferrothorn / Mega Abomasnow / Venusaur / Trevenant / Chesnaught** — max win 91% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Venusaur (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0) | 14% | 5.48 | 10.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Ferrothorn (R1)<br>Mega Abomasnow (R1)<br>Venusaur (R1)<br>Trevenant (R1)<br>Chesnaught (Bare R0) | 56% | 3.98 | 10.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R1) | 91% | 2.32 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Abomasnow (Shiny +14%·R0 [Sinnoh Shiny Dex ≥70%])<br>Venusaur (Shiny +14%·R0 [Kanto Shiny Dex ≥70%])<br>Trevenant (Shiny +6%·R0 [Kalos Shiny Dex ≥30%])<br>Chesnaught (Shiny +6%·R0 [Kalos Shiny Dex ≥30%]) | 56% | 4.11 | 10.8 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 70% / Sinnoh Shiny Dex 70% / Kalos Shiny Dex 30%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 23: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Goodra** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Goodra (Bare R0) | 10% | 5.67 | 11.2 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (R1)<br>Goodra (Bare R0) | 35% | 4.75 | 11.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+10%·R0)<br>Ferrothorn (Spicy+10%·R1)<br>Trevenant (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Goodra (Dry+20%·R1) | 78% | 3.07 | 10.9 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 4 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Goodra (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 100% | 1.27 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 24: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Victreebel** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Victreebel (Bare R0) | 9% | 5.69 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Victreebel (R1) | 62% | 3.77 | 10.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 3 | Zekrom (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R2)<br>Trevenant (R1)<br>Venusaur (Bare R0)<br>Victreebel (R1) | 52% | 4.25 | 11.3 | 1 Mega · 6 Ranks / 7 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+| 4 | Zekrom (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R2)<br>Trevenant (R1)<br>Venusaur (R1)<br>Victreebel (R1) | 67% | 3.42 | 10.9 | 1 Mega · 7 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
+| 5 | Zekrom (R1)<br>Mega Abomasnow (R1)<br>Ferrothorn (R3)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Victreebel (R1) | 36% | 5 | 11.7 | 1 Mega · 6 Ranks / 9 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R3 |
+| 6 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Victreebel (Shiny +10%·R1 [Kanto Shiny Dex ≥50%]) | 96% | 1.59 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+| 7 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·Dry+20%·R1 [Kanto Shiny Dex ≥50%])<br>Victreebel (Shiny +10%·Dry+20%·R1 [Kanto Shiny Dex ≥50%]) | 99% | 1.41 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 25: Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Exeggutor / Victreebel** — max win 77% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Bare R0)<br>Victreebel (Bare R0) | 7% | 5.74 | 11.2 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Abomasnow (R1)<br>Ferrothorn (Bare R0)<br>Trevenant (R1)<br>Venusaur (R1)<br>Exeggutor (R1)<br>Victreebel (R1) | 43% | 4.48 | 11.5 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Mega Abomasnow (Dry+20%·R5)<br>Ferrothorn (Spicy+20%·R5)<br>Trevenant (Spicy+20%·R5)<br>Venusaur (Dry+20%·R5)<br>Exeggutor (Dry+20%·R5)<br>Victreebel (Dry+20%·R5) | 77% | 2.93 | 11.6 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 4 | Mega Abomasnow (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Bare R0)<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Venusaur (Shiny +16%·R0 [Kanto Shiny Dex ≥80%])<br>Exeggutor (Shiny +16%·R0 [Kanto Shiny Dex ≥80%])<br>Victreebel (Shiny +16%·R0 [Kanto Shiny Dex ≥80%]) | 44% | 4.32 | 11.4 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 80% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 26: Zekrom / Mega Abomasnow / Ferrothorn / Trevenant / Venusaur / Gogoat** — max win 70% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Gogoat (Bare R0) | 6% | 5.69 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Gogoat (Bare R0) | 55% | 3.92 | 11.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (Spicy+10%·R1)<br>Trevenant (Spicy+10%·R1)<br>Venusaur (R1)<br>Gogoat (Bare R0) | 46% | 4.2 | 11.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Zekrom (R1)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Gogoat (R1) | 46% | 4.05 | 10.9 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Gogoat (Dry+20%·R1) | 70% | 3.22 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 27: Ferrothorn / Mega Abomasnow / Abomasnow / Venusaur / Trevenant / Chesnaught** — max win 97% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (4 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ferrothorn (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Abomasnow (Dry+10%·R0)<br>Venusaur (Bare R0)<br>Trevenant (Spicy+10%·R0)<br>Chesnaught (Spicy+13.4%·R0) | 5% | 5.69 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (4 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Ferrothorn (Bare R0)<br>Mega Abomasnow (R1)<br>Abomasnow (Bare R0)<br>Venusaur (Bare R0)<br>Trevenant (R1)<br>Chesnaught (Bare R0) | 21% | 5.46 | 11.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Ferrothorn (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Mega Abomasnow (Bare R0)<br>Abomasnow (Bare R0)<br>Venusaur (Bare R0)<br>Trevenant (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Chesnaught (Bare R0) | 12% | 5.71 | 11 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 50% / Kalos Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 4 | Ferrothorn (R5)<br>Mega Abomasnow (R5)<br>Abomasnow (R5)<br>Venusaur (R5)<br>Trevenant (R5)<br>Chesnaught (R5) | 78% | 2.63 | 10.8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 5 | Ferrothorn (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Abomasnow (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Venusaur (Shiny +10%·Dry+20%·R1 [Kanto Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%]) | 97% | 1.71 | 10 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 28: Mega Abomasnow / Ferrothorn / Abomasnow / Trevenant / Venusaur / Exeggutor** — max win 68% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Abomasnow (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (R1) | 17% | 5.42 | 11.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 2 | Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Abomasnow (R1)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (R1) | 55% | 4.19 | 12 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Abomasnow (Bare R0)<br>Trevenant (Bare R0)<br>Venusaur (Bare R0)<br>Exeggutor (Shiny +2%·R0 [Kanto Shiny Dex ≥10%]) | 5% | 5.81 | 11.2 | 1 Mega · 0 Gems · 1 Shiny (Kanto Shiny Dex 10%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Abomasnow (R1)<br>Trevenant (R1)<br>Venusaur (R1)<br>Exeggutor (R1) | 68% | 3.47 | 11.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Mega Abomasnow (Bare R0)<br>Ferrothorn (Shiny +14%·R0 [Unova Shiny Dex ≥70%])<br>Abomasnow (Bare R0)<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Venusaur (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Exeggutor (Shiny +20%·R0 [Kanto Shiny Dex ≥100%]) | 68% | 3.54 | 11.7 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 100% / Unova Shiny Dex 70% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 29: Zekrom / Meganium / Trevenant / Ferrothorn / Goodra / Mega Abomasnow** — max win 71% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Meganium (Bare R0)<br>Trevenant (Bare R0)<br>Ferrothorn (R1)<br>Goodra (Bare R0)<br>Mega Abomasnow (R1) | 15% | 5.66 | 12 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Zekrom (Bare R0)<br>Meganium (R1)<br>Trevenant (Bare R0)<br>Ferrothorn (R1)<br>Goodra (R1)<br>Mega Abomasnow (Bare R0) | 19% | 5.42 | 11.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Meganium (Dry+10%·R0)<br>Trevenant (Dry+10%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Goodra (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1) | 59% | 4.33 | 11.4 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 4 | Zekrom (Bare R0)<br>Meganium (R2)<br>Trevenant (R2)<br>Ferrothorn (Bare R0)<br>Goodra (R2)<br>Mega Abomasnow (R1) | 52% | 4.65 | 12.2 | 1 Mega · 7 Ranks / 10 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R2 |
+| 5 | Zekrom (Bare R0)<br>Meganium (R1)<br>Trevenant (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Ferrothorn (R1)<br>Goodra (R1)<br>Mega Abomasnow (R1) | 61% | 4.14 | 11.4 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 6 | Zekrom (Bare R0)<br>Meganium (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Trevenant (R1)<br>Ferrothorn (R1)<br>Goodra (R1)<br>Mega Abomasnow (R1) | 51% | 4.54 | 12 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 7 | Zekrom (Bare R0)<br>Meganium (Shiny +2%·R0 [Johto Shiny Dex ≥10%])<br>Trevenant (Bare R0)<br>Ferrothorn (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Goodra (Bare R0)<br>Mega Abomasnow (Bare R0) | 5% | 5.87 | 11.1 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 10% / Unova Shiny Dex 40%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 8 | Zekrom (Spicy+20%·R2)<br>Meganium (Dry+20%·R2)<br>Trevenant (Dry+20%·R0)<br>Ferrothorn (Spicy+20%·R2)<br>Goodra (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R2) | 71% | 3.42 | 10.8 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 9 | Zekrom (Bare R0)<br>Meganium (Bare R0)<br>Trevenant (Shiny +14%·R0 [Johto Shiny Dex ≥70%])<br>Ferrothorn (Bare R0)<br>Goodra (Bare R0)<br>Mega Abomasnow (Bare R0) | 2% | 5.82 | 10.8 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 70%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 30: Zekrom / Mega Abomasnow / Ferrothorn / Abomasnow / Trevenant / Meganium** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (Bare R0)<br>Ferrothorn (R1)<br>Abomasnow (R1)<br>Trevenant (Bare R0)<br>Meganium (Bare R0) | 11% | 5.73 | 11.2 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Zekrom (Spicy+20%·R1)<br>Mega Abomasnow (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Abomasnow (Dry+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Meganium (Dry+20%·R1) | 78% | 3.42 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Zekrom (Bare R0)<br>Mega Abomasnow (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Bare R0)<br>Abomasnow (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Trevenant (Bare R0)<br>Meganium (Bare R0) | 6% | 5.86 | 10.7 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 4 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Meganium (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 100% | 1.43 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 31: Mega Abomasnow / Ferrothorn / Trevenant / Exeggutor / Victreebel / Chesnaught** — max win 89% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Abomasnow (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (R1)<br>Exeggutor (R1)<br>Victreebel (Bare R0)<br>Chesnaught (Bare R0) | 2% | 5.77 | 10.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Exeggutor (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Victreebel (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 89% | 2.76 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 32: Zekrom / Mega Abomasnow / Ferrothorn / Abomasnow / Trevenant / Chesnaught** — max win 98% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Bare R0)<br>Mega Abomasnow (R1)<br>Ferrothorn (R1)<br>Abomasnow (Bare R0)<br>Trevenant (R1)<br>Chesnaught (Bare R0) | 4% | 5.93 | 11.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Zekrom (R1)<br>Mega Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Abomasnow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 98% | 2.18 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Sinnoh Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+| 3 | Zekrom (Bare R0)<br>Mega Abomasnow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Ferrothorn (Bare R0)<br>Abomasnow (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 19% | 5.46 | 11 | 1 Mega · 0 Gems · 4 Shiny (Sinnoh Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 33: Zekrom / Mega Ampharos / Trevenant / Chesnaught / Roserade / Rotom (Wash Form)** — max win 99% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Spicy+20%·R0)<br>Mega Ampharos (Dry+10%·R0)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R0)<br>Roserade (Dry+20%·R0)<br>Rotom (Wash Form) (Dry+20%·R1) | 10% | 5.63 | 11 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Zekrom (Bare R0)<br>Mega Ampharos (R1)<br>Trevenant (R1)<br>Chesnaught (R1)<br>Roserade (R1)<br>Rotom (Wash Form) (R1) | 10% | 5.71 | 11.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Zekrom (Spicy+20%·R0)<br>Mega Ampharos (Shiny +10%·Dry+20%·R0 [Johto Shiny Dex ≥50%])<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Shiny +2%·Spicy+20%·R0 [Kalos Shiny Dex ≥10%])<br>Roserade (Dry+20%·R0)<br>Rotom (Wash Form) (Dry+20%·R0) | 8% | 5.82 | 11 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 50% / Kalos Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 4 | Zekrom (Spicy+20%·R1)<br>Mega Ampharos (Shiny +10%·Dry+20%·R1 [Johto Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Roserade (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Rotom (Wash Form) (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 99% | 1.38 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 5 | Zekrom (Bare R0)<br>Mega Ampharos (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Roserade (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Rotom (Wash Form) (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%]) | 13% | 5.61 | 12.1 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 40% / Sinnoh Shiny Dex 90% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 34: Zekrom / Ferrothorn / Trevenant / Chesnaught / Shiftry / Gourgeist (Super Size)** — max win 75% · cheapest: 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+10%·R0)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R0)<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R0) | 8% | 5.78 | 10.2 | 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Zekrom (R1)<br>Ferrothorn (R3)<br>Trevenant (R1)<br>Chesnaught (Bare R0)<br>Shiftry (R1)<br>Gourgeist (Super Size) (R1) | 6% | 5.9 | 11.5 | 7 Ranks / 10 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
+| 3 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Chesnaught (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 75% | 4.2 | 9.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R1 |
+| 4 | Zekrom (Spicy+10%·R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Chesnaught (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%]) | 7% | 5.78 | 9.8 | 0 Gems · 3 Shiny (Kalos Shiny Dex 90%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 35: Zekrom / Ferrothorn / Trevenant / Mega Ampharos / Chesnaught / Gourgeist (Super Size)** — max win 100% · cheapest: 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Mega Ampharos (R1)<br>Chesnaught (Bare R0)<br>Gourgeist (Super Size) (Bare R0) | 15% | 5.73 | 12.7 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Mega Ampharos (Shiny +10%·Dry+20%·R1 [Johto Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Gourgeist (Super Size) (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%]) | 100% | 1.21 | 8.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 36: Zekrom / Ferrothorn / Trevenant / Mega Abomasnow / Chesnaught / Shiftry** — max win 91% · cheapest: 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R2)<br>Chesnaught (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R0) | 60% | 4.62 | 10.7 | 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R2 |
+| 2 | Zekrom (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R4)<br>Trevenant (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R4)<br>Chesnaught (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R4) | 91% | 3.26 | 9.3 | 1 Mega · 18 Ranks / 39 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R4 |
+
+**Squad 37: Zekrom / Meganium / Trevenant / Ferrothorn / Goodra / Gogoat** — max win 43% · cheapest: 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Zekrom (Spicy+20%·R1)<br>Meganium (Shiny +6%·Dry+20%·R0 [Johto Shiny Dex ≥30%])<br>Trevenant (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Goodra (Dry+20%·R1)<br>Gogoat (Dry+20%·R1) | 43% | 4.74 | 11.8 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 30%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Zekrom (Bare R0)<br>Meganium (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Trevenant (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Ferrothorn (Bare R0)<br>Goodra (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Gogoat (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 13% | 5.77 | 12.8 | 0 Gems · 4 Shiny (Johto Shiny Dex 40% / Kalos Shiny Dex 100%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 38: Black Kyurem / Ferrothorn / Trevenant / Mega Ampharos / Chesnaught / Shiftry** — max win 82% · cheapest: 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · _1 Legendary_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R2)<br>Trevenant (Shiny +4%·Spicy+20%·R2 [Kalos Shiny Dex ≥20%])<br>Mega Ampharos (Dry+20%·R2)<br>Chesnaught (Shiny +4%·Spicy+20%·R2 [Kalos Shiny Dex ≥20%])<br>Shiftry (Spicy+20%·R2) | 82% | 3.62 | 10.7 | 1 Mega · 12 Ranks / 18 Gems (incl. 2 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) · tier R2 |
+
+**Squad 39: Trevenant / Mega Ampharos / Chesnaught / Gourgeist (Super Size) / Leafeon / Electivire** — max win 78% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · _0-Legend, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Mega Ampharos (Shiny +10%·Dry+20%·R1 [Johto Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Gourgeist (Super Size) (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Leafeon (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Electivire (Shiny +10%·Spicy+20%·R1 [Sinnoh Shiny Dex ≥50%]) | 78% | 3.89 | 10.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 2 | Trevenant (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Mega Ampharos (Shiny +10%·Dry+20%·R0 [Johto Shiny Dex ≥50%])<br>Chesnaught (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Gourgeist (Super Size) (Spicy+20%·R0)<br>Leafeon (Shiny +14%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥70%])<br>Electivire (Shiny +14%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥70%]) | 2% | 5.9 | 10.4 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 70% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 40: Mega Abomasnow / Trevenant / Chesnaught / Gourgeist (Super Size) / Carnivine / Leafeon** — max win 92% · cheapest: 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Abomasnow (Shiny +10%·R5 [Sinnoh Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Gourgeist (Super Size) (Shiny +10%·R5 [Kalos Shiny Dex ≥50%])<br>Carnivine (Shiny +10%·R5 [Sinnoh Shiny Dex ≥50%])<br>Leafeon (Shiny +10%·R5 [Sinnoh Shiny Dex ≥50%]) | 92% | 3.52 | 10.6 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 6 Shiny (Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R5 |
+
+**Squad 41: Ferrothorn / Trevenant / Mega Abomasnow / Chesnaught / Shiftry / Gourgeist (Super Size)** — max win 100% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ferrothorn (Shiny +20%·R1 [Unova Shiny Dex ≥100%])<br>Trevenant (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Mega Abomasnow (Shiny +20%·R1 [Sinnoh Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Shiftry (Shiny +20%·R1 [Hoenn Shiny Dex ≥100%])<br>Gourgeist (Super Size) (Shiny +20%·R1 [Kalos Shiny Dex ≥100%]) | 100% | 1.86 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier R1 |
 
 #### Top teams (10)
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Ferrothorn (Spicy+10%·R0)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0)<br>Gourgeist (Super Size) (Spicy+20%·R0)<br>_0-Legend_ | 9% | 5.71 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
-| 2 | Zekrom (Bare R0)<br>Ferrothorn (Bare R0)<br>Trevenant (Bare R0)<br>Chesnaught (Bare R0)<br>Mega Venusaur (Bare R0)<br>Shiftry (R1) | 11% | 5.63 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 |
-| 3 | Zekrom (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Trevenant (Shiny +2%·Spicy+20%·R0 [Kalos Shiny Dex ≥10%])<br>Chesnaught (Spicy+20%·R0)<br>Mega Venusaur (Dry+20%·R0)<br>Shiftry (Spicy+20%·R0) | 20% | 5.39 | 10.4 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 6 Taste (96 cubes) |
-| 4 | Ferrothorn (Spicy+20%·R1)<br>Trevenant (Spicy+20%·R1)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1)<br>_0-Legend_ | 61% | 3.87 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 5 | Zekrom (R1)<br>Ferrothorn (R1)<br>Trevenant (R1)<br>Chesnaught (R1)<br>Mega Venusaur (R1)<br>Shiftry (R1) | 66% | 3.76 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste |
-| 6 | Zekrom (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Trevenant (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Chesnaught (Shiny +4%·Spicy+20%·R1 [Kalos Shiny Dex ≥20%])<br>Shiftry (Spicy+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1) | 72% | 4.23 | 9.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 2 Shiny (Kalos Shiny Dex 20%) · 6 Taste (96 cubes) |
-| 7 | Zekrom (R2)<br>Ferrothorn (Spicy+20%·R2)<br>Trevenant (Spicy+20%·R0)<br>Chesnaught (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R2)<br>Shiftry (Spicy+20%·R3) | 73% | 3.29 | 10.3 | 1 Mega · 10 Ranks / 16 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) |
-| 8 | Zekrom (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R2)<br>Meganium (Dry+20%·R0)<br>Trevenant (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R2)<br>Goodra (Dry+20%·R2) | 76% | 3.61 | 10.8 | 1 Mega · 10 Ranks / 15 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 9 | Zekrom (Spicy+20%·R2)<br>Ferrothorn (Spicy+20%·R4)<br>Trevenant (Spicy+20%·R2)<br>Mega Abomasnow (Dry+20%·R4)<br>Chesnaught (Spicy+20%·R2)<br>Shiftry (Spicy+20%·R4) | 95% | 3.12 | 9.1 | 1 Mega · 18 Ranks / 39 Gems (incl. 2 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 10 | Ferrothorn (Shiny +20%·R1 [Unova Shiny Dex ≥100%])<br>Trevenant (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Mega Abomasnow (Shiny +20%·R1 [Sinnoh Shiny Dex ≥100%])<br>Chesnaught (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>Shiftry (Shiny +20%·R1 [Hoenn Shiny Dex ≥100%])<br>Gourgeist (Super Size) (Shiny +20%·R1 [Kalos Shiny Dex ≥100%])<br>_0-Legend_ | 100% | 1.95 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 100% / Sinnoh Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste |
+| 1 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (Bare R0)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Trevenant (Bare R0)<br>_1 Legendary_ | 28% | 5.09 | 11.5 | 1 Mega · All Bare R0 |
+| 2 | Virizion (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (Bare R0)<br>Exeggutor (R1)<br>_1 Legendary_ | 47% | 4.68 | 12.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 |
+| 3 | Zekrom (Bare R0)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Trevenant (R1)<br>_1 Legendary_ | 57% | 4.04 | 11.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
+| 4 | Zekrom (Bare R0)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (Bare R0)<br>Roserade (Bare R0)<br>_1 Legendary_ | 72% | 3.65 | 12.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
+| 5 | Mega Venusaur (R1)<br>Ferrothorn (R1)<br>Venusaur (R1)<br>Exeggutor (R1)<br>Abomasnow (Bare R0)<br>Tangrowth (R1)<br>_0-Legend_ | 75% | 3.38 | 12.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 |
+| 6 | Black Kyurem (R1)<br>Venusaur (Bare R0)<br>Ferrothorn (R1)<br>Mega Venusaur (Bare R0)<br>Meganium (R1)<br>Exeggutor (R1)<br>_1 Legendary_ | 76% | 3.68 | 12.4 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 |
+| 7 | Mega Venusaur (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1)<br>Abomasnow (Dry+20%·R1)<br>Gourgeist (Super Size) (Spicy+20%·R1)<br>_0-Legend_ | 88% | 2.49 | 12.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Zekrom (R1)<br>Venusaur (R1)<br>Ferrothorn (R1)<br>Mega Venusaur (R1)<br>Meganium (R1)<br>Roserade (R1)<br>_1 Legendary_ | 91% | 1.88 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste |
+| 9 | Zekrom (Spicy+20%·R1)<br>Venusaur (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Mega Venusaur (Dry+20%·R1)<br>Meganium (Dry+20%·R1)<br>Exeggutor (Dry+20%·R1)<br>_1 Legendary_ | 94% | 1.92 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 10 | Zekrom (Spicy+20%·R1)<br>Mega Ampharos (Shiny +10%·Dry+20%·R1 [Johto Shiny Dex ≥50%])<br>Trevenant (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Chesnaught (Shiny +10%·Spicy+20%·R1 [Kalos Shiny Dex ≥50%])<br>Roserade (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>Rotom (Wash Form) (Shiny +10%·Dry+20%·R1 [Sinnoh Shiny Dex ≥50%])<br>_1 Legendary_ | 99% | 1.38 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -1090,70 +2085,374 @@ Tuesday Rotation #4 / 8 · Requires Diancie · Location · Reflection Cave · We
 
 ### Elite I
 
-**Minimum first-clear build:** 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · **Boss HP:** 16,267 · **Best win rate:** 99%
+**Minimum first-clear build:** 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · **Boss HP:** 16,267 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (40) — every tested build variant
 
-**Squad 1: Dialga / Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn** — max win 93% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · _has 0-Shiny build, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Dialga (Dry+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Magnezone (Dry+13.4%·R1)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0) | 4% | 5.9 | 7.2 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · tier R1 |
-| 2 | Dialga (R1)<br>Excadrill (Bare R0)<br>Metagross (R1)<br>Magnezone (R1)<br>Klinklang (R1)<br>Ferrothorn (R1) | 18% | 5.57 | 8.3 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Dialga (Dry+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 93% | 2.92 | 6.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-
-**Squad 2: Jirachi / Metagross / Excadrill / Nidoking / Ferrothorn / Steelix** — max win 99% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Dialga / Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn** — max win 96% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+10%·R0)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R0) | 6% | 5.85 | 7.8 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Jirachi (Dry+10%·R0)<br>Metagross (Shiny +2%·Spicy+20%·R0 [Hoenn Shiny Dex ≥10%])<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Steelix (Spicy+20%·R0) | 4% | 5.92 | 7.1 | 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 6 Taste (80 cubes) · tier Shiny·R0 |
-| 3 | Jirachi (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (R1)<br>Steelix (R1) | 26% | 5.53 | 8.4 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 4 | Jirachi (Dry+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Nidoking (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R1) | 99% | 2.25 | 6.7 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 1 | Dialga (Dry+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Magnezone (Dry+13.4%·R1)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0) | 3% | 5.96 | 7.5 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · tier R1 |
+| 2 | Dialga (R1)<br>Excadrill (Bare R0)<br>Metagross (R1)<br>Magnezone (R1)<br>Klinklang (R1)<br>Ferrothorn (R1) | 16% | 5.58 | 8.3 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 96% | 2.63 | 6.6 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-**Squad 3: Metagross / Excadrill / Nidoking / Ferrothorn / Steelix / Magnezone** — max win 60% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Metagross (Spicy+20%·R0)<br>Excadrill (Bare R0)<br>Nidoking (Bare R0)<br>Ferrothorn (Spicy+20%·R0)<br>Steelix (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1) | 5% | 5.85 | 8.2 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
-| 2 | Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (Bare R0)<br>Steelix (Bare R0)<br>Magnezone (Bare R0) | 4% | 5.89 | 8.2 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+10%·R0)<br>Nidoking (Bare R0)<br>Ferrothorn (Spicy+20%·R0)<br>Steelix (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Magnezone (Dry+20%·R0) | 3% | 5.94 | 7.9 | 0 Gems · 1 Shiny (Johto Shiny Dex 80%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
-| 4 | Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (R1)<br>Steelix (Shiny +14%·R1 [Johto Shiny Dex ≥70%])<br>Magnezone (Shiny +4%·R1 [Sinnoh Shiny Dex ≥20%]) | 60% | 4.55 | 8.9 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 70% / Sinnoh Shiny Dex 20%) · 0 Taste · tier R1 |
-| 5 | Metagross (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%])<br>Excadrill (Bare R0)<br>Nidoking (Bare R0)<br>Ferrothorn (Bare R0)<br>Steelix (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 2% | 5.96 | 8.4 | 0 Gems · 3 Shiny (Johto Shiny Dex 100% / Hoenn Shiny Dex 20% / Sinnoh Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
-
-**Squad 4: Jirachi / Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn** — max win 53% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Jirachi / Metagross / Excadrill / Nidoking / Ferrothorn / Steelix** — max win 98% · cheapest: 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Jirachi (Dry+20%·R0)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+10%·R1)<br>Magnezone (Dry+20%·R0)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R0) | 53% | 4.6 | 7.3 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
-| 2 | Jirachi (R1)<br>Excadrill (Bare R0)<br>Metagross (R1)<br>Magnezone (R1)<br>Klinklang (R1)<br>Ferrothorn (R1) | 38% | 4.94 | 8.4 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Jirachi (Bare R0)<br>Excadrill (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Metagross (Bare R0)<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Klinklang (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Ferrothorn (Shiny +18%·R0 [Unova Shiny Dex ≥90%]) | 16% | 5.46 | 8.5 | 0 Gems · 4 Shiny (Sinnoh Shiny Dex 50% / Unova Shiny Dex 90%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+10%·R0)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R0) | 8% | 5.8 | 7.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Jirachi (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (R1)<br>Steelix (R1) | 31% | 5.32 | 8.6 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Jirachi (Dry+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Nidoking (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R1) | 98% | 2.24 | 6.5 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-**Squad 5: Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn / Empoleon** — max win 90% · cheapest: 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1) | 90% | 3 | 7 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-
-**Squad 6: Mega Steelix / Metagross / Excadrill / Nidoking / Ferrothorn / Magnezone** — max win 68% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (40 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 3: Jirachi / Metagross / Excadrill / Mega Aggron / Magnezone / Bronzong** — max win 96% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mega Steelix (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Nidoking (Spicy+16.2%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0) | 3% | 5.96 | 8 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (40 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 2 | Mega Steelix (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Nidoking (Bare R0)<br>Ferrothorn (R1)<br>Magnezone (R1) | 18% | 5.6 | 8.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Mega Steelix (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R1)<br>Nidoking (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Dry+20%·R1) | 68% | 4.17 | 7.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Mega Steelix (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Shiny +16%·Dry+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 62% | 4.34 | 8.1 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 90% / Sinnoh Shiny Dex 80%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 1 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (Bare R0)<br>Magnezone (Bare R0)<br>Bronzong (Bare R0) | 28% | 5.06 | 7.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (Bare R0)<br>Magnezone (Bare R0)<br>Bronzong (Bare R0) | 18% | 5.43 | 8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Bronzong (Dry+20%·R0) | 47% | 4.38 | 7.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Dry+20%·R1)<br>Magnezone (Spicy+20%·R0)<br>Bronzong (Dry+20%·R0) | 65% | 3.77 | 7.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R1)<br>Bronzong (Dry+20%·R0) | 57% | 3.89 | 7.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Bronzong (R1) | 96% | 1.73 | 7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 7 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Bronzong (R1) | 95% | 1.93 | 7.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
 
-#### Top teams (6)
+**Squad 4: Jirachi / Metagross / Excadrill / Magnezone / Mega Aggron / Aggron** — max win 99% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Dialga (Dry+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Magnezone (Dry+13.4%·R1)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0) | 4% | 5.9 | 7.2 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) |
-| 2 | Jirachi (Bare R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+10%·R0)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R0) | 6% | 5.85 | 7.8 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
-| 3 | Jirachi (Dry+20%·R0)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+10%·R1)<br>Magnezone (Dry+20%·R0)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R0) | 53% | 4.6 | 7.3 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) |
-| 4 | Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>_0-Legend_ | 90% | 3 | 7 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 5 | Dialga (Dry+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 93% | 2.92 | 6.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 6 | Jirachi (Dry+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Nidoking (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R1) | 99% | 2.25 | 6.7 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Mega Aggron (Spicy+10%·R0)<br>Aggron (Bare R0) | 2% | 5.93 | 7.1 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Spicy+10%·R0)<br>Mega Aggron (Bare R0)<br>Aggron (Bare R0) | 2% | 5.91 | 7.5 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 3 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Aggron (Bare R0) | 15% | 5.67 | 8.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Aggron (Bare R0) | 12% | 5.78 | 8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Aggron (R1) | 99% | 2.48 | 7.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 6 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Aggron (R1) | 96% | 2.64 | 7.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 7 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%])<br>Mega Aggron (Bare R0)<br>Aggron (Shiny +2%·R0 [Hoenn Shiny Dex ≥10%]) | 3% | 5.91 | 7.5 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 10%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 5: Metagross / Excadrill / Magnezone / Mega Aggron / Empoleon / Steelix** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Spicy+10%·R0)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Mega Aggron (Spicy+20%·R0)<br>Empoleon (Dry+10%·R0)<br>Steelix (Bare R0) | 2% | 5.91 | 7.3 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (16 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (Bare R0)<br>Empoleon (Bare R0)<br>Steelix (R1) | 14% | 5.68 | 8.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (Bare R0)<br>Mega Aggron (R1)<br>Empoleon (Bare R0)<br>Steelix (R1) | 8% | 5.81 | 8.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Steelix (Spicy+20%·R1) | 100% | 1.77 | 6.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Spicy+20%·R1)<br>Mega Aggron (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Steelix (Spicy+20%·R1) | 100% | 1.82 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 6: Jirachi / Metagross / Excadrill / Magnezone / Mega Aggron / Klinklang** — max win 93% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+10%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Klinklang (Spicy+20%·R0) | 8% | 5.75 | 7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Mega Aggron (Dry+10%·R0)<br>Klinklang (Spicy+20%·R0) | 7% | 5.8 | 7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Klinklang (R1) | 27% | 5.4 | 7.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Klinklang (R1) | 24% | 5.39 | 7.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Klinklang (R1) | 93% | 2.79 | 7.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 6 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Klinklang (R1) | 92% | 2.91 | 7.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 7 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Mega Aggron (Bare R0)<br>Klinklang (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 10% | 5.76 | 7.6 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 40% / Unova Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 8 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Magnezone (Bare R0)<br>Mega Aggron (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Klinklang (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 8% | 5.86 | 7.6 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 40% / Unova Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 7: Jirachi / Metagross / Excadrill / Mega Aggron / Magnezone / Empoleon** — max win 87% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (52 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+13.4%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Empoleon (Dry+20%·R0) | 8% | 5.75 | 7.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (52 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+13.4%·R0)<br>Mega Aggron (Dry+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Empoleon (Dry+20%·R0) | 7% | 5.79 | 7.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (52 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (R1) | 27% | 5.21 | 8.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (R1) | 22% | 5.56 | 8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (Bare R0) | 87% | 3.3 | 7.7 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 6 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (Bare R0) | 79% | 3.83 | 7.8 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 8: Jirachi / Metagross / Excadrill / Mega Aggron / Magnezone / Probopass** — max win 96% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+10%·R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Probopass (Dry+20%·R0) | 22% | 5.52 | 7.7 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Probopass (Bare R0) | 14% | 5.68 | 8.2 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Jirachi (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Probopass (R1) | 96% | 2.28 | 7.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Excadrill (Bare R0)<br>Mega Aggron (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Magnezone (Bare R0)<br>Probopass (Bare R0) | 9% | 5.75 | 8.1 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 9: Jirachi / Metagross / Excadrill / Magnezone / Mega Aggron / Escavalier** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Escavalier (Bare R0) | 6% | 5.84 | 7.2 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Escavalier (R1) | 12% | 5.75 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Jirachi (Dry+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 100% | 1.77 | 5.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Shiny +8%·R0 [Hoenn Shiny Dex ≥40%])<br>Excadrill (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Magnezone (Bare R0)<br>Mega Aggron (Shiny +8%·R0 [Hoenn Shiny Dex ≥40%])<br>Escavalier (Bare R0) | 6% | 5.84 | 7.7 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 40% / Unova Shiny Dex 40%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: Metagross / Excadrill / Mega Aggron / Magnezone / Empoleon / Bronzong** — max win 77% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Bare R0)<br>Excadrill (Spicy+16.2%·R0)<br>Mega Aggron (Spicy+10%·R0)<br>Magnezone (Dry+10%·R1)<br>Empoleon (Dry+20%·R0)<br>Bronzong (Bare R0) | 26% | 5.29 | 8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Metagross (Bare R0)<br>Excadrill (Spicy+16.2%·R0)<br>Mega Aggron (Dry+10%·R1)<br>Magnezone (Spicy+10%·R0)<br>Empoleon (Dry+20%·R0)<br>Bronzong (Bare R0) | 19% | 5.27 | 7.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier R1 |
+| 3 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Shiny +4%·Dry+20%·R0 [Sinnoh Shiny Dex ≥20%])<br>Magnezone (Spicy+20%·R0)<br>Empoleon (Dry+20%·R0)<br>Bronzong (Dry+20%·R0) | 30% | 4.97 | 7.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 4 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Shiny +4%·Dry+20%·R0 [Sinnoh Shiny Dex ≥20%])<br>Empoleon (Dry+20%·R0)<br>Bronzong (Dry+20%·R0) | 26% | 5.09 | 7.4 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 5 | Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (R1)<br>Bronzong (R1) | 77% | 2.97 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 6 | Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (R1)<br>Bronzong (R1) | 74% | 2.93 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 7 | Metagross (Shiny +6%·R0 [Hoenn Shiny Dex ≥30%])<br>Excadrill (Bare R0)<br>Mega Aggron (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Magnezone (Bare R0)<br>Empoleon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Bronzong (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 20% | 5.19 | 8.2 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 30% / Sinnoh Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+| 8 | Metagross (Shiny +6%·R0 [Hoenn Shiny Dex ≥30%])<br>Excadrill (Bare R0)<br>Mega Aggron (Bare R0)<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Empoleon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Bronzong (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 16% | 5.42 | 8.2 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 30% / Sinnoh Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 11: Metagross / Excadrill / Magnezone / Mega Aggron / Empoleon / Klinklang** — max win 62% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Bare R0)<br>Excadrill (Spicy+13.4%·R0)<br>Magnezone (Bare R0)<br>Mega Aggron (Spicy+13.4%·R0)<br>Empoleon (Dry+16.2%·R0)<br>Klinklang (Spicy+20%·R1) | 7% | 5.77 | 7.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Metagross (Bare R0)<br>Excadrill (Spicy+13.4%·R0)<br>Magnezone (Spicy+13.4%·R0)<br>Mega Aggron (Bare R0)<br>Empoleon (Dry+16.2%·R0)<br>Klinklang (Spicy+20%·R1) | 6% | 5.79 | 7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier R1 |
+| 3 | Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Empoleon (R1)<br>Klinklang (R1) | 62% | 4.23 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Empoleon (R1)<br>Klinklang (R1) | 62% | 4.32 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Shiny +8%·Dry+20%·R0 [Sinnoh Shiny Dex ≥40%])<br>Mega Aggron (Spicy+20%·R0)<br>Empoleon (Shiny +8%·Dry+20%·R0 [Sinnoh Shiny Dex ≥40%])<br>Klinklang (Spicy+20%·R0) | 14% | 5.62 | 6.9 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 40%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 12: Jirachi / Metagross / Excadrill / Magnezone / Mega Aggron / Ferrothorn** — max win 83% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+20%·R1)<br>Mega Aggron (Spicy+20%·R0)<br>Ferrothorn (Bare R0) | 22% | 5.56 | 7.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Mega Aggron (Dry+20%·R1)<br>Ferrothorn (Bare R0) | 20% | 5.56 | 7.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R1 |
+| 3 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (Bare R0)<br>Mega Aggron (Bare R0)<br>Ferrothorn (R1) | 13% | 5.62 | 8.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (Bare R0)<br>Mega Aggron (Bare R0)<br>Ferrothorn (R1) | 12% | 5.7 | 8.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Shiny +2%·Dry+20%·R0 [Sinnoh Shiny Dex ≥10%])<br>Mega Aggron (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0) | 25% | 5.38 | 7.2 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 6 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Mega Aggron (Shiny +2%·Dry+20%·R0 [Sinnoh Shiny Dex ≥10%])<br>Ferrothorn (Spicy+20%·R0) | 24% | 5.48 | 7.4 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 7 | Jirachi (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Ferrothorn (R1) | 83% | 3.47 | 7.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 8 | Jirachi (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Ferrothorn (R1) | 63% | 4.04 | 7.9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 9 | Jirachi (Bare R0)<br>Metagross (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Excadrill (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Mega Aggron (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 77% | 4.02 | 8 | 1 Mega · 0 Gems · 5 Shiny (Hoenn Shiny Dex 90% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+| 10 | Jirachi (Bare R0)<br>Metagross (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Excadrill (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Mega Aggron (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Ferrothorn (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 63% | 4.06 | 7.9 | 1 Mega · 0 Gems · 5 Shiny (Hoenn Shiny Dex 90% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Metagross / Excadrill / Mega Aggron / Magnezone / Empoleon / Probopass** — max win 100% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (52 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+13.4%·R0)<br>Mega Aggron (Bare R0)<br>Magnezone (R1)<br>Empoleon (Dry+20%·R0)<br>Probopass (Dry+20%·R0) | 5% | 5.83 | 7.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (52 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Empoleon (R1)<br>Probopass (Bare R0) | 12% | 5.69 | 8.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Probopass (Dry+20%·R1) | 100% | 1.52 | 6.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Metagross (Spicy+20%·R0)<br>Excadrill (Shiny +6%·Spicy+10%·R0 [Unova Shiny Dex ≥30%])<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+10%·R0)<br>Empoleon (Dry+10%·R0)<br>Probopass (Dry+20%·R0) | 7% | 5.82 | 7.6 | 1 Mega · 0 Gems · 1 Shiny (Unova Shiny Dex 30%) · 6 Taste (48 cubes) · tier Shiny·R0 |
+
+**Squad 14: Jirachi / Metagross / Excadrill / Magnezone / Empoleon / Ferrothorn** — max win 99% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Bare R0)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+10%·R1) | 10% | 5.75 | 8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (R1)<br>Empoleon (R1)<br>Ferrothorn (R1) | 7% | 5.82 | 8.4 | 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Jirachi (Dry+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 99% | 1.95 | 6.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 15: Metagross / Excadrill / Nidoking / Ferrothorn / Steelix / Magnezone** — max win 53% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Spicy+20%·R0)<br>Excadrill (Bare R0)<br>Nidoking (Bare R0)<br>Ferrothorn (Spicy+20%·R0)<br>Steelix (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1) | 10% | 5.74 | 8.2 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (Bare R0)<br>Steelix (Bare R0)<br>Magnezone (Bare R0) | 2% | 5.94 | 8.5 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Metagross (R1)<br>Excadrill (R1)<br>Nidoking (R1)<br>Ferrothorn (R1)<br>Steelix (Shiny +14%·R1 [Johto Shiny Dex ≥70%])<br>Magnezone (Shiny +4%·R1 [Sinnoh Shiny Dex ≥20%]) | 53% | 4.78 | 8.9 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 2 Shiny (Johto Shiny Dex 70% / Sinnoh Shiny Dex 20%) · 0 Taste · tier R1 |
+| 4 | Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+10%·R0)<br>Nidoking (Bare R0)<br>Ferrothorn (Spicy+20%·R0)<br>Steelix (Shiny +16%·Spicy+20%·R0 [Johto Shiny Dex ≥80%])<br>Magnezone (Dry+20%·R0) | 4% | 5.89 | 8.1 | 0 Gems · 1 Shiny (Johto Shiny Dex 80%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 16: Metagross / Excadrill / Mega Aggron / Magnezone / Empoleon / Aggron** — max win 100% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 2 Taste (8 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Bare R0)<br>Excadrill (Spicy+13.4%·R0)<br>Mega Aggron (Spicy+13.4%·R0)<br>Magnezone (Bare R0)<br>Empoleon (Bare R0)<br>Aggron (R1) | 3% | 5.9 | 7.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 2 Taste (8 cubes) · 3 Bare R0 · tier R1 |
+| 2 | Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (R1)<br>Magnezone (Bare R0)<br>Empoleon (R1)<br>Aggron (R1) | 8% | 5.79 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (Bare R0)<br>Magnezone (R1)<br>Empoleon (R1)<br>Aggron (R1) | 6% | 5.87 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Metagross (Bare R0)<br>Excadrill (Spicy+10%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Empoleon (Dry+20%·R0)<br>Aggron (Shiny +2%·Spicy+20%·R0 [Hoenn Shiny Dex ≥10%]) | 5% | 5.81 | 7.2 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 5 | Metagross (Bare R0)<br>Excadrill (Spicy+10%·R0)<br>Mega Aggron (Dry+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Empoleon (Dry+20%·R0)<br>Aggron (Shiny +2%·Spicy+20%·R0 [Hoenn Shiny Dex ≥10%]) | 3% | 5.86 | 7.1 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 10%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 6 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Dry+20%·R1)<br>Magnezone (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Aggron (Spicy+20%·R1) | 100% | 2.01 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 7 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Aggron (Spicy+20%·R1) | 100% | 1.82 | 6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 17: Metagross / Excadrill / Mega Aggron / Magnezone / Empoleon / Ferrothorn** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _0-Legend, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 25% | 5.46 | 7.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Dry+20%·R0)<br>Magnezone (Spicy+20%·R0)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 22% | 5.44 | 7.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 3 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 100% | 2.03 | 6.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Dry+20%·R1)<br>Magnezone (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 99% | 1.8 | 6.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Metagross (Bare R0)<br>Excadrill (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Mega Aggron (Bare R0)<br>Magnezone (Spicy+20%·R0)<br>Empoleon (Dry+20%·R0)<br>Ferrothorn (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%]) | 8% | 5.77 | 7.5 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 40%) · 3 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 6 | Metagross (Bare R0)<br>Excadrill (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Bare R0)<br>Empoleon (Dry+20%·R0)<br>Ferrothorn (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%]) | 2% | 5.91 | 7.5 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 40%) · 3 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Mega Metagross / Excadrill / Magnezone / Klinklang / Ferrothorn / Bronzong** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (4 cubes) · 5 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Klinklang (Spicy+13.4%·R0)<br>Ferrothorn (Bare R0)<br>Bronzong (Bare R0) | 5% | 5.82 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (4 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Mega Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Klinklang (Bare R0)<br>Ferrothorn (R1)<br>Bronzong (R1) | 17% | 5.53 | 8.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Mega Metagross (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Klinklang (Bare R0)<br>Ferrothorn (Bare R0)<br>Bronzong (Bare R0) | 6% | 5.82 | 8.2 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Mega Metagross (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Excadrill (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Klinklang (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Bronzong (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 100% | 0.9 | 6.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 19: Jirachi / Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn** — max win 43% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+20%·R0)<br>Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+10%·R1)<br>Magnezone (Dry+20%·R0)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R0) | 43% | 4.95 | 7.5 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Jirachi (R1)<br>Excadrill (Bare R0)<br>Metagross (R1)<br>Magnezone (R1)<br>Klinklang (R1)<br>Ferrothorn (R1) | 40% | 4.85 | 8.2 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Jirachi (Bare R0)<br>Excadrill (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Metagross (Bare R0)<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Klinklang (Shiny +18%·R0 [Unova Shiny Dex ≥90%])<br>Ferrothorn (Shiny +18%·R0 [Unova Shiny Dex ≥90%]) | 9% | 5.75 | 8.4 | 0 Gems · 4 Shiny (Sinnoh Shiny Dex 50% / Unova Shiny Dex 90%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 20: Metagross / Excadrill / Magnezone / Mega Aggron / Empoleon / Escavalier** — max win 94% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Mega Aggron (R1)<br>Empoleon (Bare R0)<br>Escavalier (R1) | 2% | 5.94 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1) | 94% | 2.89 | 6.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Metagross (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Excadrill (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Magnezone (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Mega Aggron (Shiny +18%·R0 [Hoenn Shiny Dex ≥90%])<br>Empoleon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 60% | 4.55 | 8.1 | 1 Mega · 0 Gems · 6 Shiny (Hoenn Shiny Dex 90% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 21: Jirachi / Mega Metagross / Metagross / Excadrill / Magnezone / Bronzong** — max win 97% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Mega Metagross (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Magnezone (Dry+16.2%·R0)<br>Bronzong (Bare R0) | 24% | 5.12 | 7.6 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Mega Metagross (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (R1)<br>Bronzong (R1) | 57% | 4.05 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Jirachi (R1)<br>Mega Metagross (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Bronzong (R1) | 97% | 1.75 | 7.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Mega Metagross (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Metagross (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Bronzong (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%]) | 35% | 4.91 | 8.2 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 10%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 22: Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang / Bronzong** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Dry+18.4%·R0)<br>Klinklang (Spicy+10%·R0)<br>Bronzong (Bare R0) | 11% | 5.55 | 7.7 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Mega Metagross (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Klinklang (R1)<br>Bronzong (Bare R0) | 12% | 5.6 | 7.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Bronzong (Dry+20%·R1) | 100% | 1.5 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 23: Jirachi / Metagross / Mega Metagross / Excadrill / Magnezone / Ferrothorn** — max win 94% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Mega Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Dry+20%·R0)<br>Ferrothorn (Spicy+20%·R0) | 4% | 5.93 | 7.4 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Mega Metagross (R1)<br>Excadrill (Bare R0)<br>Magnezone (Bare R0)<br>Ferrothorn (Bare R0) | 6% | 5.88 | 8.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Jirachi (R1)<br>Metagross (R1)<br>Mega Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Ferrothorn (R1) | 94% | 2.66 | 7.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 24: Jirachi / Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang** — max win 77% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+10%·R0)<br>Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+10%·R0)<br>Klinklang (Spicy+20%·R0) | 4% | 5.83 | 7.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 2 | Jirachi (Bare R0)<br>Mega Metagross (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Magnezone (R1)<br>Klinklang (R1) | 24% | 5.34 | 8.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Jirachi (Bare R0)<br>Mega Metagross (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Klinklang (R1) | 77% | 3.67 | 7.7 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 4 | Jirachi (Bare R0)<br>Mega Metagross (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Klinklang (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 6% | 5.86 | 7.7 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 20% / Unova Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 25: Jirachi / Mega Metagross / Metagross / Excadrill / Magnezone / Aggron** — max win 33% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+20%·R0)<br>Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Aggron (Spicy+20%·R0) | 33% | 5.23 | 7.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 26: Jirachi / Mega Metagross / Metagross / Excadrill / Magnezone / Escavalier** — max win 90% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (44 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Dry+13.4%·R0)<br>Mega Metagross (Spicy+16.2%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+10%·R0)<br>Magnezone (Bare R0)<br>Escavalier (Spicy+20%·R1) | 6% | 5.77 | 7.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (44 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Jirachi (R1)<br>Mega Metagross (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Escavalier (R1) | 90% | 3.22 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 27: Regigigas / Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang** — max win 98% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Regigigas (Bare R0)<br>Mega Metagross (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Klinklang (Spicy+20%·R1) | 11% | 5.8 | 7.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Regigigas (Bare R0)<br>Mega Metagross (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Shiny +6%·Dry+20%·R0 [Sinnoh Shiny Dex ≥30%])<br>Klinklang (Spicy+20%·R0) | 2% | 5.9 | 7.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 5 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 3 | Regigigas (Spicy+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1) | 98% | 2.7 | 6.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 28: Jirachi / Mega Metagross / Metagross / Excadrill / Klinklang / Ferrothorn** — max win 100% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R1) | 3% | 5.96 | 7.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Jirachi (Dry+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 100% | 1.85 | 5.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Jirachi (Dry+20%·R0)<br>Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Klinklang (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%])<br>Ferrothorn (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%]) | 8% | 5.84 | 7 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 40%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 4 | Jirachi (Bare R0)<br>Mega Metagross (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Metagross (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Excadrill (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Klinklang (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Ferrothorn (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 92% | 3.33 | 7.2 | 1 Mega · 0 Gems · 5 Shiny (Hoenn Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 29: Jirachi / Mega Metagross / Excadrill / Magnezone / Ferrothorn / Escavalier** — max win 99% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 2 Taste (4 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Mega Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Magnezone (Dry+10%·R0)<br>Ferrothorn (Spicy+13.4%·R1)<br>Escavalier (R1) | 3% | 5.96 | 7.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 2 Taste (4 cubes) · 3 Bare R0 · tier R1 |
+| 2 | Jirachi (Dry+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 99% | 2.08 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 30: Mega Metagross / Excadrill / Magnezone / Klinklang / Empoleon / Ferrothorn** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Spicy+20%·R0)<br>Excadrill (Bare R0)<br>Magnezone (Dry+20%·R0)<br>Klinklang (Spicy+20%·R1)<br>Empoleon (Dry+20%·R0)<br>Ferrothorn (Spicy+20%·R1) | 13% | 5.71 | 7.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Mega Metagross (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Excadrill (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Magnezone (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Klinklang (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Empoleon (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Ferrothorn (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 100% | 1.27 | 6.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 31: Jirachi / Mega Metagross / Metagross / Magnezone / Klinklang / Empoleon** — max win 100% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Mega Metagross (R1)<br>Metagross (Bare R0)<br>Magnezone (R1)<br>Klinklang (Bare R0)<br>Empoleon (Bare R0) | 10% | 5.82 | 8.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Jirachi (Dry+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1) | 100% | 1.77 | 5.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 32: Jirachi / Mega Metagross / Excadrill / Magnezone / Klinklang / Empoleon** — max win 60% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Jirachi (Bare R0)<br>Mega Metagross (R1)<br>Excadrill (Bare R0)<br>Magnezone (R1)<br>Klinklang (Bare R0)<br>Empoleon (Bare R0) | 9% | 5.79 | 8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 2 | Jirachi (R1)<br>Mega Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Klinklang (Bare R0)<br>Empoleon (R1) | 60% | 4.46 | 8.3 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 33: Mega Metagross / Metagross / Excadrill / Klinklang / Ferrothorn / Escavalier** — max win 96% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 2% | 5.96 | 7.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 96% | 3.48 | 6.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Mega Metagross (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Metagross (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Excadrill (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Klinklang (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Ferrothorn (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 89% | 3.92 | 7.6 | 1 Mega · 0 Gems · 6 Shiny (Hoenn Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 34: Excadrill / Metagross / Magnezone / Klinklang / Ferrothorn / Empoleon** — max win 87% · cheapest: 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1) | 87% | 3.32 | 7.3 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 35: Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang / Ferrothorn** — max win 100% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Klinklang (R1)<br>Ferrothorn (R1) | 30% | 5.32 | 8.3 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 2 | Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1) | 100% | 1.97 | 6.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 36: Heatran / Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang** — max win 97% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Heatran (Bare R0)<br>Mega Metagross (R1)<br>Metagross (R1)<br>Excadrill (R1)<br>Magnezone (R1)<br>Klinklang (R1) | 37% | 5.08 | 8.4 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 2 | Heatran (Dry+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1) | 97% | 2.35 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 37: Mega Metagross / Metagross / Magnezone / Klinklang / Ferrothorn / Escavalier** — max win 89% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 89% | 3.24 | 7.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 38: Mega Metagross / Excadrill / Magnezone / Klinklang / Ferrothorn / Escavalier** — max win 85% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1) | 85% | 3.39 | 7.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 39: Dialga / Mega Metagross / Metagross / Excadrill / Magnezone / Klinklang** — max win 100% · cheapest: 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+20%·R0)<br>Mega Metagross (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Shiny +6%·Dry+20%·R0 [Sinnoh Shiny Dex ≥30%])<br>Klinklang (Spicy+20%·R0) | 12% | 5.67 | 7.1 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 2 | Dialga (Dry+20%·R1)<br>Mega Metagross (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1) | 100% | 1.83 | 5.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 40: Mega Steelix / Metagross / Excadrill / Nidoking / Ferrothorn / Magnezone** — max win 70% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (40 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Steelix (Bare R0)<br>Metagross (Spicy+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Nidoking (Spicy+16.2%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0) | 2% | 5.95 | 8 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (40 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Mega Steelix (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (R1)<br>Nidoking (Bare R0)<br>Ferrothorn (R1)<br>Magnezone (R1) | 14% | 5.62 | 8.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Mega Steelix (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R1)<br>Nidoking (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Dry+20%·R1) | 70% | 4.11 | 7.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Mega Steelix (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>Magnezone (Shiny +16%·Dry+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 64% | 4.43 | 8.1 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 90% / Sinnoh Shiny Dex 80%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+#### Top teams (8)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Excadrill (Spicy+10%·R0)<br>Metagross (Spicy+20%·R0)<br>Magnezone (Dry+13.4%·R1)<br>Klinklang (Spicy+20%·R0)<br>Ferrothorn (Spicy+20%·R0)<br>_1 Legendary_ | 3% | 5.96 | 7.5 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) |
+| 2 | Jirachi (Bare R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Nidoking (Spicy+10%·R0)<br>Ferrothorn (Spicy+20%·R1)<br>Steelix (Spicy+20%·R0)<br>_1 Legendary_ | 8% | 5.8 | 7.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
+| 3 | Jirachi (Bare R0)<br>Metagross (Bare R0)<br>Excadrill (Bare R0)<br>Mega Aggron (Bare R0)<br>Magnezone (Bare R0)<br>Bronzong (Bare R0)<br>_1 Legendary_ | 28% | 5.06 | 7.8 | 1 Mega · All Bare R0 |
+| 4 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Mega Aggron (Spicy+20%·R0)<br>Magnezone (Dry+20%·R0)<br>Bronzong (Dry+20%·R0)<br>_1 Legendary_ | 47% | 4.38 | 7.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 5 | Jirachi (Dry+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Excadrill (Spicy+20%·R0)<br>Magnezone (Dry+20%·R1)<br>Mega Aggron (Spicy+20%·R0)<br>Bronzong (Dry+20%·R0)<br>_1 Legendary_ | 65% | 3.77 | 7.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 6 | Jirachi (Bare R0)<br>Metagross (R1)<br>Excadrill (R1)<br>Mega Aggron (R1)<br>Magnezone (R1)<br>Ferrothorn (R1)<br>_1 Legendary_ | 83% | 3.47 | 7.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 |
+| 7 | Excadrill (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Klinklang (Spicy+20%·R1)<br>Ferrothorn (Spicy+20%·R1)<br>Empoleon (Dry+20%·R1)<br>_0-Legend_ | 87% | 3.32 | 7.3 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Metagross (Spicy+20%·R1)<br>Excadrill (Spicy+20%·R1)<br>Mega Aggron (Spicy+20%·R1)<br>Magnezone (Dry+20%·R1)<br>Empoleon (Dry+20%·R1)<br>Probopass (Dry+20%·R1)<br>_0-Legend_ | 100% | 1.52 | 6.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -1441,71 +2740,372 @@ Tuesday Rotation #5 / 8 · Requires Mewtwo · Location · Cerulean Cave · Weath
 
 ### Elite I
 
-**Minimum first-clear build:** All Bare R0 · **Boss HP:** 18,731 · **Best win rate:** 87%
+**Minimum first-clear build:** All Bare R0 · **Boss HP:** 18,731 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (38) — every tested build variant
 
-**Squad 1: Giratina (Origin Forme) / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 83% · cheapest: All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 62% | 3.58 | 10.5 | All Bare R0 · tier Bare R0 |
-| 2 | Giratina (Origin Forme) (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Skuntank (Bare R0)<br>Scizor (Spicy+16.2%·R0)<br>Malamar (Spicy+10%·R0) | 70% | 3.36 | 10.3 | 0 Gems · 0 Shiny · 5 Taste (8 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 3 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Skuntank (R1)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 83% | 2.78 | 10.3 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 4 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Malamar (Shiny +8%·R0 [Kalos Shiny Dex ≥40%]) | 83% | 2.55 | 10.3 | 0 Gems · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 40%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
-
-**Squad 2: Escavalier / Scizor / Delphox / Malamar / Metagross / Spiritomb** — max win 87% · cheapest: All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Hoopa / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 61% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Escavalier (Bare R0)<br>Scizor (Bare R0)<br>Delphox (Bare R0)<br>Malamar (Bare R0)<br>Metagross (Bare R0)<br>Spiritomb (Bare R0) | 11% | 5.76 | 13.2 | All Bare R0 · tier Bare R0 |
-| 2 | Escavalier (R1)<br>Scizor (Bare R0)<br>Delphox (Bare R0)<br>Malamar (Spicy+10%·R0)<br>Metagross (Spicy+10%·R0)<br>Spiritomb (Bare R0) | 33% | 5.01 | 12.8 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 3 Bare R0 · tier R1 |
-| 3 | Escavalier (R1)<br>Scizor (R1)<br>Delphox (R1)<br>Malamar (R1)<br>Metagross (R1)<br>Spiritomb (R1) | 87% | 2.39 | 11.7 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
-| 4 | Escavalier (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Delphox (Bare R0)<br>Malamar (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Spiritomb (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 64% | 4 | 12.1 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
-| 5 | Escavalier (Bare R0)<br>Scizor (Bare R0)<br>Delphox (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Malamar (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Metagross (Bare R0)<br>Spiritomb (Bare R0) | 41% | 4.87 | 13.4 | 0 Gems · 2 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 61% | 3.96 | 11.5 | All Bare R0 · tier Bare R0 |
 
-**Squad 3: Yveltal / Mega Tyranitar / Escavalier / Spiritomb / Skuntank / Scizor** — max win 85% · cheapest: 1 Mega · All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Escavalier / Spiritomb / Skuntank / Scizor / Malamar / Golurk** — max win 59% · cheapest: 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 37% | 4.9 | 11.1 | 1 Mega · All Bare R0 · tier Bare R0 |
-| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Skuntank (Spicy+13.4%·R0)<br>Scizor (Spicy+20%·R0) | 55% | 4.14 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (20 cubes) · 2 Bare R0 · tier Taste·R0 |
-| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 59% | 4.32 | 10.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 85% | 3.06 | 9.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
-| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Scizor (Bare R0) | 65% | 3.81 | 10.8 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 90%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 1 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Skuntank (Spicy+10%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Bare R0)<br>Golurk (Bare R0) | 59% | 4.05 | 11.1 | 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0)<br>Golurk (Bare R0) | 42% | 4.7 | 11.3 | All Bare R0 · tier Bare R0 |
+| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0)<br>Golurk (R1) | 55% | 4.03 | 11 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Golurk (Bare R0) | 57% | 4.33 | 12.1 | 0 Gems · 1 Shiny (Kalos Shiny Dex 80%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
 
-**Squad 4: Yveltal / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 73% · cheapest: All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 60% | 3.86 | 10.7 | All Bare R0 · tier Bare R0 |
-| 2 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Spicy+20%·R0) | 73% | 3.11 | 10.2 | 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
-| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (R1) | 71% | 3.24 | 10.8 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-
-**Squad 5: Escavalier / Spiritomb / Skuntank / Scizor / Malamar / Golurk** — max win 71% · cheapest: 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 3: Yveltal / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 78% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Skuntank (Spicy+10%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Bare R0)<br>Golurk (Bare R0) | 47% | 4.55 | 11.2 | 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · tier Taste·R0 |
-| 2 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0)<br>Golurk (Bare R0) | 42% | 4.65 | 11.6 | All Bare R0 · tier Bare R0 |
-| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0)<br>Golurk (R1) | 56% | 4.25 | 11.2 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 4 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Golurk (Bare R0) | 71% | 3.5 | 11.4 | 0 Gems · 1 Shiny (Kalos Shiny Dex 80%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 58% | 3.96 | 10.9 | All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Spicy+20%·R0) | 78% | 3.08 | 10.1 | 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (R1) | 76% | 3.03 | 10.6 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
 
-**Squad 6: Hoopa / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 54% · cheapest: All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 54% | 4.06 | 11.5 | All Bare R0 · tier Bare R0 |
-
-#### Top teams (5)
+**Squad 4: Giratina (Origin Forme) / Escavalier / Spiritomb / Skuntank / Scizor / Malamar** — max win 83% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 62% | 3.58 | 10.5 | All Bare R0 |
-| 2 | Giratina (Origin Forme) (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Skuntank (Bare R0)<br>Scizor (Spicy+16.2%·R0)<br>Malamar (Spicy+10%·R0) | 70% | 3.36 | 10.3 | 0 Gems · 0 Shiny · 5 Taste (8 cubes) · 1 Bare R0 |
-| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Spicy+20%·R0) | 73% | 3.11 | 10.2 | 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 |
-| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 85% | 3.06 | 9.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
-| 5 | Escavalier (R1)<br>Scizor (R1)<br>Delphox (R1)<br>Malamar (R1)<br>Metagross (R1)<br>Spiritomb (R1)<br>_0-Legend_ | 87% | 2.39 | 11.7 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste |
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 55% | 3.96 | 10.8 | All Bare R0 · tier Bare R0 |
+| 2 | Giratina (Origin Forme) (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Skuntank (Bare R0)<br>Scizor (Spicy+16.2%·R0)<br>Malamar (Spicy+10%·R0) | 58% | 3.91 | 10.6 | 0 Gems · 0 Shiny · 5 Taste (8 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Skuntank (R1)<br>Scizor (Bare R0)<br>Malamar (Bare R0) | 83% | 3.01 | 10.3 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Malamar (Shiny +8%·R0 [Kalos Shiny Dex ≥40%]) | 76% | 2.81 | 10.1 | 0 Gems · 2 Shiny (Johto Shiny Dex 100% / Kalos Shiny Dex 40%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 5: Yveltal / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Skuntank** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Skuntank (Bare R0) | 45% | 4.73 | 10.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Spicy+20%·R0)<br>Skuntank (Spicy+16.2%·R0) | 66% | 3.97 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Skuntank (R1) | 45% | 4.65 | 11 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Yveltal (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Skuntank (R1) | 100% | 1.86 | 8.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Golurk (Bare R0)<br>Skuntank (Bare R0) | 42% | 4.7 | 10.9 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 6: Yveltal / Mega Tyranitar / Escavalier / Spiritomb / Skuntank / Scizor** — max win 76% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 43% | 4.58 | 10.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Skuntank (Spicy+13.4%·R0)<br>Scizor (Spicy+20%·R0) | 53% | 4.32 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (20 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 62% | 4.18 | 10.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 76% | 3.35 | 9.5 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | Yveltal (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Shiny +18%·R0 [Sinnoh Shiny Dex ≥90%])<br>Scizor (Bare R0) | 68% | 3.9 | 10.8 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 90%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 7: Hoopa Unbound / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Malamar** — max win 78% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Malamar (Bare R0) | 43% | 4.65 | 12.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Spicy+20%·R0)<br>Malamar (Spicy+13.4%·R0) | 47% | 4.55 | 12.1 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (20 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Malamar (Bare R0) | 63% | 4.18 | 12.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0) | 78% | 3.3 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%])<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Malamar (Bare R0) | 48% | 4.77 | 12.6 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 8: Hoopa Unbound / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Skuntank** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Skuntank (Bare R0) | 42% | 4.93 | 12 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+10%·R0)<br>Skuntank (Spicy+10%·R0) | 54% | 4.35 | 11.4 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (16 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (R1)<br>Skuntank (Bare R0) | 54% | 4.43 | 11.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Skuntank (R1) | 100% | 2.03 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Golurk (Bare R0)<br>Skuntank (Bare R0) | 49% | 4.61 | 11.7 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 9: Hoopa Unbound / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Drapion** — max win 65% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Drapion (Bare R0) | 37% | 5.05 | 12.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+18.4%·R0)<br>Golurk (Spicy+13.4%·R0)<br>Drapion (Spicy+20%·R0) | 54% | 4.4 | 11.8 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Hoopa Unbound (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Drapion (Spicy+20%·R0) | 64% | 4.11 | 11.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (R1)<br>Drapion (R1) | 65% | 3.94 | 11.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%])<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Drapion (Bare R0) | 42% | 4.89 | 12.7 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: Yveltal / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Malamar** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Malamar (Bare R0) | 35% | 5.01 | 11.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Malamar (Bare R0) | 66% | 3.54 | 9.9 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (R1)<br>Malamar (Bare R0) | 49% | 4.23 | 10.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0) | 83% | 2.86 | 8.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | Yveltal (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Malamar (R1) | 99% | 1.79 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 11: Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow / Malamar** — max win 99% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Malamar (Bare R0) | 27% | 5.43 | 11.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Golurk (Spicy+13.4%·R0)<br>Honchkrow (Spicy+18.4%·R0)<br>Malamar (Spicy+20%·R0) | 60% | 4.27 | 10.9 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (R1)<br>Malamar (R1) | 50% | 4.52 | 11.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1)<br>Malamar (R1) | 91% | 2.7 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Malamar (Spicy+20%·R1) | 99% | 1.38 | 7.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 12: Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow / Skuntank** — max win 98% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Skuntank (Bare R0) | 22% | 5.43 | 11.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+10%·R0)<br>Honchkrow (Spicy+20%·R0)<br>Skuntank (Spicy+10%·R0) | 44% | 4.91 | 10.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (32 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Skuntank (R1) | 43% | 5.03 | 11.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1)<br>Skuntank (R1) | 93% | 3.05 | 9.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Skuntank (Spicy+20%·R1) | 98% | 2.1 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Escavalier (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Shiny +6%·R0 [Johto Shiny Dex ≥30%])<br>Golurk (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Honchkrow (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Skuntank (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%]) | 40% | 4.96 | 11.1 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 30% / Sinnoh Shiny Dex 20% / Unova Shiny Dex 30%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Hoopa Unbound / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow** — max win 80% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0) | 21% | 5.57 | 12.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (R1)<br>Honchkrow (Bare R0) | 27% | 5.27 | 11.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Hoopa Unbound (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 39% | 4.9 | 11.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1) | 77% | 3.98 | 11.6 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1) | 80% | 3.57 | 11.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 14: Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow / Drapion** — max win 98% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Drapion (Bare R0) | 20% | 5.59 | 11.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0)<br>Drapion (Spicy+20%·R0) | 56% | 4.68 | 10.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1)<br>Drapion (R1) | 61% | 4.11 | 10.4 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Drapion (Spicy+20%·R1) | 98% | 2.16 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Shiny +8%·R0 [Johto Shiny Dex ≥40%])<br>Golurk (Bare R0)<br>Honchkrow (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Drapion (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 39% | 4.83 | 11.1 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 40% / Sinnoh Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 15: Yveltal / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow** — max win 87% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0) | 16% | 5.58 | 11.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 43% | 4.78 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 58% | 4.14 | 9.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1) | 80% | 3.13 | 8.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Yveltal (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1) | 87% | 3.27 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 16: Hoopa Unbound / Escavalier / Spiritomb / Mega Tyranitar / Golurk / Scizor** — max win 92% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Scizor (Bare R0) | 15% | 5.67 | 12.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 45% | 4.68 | 11.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Scizor (R1) | 48% | 4.5 | 11.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (Bare R0)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (Bare R0)<br>Golurk (R1)<br>Scizor (Bare R0) | 72% | 3.9 | 11.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Scizor (R1) | 92% | 2.8 | 10.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 17: Escavalier / Scizor / Delphox / Malamar / Metagross / Spiritomb** — max win 93% · cheapest: All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Scizor (Bare R0)<br>Delphox (Bare R0)<br>Malamar (Bare R0)<br>Metagross (Bare R0)<br>Spiritomb (Bare R0) | 14% | 5.61 | 13.1 | All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (R1)<br>Scizor (Bare R0)<br>Delphox (Bare R0)<br>Malamar (Spicy+10%·R0)<br>Metagross (Spicy+10%·R0)<br>Spiritomb (Bare R0) | 34% | 5.07 | 12.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 2 Natural Taste (0 cubes) · 3 Bare R0 · tier R1 |
+| 3 | Escavalier (R1)<br>Scizor (R1)<br>Delphox (R1)<br>Malamar (R1)<br>Metagross (R1)<br>Spiritomb (R1) | 93% | 2.26 | 11.7 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Escavalier (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Delphox (Bare R0)<br>Malamar (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0)<br>Spiritomb (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 67% | 3.86 | 12.1 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 5 | Escavalier (Bare R0)<br>Scizor (Bare R0)<br>Delphox (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Malamar (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Metagross (Bare R0)<br>Spiritomb (Bare R0) | 33% | 5.02 | 13.6 | 0 Gems · 2 Shiny (Kalos Shiny Dex 100%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow / Scizor** — max win 91% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Scizor (Bare R0) | 10% | 5.74 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+13.4%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 29% | 5.23 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (52 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+13.4%·R0)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Scizor (Spicy+20%·R0) | 49% | 4.38 | 9.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (52 cubes) · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 91% | 3.06 | 8.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 19: Escavalier / Spiritomb / Mega Tyranitar / Golurk / Honchkrow / Metagross** — max win 69% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Metagross (Bare R0) | 10% | 5.75 | 12.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0) | 23% | 5.46 | 12.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0)<br>Metagross (Bare R0) | 16% | 5.62 | 13.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (Spicy+10%·R1)<br>Spiritomb (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0) | 40% | 5.01 | 12.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 5 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1)<br>Metagross (R1) | 69% | 4.02 | 12.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 20: Ho-Oh / Escavalier / Scizor / Delphox / Malamar / Metagross** — max win 95% · cheapest: 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Ho-Oh (Bare R0)<br>Escavalier (Bare R0)<br>Scizor (Spicy+10%·R0)<br>Delphox (Bare R0)<br>Malamar (Spicy+16.2%·R0)<br>Metagross (Spicy+20%·R0) | 9% | 5.77 | 11.2 | 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Ho-Oh (Bare R0)<br>Escavalier (R1)<br>Scizor (Bare R0)<br>Delphox (Bare R0)<br>Malamar (Bare R0)<br>Metagross (Bare R0) | 12% | 5.75 | 12 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Ho-Oh (Bare R0)<br>Escavalier (Spicy+20%·R1)<br>Scizor (Spicy+10%·R0)<br>Delphox (Dry+10%·R0)<br>Malamar (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1) | 71% | 4.25 | 11.7 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Ho-Oh (R1)<br>Escavalier (R1)<br>Scizor (R1)<br>Delphox (R1)<br>Malamar (Bare R0)<br>Metagross (R1) | 48% | 5 | 13 | 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Ho-Oh (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Delphox (Dry+20%·R1)<br>Malamar (Spicy+20%·R1)<br>Metagross (Spicy+20%·R1) | 95% | 2.44 | 9.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Ho-Oh (Bare R0)<br>Escavalier (Shiny +4%·R0 [Unova Shiny Dex ≥20%])<br>Scizor (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Delphox (Bare R0)<br>Malamar (Bare R0)<br>Metagross (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%]) | 8% | 5.84 | 11.5 | 0 Gems · 3 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 20% / Unova Shiny Dex 20%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 7 | Ho-Oh (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Scizor (Shiny +10%·Spicy+20%·R0 [Johto Shiny Dex ≥50%])<br>Delphox (Shiny +18%·Dry+20%·R0 [Kalos Shiny Dex ≥90%])<br>Malamar (Shiny +18%·Spicy+20%·R0 [Kalos Shiny Dex ≥90%])<br>Metagross (Shiny +10%·Spicy+20%·R0 [Hoenn Shiny Dex ≥50%]) | 60% | 4.17 | 11.3 | 0 Gems · 4 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Kalos Shiny Dex 90%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 8 | Ho-Oh (Bare R0)<br>Escavalier (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Scizor (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Delphox (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Malamar (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Metagross (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%]) | 39% | 5.03 | 13.3 | 0 Gems · 5 Shiny (Johto Shiny Dex 20% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 21: Hoopa / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 72% | 3.3 | 11.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1) | 100% | 0.4 | 9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 22: Hoopa Unbound / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 68% | 3.67 | 11.3 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 63% | 3.8 | 11.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (R1) | 73% | 2.99 | 10.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Skuntank (Bare R0) | 78% | 3.15 | 11.2 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1) | 100% | 0.5 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 23: Giratina (Origin Forme) / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 72% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 63% | 3.66 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Giratina (Origin Forme) (Dry+10%·R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Scizor (Spicy+10%·R0)<br>Malamar (Bare R0)<br>Skuntank (Spicy+10%·R0) | 63% | 3.81 | 10.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Natural Taste (0 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (R1) | 72% | 3.04 | 10.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Giratina (Origin Forme) (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 70% | 3.44 | 10.4 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 24: Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank / Scizor** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Spicy+10%·R0)<br>Scizor (Spicy+10%·R0) | 63% | 3.94 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 3 Natural Taste (0 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 58% | 4.2 | 11.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 71% | 3.76 | 11.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 53% | 4.12 | 11.1 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1)<br>Scizor (R1) | 100% | 0.93 | 9.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 25: Yveltal / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 61% | 3.74 | 10.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1) | 100% | 0.35 | 8.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 26: Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank / Golurk** — max win 100% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Golurk (Bare R0) | 59% | 4.05 | 11.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Golurk (Spicy+20%·R0) | 63% | 4.04 | 11.1 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (16 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Golurk (Bare R0) | 73% | 3.56 | 11.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1)<br>Golurk (R1) | 100% | 1.09 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Skuntank (Bare R0)<br>Golurk (Bare R0) | 57% | 4.09 | 11.2 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 27: Yveltal / Escavalier / Spiritomb / Mega Scizor / Skuntank / Scizor** — max win 86% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 54% | 4.2 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 49% | 4.39 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (R1)<br>Scizor (Bare R0) | 63% | 3.64 | 10.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 86% | 2.46 | 8.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Mega Scizor (Bare R0)<br>Skuntank (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Scizor (Bare R0) | 66% | 3.67 | 10.7 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 28: Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank / Honchkrow** — max win 65% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Honchkrow (Bare R0) | 48% | 4.46 | 11.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Scizor (Spicy+10%·R0)<br>Malamar (Spicy+10%·R0)<br>Skuntank (Bare R0)<br>Honchkrow (Spicy+16.2%·R0) | 65% | 3.86 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (8 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (R1)<br>Honchkrow (R1) | 64% | 3.71 | 10.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Skuntank (Bare R0)<br>Honchkrow (Bare R0) | 61% | 4.2 | 11.6 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 29: Hoopa Unbound / Escavalier / Spiritomb / Mega Scizor / Skuntank / Scizor** — max win 97% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 48% | 4.54 | 11.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+18.4%·R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 51% | 4.51 | 11.4 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (12 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (R1)<br>Scizor (Bare R0) | 64% | 3.77 | 11.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Skuntank (R1)<br>Scizor (R1) | 97% | 1.05 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Scizor (Bare R0) | 45% | 4.41 | 11.3 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 40%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 30: Yveltal / Escavalier / Spiritomb / Mega Scizor / Skuntank / Golurk** — max win 85% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Golurk (Bare R0) | 46% | 4.42 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 85% | 2.86 | 9.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Shiny +6%·R0 [Johto Shiny Dex ≥30%])<br>Skuntank (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Golurk (Bare R0) | 57% | 4.11 | 10.9 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 30% / Sinnoh Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 31: Hoopa Unbound / Escavalier / Spiritomb / Mega Scizor / Skuntank / Golurk** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Skuntank (Bare R0)<br>Golurk (Bare R0) | 46% | 4.65 | 11.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 79% | 3.16 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Hoopa Unbound (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Skuntank (R1)<br>Golurk (R1) | 100% | 1.52 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 32: Hoopa / Escavalier / Spiritomb / Mega Scizor / Malamar / Golurk** — max win 71% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Golurk (Bare R0) | 45% | 4.47 | 11.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 71% | 3.3 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 33: Hoopa / Escavalier / Spiritomb / Mega Scizor / Malamar / Scizor** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Scizor (Bare R0) | 44% | 4.6 | 11.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Scizor (R1) | 99% | 0.72 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 34: Genesect / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 74% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Genesect (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 43% | 4.62 | 11.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Genesect (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0) | 74% | 2.99 | 9.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 35: Victini / Escavalier / Spiritomb / Mega Scizor / Malamar / Skuntank** — max win 98% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Victini (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 42% | 4.37 | 11.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Victini (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+10%·R0)<br>Malamar (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0) | 72% | 3.24 | 10.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Victini (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0) | 87% | 2.27 | 9.6 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Victini (Bare R0)<br>Escavalier (R1)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (R1)<br>Skuntank (Bare R0) | 77% | 2.7 | 10.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Victini (R1)<br>Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1) | 98% | 0.66 | 9.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 6 | Victini (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%])<br>Mega Scizor (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Malamar (Bare R0)<br>Skuntank (Bare R0) | 74% | 3.24 | 11.3 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 50% / Sinnoh Shiny Dex 30%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 36: Yveltal / Spiritomb / Mega Scizor / Malamar / Skuntank / Scizor** — max win 96% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 36% | 4.82 | 11.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Scizor (Spicy+13.4%·R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 37% | 4.71 | 11.1 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | Yveltal (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (R1)<br>Skuntank (R1)<br>Scizor (Bare R0) | 65% | 3.55 | 11 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Yveltal (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1)<br>Scizor (R1) | 96% | 1.14 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Yveltal (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Shiny +4%·R0 [Johto Shiny Dex ≥20%]) | 49% | 4.3 | 11.2 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 20%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 37: Escavalier / Spiritomb / Mega Scizor / Malamar / Scizor / Golurk** — max win 26% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Scizor (Bare R0)<br>Golurk (Bare R0) | 26% | 5.06 | 11.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+
+**Squad 38: Hoopa Unbound / Spiritomb / Mega Scizor / Malamar / Skuntank / Scizor** — max win 66% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa Unbound (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 19% | 5.37 | 12.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Hoopa Unbound (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Bare R0)<br>Malamar (Bare R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+10%·R0) | 56% | 4.41 | 11.8 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (32 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 3 | Hoopa Unbound (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (R1)<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 59% | 3.99 | 12.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Hoopa Unbound (Bare R0)<br>Spiritomb (Bare R0)<br>Mega Scizor (Bare R0)<br>Malamar (Shiny +18%·R0 [Kalos Shiny Dex ≥90%])<br>Skuntank (Bare R0)<br>Scizor (Bare R0) | 66% | 3.37 | 11.9 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 90%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+#### Top teams (8)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Hoopa (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Bare R0)<br>Skuntank (Bare R0)<br>Scizor (Bare R0)<br>Malamar (Bare R0)<br>_1 Legendary_ | 61% | 3.96 | 11.5 | All Bare R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Spiritomb (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Golurk (Spicy+20%·R0)<br>Skuntank (Spicy+16.2%·R0)<br>_1 Legendary_ | 66% | 3.97 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 |
+| 3 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Spiritomb (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>Scizor (Spicy+10%·R0)<br>Malamar (Spicy+20%·R0)<br>_1 Legendary_ | 78% | 3.08 | 10.1 | 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 |
+| 4 | Yveltal (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0)<br>_1 Legendary_ | 83% | 2.86 | 8.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 5 | Victini (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Spiritomb (Spicy+20%·R0)<br>Mega Scizor (Spicy+20%·R0)<br>Malamar (Spicy+20%·R0)<br>Skuntank (Spicy+20%·R0)<br>_1 Legendary_ | 87% | 2.27 | 9.6 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 6 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Tyranitar (R1)<br>Golurk (R1)<br>Honchkrow (R1)<br>Skuntank (R1)<br>_0-Legend_ | 93% | 3.05 | 9.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste |
+| 7 | Escavalier (Spicy+20%·R1)<br>Spiritomb (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1)<br>Skuntank (Spicy+20%·R1)<br>_0-Legend_ | 98% | 2.1 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Escavalier (R1)<br>Spiritomb (R1)<br>Mega Scizor (R1)<br>Malamar (R1)<br>Skuntank (R1)<br>Golurk (R1)<br>_0-Legend_ | 100% | 1.09 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste |
 
 ### Elite II
 
@@ -1796,77 +3396,317 @@ Tuesday Rotation #6 / 8 · Requires Rayquaza · Location · Sky Pillar · Weathe
 
 ### Elite I
 
-**Minimum first-clear build:** 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · **Boss HP:** 18,630 · **Best win rate:** 98%
+**Minimum first-clear build:** 1 Mega · All Bare R0 · **Boss HP:** 18,630 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (29) — every tested build variant
 
-**Squad 1: White Kyurem / Aurorus / Glaceon / Weavile / Rotom (Frost Form) / Walrein** — max win 63% · cheapest: 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Dry+10%·R0) | 30% | 4.9 | 7.5 | 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
-| 2 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 30% | 4.98 | 7.6 | All Bare R0 · tier Bare R0 |
-| 3 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 52% | 4.24 | 7.6 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 4 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Rotom (Frost Form) (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Walrein (Bare R0) | 63% | 3.67 | 7.1 | 0 Gems · 3 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
-
-**Squad 2: Dialga / Aurorus / Avalugg / Beartic / Gigalith / Tyranitar** — max win 73% · cheapest: All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: White Kyurem / Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Walrein** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Dialga (Bare R0)<br>Aurorus (Bare R0)<br>Avalugg (Bare R0)<br>Beartic (Bare R0)<br>Gigalith (Bare R0)<br>Tyranitar (Bare R0) | 2% | 5.9 | 9.4 | All Bare R0 · tier Bare R0 |
-| 2 | Dialga (Dry+20%·R0)<br>Aurorus (Dry+20%·R1)<br>Avalugg (Spicy+20%·R1)<br>Beartic (Spicy+20%·R0)<br>Gigalith (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1) | 69% | 4.09 | 9.7 | 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 3 | Dialga (R1)<br>Aurorus (R2)<br>Avalugg (R2)<br>Beartic (R4)<br>Gigalith (R4)<br>Tyranitar (R1) | 59% | 4.28 | 10.4 | 14 Ranks / 28 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
-| 4 | Dialga (R1)<br>Aurorus (R1)<br>Avalugg (R1)<br>Beartic (R1)<br>Gigalith (R1)<br>Tyranitar (Shiny +20%·R1 [Johto Shiny Dex ≥100%]) | 73% | 3.95 | 10.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 100%) · 0 Taste · tier R1 |
+| 1 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 54% | 4.03 | 8.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 50% | 4.42 | 8.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | White Kyurem (Dry+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Dry+16.2%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Bare R0) | 68% | 3.36 | 7.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 4 | White Kyurem (Dry+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+16.2%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+10%·R0) | 67% | 3.8 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 5 | White Kyurem (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0) | 79% | 3.11 | 7.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 6 | White Kyurem (Bare R0)<br>Mega Tyranitar (Dry+20%·R0)<br>Glaceon (Dry+10%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Spicy+20%·R0) | 75% | 3.31 | 7.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 7 | White Kyurem (Dry+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Shiny +2%·Dry+16.2%·R0 [Kalos Shiny Dex ≥10%])<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+10%·R0) | 75% | 3.38 | 7.6 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 4 Taste (24 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 8 | White Kyurem (Dry+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Shiny +2%·Dry+16.2%·R0 [Kalos Shiny Dex ≥10%])<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Bare R0) | 65% | 3.61 | 7.9 | 1 Mega · 0 Gems · 1 Shiny (Kalos Shiny Dex 10%) · 4 Taste (24 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 9 | White Kyurem (R1)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 100% | 1.36 | 6.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 10 | White Kyurem (R1)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 99% | 1.14 | 6.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
 
-**Squad 3: White Kyurem / Mega Tyranitar / Aurorus / Glaceon / Weavile / Vanilluxe** — max win 65% · cheapest: 1 Mega · All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0) | 30% | 4.93 | 7.9 | 1 Mega · All Bare R0 · tier Bare R0 |
-| 2 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+10%·R0)<br>Vanilluxe (Dry+18.4%·R0) | 44% | 4.35 | 7.4 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (28 cubes) · 2 Bare R0 · tier Taste·R0 |
-| 3 | White Kyurem (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Vanilluxe (Dry+20%·R0) | 65% | 3.74 | 6.7 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
-| 4 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (R1)<br>Vanilluxe (R1) | 55% | 3.92 | 7.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 5 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Vanilluxe (Bare R0) | 52% | 4.14 | 7.6 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
-
-**Squad 4: White Kyurem / Aurorus / Glaceon / Weavile / Vanilluxe / Rotom (Frost Form)** — max win 98% · cheapest: 0 Gems · 0 Shiny · 1 Taste (12 cubes) · 5 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: White Kyurem / Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Beartic** — max win 54% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Dry+18.4%·R0) | 33% | 4.81 | 7.3 | 0 Gems · 0 Shiny · 1 Taste (12 cubes) · 5 Bare R0 · tier Taste·R0 |
-| 2 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (Bare R0) | 46% | 4.55 | 7.5 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | White Kyurem (Bare R0)<br>Aurorus (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 44% | 4.48 | 7.3 | 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-| 4 | White Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 98% | 1.63 | 5.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 1 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Beartic (Bare R0) | 54% | 4.2 | 8.2 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Beartic (Bare R0) | 38% | 4.73 | 8.9 | 1 Mega · All Bare R0 · tier Bare R0 |
 
-**Squad 5: Black Kyurem / Aurorus / Glaceon / Weavile / Vanilluxe / Rotom (Frost Form)** — max win 96% · cheapest: 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 3: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Lapras** — max win 53% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Black Kyurem (Spicy+10%·R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Dry+18.4%·R0) | 35% | 4.84 | 7.4 | 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · tier Taste·R0 |
-| 2 | Black Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (Bare R0) | 45% | 4.43 | 7.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | Black Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 25% | 5.08 | 7.6 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-| 4 | Black Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 96% | 1.9 | 6.2 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Lapras (Bare R0) | 53% | 3.84 | 7.7 | All Bare R0 · tier Bare R0 |
 
-**Squad 6: Glaceon / Weavile / Vanilluxe / Rotom (Frost Form) / Mega Glalie / Walrein** — max win 92% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 4: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Probopass** — max win 85% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Mega Glalie (Bare R0)<br>Walrein (Bare R0) | 27% | 5.14 | 7.3 | 1 Mega · All Bare R0 · tier Bare R0 |
-| 2 | Glaceon (Dry+10%·R0)<br>Weavile (Bare R0)<br>Vanilluxe (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Mega Glalie (Dry+10%·R0)<br>Walrein (Dry+20%·R0) | 43% | 4.22 | 6.7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 3 | Glaceon (R1)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Mega Glalie (Bare R0)<br>Walrein (R1) | 44% | 4.27 | 7.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
-| 4 | Glaceon (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rotom (Frost Form) (Dry+20%·R1)<br>Mega Glalie (Dry+20%·R1)<br>Walrein (Dry+20%·R1) | 92% | 1.92 | 5.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Probopass (Bare R0) | 50% | 4.25 | 10.6 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Probopass (Dry+16.2%·R0) | 47% | 4.27 | 10.4 | 0 Gems · 0 Shiny · 2 Taste (8 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Probopass (R1) | 53% | 4.29 | 12 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Probopass (Dry+20%·R0) | 85% | 2.76 | 7.9 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
 
-#### Top teams (8)
+**Squad 5: White Kyurem / Glaceon / Walrein / Mega Tyranitar / Aurorus / Vanilluxe** — max win 70% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Dry+10%·R0) | 30% | 4.9 | 7.5 | 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 |
-| 2 | Black Kyurem (Spicy+10%·R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Dry+18.4%·R0) | 35% | 4.84 | 7.4 | 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 |
-| 3 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+10%·R0)<br>Vanilluxe (Dry+18.4%·R0) | 44% | 4.35 | 7.4 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (28 cubes) · 2 Bare R0 |
-| 4 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (Bare R0) | 46% | 4.55 | 7.5 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 |
-| 5 | White Kyurem (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Vanilluxe (Dry+20%·R0) | 65% | 3.74 | 6.7 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
-| 6 | Dialga (Dry+20%·R0)<br>Aurorus (Dry+20%·R1)<br>Avalugg (Spicy+20%·R1)<br>Beartic (Spicy+20%·R0)<br>Gigalith (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1) | 69% | 4.09 | 9.7 | 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 7 | Glaceon (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rotom (Frost Form) (Dry+20%·R1)<br>Mega Glalie (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>_0-Legend_ | 92% | 1.92 | 5.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
-| 8 | White Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 98% | 1.63 | 5.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste |
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 47% | 4.38 | 8.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 45% | 4.28 | 8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Vanilluxe (Bare R0) | 44% | 4.35 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 4 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Vanilluxe (Bare R0) | 41% | 4.42 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 1 Natural Taste (0 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 5 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (R1) | 54% | 3.93 | 7.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 6 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (R1) | 53% | 4 | 7.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 7 | White Kyurem (Bare R0)<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Mega Tyranitar (Bare R0)<br>Aurorus (Shiny +10%·R0 [Kalos Shiny Dex ≥50%])<br>Vanilluxe (Bare R0) | 70% | 3.2 | 7.6 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 8 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Aurorus (Shiny +10%·R0 [Kalos Shiny Dex ≥50%])<br>Vanilluxe (Bare R0) | 67% | 3.49 | 7.8 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 6: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Tyranitar** — max win 79% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Tyranitar (Bare R0) | 46% | 4.03 | 8 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Tyranitar (Spicy+20%·R0) | 79% | 3.2 | 6.9 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 7: White Kyurem / Aurorus / Glaceon / Weavile / Rotom (Frost Form) / Walrein** — max win 99% · cheapest: 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Dry+10%·R0) | 43% | 4.34 | 7.3 | 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Bare R0) | 41% | 4.44 | 7.2 | 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 38% | 4.7 | 7.5 | All Bare R0 · tier Bare R0 |
+| 4 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 36% | 4.78 | 7.7 | All Bare R0 · tier Bare R0 |
+| 5 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (R1) | 53% | 4.14 | 7.2 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 6 | White Kyurem (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Spicy+20%·R0) | 77% | 3.19 | 6.4 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 7 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 65% | 3.86 | 7.5 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 8 | White Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 99% | 1.31 | 5.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 9 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Rotom (Frost Form) (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Walrein (Bare R0) | 63% | 3.85 | 7.1 | 0 Gems · 3 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 8: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Glalie** — max win 98% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Glalie (Bare R0) | 40% | 4.5 | 7.7 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Dry+10%·R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Dry+20%·R0)<br>Glalie (Dry+18.4%·R0) | 58% | 3.84 | 7.2 | 0 Gems · 0 Shiny · 5 Taste (28 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (R1)<br>Glalie (R1) | 65% | 3.4 | 7.5 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | White Kyurem (Bare R0)<br>Glaceon (Shiny +6%·R0 [Sinnoh Shiny Dex ≥30%])<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Glalie (Bare R0) | 39% | 4.49 | 7.8 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 30%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | White Kyurem (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Glalie (R1) | 98% | 1.62 | 6.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 9: Black Kyurem / Mega Tyranitar / Glaceon / Walrein / Aurorus / Vanilluxe** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 39% | 4.4 | 8.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Black Kyurem (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Vanilluxe (Bare R0) | 37% | 4.45 | 8 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | Black Kyurem (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Vanilluxe (Bare R0) | 37% | 4.64 | 8 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 4 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 36% | 4.5 | 8.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 5 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (R1) | 39% | 4.45 | 8.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 6 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (R1) | 36% | 4.47 | 8.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 7 | Black Kyurem (R1)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1) | 100% | 1.91 | 6.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 8 | Black Kyurem (R1)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1) | 97% | 1.92 | 6.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 9 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%])<br>Walrein (Bare R0)<br>Aurorus (Shiny +12%·R0 [Kalos Shiny Dex ≥60%])<br>Vanilluxe (Bare R0) | 43% | 4.38 | 8.3 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 20% / Kalos Shiny Dex 60%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 10 | Black Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%])<br>Aurorus (Shiny +12%·R0 [Kalos Shiny Dex ≥60%])<br>Vanilluxe (Bare R0) | 39% | 4.54 | 8.7 | 1 Mega · 0 Gems · 2 Shiny (Hoenn Shiny Dex 20% / Kalos Shiny Dex 60%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Beartic** — max win 97% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Beartic (Bare R0) | 39% | 4.39 | 7.5 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Beartic (Spicy+13.4%·R0) | 41% | 4.56 | 7.4 | 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Beartic (R1) | 45% | 4.29 | 7.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Beartic (Spicy+20%·R0) | 73% | 3.2 | 6.6 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | White Kyurem (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Beartic (R1) | 97% | 1.48 | 6.1 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 6 | White Kyurem (Bare R0)<br>Glaceon (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Aurorus (Shiny +10%·R0 [Kalos Shiny Dex ≥50%])<br>Rotom (Frost Form) (Shiny +8%·R0 [Sinnoh Shiny Dex ≥40%])<br>Walrein (Bare R0)<br>Beartic (Bare R0) | 56% | 4.06 | 7.7 | 0 Gems · 3 Shiny (Sinnoh Shiny Dex 40% / Kalos Shiny Dex 50%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 11: Glaceon / Walrein / Mega Tyranitar / Aurorus / Vanilluxe / Rampardos** — max win 100% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rampardos (Bare R0) | 37% | 4.74 | 8.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rampardos (Bare R0) | 29% | 5.1 | 8.9 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Glaceon (Spicy+20%·R0)<br>Walrein (Dry+20%·R0)<br>Mega Tyranitar (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Vanilluxe (Dry+20%·R0)<br>Rampardos (Spicy+20%·R0) | 47% | 3.99 | 7.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Glaceon (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Vanilluxe (Dry+20%·R0)<br>Rampardos (Spicy+20%·R0) | 44% | 4.01 | 7.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 5 | Glaceon (Bare R0)<br>Walrein (R1)<br>Mega Tyranitar (Bare R0)<br>Aurorus (R1)<br>Vanilluxe (R1)<br>Rampardos (R1) | 54% | 3.95 | 8.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 6 | Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (R1)<br>Aurorus (R1)<br>Vanilluxe (R1)<br>Rampardos (R1) | 53% | 3.77 | 8.6 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 7 | Glaceon (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Aurorus (Dry+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rampardos (Spicy+20%·R1) | 100% | 1.56 | 6.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 8 | Glaceon (Spicy+20%·R1)<br>Walrein (Dry+20%·R1)<br>Mega Tyranitar (Dry+20%·R1)<br>Aurorus (Dry+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rampardos (Spicy+20%·R1) | 99% | 1.33 | 6.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 9 | Glaceon (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%])<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Vanilluxe (Bare R0)<br>Rampardos (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%]) | 55% | 3.7 | 8.5 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 80%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+| 10 | Glaceon (Bare R0)<br>Walrein (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%])<br>Mega Tyranitar (Bare R0)<br>Aurorus (Shiny +16%·R0 [Kalos Shiny Dex ≥80%])<br>Vanilluxe (Bare R0)<br>Rampardos (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%]) | 55% | 3.79 | 8.6 | 1 Mega · 0 Gems · 3 Shiny (Sinnoh Shiny Dex 80% / Kalos Shiny Dex 80%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 12: Articuno / Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Walrein** — max win 90% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Dry+10%·R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Dry+10%·R0) | 36% | 4.56 | 9.2 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0) | 29% | 5.01 | 9.2 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 67% | 3.42 | 9.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Articuno (R1)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1) | 90% | 2.11 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Articuno (Bare R0)<br>Mega Tyranitar (Shiny +2%·R0 [Johto Shiny Dex ≥10%])<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%]) | 44% | 4.13 | 9.2 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 10% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Dialga / Mega Tyranitar / Glaceon / Walrein / Aurorus / Vanilluxe** — max win 69% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 36% | 4.64 | 9.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 32% | 5.05 | 9.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Dialga (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Spicy+10%·R0)<br>Aurorus (Dry+13.4%·R0)<br>Vanilluxe (Bare R0) | 35% | 4.54 | 9 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 4 | Dialga (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Dry+13.4%·R0)<br>Vanilluxe (Bare R0) | 33% | 4.84 | 9.4 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 5 | Dialga (Dry+20%·R0)<br>Mega Tyranitar (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Walrein (Spicy+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Vanilluxe (Dry+20%·R0) | 55% | 3.78 | 8.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 6 | Dialga (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Vanilluxe (Dry+20%·R0) | 54% | 3.91 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 7 | Dialga (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1) | 69% | 3.24 | 8.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 8 | Dialga (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (R1)<br>Walrein (Bare R0)<br>Aurorus (R1)<br>Vanilluxe (R1) | 56% | 3.88 | 8.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 9 | Dialga (Bare R0)<br>Mega Tyranitar (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%])<br>Glaceon (Bare R0)<br>Walrein (Shiny +6%·R0 [Johto Shiny Dex ≥30%])<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 35% | 4.86 | 9.5 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 30% / Sinnoh Shiny Dex 10%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 10 | Dialga (Bare R0)<br>Mega Tyranitar (Shiny +6%·R0 [Johto Shiny Dex ≥30%])<br>Glaceon (Shiny +2%·R0 [Sinnoh Shiny Dex ≥10%])<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0) | 32% | 4.88 | 9.4 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 30% / Sinnoh Shiny Dex 10%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 14: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Mamoswine** — max win 78% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Mamoswine (Bare R0) | 36% | 4.73 | 7.6 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Dry+10%·R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Mamoswine (Spicy+20%·R0) | 49% | 4.29 | 7.3 | 0 Gems · 0 Shiny · 2 Taste (16 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Mamoswine (Spicy+20%·R0) | 78% | 3.35 | 6.7 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Mamoswine (Bare R0) | 58% | 3.98 | 7.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+
+**Squad 15: Mega Tyranitar / Glaceon / Walrein / Aurorus / Vanilluxe / Rotom (Frost Form)** — max win 97% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 36% | 4.63 | 9.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 20% | 5.34 | 9.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (Spicy+20%·R0)<br>Aurorus (Dry+10%·R0)<br>Vanilluxe (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+20%·R0) | 37% | 4.49 | 8.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (32 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 4 | Mega Tyranitar (Spicy+10%·R0)<br>Glaceon (Dry+13.4%·R0)<br>Walrein (Bare R0)<br>Aurorus (Dry+20%·R0)<br>Vanilluxe (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0) | 48% | 4.06 | 8.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (52 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 5 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (R1) | 59% | 3.92 | 9.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 6 | Mega Tyranitar (Bare R0)<br>Glaceon (R1)<br>Walrein (Bare R0)<br>Aurorus (R1)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (R1) | 57% | 3.92 | 9.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 7 | Mega Tyranitar (R1)<br>Glaceon (R1)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 97% | 2.11 | 8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 8 | Mega Tyranitar (R1)<br>Glaceon (R1)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 89% | 2.43 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 9 | Mega Tyranitar (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Glaceon (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 54% | 3.8 | 9.3 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+| 10 | Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%]) | 51% | 4.11 | 9.2 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 16: White Kyurem / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Rampardos** — max win 79% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Rampardos (Bare R0) | 34% | 4.76 | 7.7 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Rampardos (Spicy+20%·R0) | 79% | 2.85 | 6.6 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | White Kyurem (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Rampardos (Bare R0) | 66% | 3.8 | 7.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+
+**Squad 17: Dialga / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Mega Tyranitar** — max win 60% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0) | 33% | 4.87 | 9.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Bare R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0) | 35% | 4.5 | 9.2 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Dialga (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0) | 59% | 3.67 | 8.7 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Dialga (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Mega Tyranitar (R1) | 60% | 3.79 | 10 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Dialga (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Shiny +14%·R0 [Kalos Shiny Dex ≥70%])<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Shiny +14%·R0 [Johto Shiny Dex ≥70%]) | 58% | 3.99 | 10.2 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 70% / Kalos Shiny Dex 70%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Articuno / Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Lapras** — max win 32% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Lapras (Bare R0) | 32% | 4.83 | 9.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+
+**Squad 19: Articuno / Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Weavile** — max win 86% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Weavile (Bare R0) | 31% | 4.96 | 9.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (Bare R0)<br>Weavile (Bare R0) | 57% | 4.08 | 9.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Articuno (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Glaceon (R1)<br>Aurorus (Dry+10%·R1)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Weavile (Spicy+20%·R0) | 59% | 3.98 | 8.8 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (16 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Articuno (Bare R0)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Weavile (R1) | 86% | 3.03 | 8.5 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Articuno (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Shiny +14%·R0 [Sinnoh Shiny Dex ≥70%])<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Shiny +14%·R0 [Sinnoh Shiny Dex ≥70%])<br>Weavile (Bare R0) | 38% | 4.58 | 9.1 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 70%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 20: White Kyurem / Mega Tyranitar / Aurorus / Glaceon / Weavile / Vanilluxe** — max win 70% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0) | 30% | 4.91 | 8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+10%·R0)<br>Vanilluxe (Dry+18.4%·R0) | 43% | 4.61 | 7.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (28 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Dry+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Vanilluxe (Dry+20%·R0) | 70% | 3.75 | 7 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (R1)<br>Vanilluxe (R1) | 58% | 4.05 | 7.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R0 [Sinnoh Shiny Dex ≥50%])<br>Vanilluxe (Bare R0) | 48% | 4.46 | 7.9 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 21: Regice / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Mega Tyranitar** — max win 28% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Regice (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Mega Tyranitar (Bare R0) | 28% | 4.98 | 9.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+
+**Squad 22: Walrein / Mega Tyranitar / Aurorus / Vanilluxe / Rotom (Frost Form) / Beartic** — max win 22% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Walrein (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Aurorus (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Beartic (Bare R0) | 22% | 5.27 | 9.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+
+**Squad 23: Mega Tyranitar / Glaceon / Aurorus / Rotom (Frost Form) / Walrein / Tyranitar** — max win 96% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Tyranitar (Bare R0) | 22% | 5.26 | 10 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>Tyranitar (Bare R0) | 14% | 5.54 | 10.2 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Mega Tyranitar (Spicy+10%·R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Dry+18.4%·R0)<br>Tyranitar (Spicy+10%·R0) | 31% | 4.93 | 9.6 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (12 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 4 | Mega Tyranitar (Bare R0)<br>Glaceon (Dry+10%·R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Spicy+20%·R0)<br>Tyranitar (Spicy+10%·R0) | 25% | 5.1 | 9.8 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (16 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 5 | Mega Tyranitar (Spicy+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Dry+10%·R0)<br>Tyranitar (Spicy+10%·R0) | 49% | 4.03 | 9.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · tier Taste·R0 |
+| 6 | Mega Tyranitar (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+10%·R0)<br>Walrein (Spicy+20%·R0)<br>Tyranitar (Spicy+10%·R0) | 37% | 4.55 | 9.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · tier Taste·R0 |
+| 7 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (R1)<br>Tyranitar (Bare R0) | 39% | 4.52 | 9.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 8 | Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (R1)<br>Walrein (Bare R0)<br>Tyranitar (Bare R0) | 29% | 4.89 | 9.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 9 | Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Tyranitar (R1) | 96% | 2.2 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 10 | Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Walrein (R1)<br>Tyranitar (R1) | 94% | 1.87 | 8.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 24: White Kyurem / Aurorus / Avalugg / Beartic / Gigalith / Mega Tyranitar** — max win 75% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Avalugg (Bare R0)<br>Beartic (Bare R0)<br>Gigalith (Bare R0)<br>Mega Tyranitar (Bare R0) | 12% | 5.58 | 8.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Avalugg (Spicy+20%·R0)<br>Beartic (Bare R0)<br>Gigalith (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0) | 24% | 5.17 | 8.7 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (48 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 3 | White Kyurem (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Avalugg (Spicy+20%·R0)<br>Beartic (Spicy+20%·R0)<br>Gigalith (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0) | 53% | 4.41 | 7.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | White Kyurem (Bare R0)<br>Aurorus (R1)<br>Avalugg (R1)<br>Beartic (R1)<br>Gigalith (R1)<br>Mega Tyranitar (R1) | 75% | 3.75 | 9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 25: Dialga / Aurorus / Avalugg / Beartic / Gigalith / Mega Tyranitar** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Aurorus (Bare R0)<br>Avalugg (Bare R0)<br>Beartic (Bare R0)<br>Gigalith (Bare R0)<br>Mega Tyranitar (Bare R0) | 3% | 5.9 | 10.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Dry+10%·R0)<br>Aurorus (Dry+20%·R1)<br>Avalugg (Spicy+20%·R0)<br>Beartic (Spicy+10%·R1)<br>Gigalith (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R1) | 60% | 4.33 | 9.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 3 | Dialga (R1)<br>Aurorus (R1)<br>Avalugg (R1)<br>Beartic (R1)<br>Gigalith (R1)<br>Mega Tyranitar (R1) | 79% | 3.77 | 10.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Dialga (Dry+20%·R1)<br>Aurorus (Dry+20%·R1)<br>Avalugg (Spicy+20%·R1)<br>Beartic (Spicy+20%·R1)<br>Gigalith (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1) | 99% | 2.16 | 8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Dialga (R1)<br>Aurorus (R1)<br>Avalugg (R1)<br>Beartic (R1)<br>Gigalith (Bare R0)<br>Mega Tyranitar (R2) | 54% | 4.42 | 11.1 | 1 Mega · 6 Ranks / 7 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R2 |
+
+**Squad 26: White Kyurem / Aurorus / Glaceon / Weavile / Vanilluxe / Rotom (Frost Form)** — max win 99% · cheapest: 0 Gems · 0 Shiny · 1 Taste (12 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Dry+18.4%·R0) | 46% | 4.43 | 7.2 | 0 Gems · 0 Shiny · 1 Taste (12 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | White Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (Bare R0) | 37% | 4.61 | 7.4 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | White Kyurem (Bare R0)<br>Aurorus (Shiny +4%·R0 [Kalos Shiny Dex ≥20%])<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 32% | 4.86 | 7.5 | 0 Gems · 1 Shiny (Kalos Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | White Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 99% | 2.05 | 5.9 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 27: Black Kyurem / Aurorus / Glaceon / Weavile / Vanilluxe / Rotom (Frost Form)** — max win 98% · cheapest: 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Spicy+10%·R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Dry+18.4%·R0) | 38% | 4.74 | 7.5 | 0 Gems · 0 Shiny · 2 Taste (12 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Black Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (Bare R0) | 33% | 4.67 | 7.7 | 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Black Kyurem (Bare R0)<br>Aurorus (Bare R0)<br>Glaceon (Bare R0)<br>Weavile (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0) | 26% | 5.05 | 7.7 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Black Kyurem (R1)<br>Aurorus (R1)<br>Glaceon (R1)<br>Weavile (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1) | 98% | 1.87 | 6.3 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 28: Glaceon / Weavile / Vanilluxe / Rotom (Frost Form) / Mega Glalie / Walrein** — max win 97% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Glaceon (Bare R0)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Mega Glalie (Bare R0)<br>Walrein (Bare R0) | 23% | 5.38 | 7.3 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Glaceon (Dry+10%·R0)<br>Weavile (Bare R0)<br>Vanilluxe (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Mega Glalie (Dry+10%·R0)<br>Walrein (Dry+20%·R0) | 42% | 4.17 | 6.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Glaceon (R1)<br>Weavile (Bare R0)<br>Vanilluxe (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Mega Glalie (Bare R0)<br>Walrein (R1) | 49% | 4.12 | 7.4 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Glaceon (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rotom (Frost Form) (Dry+20%·R1)<br>Mega Glalie (Dry+20%·R1)<br>Walrein (Dry+20%·R1) | 97% | 1.32 | 5.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 29: Dialga / Aurorus / Avalugg / Beartic / Gigalith / Tyranitar** — max win 70% · cheapest: 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+20%·R0)<br>Aurorus (Dry+20%·R1)<br>Avalugg (Spicy+20%·R1)<br>Beartic (Spicy+20%·R0)<br>Gigalith (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1) | 66% | 3.9 | 9.2 | 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Dialga (R1)<br>Aurorus (R2)<br>Avalugg (R2)<br>Beartic (R4)<br>Gigalith (R4)<br>Tyranitar (R1) | 65% | 3.99 | 10.3 | 14 Ranks / 28 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R4 |
+| 3 | Dialga (R1)<br>Aurorus (R1)<br>Avalugg (R1)<br>Beartic (R1)<br>Gigalith (R1)<br>Tyranitar (Shiny +20%·R1 [Johto Shiny Dex ≥100%]) | 70% | 3.87 | 10.9 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 100%) · 0 Taste · tier R1 |
+
+#### Top teams (7)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Glaceon (Bare R0)<br>Aurorus (Bare R0)<br>Rotom (Frost Form) (Bare R0)<br>Walrein (Bare R0)<br>_1 Legendary_ | 54% | 4.03 | 8.3 | 1 Mega · All Bare R0 |
+| 2 | White Kyurem (Dry+10%·R0)<br>Glaceon (Bare R0)<br>Aurorus (Dry+16.2%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+10%·R0)<br>Mega Tyranitar (Bare R0)<br>_1 Legendary_ | 68% | 3.36 | 7.7 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (24 cubes) · 2 Bare R0 |
+| 3 | White Kyurem (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+10%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>_1 Legendary_ | 79% | 3.11 | 7.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
+| 4 | White Kyurem (Dry+20%·R0)<br>Glaceon (Dry+20%·R0)<br>Aurorus (Dry+20%·R0)<br>Rotom (Frost Form) (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Probopass (Dry+20%·R0)<br>_1 Legendary_ | 85% | 2.76 | 7.9 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 5 | Articuno (Bare R0)<br>Mega Tyranitar (R1)<br>Glaceon (R1)<br>Aurorus (R1)<br>Rotom (Frost Form) (R1)<br>Weavile (R1)<br>_1 Legendary_ | 86% | 3.03 | 8.5 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 |
+| 6 | Mega Tyranitar (R1)<br>Glaceon (R1)<br>Walrein (R1)<br>Aurorus (R1)<br>Vanilluxe (R1)<br>Rotom (Frost Form) (R1)<br>_0-Legend_ | 97% | 2.11 | 8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste |
+| 7 | Glaceon (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Aurorus (Dry+20%·R1)<br>Vanilluxe (Dry+20%·R1)<br>Rampardos (Spicy+20%·R1)<br>_0-Legend_ | 100% | 1.56 | 6.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -2171,72 +4011,355 @@ Tuesday Rotation #7 / 8 · Requires Latios · Location · Southern Island · Wea
 
 ### Elite I
 
-**Minimum first-clear build:** 1 Mega · All Bare R0 · **Boss HP:** 15,693 · **Best win rate:** 97%
+**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · **Boss HP:** 15,693 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (33) — every tested build variant
 
-**Squad 1: Black Kyurem / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 96% · cheapest: 1 Mega · All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Bare R0) | 9% | 5.74 | 10.3 | 1 Mega · All Bare R0 · tier Bare R0 |
-| 2 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (Bare R0)<br>Weavile (R1) | 43% | 4.72 | 11.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
-| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 96% | 2.04 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 24% | 5.19 | 9.7 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
-
-**Squad 2: White Kyurem / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 90% · cheapest: All Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 84% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0) | 4% | 5.9 | 9.8 | All Bare R0 · tier Bare R0 |
-| 2 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Weavile (R1) | 13% | 5.53 | 11.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | White Kyurem (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 90% | 3.07 | 8.6 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | White Kyurem (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 18% | 5.44 | 9.4 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 6 Taste (64 cubes) · tier Shiny·R0 |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+10%·R0) | 16% | 5.59 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0) | 23% | 5.39 | 10.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Shiny +4%·R0 [Hoenn Shiny Dex ≥20%]) | 14% | 5.52 | 11.2 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 20%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 4 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1) | 84% | 2.4 | 9.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
 
-**Squad 3: Dialga / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 97% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Bare R0) | 34% | 5.16 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
-| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 17% | 5.48 | 10.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
-| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 97% | 1.7 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-
-**Squad 4: Yveltal / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 86% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 2: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk** — max win 100% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+13.4%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0) | 15% | 5.64 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · tier Taste·R0 |
-| 2 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (R1) | 20% | 5.51 | 10.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (R1) | 50% | 4.43 | 11 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
-| 4 | Yveltal (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 86% | 2.31 | 8.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0) | 13% | 5.54 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0) | 10% | 5.71 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Dialga (Dry+10%·R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0) | 29% | 5.07 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 4 | Dialga (Dry+10%·R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Spicy+20%·R0)<br>Golurk (Dry+20%·R0) | 27% | 5.17 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 5 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1) | 56% | 4.3 | 11.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 6 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Golurk (Bare R0) | 50% | 4.5 | 11.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 7 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Golurk (R1) | 82% | 2.86 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 8 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Golurk (R1) | 75% | 3.19 | 10.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 9 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Spicy+20%·R1)<br>Golurk (Dry+20%·R1) | 100% | 1.7 | 8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 10 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1) | 98% | 1.66 | 8.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-**Squad 5: Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile / Scizor** — max win 63% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 13% | 5.63 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier Taste·R0 |
-| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (Bare R0)<br>Scizor (R1) | 25% | 5.31 | 11.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 63% | 3.8 | 9.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R1 |
-| 4 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (R1)<br>Scizor (Bare R0) | 57% | 4.16 | 11.1 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 5 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%])<br>Scizor (Bare R0) | 9% | 5.66 | 10.7 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
-
-**Squad 6: Escavalier / Gardevoir / Tyranitar / Bisharp / Florges / Golurk** — max win 94% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 3: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor** — max win 78% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Escavalier (R1)<br>Gardevoir (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Florges (R1)<br>Golurk (R1) | 10% | 5.82 | 11.9 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 2 | Escavalier (R1)<br>Gardevoir (R1)<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (R1)<br>Florges (R1)<br>Golurk (Bare R0) | 48% | 4.5 | 12 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Escavalier (Spicy+20%·R5)<br>Gardevoir (Dry+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>Florges (Dry+20%·R5)<br>Golurk (Spicy+20%·R5) | 94% | 1.89 | 8.8 | 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0) | 10% | 5.64 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0) | 32% | 4.8 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0) | 28% | 5.31 | 11.3 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Scizor (R1) | 78% | 2.65 | 10 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
 
-#### Top teams (5)
+**Squad 4: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Florges** — max win 73% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Bare R0) | 9% | 5.74 | 10.3 | 1 Mega · All Bare R0 |
-| 2 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Bare R0) | 34% | 5.16 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
-| 3 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (Bare R0)<br>Weavile (R1) | 43% | 4.72 | 11.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 |
-| 4 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1)<br>_0-Legend_ | 63% | 3.8 | 9.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) |
-| 5 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 97% | 1.7 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Florges (Bare R0) | 9% | 5.74 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Florges (Dry+20%·R0) | 28% | 5.09 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Dialga (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Florges (Dry+20%·R0) | 38% | 4.78 | 10 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Gardevoir (R1)<br>Florges (Bare R0) | 54% | 4.29 | 11.7 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Florges (R1) | 73% | 2.88 | 10.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 5: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Pangoro** — max win 99% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Pangoro (Bare R0) | 9% | 5.77 | 11.1 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Gardevoir (R1)<br>Pangoro (Bare R0) | 35% | 4.91 | 11.9 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Pangoro (Spicy+20%·R1) | 99% | 1.66 | 8.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Bisharp (Bare R0)<br>Gardevoir (Shiny +14%·R0 [Hoenn Shiny Dex ≥70%])<br>Pangoro (Bare R0) | 30% | 5.14 | 11.7 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 70%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+
+**Squad 6: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Scizor** — max win 76% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0) | 8% | 5.72 | 10.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Dialga (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0) | 43% | 4.53 | 9.6 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 3 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Scizor (Spicy+20%·R1) | 43% | 4.64 | 10.1 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Dialga (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Gardevoir (R1)<br>Scizor (R1) | 76% | 2.76 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+
+**Squad 7: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Scizor** — max win 99% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Scizor (Bare R0) | 8% | 5.78 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Scizor (Bare R0) | 5% | 5.83 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 21% | 5.42 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 4 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 18% | 5.46 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 5 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 35% | 4.94 | 9.9 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 6 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 32% | 4.97 | 10.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 7 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Scizor (Bare R0) | 29% | 5.14 | 11.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 8 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Scizor (R1) | 27% | 5.34 | 11.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 9 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R1)<br>Scizor (Spicy+20%·R0) | 57% | 4.01 | 9.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 10 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 99% | 1.51 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 8: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Honchkrow** — max win 94% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0) | 8% | 5.75 | 10.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 29% | 5.29 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Honchkrow (R1) | 65% | 4.01 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Escavalier (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%])<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Shiny +8%·Spicy+20%·R0 [Unova Shiny Dex ≥40%])<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Honchkrow (Spicy+20%·R0) | 37% | 5.03 | 10.6 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 40%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Honchkrow (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 94% | 2.25 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 9: Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Scizor / Golurk** — max win 91% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Golurk (Bare R0) | 7% | 5.7 | 10.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Golurk (Bare R0) | 2% | 5.9 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 30% | 5.04 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Golurk (Spicy+20%·R0) | 27% | 5.26 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 5 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Scizor (Bare R0)<br>Golurk (R1) | 55% | 4.53 | 11.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 6 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Scizor (R1)<br>Golurk (Bare R0) | 46% | 4.58 | 11.4 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 7 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 91% | 1.98 | 8.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 8 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 85% | 2.52 | 9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 10: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Metagross** — max win 99% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Metagross (Bare R0) | 7% | 5.81 | 12.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Golurk (R1)<br>Metagross (Bare R0) | 17% | 5.56 | 12.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R1)<br>Metagross (Spicy+20%·R0) | 51% | 4.31 | 11 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Gardevoir (R1)<br>Golurk (R1)<br>Metagross (R1) | 36% | 4.88 | 13.2 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 5 | Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +2%·Spicy+20%·R0 [Unova Shiny Dex ≥10%])<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Metagross (Spicy+20%·R0) | 32% | 5 | 11.7 | 1 Mega · 0 Gems · 2 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 10%) · 4 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+| 6 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Metagross (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 99% | 1.68 | 9.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 11: Black Kyurem / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 97% · cheapest: 1 Mega · All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Bare R0) | 7% | 5.81 | 10.4 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Black Kyurem (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (Bare R0)<br>Weavile (R1) | 50% | 4.49 | 11.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 97% | 2.22 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Black Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 22% | 5.31 | 9.9 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 4 Taste (48 cubes) · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 12: Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Scizor / Pangoro** — max win 79% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Pangoro (Bare R0) | 6% | 5.79 | 10.7 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Dry+13.4%·R0)<br>Scizor (Spicy+20%·R0)<br>Pangoro (Bare R0) | 22% | 5.51 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Scizor (R1)<br>Pangoro (Bare R0) | 37% | 5.06 | 12.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1) | 79% | 2.54 | 9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 13: White Kyurem / Escavalier / Gardevoir / Bisharp / Tyranitar / Weavile** — max win 90% · cheapest: All Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Weavile (Bare R0) | 5% | 5.89 | 9.8 | All Bare R0 · tier Bare R0 |
+| 2 | White Kyurem (Bare R0)<br>Escavalier (Bare R0)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Weavile (R1) | 17% | 5.52 | 11.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | White Kyurem (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 90% | 3.11 | 8.6 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | White Kyurem (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Weavile (Shiny +16%·Spicy+20%·R0 [Sinnoh Shiny Dex ≥80%]) | 18% | 5.44 | 9.3 | 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 6 Taste (64 cubes) · tier Shiny·R0 |
+
+**Squad 14: Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir / Golurk** — max win 92% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0) | 4% | 5.88 | 10.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0) | 4% | 5.87 | 10.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 3 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Spicy+20%·R0)<br>Golurk (Dry+20%·R0) | 18% | 5.55 | 9.9 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0) | 15% | 5.61 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 5 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (R1) | 20% | 5.36 | 10.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 6 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Golurk (Bare R0) | 17% | 5.48 | 10.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 7 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Spicy+20%·R1)<br>Golurk (Dry+20%·R0) | 44% | 4.61 | 9.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 8 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1) | 92% | 2.15 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 9 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Spicy+20%·R1)<br>Golurk (Dry+20%·R1) | 88% | 2.59 | 9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 15: Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir / Pangoro** — max win 98% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Pangoro (Bare R0) | 4% | 5.93 | 10.6 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Pangoro (Spicy+20%·R0) | 13% | 5.64 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Pangoro (Spicy+20%·R0) | 22% | 5.36 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Gardevoir (R1)<br>Pangoro (Bare R0) | 41% | 4.82 | 11.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Pangoro (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 98% | 1.67 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 16: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor / Pangoro** — max win 95% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Pangoro (Bare R0) | 4% | 5.86 | 11 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Scizor (Spicy+20%·R0)<br>Pangoro (Spicy+10%·R0) | 18% | 5.49 | 10.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Pangoro (Spicy+20%·R0) | 24% | 5.28 | 10.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 4 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+10%·R0)<br>Scizor (Spicy+20%·R0)<br>Pangoro (Spicy+10%·R1) | 33% | 4.87 | 9.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 5 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Pangoro (Spicy+20%·R1) | 85% | 2.19 | 8.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Pangoro (Shiny +10%·R1 [Kalos Shiny Dex ≥50%]) | 95% | 1.76 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 17: Escavalier / Mega Tyranitar / Tyranitar / Gardevoir / Golurk / Honchkrow** — max win 75% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Honchkrow (Bare R0) | 2% | 5.94 | 10.8 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Bare R0)<br>Honchkrow (Spicy+10%·R0) | 17% | 5.63 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Bare R0)<br>Honchkrow (Spicy+20%·R1) | 42% | 4.73 | 11.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Gardevoir (R1)<br>Golurk (R1)<br>Honchkrow (R1) | 51% | 4.5 | 11.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 5 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Honchkrow (Spicy+20%·R1) | 75% | 3.2 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 18: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Scizor / Krookodile** — max win 100% · cheapest: 1 Mega · All Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Scizor (Bare R0)<br>Krookodile (Bare R0) | 2% | 5.86 | 10.5 | 1 Mega · All Bare R0 · tier Bare R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+10%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0) | 13% | 5.59 | 10.4 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0) | 46% | 4.91 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Scizor (Spicy+20%·R1)<br>Krookodile (Spicy+20%·R1) | 81% | 2.62 | 9.1 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Krookodile (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 100% | 1.83 | 9.3 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 19: Dialga / Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Krookodile** — max win 99% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+13.4%·R0)<br>Krookodile (Bare R0) | 10% | 5.76 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 2 Taste (4 cubes) · 4 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (Bare R0)<br>Krookodile (Bare R0) | 27% | 5.43 | 11.3 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Dialga (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Gardevoir (R1)<br>Krookodile (R1) | 55% | 4.28 | 11.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Bare R0)<br>Bisharp (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Gardevoir (Bare R0)<br>Krookodile (Bare R0) | 22% | 5.43 | 11 | 1 Mega · 0 Gems · 2 Shiny (Unova Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 5 | Dialga (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Krookodile (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 99% | 1.66 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 20: Escavalier / Mega Tyranitar / Bisharp / Golurk / Gardevoir / Weavile** — max win 97% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+10%·R0)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (Spicy+16.2%·R0) | 11% | 5.7 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (8 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (R1) | 8% | 5.77 | 10.5 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Golurk (R1)<br>Gardevoir (R1)<br>Weavile (R1) | 60% | 4.44 | 11.2 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 4 | Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Bisharp (Bare R0)<br>Golurk (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (Bare R0) | 7% | 5.77 | 10.9 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 80%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 5 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%]) | 97% | 2.07 | 9.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 21: Yveltal / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Gardevoir** — max win 68% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (16 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0) | 10% | 5.74 | 10.6 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (16 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (R1)<br>Gardevoir (R1) | 21% | 5.49 | 12.1 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Yveltal (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Bisharp (R1)<br>Gardevoir (R1) | 68% | 3.27 | 10.2 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%]) | 5% | 5.83 | 11.4 | 1 Mega · 0 Gems · 1 Shiny (Hoenn Shiny Dex 50%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+
+**Squad 22: Dialga / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 95% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Bare R0) | 28% | 5.26 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1) | 13% | 5.55 | 10.8 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 95% | 1.82 | 8.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 23: Dialga / Mega Tyranitar / Bisharp / Tyranitar / Golurk / Gardevoir** — max win 82% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+10%·R0)<br>Golurk (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0) | 17% | 5.58 | 10 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · tier Taste·R0 |
+| 2 | Dialga (Bare R0)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Tyranitar (Bare R0)<br>Golurk (R1)<br>Gardevoir (R1) | 36% | 4.86 | 11.3 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Dialga (Dry+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1) | 82% | 2.58 | 8.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 24: Escavalier / Mega Tyranitar / Bisharp / Gardevoir / Golurk / Volcarona** — max win 73% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Golurk (Spicy+20%·R0)<br>Volcarona (Dry+20%·R0) | 5% | 5.83 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (48 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Gardevoir (Bare R0)<br>Golurk (Bare R0)<br>Volcarona (Bare R0) | 8% | 5.77 | 12 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Volcarona (Dry+20%·R1) | 73% | 2.82 | 8.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Escavalier (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Mega Tyranitar (Bare R0)<br>Bisharp (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Gardevoir (Bare R0)<br>Golurk (Shiny +8%·R0 [Unova Shiny Dex ≥40%])<br>Volcarona (Bare R0) | 12% | 5.63 | 11.1 | 1 Mega · 0 Gems · 3 Shiny (Unova Shiny Dex 40%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 25: Yveltal / Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile** — max win 89% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Yveltal (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+13.4%·R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0) | 13% | 5.6 | 10.5 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (52 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (R1) | 24% | 5.38 | 10.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Yveltal (Spicy+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1) | 89% | 2.41 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Yveltal (Bare R0)<br>Escavalier (R1)<br>Mega Tyranitar (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (R1) | 65% | 4.11 | 10.7 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
+
+**Squad 26: Escavalier / Mega Tyranitar / Gardevoir / Bisharp / Weavile / Scizor** — max win 98% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Bare R0)<br>Bisharp (Spicy+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 22% | 5.34 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (Spicy+20%·R0)<br>Bisharp (Dry+20%·R0)<br>Weavile (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 28% | 5.3 | 10.3 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (80 cubes) · tier Taste·R0 |
+| 3 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (R1)<br>Scizor (Bare R0) | 5% | 5.71 | 10.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 4 | Escavalier (R1)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (R1)<br>Weavile (Bare R0)<br>Scizor (R1) | 28% | 5.27 | 11.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 5 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+10%·R0)<br>Gardevoir (Spicy+20%·R0)<br>Bisharp (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 69% | 3.52 | 10.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 6 | Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Gardevoir (R1)<br>Bisharp (Spicy+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 67% | 3.37 | 9.7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R1 |
+| 7 | Escavalier (R1)<br>Mega Tyranitar (R1)<br>Gardevoir (R1)<br>Bisharp (R1)<br>Weavile (R1)<br>Scizor (Bare R0) | 69% | 3.71 | 10.8 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 8 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Shiny +10%·R0 [Unova Shiny Dex ≥50%])<br>Bisharp (Bare R0)<br>Weavile (Shiny +4%·R0 [Sinnoh Shiny Dex ≥20%])<br>Scizor (Bare R0) | 8% | 5.7 | 10.9 | 1 Mega · 0 Gems · 2 Shiny (Sinnoh Shiny Dex 20% / Unova Shiny Dex 50%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
+| 9 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Bisharp (Bare R0)<br>Weavile (Shiny +16%·R0 [Sinnoh Shiny Dex ≥80%])<br>Scizor (Bare R0) | 8% | 5.79 | 10.7 | 1 Mega · 0 Gems · 1 Shiny (Sinnoh Shiny Dex 80%) · 0 Taste · 5 Bare R0 · tier Shiny·R0 |
+| 10 | Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Weavile (Shiny +10%·R1 [Sinnoh Shiny Dex ≥50%])<br>Scizor (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 98% | 1.75 | 9.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Sinnoh Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 27: Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Gardevoir / Weavile** — max win 90% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (Bare R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+10%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Weavile (Spicy+20%·R0) | 21% | 5.43 | 10.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Tyranitar (Bare R0)<br>Gardevoir (Bare R0)<br>Weavile (R1) | 10% | 5.76 | 10.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Escavalier (R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Weavile (Spicy+20%·R1) | 60% | 4.05 | 10.7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · tier R1 |
+| 4 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Weavile (Spicy+20%·R1) | 90% | 2.04 | 8.2 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Escavalier (Bare R0)<br>Mega Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Bisharp (Bare R0)<br>Tyranitar (Shiny +10%·R0 [Johto Shiny Dex ≥50%])<br>Gardevoir (Shiny +6%·R0 [Hoenn Shiny Dex ≥30%])<br>Weavile (Bare R0) | 22% | 5.32 | 10.9 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 50% / Hoenn Shiny Dex 30%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
+
+**Squad 28: Dialga / Escavalier / Mega Tyranitar / Tyranitar / Bisharp / Scizor** — max win 64% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Scizor (Spicy+20%·R0) | 6% | 5.86 | 9.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 64% | 4.55 | 9.5 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Dialga (R1)<br>Escavalier (R3)<br>Mega Tyranitar (R1)<br>Tyranitar (R1)<br>Bisharp (R1)<br>Scizor (R1) | 8% | 5.81 | 10.5 | 1 Mega · 8 Ranks / 11 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R3 |
+| 4 | Dialga (Bare R0)<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Mega Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Tyranitar (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Scizor (Shiny +20%·R0 [Johto Shiny Dex ≥100%]) | 5% | 5.86 | 10.5 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 29: Escavalier / Gardevoir / Tyranitar / Bisharp / Florges / Golurk** — max win 95% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Escavalier (R1)<br>Gardevoir (Bare R0)<br>Tyranitar (Bare R0)<br>Bisharp (Bare R0)<br>Florges (R1)<br>Golurk (R1) | 8% | 5.76 | 12.2 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Escavalier (R1)<br>Gardevoir (R1)<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (R1)<br>Florges (R1)<br>Golurk (Bare R0) | 46% | 4.49 | 11.9 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Escavalier (Spicy+20%·R5)<br>Gardevoir (Dry+20%·R5)<br>Tyranitar (Spicy+20%·R5)<br>Bisharp (Spicy+20%·R5)<br>Florges (Dry+20%·R5)<br>Golurk (Spicy+20%·R5) | 95% | 2.07 | 9.1 | 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 30: Black Kyurem / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Black Kyurem (Spicy+10%·R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 14% | 5.64 | 9.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Black Kyurem (R1)<br>Escavalier (R1)<br>Mega Tyranitar (R1)<br>Bisharp (Bare R0)<br>Tyranitar (R1)<br>Golurk (R1) | 6% | 5.85 | 9.8 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Black Kyurem (Spicy+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Shiny +14%·Spicy+20%·R0 [Johto Shiny Dex ≥70%])<br>Golurk (Shiny +2%·Spicy+20%·R0 [Unova Shiny Dex ≥10%]) | 14% | 5.7 | 8.6 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 70% / Unova Shiny Dex 10%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 4 | Black Kyurem (Spicy+20%·R1)<br>Escavalier (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·Spicy+20%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·Spicy+20%·R1 [Unova Shiny Dex ≥50%]) | 100% | 1.55 | 6.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier R1 |
+| 5 | Black Kyurem (Bare R0)<br>Escavalier (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Mega Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Bisharp (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Tyranitar (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Golurk (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 17% | 5.6 | 10.3 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 80% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 31: Dialga / Escavalier / Mega Tyranitar / Bisharp / Tyranitar / Golurk** — max win 96% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (R1)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 6% | 5.93 | 9.6 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · tier R1 |
+| 2 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 74% | 4.48 | 9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Dialga (R1)<br>Escavalier (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Bisharp (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Tyranitar (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Golurk (Shiny +10%·R1 [Unova Shiny Dex ≥50%]) | 96% | 3.24 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 5 Shiny (Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+| 4 | Dialga (Dry+10%·R0)<br>Escavalier (Shiny +10%·Spicy+20%·R0 [Unova Shiny Dex ≥50%])<br>Mega Tyranitar (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Bisharp (Spicy+20%·R0)<br>Tyranitar (Shiny +18%·Spicy+20%·R0 [Johto Shiny Dex ≥90%])<br>Golurk (Spicy+20%·R0) | 6% | 5.73 | 9.2 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 90% / Unova Shiny Dex 50%) · 6 Taste (80 cubes) · tier Shiny·R0 |
+
+**Squad 32: Dialga / Escavalier / Mega Tyranitar / Bisharp / Golurk / Scizor** — max win 74% · cheapest: 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1) | 74% | 4.42 | 9.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Dialga (R1)<br>Escavalier (R2)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Golurk (R1)<br>Scizor (R1) | 7% | 5.85 | 10.3 | 1 Mega · 7 Ranks / 8 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R2 |
+| 3 | Dialga (R1)<br>Escavalier (R3)<br>Mega Tyranitar (R1)<br>Bisharp (R1)<br>Golurk (Bare R0)<br>Scizor (R1) | 4% | 5.85 | 10.9 | 1 Mega · 7 Ranks / 10 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R3 |
+| 4 | Dialga (Dry+20%·R0)<br>Escavalier (Shiny +18%·Spicy+20%·R0 [Unova Shiny Dex ≥90%])<br>Mega Tyranitar (Bare R0)<br>Bisharp (Shiny +18%·Spicy+20%·R0 [Unova Shiny Dex ≥90%])<br>Golurk (Shiny +18%·Spicy+20%·R0 [Unova Shiny Dex ≥90%])<br>Scizor (Spicy+20%·R0) | 12% | 5.78 | 10 | 1 Mega · 0 Gems · 3 Shiny (Unova Shiny Dex 90%) · 5 Taste (80 cubes) · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 33: Dialga / Escavalier / Bisharp / Tyranitar / Mega Scizor / Golurk** — max win 72% · cheapest: 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Mega Scizor (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1) | 72% | 4.44 | 9.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 2 | Dialga (R1)<br>Escavalier (R1)<br>Bisharp (R1)<br>Tyranitar (R1)<br>Mega Scizor (Shiny +8%·R1 [Johto Shiny Dex ≥40%])<br>Golurk (R1) | 12% | 5.77 | 11.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 40%) · 0 Taste · tier R1 |
+| 3 | Dialga (R1)<br>Escavalier (R1)<br>Bisharp (R4)<br>Tyranitar (R1)<br>Mega Scizor (R1)<br>Golurk (R5) | 4% | 5.86 | 10.9 | 1 Mega · 13 Ranks / 29 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+
+#### Top teams (8)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Dialga (Bare R0)<br>Escavalier (Bare R0)<br>Mega Tyranitar (Bare R0)<br>Tyranitar (Spicy+10%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+10%·R0)<br>_1 Legendary_ | 16% | 5.59 | 10.8 | 1 Mega · 0 Gems · 0 Shiny · 2 Natural Taste (0 cubes) · 4 Bare R0 |
+| 2 | Dialga (Dry+10%·R0)<br>Escavalier (Spicy+10%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Bare R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>_1 Legendary_ | 32% | 4.8 | 10.2 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
+| 3 | Dialga (Dry+20%·R0)<br>Escavalier (Spicy+20%·R0)<br>Mega Tyranitar (Spicy+20%·R0)<br>Tyranitar (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>_1 Legendary_ | 43% | 4.53 | 9.6 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 4 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R0)<br>Scizor (Spicy+20%·R0)<br>Krookodile (Spicy+20%·R0)<br>_0-Legend_ | 46% | 4.91 | 10.6 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 5 | Escavalier (Spicy+10%·R1)<br>Mega Tyranitar (Spicy+20%·R0)<br>Bisharp (Spicy+20%·R1)<br>Gardevoir (Dry+10%·R0)<br>Golurk (Spicy+20%·R1)<br>Scizor (Spicy+20%·R0)<br>_0-Legend_ | 57% | 4.01 | 9.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) |
+| 6 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+10%·R0)<br>Bisharp (Spicy+20%·R0)<br>Gardevoir (Dry+20%·R1)<br>Weavile (Spicy+20%·R1)<br>Scizor (Spicy+20%·R1)<br>_0-Legend_ | 69% | 3.52 | 10.1 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) |
+| 7 | Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Tyranitar (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>Golurk (Spicy+20%·R1)<br>_0-Legend_ | 92% | 2.15 | 8.4 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 8 | Dialga (Dry+20%·R1)<br>Escavalier (Spicy+20%·R1)<br>Mega Tyranitar (Spicy+20%·R1)<br>Bisharp (Spicy+20%·R1)<br>Golurk (Spicy+20%·R1)<br>Gardevoir (Dry+20%·R1)<br>_1 Legendary_ | 100% | 1.7 | 8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
@@ -2513,64 +4636,343 @@ Tuesday Rotation #8 / 8 · Requires Groudon · Location · Cave of Origin · Wea
 
 ### Elite I
 
-**Minimum first-clear build:** 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · **Boss HP:** 18,022 · **Best win rate:** 100%
+**Minimum first-clear build:** 0 Gems · 0 Shiny · 6 Taste (96 cubes) · **Boss HP:** 18,022 · **Best win rate:** 100%
 
-#### Squads (6) — every tested build variant
+#### Squads (40) — every tested build variant
 
-**Squad 1: Kyogre / Mantine / Mega Blastoise / Pelipper / Gyarados / Vaporeon** — max win 2% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _has 0-Shiny build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+10%·R0)<br>Mega Blastoise (Bare R0)<br>Pelipper (Dry+10%·R0)<br>Gyarados (Spicy+20%·R0)<br>Vaporeon (Dry+20%·R0) | 2% | 5.93 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
-
-**Squad 2: Kyogre / Mantine / Pelipper / Vaporeon / Gyarados / Milotic** — max win 100% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _has 0-Shiny build, has 0-Taste build, has R0 build_
+**Squad 1: Kyogre / Mantine / Pelipper / Gyarados / Clawitzer / Vaporeon** — max win 98% · cheapest: 0 Gems · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R0)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R0) | 9% | 5.81 | 9.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Kyogre (R1)<br>Mantine (Bare R0)<br>Pelipper (Bare R0)<br>Vaporeon (R1)<br>Gyarados (Bare R0)<br>Milotic (R1) | 10% | 5.75 | 8.3 | 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
-| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R1) | 100% | 3.05 | 6.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
-| 4 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+10%·R0)<br>Pelipper (Dry+10%·R0)<br>Vaporeon (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Milotic (Shiny +8%·Dry+20%·R0 [Hoenn Shiny Dex ≥40%]) | 2% | 5.95 | 8.5 | 0 Gems · 1 Shiny (Hoenn Shiny Dex 40%) · 6 Taste (64 cubes) · tier Shiny·R0 |
+| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Dry+20%·R0) | 6% | 5.83 | 8.6 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (R1)<br>Pelipper (R1)<br>Gyarados (R1)<br>Clawitzer (R1)<br>Vaporeon (R1) | 14% | 5.66 | 10.5 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1) | 98% | 2.87 | 6.6 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Shiny +16%·R0 [Johto Shiny Dex ≥80%])<br>Pelipper (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Gyarados (Bare R0)<br>Clawitzer (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Vaporeon (Bare R0) | 2% | 5.89 | 10.1 | 0 Gems · 3 Shiny (Johto Shiny Dex 80% / Hoenn Shiny Dex 50% / Kalos Shiny Dex 100%) · 0 Taste · 3 Bare R0 · tier Shiny·R0 |
 
-**Squad 3: Mega Slowbro / Meganium / Gyarados / Samurott / Clawitzer / Swanna** — max win 88% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (12 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has R0 build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mega Slowbro (R1)<br>Meganium (Bare R0)<br>Gyarados (Spicy+16.2%·R1)<br>Samurott (Dry+13.4%·R0)<br>Clawitzer (Dry+10%·R0)<br>Swanna (Bare R0) | 3% | 5.92 | 9.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (12 cubes) · 2 Bare R0 · tier R1 |
-| 2 | Mega Slowbro (Dry+20%·R0)<br>Meganium (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Gyarados (Spicy+20%·R0)<br>Samurott (Shiny +18%·Dry+20%·R0 [Unova Shiny Dex ≥90%])<br>Clawitzer (Dry+20%·R0)<br>Swanna (Shiny +18%·Spicy+20%·R0 [Unova Shiny Dex ≥90%]) | 4% | 5.92 | 8.2 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 20% / Unova Shiny Dex 90%) · 5 Taste (80 cubes) · tier Shiny·R0 |
-| 3 | Mega Slowbro (Dry+20%·R5)<br>Meganium (Dry+20%·R5)<br>Gyarados (Spicy+20%·R5)<br>Samurott (Dry+20%·R5)<br>Clawitzer (Dry+20%·R5)<br>Swanna (Spicy+20%·R5) | 88% | 3.28 | 7.8 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
-
-**Squad 4: Meganium / Gyarados / Samurott / Clawitzer / Swanna / Mantine** — max win 89% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 2: Kyogre / Mantine / Pelipper / Gyarados / Clawitzer / Walrein** — max win 98% · cheapest: 0 Gems · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Meganium (Bare R0)<br>Gyarados (Spicy+10%·R1)<br>Samurott (Dry+10%·R0)<br>Clawitzer (Dry+20%·R0)<br>Swanna (Spicy+10%·R1)<br>Mantine (Dry+20%·R1) | 2% | 5.89 | 11.1 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier R1 |
-| 2 | Meganium (R1)<br>Gyarados (R1)<br>Samurott (R1)<br>Clawitzer (Bare R0)<br>Swanna (R1)<br>Mantine (R1) | 11% | 5.74 | 11 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
-| 3 | Meganium (Dry+20%·R5)<br>Gyarados (Spicy+20%·R5)<br>Samurott (Dry+20%·R5)<br>Clawitzer (Dry+20%·R5)<br>Swanna (Spicy+20%·R5)<br>Mantine (Dry+20%·R5) | 89% | 3.66 | 9.3 | 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Walrein (Dry+20%·R0) | 6% | 5.84 | 8.4 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+| 2 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Walrein (Dry+20%·R1) | 57% | 4.8 | 9 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Walrein (Dry+20%·R1) | 98% | 2.67 | 6.4 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
 
-**Squad 5: Mantine / Mega Blastoise / Pelipper / Vaporeon / Gyarados / Milotic** — max win 45% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Taste build_
-
-| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
-|---|---|---|---|---|---|
-| 1 | Mantine (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Bare R0) | 3% | 5.9 | 10.9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
-| 2 | Mantine (Shiny +8%·R1 [Johto Shiny Dex ≥40%])<br>Mega Blastoise (R1)<br>Pelipper (Shiny +8%·R1 [Hoenn Shiny Dex ≥40%])<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Shiny +8%·R1 [Hoenn Shiny Dex ≥40%]) | 45% | 5.18 | 11 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 40% / Hoenn Shiny Dex 40%) · 0 Taste · tier R1 |
-
-**Squad 6: Mantine / Pelipper / Vaporeon / Gyarados / Milotic / Walrein** — max win 63% · cheapest: 14 Ranks / 34 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · _0-Legend, has 0-Shiny build, has 0-Taste build_
+**Squad 3: Kyogre / Mantine / Mega Blastoise / Meganium / Jellicent / Gyarados** — max win 86% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Mantine (R1)<br>Pelipper (R5)<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (R1)<br>Walrein (R5) | 4% | 5.88 | 10.6 | 14 Ranks / 34 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
-| 2 | Mantine (R1)<br>Pelipper (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%])<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%])<br>Walrein (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%]) | 63% | 4.71 | 9.9 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Hoenn Shiny Dex 80%) · 0 Taste · tier R1 |
+| 1 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Bare R0)<br>Meganium (Bare R0)<br>Jellicent (Bare R0)<br>Gyarados (Spicy+16.2%·R0) | 4% | 5.84 | 8.8 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (8 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (R1)<br>Meganium (R1)<br>Jellicent (Bare R0)<br>Gyarados (R1) | 19% | 5.49 | 10.1 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (R1)<br>Mantine (R1)<br>Mega Blastoise (R1)<br>Meganium (R1)<br>Jellicent (R1)<br>Gyarados (R1) | 86% | 3.53 | 8.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Shiny +2%·R0 [Johto Shiny Dex ≥10%])<br>Mega Blastoise (Bare R0)<br>Meganium (Bare R0)<br>Jellicent (Bare R0)<br>Gyarados (Shiny +4%·R0 [Kanto Shiny Dex ≥20%]) | 3% | 5.91 | 9.6 | 1 Mega · 0 Gems · 2 Shiny (Kanto Shiny Dex 20% / Johto Shiny Dex 10%) · 0 Taste · 4 Bare R0 · tier Shiny·R0 |
 
-#### Top teams (5)
+**Squad 4: Kyogre / Mantine / Mega Blastoise / Meganium / Jellicent / Slowbro** — max win 99% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 1 Taste (16 cubes) · 5 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
 
 | # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
 |---|---|---|---|---|---|
-| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+10%·R0)<br>Mega Blastoise (Bare R0)<br>Pelipper (Dry+10%·R0)<br>Gyarados (Spicy+20%·R0)<br>Vaporeon (Dry+20%·R0) | 2% | 5.93 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 |
-| 2 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R0)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R0) | 9% | 5.81 | 9.8 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
-| 3 | Kyogre (R1)<br>Mantine (Bare R0)<br>Pelipper (Bare R0)<br>Vaporeon (R1)<br>Gyarados (Bare R0)<br>Milotic (R1) | 10% | 5.75 | 8.3 | 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
-| 4 | Meganium (R1)<br>Gyarados (R1)<br>Samurott (R1)<br>Clawitzer (Bare R0)<br>Swanna (R1)<br>Mantine (R1)<br>_0-Legend_ | 11% | 5.74 | 11 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 |
-| 5 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R1) | 100% | 3.05 | 6.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 1 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Bare R0)<br>Meganium (Bare R0)<br>Jellicent (Dry+20%·R0)<br>Slowbro (Bare R0) | 4% | 5.86 | 8.2 | 1 Mega · 0 Gems · 0 Shiny · 1 Taste (16 cubes) · 5 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Bare R0)<br>Meganium (Bare R0)<br>Jellicent (Bare R0)<br>Slowbro (R1) | 10% | 5.84 | 8.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Meganium (Dry+20%·R1)<br>Jellicent (Dry+20%·R1)<br>Slowbro (Dry+20%·R1) | 99% | 1.79 | 5.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 5: Kyogre / Mega Blastoise / Mantine / Pelipper / Walrein / Gyarados** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+16.2%·R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Dry+10%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Bare R0)<br>Gyarados (Bare R0) | 5% | 5.88 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 3 Taste (24 cubes) · 3 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Dry+20%·R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Dry+10%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0) | 8% | 5.88 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (R1)<br>Walrein (R1)<br>Gyarados (Bare R0) | 3% | 5.8 | 8.6 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (R1)<br>Walrein (R1)<br>Gyarados (Bare R0) | 2% | 5.92 | 8.7 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 5 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1) | 100% | 1.98 | 6.1 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1) | 100% | 1.77 | 5.9 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 6: Kyogre / Mantine / Mega Blastoise / Pelipper / Gyarados / Clawitzer** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (24 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+10%·R0)<br>Mantine (Dry+10%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Bare R0)<br>Gyarados (Spicy+10%·R0)<br>Clawitzer (Dry+16.2%·R0) | 3% | 5.92 | 8.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (24 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Gyarados (R1)<br>Clawitzer (Bare R0) | 12% | 5.66 | 9.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1) | 100% | 1.6 | 5.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Pelipper (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Gyarados (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Clawitzer (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 91% | 3.48 | 8.7 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 7: Kyogre / Mega Blastoise / Mantine / Pelipper / Walrein / Jellicent** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+10%·R0)<br>Mega Blastoise (Dry+10%·R0)<br>Mantine (Dry+10%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Jellicent (Dry+20%·R0) | 5% | 5.82 | 8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (48 cubes) · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mega Blastoise (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Jellicent (Dry+20%·R0) | 8% | 5.65 | 7.6 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 3 | Kyogre (Bare R0)<br>Mega Blastoise (R1)<br>Mantine (R1)<br>Pelipper (R1)<br>Walrein (R1)<br>Jellicent (R1) | 43% | 5.17 | 9.1 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mega Blastoise (R1)<br>Mantine (R1)<br>Pelipper (R1)<br>Walrein (R1)<br>Jellicent (R1) | 41% | 5.17 | 9 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Jellicent (Dry+20%·R1) | 100% | 1.54 | 5.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 6 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Jellicent (Dry+20%·R1) | 100% | 1.44 | 5.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 8: Kyogre / Mantine / Mega Blastoise / Pelipper / Gyarados / Vaporeon** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+10%·R0)<br>Mega Blastoise (Bare R0)<br>Pelipper (Dry+10%·R0)<br>Gyarados (Spicy+20%·R0)<br>Vaporeon (Dry+20%·R0) | 3% | 5.9 | 8.3 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (48 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Bare R0)<br>Pelipper (R1)<br>Gyarados (Bare R0)<br>Vaporeon (R1) | 2% | 5.9 | 8.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 4 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Vaporeon (Dry+20%·R1) | 100% | 2.06 | 5.8 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Pelipper (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Gyarados (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Vaporeon (Shiny +20%·R0 [Kanto Shiny Dex ≥100%]) | 84% | 3.85 | 9.2 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Hoenn Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 9: Kyogre / Mantine / Pelipper / Mega Slowbro / Walrein / Ludicolo** — max win 91% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Dry+13.4%·R0)<br>Pelipper (Dry+13.4%·R0)<br>Mega Slowbro (Dry+10%·R0)<br>Walrein (Dry+16.2%·R0)<br>Ludicolo (Dry+20%·R0) | 6% | 5.81 | 8.1 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (Bare R0)<br>Mega Slowbro (Bare R0)<br>Walrein (Bare R0)<br>Ludicolo (R1) | 4% | 5.93 | 8.4 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 · tier R1 |
+| 3 | Kyogre (R1)<br>Mantine (R1)<br>Pelipper (R1)<br>Mega Slowbro (R1)<br>Walrein (R1)<br>Ludicolo (R1) | 91% | 3.15 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · tier R1 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Pelipper (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Mega Slowbro (Bare R0)<br>Walrein (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%]) | 9% | 5.78 | 8.6 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 20% / Hoenn Shiny Dex 50%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 10: Kyogre / Mega Blastoise / Jellicent / Mantine / Slowbro / Pelipper** — max win 56% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+10%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Jellicent (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Slowbro (Dry+10%·R0)<br>Pelipper (Dry+20%·R0) | 7% | 5.78 | 7.8 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (64 cubes) · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Jellicent (Bare R0)<br>Mantine (R1)<br>Slowbro (R1)<br>Pelipper (R1) | 16% | 5.7 | 9.5 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (Bare R0)<br>Mega Blastoise (Dry+20%·R0)<br>Jellicent (Dry+10%·R0)<br>Mantine (Dry+20%·R1)<br>Slowbro (Dry+20%·R1)<br>Pelipper (Dry+20%·R1) | 54% | 5.06 | 8.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier R1 |
+| 4 | Kyogre (R1)<br>Mega Blastoise (R1)<br>Jellicent (Bare R0)<br>Mantine (R1)<br>Slowbro (R1)<br>Pelipper (Bare R0) | 56% | 4.88 | 8.6 | 1 Mega · 4 Ranks / 4 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+
+**Squad 11: Kyogre / Mantine / Mega Blastoise / Pelipper / Clawitzer / Vaporeon** — max win 100% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+10%·R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Dry+20%·R0) | 4% | 5.78 | 7.7 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (R1)<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Clawitzer (R1)<br>Vaporeon (Bare R0) | 27% | 5.46 | 9.4 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1) | 100% | 1.53 | 5.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 12: Kyogre / Mantine / Mega Slowbro / Pelipper / Gyarados / Clawitzer** — max win 79% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Mega Slowbro (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0) | 15% | 5.63 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier Taste·R0 |
+| 2 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Slowbro (R1)<br>Pelipper (R1)<br>Gyarados (Bare R0)<br>Clawitzer (R1) | 16% | 5.6 | 8.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Mega Slowbro (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Bare R0)<br>Clawitzer (Dry+20%·R1) | 73% | 4.02 | 8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 · tier R1 |
+| 4 | Kyogre (R1)<br>Mantine (Bare R0)<br>Mega Slowbro (R1)<br>Pelipper (R1)<br>Gyarados (R1)<br>Clawitzer (R1) | 79% | 3.67 | 8.2 | 1 Mega · 5 Ranks / 5 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 5 | Kyogre (Bare R0)<br>Mantine (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Mega Slowbro (Shiny +6%·R0 [Kanto Shiny Dex ≥30%])<br>Pelipper (Bare R0)<br>Gyarados (Shiny +6%·R0 [Kanto Shiny Dex ≥30%])<br>Clawitzer (Shiny +2%·R0 [Kalos Shiny Dex ≥10%]) | 8% | 5.77 | 9.7 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 30% / Johto Shiny Dex 20% / Kalos Shiny Dex 10%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 13: Kyogre / Mega Blastoise / Pelipper / Walrein / Ludicolo / Jellicent** — max win 100% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+10%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R0)<br>Ludicolo (Dry+20%·R0)<br>Jellicent (Dry+20%·R0) | 6% | 5.74 | 6.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Kyogre (Bare R0)<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Walrein (R1)<br>Ludicolo (Bare R0)<br>Jellicent (R1) | 11% | 5.7 | 7 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Jellicent (Dry+20%·R1) | 100% | 1.77 | 5.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Dry+20%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Shiny +4%·Dry+20%·R0 [Hoenn Shiny Dex ≥20%])<br>Ludicolo (Shiny +4%·Dry+20%·R0 [Hoenn Shiny Dex ≥20%])<br>Jellicent (Shiny +4%·Dry+20%·R0 [Unova Shiny Dex ≥20%]) | 8% | 5.79 | 6.7 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 20% / Unova Shiny Dex 20%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 14: Keldeo / Mantine / Mega Blastoise / Pelipper / Walrein / Ludicolo** — max win 97% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Keldeo (Dry+10%·R0)<br>Mantine (Dry+20%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Ludicolo (Dry+20%·R1) | 3% | 5.88 | 7.9 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Keldeo (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 97% | 2.98 | 6.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Keldeo (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 92% | 3.21 | 7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 15: Mantine / Pelipper / Mega Slowbro / Walrein / Ludicolo / Gyarados** — max win 96% · cheapest: 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · _0-Legend, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Mega Slowbro (Dry+10%·R0)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+10%·R0)<br>Gyarados (Spicy+20%·R0) | 3% | 5.88 | 8.7 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (64 cubes) · tier R1 |
+| 2 | Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1) | 96% | 2.74 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Mantine (Bare R0)<br>Pelipper (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Mega Slowbro (Dry+20%·R0)<br>Walrein (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Gyarados (Spicy+20%·R0) | 4% | 5.8 | 8.9 | 1 Mega · 0 Gems · 3 Shiny (Hoenn Shiny Dex 50%) · 4 Taste (64 cubes) · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 16: Kyogre / Mantine / Pelipper / Vaporeon / Gyarados / Milotic** — max win 98% · cheapest: 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R0)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R0) | 7% | 5.86 | 9.9 | 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Kyogre (R1)<br>Mantine (Bare R0)<br>Pelipper (Bare R0)<br>Vaporeon (R1)<br>Gyarados (Bare R0)<br>Milotic (R1) | 6% | 5.92 | 8 | 3 Ranks / 3 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Milotic (Dry+20%·R1) | 98% | 3.11 | 6.8 | 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+10%·R0)<br>Pelipper (Dry+10%·R0)<br>Vaporeon (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Milotic (Shiny +8%·Dry+20%·R0 [Hoenn Shiny Dex ≥40%]) | 3% | 5.93 | 8.4 | 0 Gems · 1 Shiny (Hoenn Shiny Dex 40%) · 6 Taste (64 cubes) · tier Shiny·R0 |
+
+**Squad 17: Kyogre / Mega Blastoise / Mantine / Pelipper / Walrein / Ludicolo** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (R1)<br>Walrein (R1)<br>Ludicolo (R1) | 16% | 5.65 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (R1)<br>Walrein (R1)<br>Ludicolo (R1) | 9% | 5.71 | 8.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 100% | 1.44 | 5.6 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 100% | 1.28 | 5.5 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 5 | Kyogre (Bare R0)<br>Mega Blastoise (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mantine (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Pelipper (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Walrein (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Ludicolo (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%]) | 90% | 3.15 | 8 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Hoenn Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 18: Kyogre / Mega Blastoise / Mantine / Walrein / Ludicolo / Jellicent** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Walrein (R1)<br>Ludicolo (R1)<br>Jellicent (R1) | 10% | 5.8 | 8.2 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Shiny +2%·R0 [Johto Shiny Dex ≥10%])<br>Walrein (Dry+18.4%·R0)<br>Ludicolo (Dry+10%·R0)<br>Jellicent (Dry+20%·R0) | 2% | 5.85 | 7.9 | 1 Mega · 0 Gems · 1 Shiny (Johto Shiny Dex 10%) · 3 Taste (28 cubes) · 2 Bare R0 · tier Shiny·R0 |
+| 3 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Jellicent (Dry+20%·R1) | 100% | 1.48 | 5.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 19: Mega Slowbro / Meganium / Gyarados / Samurott / Clawitzer / Swanna** — max win 92% · cheapest: 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (12 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Slowbro (R1)<br>Meganium (Bare R0)<br>Gyarados (Spicy+16.2%·R1)<br>Samurott (Dry+13.4%·R0)<br>Clawitzer (Dry+10%·R0)<br>Swanna (Bare R0) | 3% | 5.95 | 9.5 | 1 Mega · 2 Ranks / 2 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (12 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Mega Slowbro (Dry+20%·R0)<br>Meganium (Shiny +4%·R0 [Johto Shiny Dex ≥20%])<br>Gyarados (Spicy+20%·R0)<br>Samurott (Shiny +18%·Dry+20%·R0 [Unova Shiny Dex ≥90%])<br>Clawitzer (Dry+20%·R0)<br>Swanna (Shiny +18%·Spicy+20%·R0 [Unova Shiny Dex ≥90%]) | 3% | 5.91 | 8.2 | 1 Mega · 0 Gems · 3 Shiny (Johto Shiny Dex 20% / Unova Shiny Dex 90%) · 5 Taste (80 cubes) · tier Shiny·R0 |
+| 3 | Mega Slowbro (Dry+20%·R5)<br>Meganium (Dry+20%·R5)<br>Gyarados (Spicy+20%·R5)<br>Samurott (Dry+20%·R5)<br>Clawitzer (Dry+20%·R5)<br>Swanna (Spicy+20%·R5) | 92% | 3.06 | 7.5 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 20: Mega Blastoise / Mantine / Walrein / Ludicolo / Jellicent / Wailord** — max win 90% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · _0-Legend, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Blastoise (Bare R0)<br>Mantine (Dry+20%·R0)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Bare R0)<br>Jellicent (R1)<br>Wailord (Dry+20%·R1) | 3% | 5.81 | 7.8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 3 Taste (48 cubes) · 2 Bare R0 · tier R1 |
+| 2 | Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Jellicent (Dry+20%·R1)<br>Wailord (Dry+20%·R1) | 90% | 3.74 | 7.7 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Jellicent (Dry+20%·R1)<br>Wailord (Dry+20%·R1) | 89% | 3.87 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 4 | Mega Blastoise (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Walrein (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Jellicent (Shiny +10%·Dry+20%·R0 [Unova Shiny Dex ≥50%])<br>Wailord (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%]) | 10% | 5.77 | 7.9 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 5 | Mega Blastoise (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Walrein (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Jellicent (Shiny +10%·Dry+20%·R0 [Unova Shiny Dex ≥50%])<br>Wailord (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%]) | 9% | 5.8 | 8 | 1 Mega · 0 Gems · 4 Shiny (Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 21: Manaphy / Mega Blastoise / Mantine / Pelipper / Walrein / Ludicolo** — max win 95% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · _1 Legendary, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Manaphy (Bare R0)<br>Mega Blastoise (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 16% | 5.6 | 8.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Manaphy (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1) | 95% | 3.18 | 7.4 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 22: Kyogre / Mega Blastoise / Jellicent / Mantine / Slowbro / Swanna** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Jellicent (R1)<br>Mantine (Bare R0)<br>Slowbro (R1)<br>Swanna (R1) | 9% | 5.81 | 7.9 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Jellicent (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Slowbro (Dry+20%·R1)<br>Swanna (Spicy+20%·R1) | 100% | 2.15 | 5.7 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Kyogre (Bare R0)<br>Mega Blastoise (Shiny +10%·R0 [Kanto Shiny Dex ≥50%])<br>Jellicent (Shiny +6%·R0 [Unova Shiny Dex ≥30%])<br>Mantine (Bare R0)<br>Slowbro (Shiny +10%·R0 [Kanto Shiny Dex ≥50%])<br>Swanna (Shiny +6%·R0 [Unova Shiny Dex ≥30%]) | 4% | 5.85 | 7.5 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 50% / Unova Shiny Dex 30%) · 0 Taste · 2 Bare R0 · tier Shiny·R0 |
+
+**Squad 23: Mantine / Pelipper / Mega Slowbro / Walrein / Ludicolo / Jellicent** — max win 92% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Bare R0)<br>Pelipper (R1)<br>Mega Slowbro (R1)<br>Walrein (R1)<br>Ludicolo (R1)<br>Jellicent (Bare R0) | 6% | 5.88 | 9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Jellicent (Dry+20%·R1) | 92% | 3.15 | 7.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+| 3 | Mantine (Shiny +18%·R0 [Johto Shiny Dex ≥90%])<br>Pelipper (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Mega Slowbro (Bare R0)<br>Walrein (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·R0 [Hoenn Shiny Dex ≥50%])<br>Jellicent (Shiny +10%·R0 [Unova Shiny Dex ≥50%]) | 3% | 5.95 | 10.5 | 1 Mega · 0 Gems · 5 Shiny (Johto Shiny Dex 90% / Hoenn Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 24: Mantine / Pelipper / Mega Slowbro / Walrein / Ludicolo / Wailord** — max win 93% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Bare R0)<br>Pelipper (Bare R0)<br>Mega Slowbro (R1)<br>Walrein (R1)<br>Ludicolo (R1)<br>Wailord (R1) | 3% | 5.8 | 9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Wailord (Dry+20%·R1) | 93% | 3.51 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 25: Meganium / Gyarados / Samurott / Clawitzer / Swanna / Mantine** — max win 84% · cheapest: 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Meganium (Bare R0)<br>Gyarados (Spicy+10%·R1)<br>Samurott (Dry+10%·R0)<br>Clawitzer (Dry+20%·R0)<br>Swanna (Spicy+10%·R1)<br>Mantine (Dry+20%·R1) | 3% | 5.87 | 11.2 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 5 Taste (32 cubes) · 1 Bare R0 · tier R1 |
+| 2 | Meganium (R1)<br>Gyarados (R1)<br>Samurott (R1)<br>Clawitzer (Bare R0)<br>Swanna (R1)<br>Mantine (R1) | 6% | 5.8 | 11.2 | 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 3 | Meganium (Dry+20%·R5)<br>Gyarados (Spicy+20%·R5)<br>Samurott (Dry+20%·R5)<br>Clawitzer (Dry+20%·R5)<br>Swanna (Spicy+20%·R5)<br>Mantine (Dry+20%·R5) | 84% | 3.89 | 9.7 | 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 26: Kyogre / Mega Blastoise / Jellicent / Mantine / Slowbro / Slowking** — max win 100% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · _1 Legendary, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mega Blastoise (R1)<br>Jellicent (Bare R0)<br>Mantine (R1)<br>Slowbro (Bare R0)<br>Slowking (R1) | 11% | 5.83 | 9.4 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 · tier R1 |
+| 2 | Kyogre (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Jellicent (Dry+20%·R1)<br>Mantine (Dry+20%·R1)<br>Slowbro (Dry+20%·R1)<br>Slowking (Dry+20%·R1) | 100% | 1.65 | 5.3 | 1 Mega · 6 Ranks / 6 Gems (incl. 1 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 27: Mantine / Mega Blastoise / Gyarados / Clawitzer / Vaporeon / Walrein** — max win 99% · cheapest: 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Dry+20%·R0)<br>Mega Blastoise (Dry+20%·R0)<br>Gyarados (Spicy+10%·R1)<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Dry+20%·R1)<br>Walrein (Dry+20%·R1) | 13% | 5.68 | 9.6 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (80 cubes) · tier R1 |
+| 2 | Mantine (Shiny +8%·Dry+20%·R0 [Johto Shiny Dex ≥40%])<br>Mega Blastoise (Shiny +4%·Dry+20%·R0 [Kanto Shiny Dex ≥20%])<br>Gyarados (Shiny +4%·Spicy+20%·R0 [Kanto Shiny Dex ≥20%])<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Shiny +4%·Dry+20%·R0 [Kanto Shiny Dex ≥20%])<br>Walrein (Dry+20%·R0) | 7% | 5.83 | 9 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 20% / Johto Shiny Dex 40%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 3 | Mantine (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Mega Blastoise (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Gyarados (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Clawitzer (Shiny +10%·R1 [Kalos Shiny Dex ≥50%])<br>Vaporeon (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%]) | 99% | 2.57 | 7.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Hoenn Shiny Dex 50% / Kalos Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 28: Mantine / Mega Blastoise / Pelipper / Walrein / Ludicolo / Blastoise** — max win 81% · cheapest: 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (R1)<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Walrein (Bare R0)<br>Ludicolo (R1)<br>Blastoise (Bare R0) | 2% | 5.91 | 9.9 | 1 Mega · 4 Ranks / 4 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 2 Bare R0 · tier R1 |
+| 2 | Mantine (R1)<br>Mega Blastoise (R1)<br>Pelipper (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Blastoise (R1) | 81% | 4.06 | 8.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Hoenn Shiny Dex 50%) · 0 Taste · tier R1 |
+| 3 | Mantine (R1)<br>Mega Blastoise (R1)<br>Pelipper (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Walrein (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·R1 [Hoenn Shiny Dex ≥50%])<br>Blastoise (R1) | 70% | 4.52 | 8.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Hoenn Shiny Dex 50%) · 0 Taste · tier R1 |
+| 4 | Mantine (Shiny +12%·Dry+20%·R0 [Johto Shiny Dex ≥60%])<br>Mega Blastoise (Dry+20%·R0)<br>Pelipper (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Walrein (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Blastoise (Spicy+20%·R0) | 10% | 5.83 | 9.4 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 60% / Hoenn Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 5 | Mantine (Dry+20%·R0)<br>Mega Blastoise (Shiny +12%·Dry+20%·R0 [Johto Shiny Dex ≥60%])<br>Pelipper (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Walrein (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Ludicolo (Shiny +10%·Dry+20%·R0 [Hoenn Shiny Dex ≥50%])<br>Blastoise (Spicy+20%·R0) | 7% | 5.84 | 9.3 | 1 Mega · 0 Gems · 4 Shiny (Johto Shiny Dex 60% / Hoenn Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+
+**Squad 29: Mega Slowbro / Jellicent / Mantine / Slowbro / Slowking / Clawitzer** — max win 100% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Shiny build, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mega Slowbro (R1)<br>Jellicent (R1)<br>Mantine (Bare R0)<br>Slowbro (R1)<br>Slowking (R1)<br>Clawitzer (R1) | 16% | 5.7 | 8.5 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 1 Bare R0 · tier R1 |
+| 2 | Mega Slowbro (Shiny +10%·Dry+20%·R0 [Kanto Shiny Dex ≥50%])<br>Jellicent (Dry+20%·R0)<br>Mantine (Shiny +10%·Dry+20%·R0 [Johto Shiny Dex ≥50%])<br>Slowbro (Shiny +10%·Dry+20%·R0 [Kanto Shiny Dex ≥50%])<br>Slowking (Shiny +10%·Dry+20%·R0 [Johto Shiny Dex ≥50%])<br>Clawitzer (Dry+20%·R0) | 28% | 5.52 | 9 | 1 Mega · 0 Gems · 4 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50%) · 6 Taste (96 cubes) · tier Shiny·R0 |
+| 3 | Mega Slowbro (Dry+20%·R5)<br>Jellicent (Dry+20%·R5)<br>Mantine (Dry+20%·R5)<br>Slowbro (Dry+20%·R5)<br>Slowking (Dry+20%·R5)<br>Clawitzer (Dry+20%·R5) | 100% | 2.36 | 5.9 | 1 Mega · 30 Ranks / 90 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R5 |
+
+**Squad 30: Mantine / Mega Slowbro / Pelipper / Gyarados / Clawitzer / Vaporeon** — max win 97% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1) | 97% | 3.09 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 31: Mantine / Mega Blastoise / Pelipper / Gyarados / Clawitzer / Vaporeon** — max win 94% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · _0-Legend, has 0-Shiny build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Dry+20%·R1)<br>Mega Blastoise (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1) | 94% | 3.59 | 8.5 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) · tier R1 |
+
+**Squad 32: Mantine / Mega Blastoise / Pelipper / Vaporeon / Gyarados / Milotic** — max win 49% · cheapest: 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Shiny +2%·R1 [Johto Shiny Dex ≥10%])<br>Mega Blastoise (R1)<br>Pelipper (R1)<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Bare R0) | 4% | 5.89 | 11 | 1 Mega · 5 Ranks / 5 Gems (0 Legendary Ranks) · 1 Shiny (Johto Shiny Dex 10%) · 0 Taste · 1 Bare R0 · tier R1 |
+| 2 | Mantine (Shiny +8%·R1 [Johto Shiny Dex ≥40%])<br>Mega Blastoise (R1)<br>Pelipper (Shiny +8%·R1 [Hoenn Shiny Dex ≥40%])<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Shiny +8%·R1 [Hoenn Shiny Dex ≥40%]) | 49% | 5.06 | 10.8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Johto Shiny Dex 40% / Hoenn Shiny Dex 40%) · 0 Taste · tier R1 |
+
+**Squad 33: Primal Kyogre / Mantine / Pelipper / Gyarados / Clawitzer / Vaporeon** — max win 18% · cheapest: 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · _1 Legendary, has 0-Shiny build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Primal Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Dry+20%·R0) | 18% | 5.49 | 8.1 | 1 Mega · 0 Gems · 0 Shiny · 6 Taste (96 cubes) · tier Taste·R0 |
+
+**Squad 34: Mantine / Pelipper / Vaporeon / Gyarados / Milotic / Walrein** — max win 74% · cheapest: 14 Ranks / 34 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · _0-Legend, has 0-Shiny build, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (R1)<br>Pelipper (R5)<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (R1)<br>Walrein (R5) | 2% | 5.94 | 10.8 | 14 Ranks / 34 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · tier R5 |
+| 2 | Mantine (R1)<br>Pelipper (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%])<br>Vaporeon (R1)<br>Gyarados (R1)<br>Milotic (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%])<br>Walrein (Shiny +16%·R1 [Hoenn Shiny Dex ≥80%]) | 74% | 4.21 | 9.8 | 6 Ranks / 6 Gems (0 Legendary Ranks) · 3 Shiny (Hoenn Shiny Dex 80%) · 0 Taste · tier R1 |
+
+**Squad 35: Mantine / Mega Blastoise / Meganium / Jellicent / Slowbro / Slowking** — max win 95% · cheapest: 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · _0-Legend, has 0-Taste build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Mega Blastoise (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Meganium (Shiny +10%·R1 [Johto Shiny Dex ≥50%])<br>Jellicent (Shiny +10%·R1 [Unova Shiny Dex ≥50%])<br>Slowbro (Shiny +10%·R1 [Kanto Shiny Dex ≥50%])<br>Slowking (Shiny +10%·R1 [Johto Shiny Dex ≥50%]) | 95% | 2.76 | 8 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 6 Shiny (Kanto Shiny Dex 50% / Johto Shiny Dex 50% / Unova Shiny Dex 50%) · 0 Taste · tier R1 |
+
+**Squad 36: Kyogre / Mantine / Mega Blastoise / Gyarados / Clawitzer / Vaporeon** — max win 88% · cheapest: 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Gyarados (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Clawitzer (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Vaporeon (Shiny +20%·R0 [Kanto Shiny Dex ≥100%]) | 88% | 3.77 | 9.2 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 37: Kyogre / Mega Blastoise / Jellicent / Mantine / Slowbro / Gyarados** — max win 92% · cheapest: 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Jellicent (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Slowbro (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Gyarados (Shiny +20%·R0 [Kanto Shiny Dex ≥100%]) | 92% | 3.45 | 8.7 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 38: Kyogre / Mantine / Mega Blastoise / Meganium / Jellicent / Swanna** — max win 78% · cheapest: 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Meganium (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Jellicent (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Swanna (Shiny +20%·R0 [Unova Shiny Dex ≥100%]) | 78% | 3.93 | 8.7 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+**Squad 39: Mantine / Mega Blastoise / Pelipper / Clawitzer / Vaporeon / Walrein** — max win 62% · cheapest: 1 Mega · 0 Gems · 6 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · _0-Legend, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Pelipper (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%])<br>Clawitzer (Shiny +20%·R0 [Kalos Shiny Dex ≥100%])<br>Vaporeon (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Walrein (Shiny +20%·R0 [Hoenn Shiny Dex ≥100%]) | 62% | 4.67 | 9.2 | 1 Mega · 0 Gems · 6 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Hoenn Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · tier Shiny·R0 |
+
+**Squad 40: Kyogre / Mantine / Mega Blastoise / Swanna / Gyarados / Clawitzer** — max win 78% · cheapest: 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · _1 Legendary, has 0-Taste build, has R0 build_
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Bare R0)<br>Mantine (Shiny +20%·R0 [Johto Shiny Dex ≥100%])<br>Mega Blastoise (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Swanna (Shiny +20%·R0 [Unova Shiny Dex ≥100%])<br>Gyarados (Shiny +20%·R0 [Kanto Shiny Dex ≥100%])<br>Clawitzer (Shiny +20%·R0 [Kalos Shiny Dex ≥100%]) | 78% | 3.86 | 8.8 | 1 Mega · 0 Gems · 5 Shiny (Kanto Shiny Dex 100% / Johto Shiny Dex 100% / Unova Shiny Dex 100% / Kalos Shiny Dex 100%) · 0 Taste · 1 Bare R0 · tier Shiny·R0 |
+
+#### Top teams (10)
+
+| # | Team (per-member build) | Win % | Avg KO | Avg turns | Cost |
+|---|---|---|---|---|---|
+| 1 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Vaporeon (Dry+20%·R0)<br>_1 Legendary_ | 6% | 5.83 | 8.6 | 0 Gems · 0 Shiny · 6 Taste (96 cubes) |
+| 2 | Kyogre (Dry+20%·R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Dry+10%·R0)<br>Pelipper (Dry+20%·R0)<br>Walrein (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>_1 Legendary_ | 8% | 5.88 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (64 cubes) · 1 Bare R0 |
+| 3 | Kyogre (Bare R0)<br>Mantine (Bare R0)<br>Mega Blastoise (Bare R0)<br>Meganium (Bare R0)<br>Jellicent (Bare R0)<br>Slowbro (R1)<br>_1 Legendary_ | 10% | 5.84 | 8.2 | 1 Mega · 1 Ranks / 1 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 5 Bare R0 |
+| 4 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Mega Slowbro (Dry+20%·R0)<br>Pelipper (Dry+20%·R0)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>_1 Legendary_ | 15% | 5.63 | 8.4 | 1 Mega · 0 Gems · 0 Shiny · 5 Taste (80 cubes) · 1 Bare R0 |
+| 5 | Kyogre (Bare R0)<br>Mega Blastoise (Bare R0)<br>Mantine (Bare R0)<br>Pelipper (R1)<br>Walrein (R1)<br>Ludicolo (R1)<br>_1 Legendary_ | 16% | 5.65 | 8.3 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 0 Taste · 3 Bare R0 |
+| 6 | Kyogre (Dry+20%·R0)<br>Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R0)<br>Clawitzer (Dry+20%·R0)<br>Walrein (Dry+20%·R1)<br>_1 Legendary_ | 57% | 4.8 | 9 | 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 7 | Kyogre (Bare R0)<br>Mantine (Dry+20%·R0)<br>Mega Slowbro (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Bare R0)<br>Clawitzer (Dry+20%·R1)<br>_1 Legendary_ | 73% | 4.02 | 8 | 1 Mega · 3 Ranks / 3 Gems (0 Legendary Ranks) · 0 Shiny · 4 Taste (64 cubes) · 2 Bare R0 |
+| 8 | Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Wailord (Dry+20%·R1)<br>_0-Legend_ | 93% | 3.51 | 7.6 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 9 | Mantine (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Walrein (Dry+20%·R1)<br>Ludicolo (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>_0-Legend_ | 96% | 2.74 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
+| 10 | Mantine (Dry+20%·R1)<br>Mega Slowbro (Dry+20%·R1)<br>Pelipper (Dry+20%·R1)<br>Gyarados (Spicy+20%·R1)<br>Clawitzer (Dry+20%·R1)<br>Vaporeon (Dry+20%·R1)<br>_0-Legend_ | 97% | 3.09 | 7.9 | 1 Mega · 6 Ranks / 6 Gems (0 Legendary Ranks) · 0 Shiny · 6 Taste (96 cubes) |
 
 ### Elite II
 
