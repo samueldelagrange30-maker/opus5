@@ -6,6 +6,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 
 - One run per day before clearing the Kalos League, two after. Both runs can use the same team. The last column includes both runs.
 - Earn 5 Rare Candy at floors 10, 20 and 30, then 5 every 20 floors. No daily cap. Two 100-floor clears give 60 in total.
+- Based on ‹n› independent runs in v‹version›. Rewards use the floors cleared in each run.
 - Original v‹sample› teams, ‹n› runs each. Floors and clear rates are historical. Rewards use the v‹reward› rules and the reconstructed 5-floor distribution. Teams were not reranked.
 
 ## Data
