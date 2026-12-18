@@ -4,12 +4,14 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game dat
 
 ## Notes shown on the page
 
+- Today’s raids are pending. Retrying in 1 minute. Showing bosses for ‹date›.
 - Unlocks after clearing the Kalos League. Mega Lucario stops appearing once you obtain Shiny Lucarionite.
 
 ## Daily Shiny Raids (archive)
 
 | Date | Kanto | Johto | Hoenn | Sinnoh | Unova | Kalos |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | Pidgeot (#18) | Jumpluff (#189) | Masquerain (#284) | Yanmega (#469) | Swoobat (#528) | Talonflame (#663) |
 | 2026-12-17 | Meowth (#52) | Aipom (#190) | Whismur (#293) | Happiny (#440) | Lillipup (#506) | Helioptile (#694) |
 | 2026-12-16 | Metapod (#11) | Ledian (#166) | Dustox (#269) | Kricketune (#402) | Accelgor (#617) | Vivillon (#666) |
 | 2026-12-15 | Zubat (#41) | Natu (#177) | Taillow (#276) | Drifloon (#425) | Sigilyph (#561) | Fletchling (#661) |
