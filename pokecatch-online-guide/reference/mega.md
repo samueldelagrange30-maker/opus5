@@ -2,7 +2,7 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
-> PokeCatch Online v0.6.245 Mega Evolution: 50 forms, 42 stones with 84 color slots, chapter raid pity by color, team spot pity by stone, eight-week Legendary Raid predictions, Elite I catch attempts, rank gems and team limits.
+> PokeCatch Online v0.6.245 Mega Evolution: 50 forms, 42 stones with 84 color slots, chapter raid pity by color, team spot pity by stone, Tuesday Legendary Raid bosses, Elite I catch attempts, rank gems and team limits.
 
 ## Notes shown on the page
 
@@ -51,12 +51,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Same source as Normal (90% Normal / 10% Shiny when missing both; guaranteed Shiny once Normal is owned)
 - Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
 - A failed throw counts only as a battle win. There is no guaranteed catch. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
-- *Client prediction. Check this week’s in-game announcement for confirmation.
-- The client’s eight-week rotation starts on 2026-12-01 in Paris. The first playable Tuesday, 2026-12-15, falls in slot three, with Primal Kyogre as the predicted boss.
+- Boss Aura is off for both normal captures and Elite battles in Tuesday Legendary Mega Raids.
+- This is a boss catalogue, not a schedule. Check the in-game event page for the current boss.
 - Clearing Elite V unlocks a separate shiny capture battle. You must catch the shiny form there.
 - Post-Kalos League · Lv.100 6-slot uncatchable · Offline progress supported
 - 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
-- Chapter Mega bosses scale with party rankAura (HP×A, damage×A²). Normal R5 allies contribute 2.011 and inflate boss stats, while Shiny allies contribute 1—bring Shinies to keep boss stats at baseline.
+- In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
 - Once you own the normal stone, the boss is always shiny. Owning both colors stops drops. Stones in use count as owned.
 - Only wins against a matching boss while missing that color count. A miss increments that color alone. A drop resets only that color. Losses, other colors and waiting do not count.
 - Each of the first ‹after› matching wins has a ‹base› drop chance. From win ‹start›, it rises by ‹step› percentage point per win. Average: ‹avg› wins. Guaranteed by win ‹last›.
@@ -148,7 +148,6 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Coin Pusher Cost:** 10
 - **Coin Pusher Pity:** 3300
 - **Coin Pusher Cooldown Ms:** 1400
-- **First Raid Date:** 2026-12-15
 
 #### Geode 4Bands
 
@@ -5339,16 +5338,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ## Legendary Mega Raids
 
-| Rotation Order | Preview Date | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2027-01-26 | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | fighting | 3.6 | 0.95 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
-| 2 | 2027-02-02 | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | mist-ball | Mist Ball | dragon | psychic | 4.5 | 0.83 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| 3 | 2026-12-15 | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | origin-pulse | Origin Pulse | water | water | 4.5 | 0.71 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
-| 4 | 2026-12-22 | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Any weather | diamond-storm | Diamond Storm | rock | fairy | 6 | 1.68 | 1: 16267 · 2: 18697 · 3: 21532 · 4: 24772 · 5: 28485 · Chroma: 31320 |
-| 5 | 2026-12-29 | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | psychic | 4.5 | 0.75 | 1: 18731 · 2: 21515 · 3: 24755 · 4: 28501 · 5: 32754 · Chroma: 36045 |
-| 6 | 2027-01-05 | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | dragon-ascent | Dragon Ascent | dragon | flying | 4.5 | 0.68 | 1: 18630 · 2: 21414 · 3: 24603 · 4: 28299 · 5: 32551 · Chroma: 35791 |
-| 7 | 2027-01-12 | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | luster-purge | Luster Purge | dragon | psychic | 4.5 | 0.87 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| 8 | 2027-01-19 | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | precipice-blades | Precipice Blades | ground | fire | 4.5 | 0.79 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
+| Rotation Order | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | fighting | 3.6 | 0.95 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
+| 2 | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | mist-ball | Mist Ball | dragon | psychic | 4.5 | 0.83 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
+| 3 | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | origin-pulse | Origin Pulse | water | water | 4.5 | 0.71 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
+| 4 | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Any weather | diamond-storm | Diamond Storm | rock | fairy | 6 | 1.68 | 1: 16267 · 2: 18697 · 3: 21532 · 4: 24772 · 5: 28485 · Chroma: 31320 |
+| 5 | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | psychic | 4.5 | 0.75 | 1: 18731 · 2: 21515 · 3: 24755 · 4: 28501 · 5: 32754 · Chroma: 36045 |
+| 6 | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | dragon-ascent | Dragon Ascent | dragon | flying | 4.5 | 0.68 | 1: 18630 · 2: 21414 · 3: 24603 · 4: 28299 · 5: 32551 · Chroma: 35791 |
+| 7 | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | luster-purge | Luster Purge | dragon | psychic | 4.5 | 0.87 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
+| 8 | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | precipice-blades | Precipice Blades | ground | fire | 4.5 | 0.79 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
 
 ## Forms
 

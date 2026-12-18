@@ -4,17 +4,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 
 ## Notes shown on the page
 
-- With ‹n› souls, pass Hallowed Tower in #52 at night (‹night›) to encounter Lv.30 Spiritomb.
-- Town events on these ‹n› maps have about a ‹p›% chance to drop a Belue Berry. Regular chests do not.
-- Max taste: ‹n›. Raise Atk and lower Sp. Atk for Rayquaza and Groudon. Reverse this for the others.
-- Defeat Alder first. Before your first win, a loss restarts the run instead of skipping the boss.
-- If all 3 towns trigger in #84, the chance of at least one berry is about ‹p›%.
-- Only wild Ghosts in the Sinnoh story drop souls: ‹p›% online, ‹q›% offline. Drops stop at ‹n› souls or after catching Spiritomb.
-- Night follows device time. #50 is fastest day and night. #54, #66 and #51 have no daytime Ghosts. Sinnoh #49, #53, #55, #57, #59, #60 and #61 to #65 have no wild Ghosts at any time.
-- Use 3× speed and disable effects. Offline catches take 4.5 seconds longer. Each Pokémon can gain up to 12 levels per offline session.
-- Lansat Berry multiplies battle gold by 1.25 and Pinap Berry multiplies battle XP by 1.25. Both can run together for up to 8 hours each.
-- Set a trainee as your buddy for 1.3× battle XP even on the bench, plus buddy XP candy based on defeats.
-- The Candy Factory drops up to 25 Rare Candies daily. Underground expeditions can run alongside story farming.
+- Solo ‹lead›: ‹total› more party XP. Two carries: ‹each› more XP per trainee.
+- Two carries give ‹each› more XP per trainee and ‹total› more party XP.
+- Catch the ‹n› required Ghost types, then defeat wild Ghosts in Sinnoh.
+- The top six by the main metric qualify first. The other metric fills the remaining places up to ten. Close ranks may vary by sample. Switch to Linear to compare ratios.
+- Clear rate counts completed runs divided by completed runs plus retreats. Unfinished runs are excluded.
+- Trainees start at Lv.5. Per-trainee XP is their average; party XP totals all six.
+- Per hour: ‹cash› wallet gold + ‹items› in new sellable items = ‹total› gold. Sell the items to receive that amount.
+- Expected drops use eligible events × probability. Observed drops are net bag gains.
+- With ‹n› souls, visit Hallowed Tower at night (‹time›) for Lv.‹lv› Spiritomb. Drops stop at the cap or after claiming Spiritomb.
+- Online at 1,120 ms per step. First clears are one-time results, excluded from hourly rankings. XP is per trainee on successful attempts.
+- Town events have a ‹s› s cooldown. Time and weather can affect speed. Odds depend on the item pool.
+- The Day Care uses one berry per egg to double shiny odds. Store up to four. After unlocking Unova and reaching Battle Tower floor 75, pay 250 BP per berry. Pinball also offers it in tier 4 at weight 2.5.
+- Non-shiny carries with no buddy or berry boosts. Max taste: ‹n›. Rayquaza and Groudon boost Atk at the cost of Sp. Atk. Others do the reverse.
+- Day ‹day›, night ‹night›, in local game time. Online estimates use fixed step times. Actual speed depends on device, screen and animations.
+- Offline: up to ‹h› h, ‹ms› ms per step plus ‹s› s per capture event. XP and items both use 1×. No separate level-gain limit; regional caps and Lv.100 still apply. Offline play skips boss challenges.
+- Endgame uses Kalos progress. Gold multipliers for one, two or three or more regions behind: ‹rates›. Friend Safari averages all ‹n› types equally.
+- Win rate uses victories and losses, excluding unfinished battles. Attack steps contain at least one attack.
 
 ## Data
 
