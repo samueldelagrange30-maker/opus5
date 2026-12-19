@@ -2,7 +2,7 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
-> PokeCatch Online v0.6.245 Mega Evolution: 50 forms, 42 stones with 84 color slots, chapter raid pity by color, team spot pity by stone, Tuesday Legendary Raid bosses, Elite I catch attempts, rank gems and team limits.
+> PokeCatch Online Mega Evolution: 50 forms and 84 color slots for 42 stones. Estimate remaining attempts from past misses and check Tuesday bosses, capture requirements, Elite rewards and official suggestions.
 
 ## Notes shown on the page
 
@@ -33,27 +33,37 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Fixed full-line move inheritance; added release refunds, high-tier gem fusion (temporarily removed in v0.6.2), pre-League stone side lock, and duplicate Charizardite cleanup.
 - Evolution from the stone case started checking party limits. Mega Mawile and Mega Tyranitar became mandatory bosses.
 - Introduced Supreme rarity for the 8 Legendary or Primal forms. The 42 non-legendary forms switched to regular gems. Audino now needs to watch over 25 eggs.
+- Weather raids count wins by boss and color. Team spots count checks per stone. In Tuesday raids, catch the normal form before challenging Elite I.
 - Weather raids track wins by boss and color. Team spots track eligible checks per stone. Catch the normal form in a Tuesday raid to unlock Elite II.
 - Shiny Mega combat bonus and Pokédex placement now follow the base species’ region (listed right after their base form). Chapter weather Mega Raids progress offline and resume the origin chapter after weather ends. Removed Supreme Gems from the Underground Counter and fixed ranked Megas resetting in expeditions. Audino alone with Ditto lays its own eggs again (watches over births only with another parent). Raised 9 base species to match their Megas’ rarities.
 - 90 / 10 Missing-Color Fill (Wild, Spots, Coin Pusher, Supreme Geodes):
 - When missing both colors: 90% Normal / 10% Shiny. Owning one guarantees the other next; owning both removes it from the pool. Independent of foe/team shininess.
 - Once you own the normal stone, the boss is always shiny. Only matching wins for a missing color count toward that color’s guarantee.
+- Wild drops count eligible defeats. Spots count eligible checks. Each source tracks both colors together.
 - Each eligible wild defeat rolls independently, with no pity. Team spots count eligible checks per stone across both colors.
 - Story grants normal stones only; post-League Korrina guarantees shiny Lucarionite; Battle Tower 165F/200F; Rank 5 and Day Care match the Pokémon’s color.
+- Count eligible misses since the last drop or pickup spawn. For chapter raids, count only matching wins while missing that color. Losses do not count.
+- After the next eligible check, checking every ‹gap› battles takes another ‹avg› battles on average, at most ‹max›. This excludes the wait for that first check.
+- From zero, each miss adds one and a drop resets the count. Wild groups track misses separately even at the same rate. Charizard X and Y share one roll and counter. The three Supreme Geode stones share a separate counter. A guarantee covers the next stone, not a specific stone or color.
+- Existing miss counts, including zero, carry over. If a count is absent and you own any color in that pool, including stones in use, start at zero. Otherwise use past wild rolls for that group or previous Supreme Geode openings, excluding the current one. Opening a Supreme Geode before clearing the Kalos League resets its counter.
 - Starting from zero, each of the first ‹after› eligible checks has a ‹base› chance to spawn a pickup. From check ‹start›, the chance rises by ‹step› percentage points per check. A pickup takes ‹avg› eligible checks on average and is guaranteed by check ‹last›.
 - After the Kalos League, the location, party, time and weather must all match. The first check has no delay. Checks for the same stone must be at least ‹gap› battles apart. Extra battles do not bank more checks.
 - A miss increments only that stone’s counter. It resets as soon as a pickup appears. A pending pickup or owning both colors blocks checks for that stone only. Collecting it gives no extra check.
 - Existing counts, including zero, stay unchanged. If the new count is missing, owning either color (including one in use) starts it at zero. With neither color, use the stone’s previous nonnegative whole count, or zero if absent. Total battles do not count. Pending pickups retain their color.
-- Wild drops are shown as expected drops per 100 loops assuming all candidates are incomplete. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
+- For each 100 loops, divide the expected eligible defeats by the average defeats per drop, including pity. This estimates long-run yields.
+- These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
 - Friend Safari rotates one type per day, so Larvitar/Pupitar (Rock/Ground) and Mawile (Steel/Fairy) never spawn on the same day; Houndour only spawns during daytime there, so Houndoominite (Night) cannot drop.
 - Bring Medicham and Banette on foggy nights. Each stone has its own counter. A pending Medichamite pickup does not block Banettite checks.
 - Four story stones per save. Pick one of three Kanto starters in Ch.86. Charmander offers a choice of X or Y. Other stones can drop in the wild after the League.
 - Same source as Normal (90% Normal / 10% Shiny when missing both; guaranteed Shiny once Normal is owned)
 - Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
+- Check the in-game event page for this week’s boss. The roster does not indicate event dates.
+- The normal capture battle gives no stone and does not clear Elite I. If an older save already claimed the Elite I catch reward for that boss, continue to Elite II.
+- Normal and Shiny forms have separate capture battles. Neither has a guaranteed catch. Each Elite tier awards its prize only on the first clear.
 - A failed throw counts only as a battle win. There is no guaranteed catch. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
 - Boss Aura is off for both normal captures and Elite battles in Tuesday Legendary Mega Raids.
-- This is a boss catalogue, not a schedule. Check the in-game event page for the current boss.
 - Clearing Elite V unlocks a separate shiny capture battle. You must catch the shiny form there.
+- Each list shows ‹n› Pokémon commonly seen on successful Elite teams, in game order. These are suggestions, not a team or solver ranking. Bring at most one Legendary or Mythical and exclude the boss’s base species.
 - Post-Kalos League · Lv.100 6-slot uncatchable · Offline progress supported
 - 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
 - In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
@@ -64,11 +74,15 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Windows are client predictions. Only at the specified sites in unlocked raid chapters, natural storms become rain and blizzards become snow outside the window. Other sites are unaffected.
 - Drops start at ‹p› per matching win, with separate counters for normal and shiny.
 - Each Supreme Geode awards one Supreme Gem of a random type from the nine-type pool.
-- After the Kalos League, each opened geode has an extra 10% chance to award a stone. Choose uniformly among incomplete Aerodactylite, Steelixite and Sablenite, then roll the color.
+- After the Kalos League, a bonus stone is chosen evenly among incomplete Aerodactylite, Steelixite and Sablenite, then its color is rolled.
+- Base chance: ‹base›. Add ‹step› percentage points per opening from geode ‹start›. Average: ‹avg› openings. Guaranteed by geode ‹last›. Any stone resets the shared counter. Lower tiers do not count.
 - Each drop costs ‹cost› Coins. Every ‹sky›th drop triggers a regular sky prize instead and does not count.
-- Drops count only while a color is missing and no stone is on the tray, airborne, queued or being awarded. Eligible drop ‹n› queues the stone at center and resets the counter.
+- Drops count only while a color is missing and no stone is on the tray, airborne, queued or being awarded. Cooldown drops do not count. Eligible drop ‹n› queues the stone at center and resets the counter.
+- Starting both counters at zero with no other pauses, the stone first appears on drop ‹n› for ‹total› Coins. Only slots 2 and 4 from the left pay out. An empty slot or side exit pauses counting for ‹delay› seconds.
 - Only a prize slot awards the stone. With both missing, the split is 90% normal and 10% shiny. Otherwise you get the missing color. Stones in use count as owned.
 - Supreme Gems come from Supreme Geodes starting at floor 150 and Tuesday Legendary Mega Raids. Legendary Gems cannot fuse into Supreme Gems. Common and Uncommon Gems still fuse three to one, up to Rare.
+- Excess gems: Older saves could get up to 15 Water Supreme Gems instead of 0 or 1. Loading a save reclaims only the excess, up to the current balance, and adds that amount back to the gems spent.
+- Rank refunds: In storage and Day Care, only Primal Kyogre with a matching catch record stay. Each removed Pokémon refunds the gems spent on its rank, such as 6 gems at Rank III.
 - The 8 Legendary or Primal forms use Supreme Gems. Of the other 42, 16 use Uncommon Gems and 26 use Rare Gems.
 - Rank up with gems matching the current form. Dual types can mix both gems, using the more abundant type first. Mega Evolution preserves rank.
 - Each rank-up resets level to Lv.5; ranks above the current Elite tier count at 1/10 in Elite modes.
@@ -143,11 +157,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Chapter Shiny Rate:** 0.1
 - **Spot Gap:** 15
 - **Spot Rate:** 0.01
+- **Shared Candy Family:** true
 - **Migration:** Old saves keep existing counters. If a boss has no color counters, normal starts at all past wins against that boss and shiny at 10% of those wins, rounded down. A missing spot counter starts at the stone's past check count (or zero if absent) only if neither color is owned. Owning either color, including one in use, starts it at zero. Pending pickups keep their color.
-- **Normal Capture:** Each Elite I win gives 1 throw at a 1% catch rate. A miss counts as a win, but you must beat Elite I again to retry. Only a successful catch awards the normal form and unlocks Elite II. No Mega Stone is awarded.
+- **Normal Capture:** The separate capture battle for the normal form uses Elite I stats. Each win gives 1 throw at a 1% catch rate. After a miss, win the capture battle again. Only a successful catch unlocks Elite I.
 - **Coin Pusher Cost:** 10
 - **Coin Pusher Pity:** 3300
 - **Coin Pusher Cooldown Ms:** 1400
+- **First Raid Date:** 
 
 #### Geode 4Bands
 
@@ -159,10 +175,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Spot Pity
 
-- **After:** 30
+- **Base:** 0.01
+- **After:** 34
+- **First Boost:** 35
 - **Step:** 0.005
-- **Guarantee:** 228
-- **Expected Checks:** 37.597
+- **Roll Unit:** discoveryCheck
+- **Guarantee:** 232
+- **Expected Checks:** 40.056
+- **Gap:** 15
+- **Expected Additional Battles:** 585.836
+- **Guaranteed Additional Battles:** 3465
 
 ##### Rows
 
@@ -198,213 +220,1146 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 28 | 0.01 | 0.245 |
 | 29 | 0.01 | 0.253 |
 | 30 | 0.01 | 0.26 |
-| 31 | 0.015 | 0.271 |
-| 32 | 0.02 | 0.286 |
-| 33 | 0.025 | 0.304 |
-| 34 | 0.03 | 0.325 |
-| 35 | 0.035 | 0.348 |
-| 36 | 0.04 | 0.374 |
-| 37 | 0.045 | 0.403 |
-| 38 | 0.05 | 0.432 |
-| 39 | 0.055 | 0.464 |
-| 40 | 0.06 | 0.496 |
-| 41 | 0.065 | 0.529 |
-| 42 | 0.07 | 0.562 |
-| 43 | 0.075 | 0.594 |
-| 44 | 0.08 | 0.627 |
-| 45 | 0.085 | 0.659 |
-| 46 | 0.09 | 0.689 |
-| 47 | 0.095 | 0.719 |
-| 48 | 0.1 | 0.747 |
-| 49 | 0.105 | 0.774 |
-| 50 | 0.11 | 0.798 |
-| 51 | 0.115 | 0.822 |
-| 52 | 0.12 | 0.843 |
-| 53 | 0.125 | 0.863 |
-| 54 | 0.13 | 0.881 |
-| 55 | 0.135 | 0.897 |
-| 56 | 0.14 | 0.911 |
-| 57 | 0.145 | 0.924 |
-| 58 | 0.15 | 0.935 |
-| 59 | 0.155 | 0.945 |
-| 60 | 0.16 | 0.954 |
-| 61 | 0.165 | 0.962 |
-| 62 | 0.17 | 0.968 |
-| 63 | 0.175 | 0.974 |
-| 64 | 0.18 | 0.979 |
-| 65 | 0.185 | 0.982 |
-| 66 | 0.19 | 0.986 |
-| 67 | 0.195 | 0.989 |
-| 68 | 0.2 | 0.991 |
-| 69 | 0.205 | 0.993 |
-| 70 | 0.21 | 0.994 |
-| 71 | 0.215 | 0.995 |
-| 72 | 0.22 | 0.996 |
-| 73 | 0.225 | 0.997 |
-| 74 | 0.23 | 0.998 |
-| 75 | 0.235 | 0.998 |
-| 76 | 0.24 | 0.999 |
-| 77 | 0.245 | 0.999 |
-| 78 | 0.25 | 0.999 |
-| 79 | 0.255 | 0.999 |
-| 80 | 0.26 | 1 |
-| 81 | 0.265 | 1 |
-| 82 | 0.27 | 1 |
-| 83 | 0.275 | 1 |
-| 84 | 0.28 | 1 |
-| 85 | 0.285 | 1 |
-| 86 | 0.29 | 1 |
-| 87 | 0.295 | 1 |
-| 88 | 0.3 | 1 |
-| 89 | 0.305 | 1 |
-| 90 | 0.31 | 1 |
-| 91 | 0.315 | 1 |
-| 92 | 0.32 | 1 |
-| 93 | 0.325 | 1 |
-| 94 | 0.33 | 1 |
-| 95 | 0.335 | 1 |
-| 96 | 0.34 | 1 |
-| 97 | 0.345 | 1 |
-| 98 | 0.35 | 1 |
-| 99 | 0.355 | 1 |
-| 100 | 0.36 | 1 |
-| 101 | 0.365 | 1 |
-| 102 | 0.37 | 1 |
-| 103 | 0.375 | 1 |
-| 104 | 0.38 | 1 |
-| 105 | 0.385 | 1 |
-| 106 | 0.39 | 1 |
-| 107 | 0.395 | 1 |
-| 108 | 0.4 | 1 |
-| 109 | 0.405 | 1 |
-| 110 | 0.41 | 1 |
-| 111 | 0.415 | 1 |
-| 112 | 0.42 | 1 |
-| 113 | 0.425 | 1 |
-| 114 | 0.43 | 1 |
-| 115 | 0.435 | 1 |
-| 116 | 0.44 | 1 |
-| 117 | 0.445 | 1 |
-| 118 | 0.45 | 1 |
-| 119 | 0.455 | 1 |
-| 120 | 0.46 | 1 |
-| 121 | 0.465 | 1 |
-| 122 | 0.47 | 1 |
-| 123 | 0.475 | 1 |
-| 124 | 0.48 | 1 |
-| 125 | 0.485 | 1 |
-| 126 | 0.49 | 1 |
-| 127 | 0.495 | 1 |
-| 128 | 0.5 | 1 |
-| 129 | 0.505 | 1 |
-| 130 | 0.51 | 1 |
-| 131 | 0.515 | 1 |
-| 132 | 0.52 | 1 |
-| 133 | 0.525 | 1 |
-| 134 | 0.53 | 1 |
-| 135 | 0.535 | 1 |
-| 136 | 0.54 | 1 |
-| 137 | 0.545 | 1 |
-| 138 | 0.55 | 1 |
-| 139 | 0.555 | 1 |
-| 140 | 0.56 | 1 |
-| 141 | 0.565 | 1 |
-| 142 | 0.57 | 1 |
-| 143 | 0.575 | 1 |
-| 144 | 0.58 | 1 |
-| 145 | 0.585 | 1 |
-| 146 | 0.59 | 1 |
-| 147 | 0.595 | 1 |
-| 148 | 0.6 | 1 |
-| 149 | 0.605 | 1 |
-| 150 | 0.61 | 1 |
-| 151 | 0.615 | 1 |
-| 152 | 0.62 | 1 |
-| 153 | 0.625 | 1 |
-| 154 | 0.63 | 1 |
-| 155 | 0.635 | 1 |
-| 156 | 0.64 | 1 |
-| 157 | 0.645 | 1 |
-| 158 | 0.65 | 1 |
-| 159 | 0.655 | 1 |
-| 160 | 0.66 | 1 |
-| 161 | 0.665 | 1 |
-| 162 | 0.67 | 1 |
-| 163 | 0.675 | 1 |
-| 164 | 0.68 | 1 |
-| 165 | 0.685 | 1 |
-| 166 | 0.69 | 1 |
-| 167 | 0.695 | 1 |
-| 168 | 0.7 | 1 |
-| 169 | 0.705 | 1 |
-| 170 | 0.71 | 1 |
-| 171 | 0.715 | 1 |
-| 172 | 0.72 | 1 |
-| 173 | 0.725 | 1 |
-| 174 | 0.73 | 1 |
-| 175 | 0.735 | 1 |
-| 176 | 0.74 | 1 |
-| 177 | 0.745 | 1 |
-| 178 | 0.75 | 1 |
-| 179 | 0.755 | 1 |
-| 180 | 0.76 | 1 |
-| 181 | 0.765 | 1 |
-| 182 | 0.77 | 1 |
-| 183 | 0.775 | 1 |
-| 184 | 0.78 | 1 |
-| 185 | 0.785 | 1 |
-| 186 | 0.79 | 1 |
-| 187 | 0.795 | 1 |
-| 188 | 0.8 | 1 |
-| 189 | 0.805 | 1 |
-| 190 | 0.81 | 1 |
-| 191 | 0.815 | 1 |
-| 192 | 0.82 | 1 |
-| 193 | 0.825 | 1 |
-| 194 | 0.83 | 1 |
-| 195 | 0.835 | 1 |
-| 196 | 0.84 | 1 |
-| 197 | 0.845 | 1 |
-| 198 | 0.85 | 1 |
-| 199 | 0.855 | 1 |
-| 200 | 0.86 | 1 |
-| 201 | 0.865 | 1 |
-| 202 | 0.87 | 1 |
-| 203 | 0.875 | 1 |
-| 204 | 0.88 | 1 |
-| 205 | 0.885 | 1 |
-| 206 | 0.89 | 1 |
-| 207 | 0.895 | 1 |
-| 208 | 0.9 | 1 |
-| 209 | 0.905 | 1 |
-| 210 | 0.91 | 1 |
-| 211 | 0.915 | 1 |
-| 212 | 0.92 | 1 |
-| 213 | 0.925 | 1 |
-| 214 | 0.93 | 1 |
-| 215 | 0.935 | 1 |
-| 216 | 0.94 | 1 |
-| 217 | 0.945 | 1 |
-| 218 | 0.95 | 1 |
-| 219 | 0.955 | 1 |
-| 220 | 0.96 | 1 |
-| 221 | 0.965 | 1 |
-| 222 | 0.97 | 1 |
-| 223 | 0.975 | 1 |
-| 224 | 0.98 | 1 |
-| 225 | 0.985 | 1 |
-| 226 | 0.99 | 1 |
-| 227 | 0.995 | 1 |
-| 228 | 1 | 1 |
+| 31 | 0.01 | 0.268 |
+| 32 | 0.01 | 0.275 |
+| 33 | 0.01 | 0.282 |
+| 34 | 0.01 | 0.289 |
+| 35 | 0.015 | 0.3 |
+| 36 | 0.02 | 0.314 |
+| 37 | 0.025 | 0.331 |
+| 38 | 0.03 | 0.351 |
+| 39 | 0.035 | 0.374 |
+| 40 | 0.04 | 0.399 |
+| 41 | 0.045 | 0.426 |
+| 42 | 0.05 | 0.455 |
+| 43 | 0.055 | 0.485 |
+| 44 | 0.06 | 0.516 |
+| 45 | 0.065 | 0.547 |
+| 46 | 0.07 | 0.579 |
+| 47 | 0.075 | 0.61 |
+| 48 | 0.08 | 0.642 |
+| 49 | 0.085 | 0.672 |
+| 50 | 0.09 | 0.702 |
+| 51 | 0.095 | 0.73 |
+| 52 | 0.1 | 0.757 |
+| 53 | 0.105 | 0.782 |
+| 54 | 0.11 | 0.806 |
+| 55 | 0.115 | 0.829 |
+| 56 | 0.12 | 0.849 |
+| 57 | 0.125 | 0.868 |
+| 58 | 0.13 | 0.885 |
+| 59 | 0.135 | 0.901 |
+| 60 | 0.14 | 0.915 |
+| 61 | 0.145 | 0.927 |
+| 62 | 0.15 | 0.938 |
+| 63 | 0.155 | 0.948 |
+| 64 | 0.16 | 0.956 |
+| 65 | 0.165 | 0.963 |
+| 66 | 0.17 | 0.969 |
+| 67 | 0.175 | 0.975 |
+| 68 | 0.18 | 0.979 |
+| 69 | 0.185 | 0.983 |
+| 70 | 0.19 | 0.986 |
+| 71 | 0.195 | 0.989 |
+| 72 | 0.2 | 0.991 |
+| 73 | 0.205 | 0.993 |
+| 74 | 0.21 | 0.994 |
+| 75 | 0.215 | 0.996 |
+| 76 | 0.22 | 0.997 |
+| 77 | 0.225 | 0.997 |
+| 78 | 0.23 | 0.998 |
+| 79 | 0.235 | 0.998 |
+| 80 | 0.24 | 0.999 |
+| 81 | 0.245 | 0.999 |
+| 82 | 0.25 | 0.999 |
+| 83 | 0.255 | 1 |
+| 84 | 0.26 | 1 |
+| 85 | 0.265 | 1 |
+| 86 | 0.27 | 1 |
+| 87 | 0.275 | 1 |
+| 88 | 0.28 | 1 |
+| 89 | 0.285 | 1 |
+| 90 | 0.29 | 1 |
+| 91 | 0.295 | 1 |
+| 92 | 0.3 | 1 |
+| 93 | 0.305 | 1 |
+| 94 | 0.31 | 1 |
+| 95 | 0.315 | 1 |
+| 96 | 0.32 | 1 |
+| 97 | 0.325 | 1 |
+| 98 | 0.33 | 1 |
+| 99 | 0.335 | 1 |
+| 100 | 0.34 | 1 |
+| 101 | 0.345 | 1 |
+| 102 | 0.35 | 1 |
+| 103 | 0.355 | 1 |
+| 104 | 0.36 | 1 |
+| 105 | 0.365 | 1 |
+| 106 | 0.37 | 1 |
+| 107 | 0.375 | 1 |
+| 108 | 0.38 | 1 |
+| 109 | 0.385 | 1 |
+| 110 | 0.39 | 1 |
+| 111 | 0.395 | 1 |
+| 112 | 0.4 | 1 |
+| 113 | 0.405 | 1 |
+| 114 | 0.41 | 1 |
+| 115 | 0.415 | 1 |
+| 116 | 0.42 | 1 |
+| 117 | 0.425 | 1 |
+| 118 | 0.43 | 1 |
+| 119 | 0.435 | 1 |
+| 120 | 0.44 | 1 |
+| 121 | 0.445 | 1 |
+| 122 | 0.45 | 1 |
+| 123 | 0.455 | 1 |
+| 124 | 0.46 | 1 |
+| 125 | 0.465 | 1 |
+| 126 | 0.47 | 1 |
+| 127 | 0.475 | 1 |
+| 128 | 0.48 | 1 |
+| 129 | 0.485 | 1 |
+| 130 | 0.49 | 1 |
+| 131 | 0.495 | 1 |
+| 132 | 0.5 | 1 |
+| 133 | 0.505 | 1 |
+| 134 | 0.51 | 1 |
+| 135 | 0.515 | 1 |
+| 136 | 0.52 | 1 |
+| 137 | 0.525 | 1 |
+| 138 | 0.53 | 1 |
+| 139 | 0.535 | 1 |
+| 140 | 0.54 | 1 |
+| 141 | 0.545 | 1 |
+| 142 | 0.55 | 1 |
+| 143 | 0.555 | 1 |
+| 144 | 0.56 | 1 |
+| 145 | 0.565 | 1 |
+| 146 | 0.57 | 1 |
+| 147 | 0.575 | 1 |
+| 148 | 0.58 | 1 |
+| 149 | 0.585 | 1 |
+| 150 | 0.59 | 1 |
+| 151 | 0.595 | 1 |
+| 152 | 0.6 | 1 |
+| 153 | 0.605 | 1 |
+| 154 | 0.61 | 1 |
+| 155 | 0.615 | 1 |
+| 156 | 0.62 | 1 |
+| 157 | 0.625 | 1 |
+| 158 | 0.63 | 1 |
+| 159 | 0.635 | 1 |
+| 160 | 0.64 | 1 |
+| 161 | 0.645 | 1 |
+| 162 | 0.65 | 1 |
+| 163 | 0.655 | 1 |
+| 164 | 0.66 | 1 |
+| 165 | 0.665 | 1 |
+| 166 | 0.67 | 1 |
+| 167 | 0.675 | 1 |
+| 168 | 0.68 | 1 |
+| 169 | 0.685 | 1 |
+| 170 | 0.69 | 1 |
+| 171 | 0.695 | 1 |
+| 172 | 0.7 | 1 |
+| 173 | 0.705 | 1 |
+| 174 | 0.71 | 1 |
+| 175 | 0.715 | 1 |
+| 176 | 0.72 | 1 |
+| 177 | 0.725 | 1 |
+| 178 | 0.73 | 1 |
+| 179 | 0.735 | 1 |
+| 180 | 0.74 | 1 |
+| 181 | 0.745 | 1 |
+| 182 | 0.75 | 1 |
+| 183 | 0.755 | 1 |
+| 184 | 0.76 | 1 |
+| 185 | 0.765 | 1 |
+| 186 | 0.77 | 1 |
+| 187 | 0.775 | 1 |
+| 188 | 0.78 | 1 |
+| 189 | 0.785 | 1 |
+| 190 | 0.79 | 1 |
+| 191 | 0.795 | 1 |
+| 192 | 0.8 | 1 |
+| 193 | 0.805 | 1 |
+| 194 | 0.81 | 1 |
+| 195 | 0.815 | 1 |
+| 196 | 0.82 | 1 |
+| 197 | 0.825 | 1 |
+| 198 | 0.83 | 1 |
+| 199 | 0.835 | 1 |
+| 200 | 0.84 | 1 |
+| 201 | 0.845 | 1 |
+| 202 | 0.85 | 1 |
+| 203 | 0.855 | 1 |
+| 204 | 0.86 | 1 |
+| 205 | 0.865 | 1 |
+| 206 | 0.87 | 1 |
+| 207 | 0.875 | 1 |
+| 208 | 0.88 | 1 |
+| 209 | 0.885 | 1 |
+| 210 | 0.89 | 1 |
+| 211 | 0.895 | 1 |
+| 212 | 0.9 | 1 |
+| 213 | 0.905 | 1 |
+| 214 | 0.91 | 1 |
+| 215 | 0.915 | 1 |
+| 216 | 0.92 | 1 |
+| 217 | 0.925 | 1 |
+| 218 | 0.93 | 1 |
+| 219 | 0.935 | 1 |
+| 220 | 0.94 | 1 |
+| 221 | 0.945 | 1 |
+| 222 | 0.95 | 1 |
+| 223 | 0.955 | 1 |
+| 224 | 0.96 | 1 |
+| 225 | 0.965 | 1 |
+| 226 | 0.97 | 1 |
+| 227 | 0.975 | 1 |
+| 228 | 0.98 | 1 |
+| 229 | 0.985 | 1 |
+| 230 | 0.99 | 1 |
+| 231 | 0.995 | 1 |
+| 232 | 1 | 1 |
+
+#### Wild Pity
+
+##### 0.01
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Rows
+
+| Defeat | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.01 | 0.01 |
+| 2 | 0.01 | 0.02 |
+| 3 | 0.01 | 0.03 |
+| 4 | 0.01 | 0.039 |
+| 5 | 0.01 | 0.049 |
+| 6 | 0.01 | 0.059 |
+| 7 | 0.01 | 0.068 |
+| 8 | 0.01 | 0.077 |
+| 9 | 0.01 | 0.086 |
+| 10 | 0.01 | 0.096 |
+| 11 | 0.01 | 0.105 |
+| 12 | 0.01 | 0.114 |
+| 13 | 0.01 | 0.122 |
+| 14 | 0.01 | 0.131 |
+| 15 | 0.01 | 0.14 |
+| 16 | 0.01 | 0.149 |
+| 17 | 0.01 | 0.157 |
+| 18 | 0.01 | 0.165 |
+| 19 | 0.01 | 0.174 |
+| 20 | 0.01 | 0.182 |
+| 21 | 0.01 | 0.19 |
+| 22 | 0.01 | 0.198 |
+| 23 | 0.01 | 0.206 |
+| 24 | 0.01 | 0.214 |
+| 25 | 0.01 | 0.222 |
+| 26 | 0.01 | 0.23 |
+| 27 | 0.01 | 0.238 |
+| 28 | 0.01 | 0.245 |
+| 29 | 0.01 | 0.253 |
+| 30 | 0.01 | 0.26 |
+| 31 | 0.01 | 0.268 |
+| 32 | 0.01 | 0.275 |
+| 33 | 0.01 | 0.282 |
+| 34 | 0.01 | 0.289 |
+| 35 | 0.01 | 0.297 |
+| 36 | 0.01 | 0.304 |
+| 37 | 0.01 | 0.311 |
+| 38 | 0.01 | 0.317 |
+| 39 | 0.01 | 0.324 |
+| 40 | 0.01 | 0.331 |
+| 41 | 0.01 | 0.338 |
+| 42 | 0.01 | 0.344 |
+| 43 | 0.01 | 0.351 |
+| 44 | 0.01 | 0.357 |
+| 45 | 0.01 | 0.364 |
+| 46 | 0.01 | 0.37 |
+| 47 | 0.01 | 0.376 |
+| 48 | 0.01 | 0.383 |
+| 49 | 0.01 | 0.389 |
+| 50 | 0.01 | 0.395 |
+| 51 | 0.01 | 0.401 |
+| 52 | 0.01 | 0.407 |
+| 53 | 0.01 | 0.413 |
+| 54 | 0.01 | 0.419 |
+| 55 | 0.01 | 0.425 |
+| 56 | 0.01 | 0.43 |
+| 57 | 0.01 | 0.436 |
+| 58 | 0.01 | 0.442 |
+| 59 | 0.01 | 0.447 |
+| 60 | 0.01 | 0.453 |
+| 61 | 0.01 | 0.458 |
+| 62 | 0.01 | 0.464 |
+| 63 | 0.01 | 0.469 |
+| 64 | 0.01 | 0.474 |
+| 65 | 0.01 | 0.48 |
+| 66 | 0.01 | 0.485 |
+| 67 | 0.01 | 0.49 |
+| 68 | 0.01 | 0.495 |
+| 69 | 0.01 | 0.5 |
+| 70 | 0.01 | 0.505 |
+| 71 | 0.01 | 0.51 |
+| 72 | 0.01 | 0.515 |
+| 73 | 0.01 | 0.52 |
+| 74 | 0.01 | 0.525 |
+| 75 | 0.01 | 0.529 |
+| 76 | 0.01 | 0.534 |
+| 77 | 0.01 | 0.539 |
+| 78 | 0.01 | 0.543 |
+| 79 | 0.01 | 0.548 |
+| 80 | 0.01 | 0.552 |
+| 81 | 0.01 | 0.557 |
+| 82 | 0.01 | 0.561 |
+| 83 | 0.01 | 0.566 |
+| 84 | 0.01 | 0.57 |
+| 85 | 0.01 | 0.574 |
+| 86 | 0.01 | 0.579 |
+| 87 | 0.01 | 0.583 |
+| 88 | 0.01 | 0.587 |
+| 89 | 0.01 | 0.591 |
+| 90 | 0.01 | 0.595 |
+| 91 | 0.01 | 0.599 |
+| 92 | 0.01 | 0.603 |
+| 93 | 0.01 | 0.607 |
+| 94 | 0.01 | 0.611 |
+| 95 | 0.01 | 0.615 |
+| 96 | 0.01 | 0.619 |
+| 97 | 0.01 | 0.623 |
+| 98 | 0.01 | 0.627 |
+| 99 | 0.01 | 0.63 |
+| 100 | 0.015 | 0.636 |
+| 101 | 0.02 | 0.643 |
+| 102 | 0.025 | 0.652 |
+| 103 | 0.03 | 0.662 |
+| 104 | 0.035 | 0.674 |
+| 105 | 0.04 | 0.687 |
+| 106 | 0.045 | 0.701 |
+| 107 | 0.05 | 0.716 |
+| 108 | 0.055 | 0.732 |
+| 109 | 0.06 | 0.748 |
+| 110 | 0.065 | 0.764 |
+| 111 | 0.07 | 0.781 |
+| 112 | 0.075 | 0.797 |
+| 113 | 0.08 | 0.814 |
+| 114 | 0.085 | 0.829 |
+| 115 | 0.09 | 0.845 |
+| 116 | 0.095 | 0.859 |
+| 117 | 0.1 | 0.874 |
+| 118 | 0.105 | 0.887 |
+| 119 | 0.11 | 0.899 |
+| 120 | 0.115 | 0.911 |
+| 121 | 0.12 | 0.922 |
+| 122 | 0.125 | 0.931 |
+| 123 | 0.13 | 0.94 |
+| 124 | 0.135 | 0.948 |
+| 125 | 0.14 | 0.956 |
+| 126 | 0.145 | 0.962 |
+| 127 | 0.15 | 0.968 |
+| 128 | 0.155 | 0.973 |
+| 129 | 0.16 | 0.977 |
+| 130 | 0.165 | 0.981 |
+| 131 | 0.17 | 0.984 |
+| 132 | 0.175 | 0.987 |
+| 133 | 0.18 | 0.989 |
+| 134 | 0.185 | 0.991 |
+| 135 | 0.19 | 0.993 |
+| 136 | 0.195 | 0.994 |
+| 137 | 0.2 | 0.995 |
+| 138 | 0.205 | 0.996 |
+| 139 | 0.21 | 0.997 |
+| 140 | 0.215 | 0.998 |
+| 141 | 0.22 | 0.998 |
+| 142 | 0.225 | 0.999 |
+| 143 | 0.23 | 0.999 |
+| 144 | 0.235 | 0.999 |
+| 145 | 0.24 | 0.999 |
+| 146 | 0.245 | 1 |
+| 147 | 0.25 | 1 |
+| 148 | 0.255 | 1 |
+| 149 | 0.26 | 1 |
+| 150 | 0.265 | 1 |
+| 151 | 0.27 | 1 |
+| 152 | 0.275 | 1 |
+| 153 | 0.28 | 1 |
+| 154 | 0.285 | 1 |
+| 155 | 0.29 | 1 |
+| 156 | 0.295 | 1 |
+| 157 | 0.3 | 1 |
+| 158 | 0.305 | 1 |
+| 159 | 0.31 | 1 |
+| 160 | 0.315 | 1 |
+| 161 | 0.32 | 1 |
+| 162 | 0.325 | 1 |
+| 163 | 0.33 | 1 |
+| 164 | 0.335 | 1 |
+| 165 | 0.34 | 1 |
+| 166 | 0.345 | 1 |
+| 167 | 0.35 | 1 |
+| 168 | 0.355 | 1 |
+| 169 | 0.36 | 1 |
+| 170 | 0.365 | 1 |
+| 171 | 0.37 | 1 |
+| 172 | 0.375 | 1 |
+| 173 | 0.38 | 1 |
+| 174 | 0.385 | 1 |
+| 175 | 0.39 | 1 |
+| 176 | 0.395 | 1 |
+| 177 | 0.4 | 1 |
+| 178 | 0.405 | 1 |
+| 179 | 0.41 | 1 |
+| 180 | 0.415 | 1 |
+| 181 | 0.42 | 1 |
+| 182 | 0.425 | 1 |
+| 183 | 0.43 | 1 |
+| 184 | 0.435 | 1 |
+| 185 | 0.44 | 1 |
+| 186 | 0.445 | 1 |
+| 187 | 0.45 | 1 |
+| 188 | 0.455 | 1 |
+| 189 | 0.46 | 1 |
+| 190 | 0.465 | 1 |
+| 191 | 0.47 | 1 |
+| 192 | 0.475 | 1 |
+| 193 | 0.48 | 1 |
+| 194 | 0.485 | 1 |
+| 195 | 0.49 | 1 |
+| 196 | 0.495 | 1 |
+| 197 | 0.5 | 1 |
+| 198 | 0.505 | 1 |
+| 199 | 0.51 | 1 |
+| 200 | 0.515 | 1 |
+| 201 | 0.52 | 1 |
+| 202 | 0.525 | 1 |
+| 203 | 0.53 | 1 |
+| 204 | 0.535 | 1 |
+| 205 | 0.54 | 1 |
+| 206 | 0.545 | 1 |
+| 207 | 0.55 | 1 |
+| 208 | 0.555 | 1 |
+| 209 | 0.56 | 1 |
+| 210 | 0.565 | 1 |
+| 211 | 0.57 | 1 |
+| 212 | 0.575 | 1 |
+| 213 | 0.58 | 1 |
+| 214 | 0.585 | 1 |
+| 215 | 0.59 | 1 |
+| 216 | 0.595 | 1 |
+| 217 | 0.6 | 1 |
+| 218 | 0.605 | 1 |
+| 219 | 0.61 | 1 |
+| 220 | 0.615 | 1 |
+| 221 | 0.62 | 1 |
+| 222 | 0.625 | 1 |
+| 223 | 0.63 | 1 |
+| 224 | 0.635 | 1 |
+| 225 | 0.64 | 1 |
+| 226 | 0.645 | 1 |
+| 227 | 0.65 | 1 |
+| 228 | 0.655 | 1 |
+| 229 | 0.66 | 1 |
+| 230 | 0.665 | 1 |
+| 231 | 0.67 | 1 |
+| 232 | 0.675 | 1 |
+| 233 | 0.68 | 1 |
+| 234 | 0.685 | 1 |
+| 235 | 0.69 | 1 |
+| 236 | 0.695 | 1 |
+| 237 | 0.7 | 1 |
+| 238 | 0.705 | 1 |
+| 239 | 0.71 | 1 |
+| 240 | 0.715 | 1 |
+| 241 | 0.72 | 1 |
+| 242 | 0.725 | 1 |
+| 243 | 0.73 | 1 |
+| 244 | 0.735 | 1 |
+| 245 | 0.74 | 1 |
+| 246 | 0.745 | 1 |
+| 247 | 0.75 | 1 |
+| 248 | 0.755 | 1 |
+| 249 | 0.76 | 1 |
+| 250 | 0.765 | 1 |
+| 251 | 0.77 | 1 |
+| 252 | 0.775 | 1 |
+| 253 | 0.78 | 1 |
+| 254 | 0.785 | 1 |
+| 255 | 0.79 | 1 |
+| 256 | 0.795 | 1 |
+| 257 | 0.8 | 1 |
+| 258 | 0.805 | 1 |
+| 259 | 0.81 | 1 |
+| 260 | 0.815 | 1 |
+| 261 | 0.82 | 1 |
+| 262 | 0.825 | 1 |
+| 263 | 0.83 | 1 |
+| 264 | 0.835 | 1 |
+| 265 | 0.84 | 1 |
+| 266 | 0.845 | 1 |
+| 267 | 0.85 | 1 |
+| 268 | 0.855 | 1 |
+| 269 | 0.86 | 1 |
+| 270 | 0.865 | 1 |
+| 271 | 0.87 | 1 |
+| 272 | 0.875 | 1 |
+| 273 | 0.88 | 1 |
+| 274 | 0.885 | 1 |
+| 275 | 0.89 | 1 |
+| 276 | 0.895 | 1 |
+| 277 | 0.9 | 1 |
+| 278 | 0.905 | 1 |
+| 279 | 0.91 | 1 |
+| 280 | 0.915 | 1 |
+| 281 | 0.92 | 1 |
+| 282 | 0.925 | 1 |
+| 283 | 0.93 | 1 |
+| 284 | 0.935 | 1 |
+| 285 | 0.94 | 1 |
+| 286 | 0.945 | 1 |
+| 287 | 0.95 | 1 |
+| 288 | 0.955 | 1 |
+| 289 | 0.96 | 1 |
+| 290 | 0.965 | 1 |
+| 291 | 0.97 | 1 |
+| 292 | 0.975 | 1 |
+| 293 | 0.98 | 1 |
+| 294 | 0.985 | 1 |
+| 295 | 0.99 | 1 |
+| 296 | 0.995 | 1 |
+| 297 | 1 | 1 |
+
+##### 0.015
+
+- **Base:** 0.015
+- **After:** 74
+- **First Boost:** 75
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 271
+- **Expected Defeats:** 49.736
+
+###### Rows
+
+| Defeat | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.015 | 0.015 |
+| 2 | 0.015 | 0.03 |
+| 3 | 0.015 | 0.044 |
+| 4 | 0.015 | 0.059 |
+| 5 | 0.015 | 0.073 |
+| 6 | 0.015 | 0.087 |
+| 7 | 0.015 | 0.1 |
+| 8 | 0.015 | 0.114 |
+| 9 | 0.015 | 0.127 |
+| 10 | 0.015 | 0.14 |
+| 11 | 0.015 | 0.153 |
+| 12 | 0.015 | 0.166 |
+| 13 | 0.015 | 0.178 |
+| 14 | 0.015 | 0.191 |
+| 15 | 0.015 | 0.203 |
+| 16 | 0.015 | 0.215 |
+| 17 | 0.015 | 0.227 |
+| 18 | 0.015 | 0.238 |
+| 19 | 0.015 | 0.25 |
+| 20 | 0.015 | 0.261 |
+| 21 | 0.015 | 0.272 |
+| 22 | 0.015 | 0.283 |
+| 23 | 0.015 | 0.294 |
+| 24 | 0.015 | 0.304 |
+| 25 | 0.015 | 0.315 |
+| 26 | 0.015 | 0.325 |
+| 27 | 0.015 | 0.335 |
+| 28 | 0.015 | 0.345 |
+| 29 | 0.015 | 0.355 |
+| 30 | 0.015 | 0.365 |
+| 31 | 0.015 | 0.374 |
+| 32 | 0.015 | 0.383 |
+| 33 | 0.015 | 0.393 |
+| 34 | 0.015 | 0.402 |
+| 35 | 0.015 | 0.411 |
+| 36 | 0.015 | 0.42 |
+| 37 | 0.015 | 0.428 |
+| 38 | 0.015 | 0.437 |
+| 39 | 0.015 | 0.445 |
+| 40 | 0.015 | 0.454 |
+| 41 | 0.015 | 0.462 |
+| 42 | 0.015 | 0.47 |
+| 43 | 0.015 | 0.478 |
+| 44 | 0.015 | 0.486 |
+| 45 | 0.015 | 0.493 |
+| 46 | 0.015 | 0.501 |
+| 47 | 0.015 | 0.509 |
+| 48 | 0.015 | 0.516 |
+| 49 | 0.015 | 0.523 |
+| 50 | 0.015 | 0.53 |
+| 51 | 0.015 | 0.537 |
+| 52 | 0.015 | 0.544 |
+| 53 | 0.015 | 0.551 |
+| 54 | 0.015 | 0.558 |
+| 55 | 0.015 | 0.564 |
+| 56 | 0.015 | 0.571 |
+| 57 | 0.015 | 0.577 |
+| 58 | 0.015 | 0.584 |
+| 59 | 0.015 | 0.59 |
+| 60 | 0.015 | 0.596 |
+| 61 | 0.015 | 0.602 |
+| 62 | 0.015 | 0.608 |
+| 63 | 0.015 | 0.614 |
+| 64 | 0.015 | 0.62 |
+| 65 | 0.015 | 0.626 |
+| 66 | 0.015 | 0.631 |
+| 67 | 0.015 | 0.637 |
+| 68 | 0.015 | 0.642 |
+| 69 | 0.015 | 0.648 |
+| 70 | 0.015 | 0.653 |
+| 71 | 0.015 | 0.658 |
+| 72 | 0.015 | 0.663 |
+| 73 | 0.015 | 0.668 |
+| 74 | 0.015 | 0.673 |
+| 75 | 0.02 | 0.68 |
+| 76 | 0.025 | 0.688 |
+| 77 | 0.03 | 0.697 |
+| 78 | 0.035 | 0.708 |
+| 79 | 0.04 | 0.719 |
+| 80 | 0.045 | 0.732 |
+| 81 | 0.05 | 0.745 |
+| 82 | 0.055 | 0.759 |
+| 83 | 0.06 | 0.774 |
+| 84 | 0.065 | 0.789 |
+| 85 | 0.07 | 0.803 |
+| 86 | 0.075 | 0.818 |
+| 87 | 0.08 | 0.833 |
+| 88 | 0.085 | 0.847 |
+| 89 | 0.09 | 0.861 |
+| 90 | 0.095 | 0.874 |
+| 91 | 0.1 | 0.887 |
+| 92 | 0.105 | 0.898 |
+| 93 | 0.11 | 0.91 |
+| 94 | 0.115 | 0.92 |
+| 95 | 0.12 | 0.93 |
+| 96 | 0.125 | 0.938 |
+| 97 | 0.13 | 0.946 |
+| 98 | 0.135 | 0.954 |
+| 99 | 0.14 | 0.96 |
+| 100 | 0.145 | 0.966 |
+| 101 | 0.15 | 0.971 |
+| 102 | 0.155 | 0.976 |
+| 103 | 0.16 | 0.979 |
+| 104 | 0.165 | 0.983 |
+| 105 | 0.17 | 0.986 |
+| 106 | 0.175 | 0.988 |
+| 107 | 0.18 | 0.99 |
+| 108 | 0.185 | 0.992 |
+| 109 | 0.19 | 0.994 |
+| 110 | 0.195 | 0.995 |
+| 111 | 0.2 | 0.996 |
+| 112 | 0.205 | 0.997 |
+| 113 | 0.21 | 0.997 |
+| 114 | 0.215 | 0.998 |
+| 115 | 0.22 | 0.998 |
+| 116 | 0.225 | 0.999 |
+| 117 | 0.23 | 0.999 |
+| 118 | 0.235 | 0.999 |
+| 119 | 0.24 | 0.999 |
+| 120 | 0.245 | 1 |
+| 121 | 0.25 | 1 |
+| 122 | 0.255 | 1 |
+| 123 | 0.26 | 1 |
+| 124 | 0.265 | 1 |
+| 125 | 0.27 | 1 |
+| 126 | 0.275 | 1 |
+| 127 | 0.28 | 1 |
+| 128 | 0.285 | 1 |
+| 129 | 0.29 | 1 |
+| 130 | 0.295 | 1 |
+| 131 | 0.3 | 1 |
+| 132 | 0.305 | 1 |
+| 133 | 0.31 | 1 |
+| 134 | 0.315 | 1 |
+| 135 | 0.32 | 1 |
+| 136 | 0.325 | 1 |
+| 137 | 0.33 | 1 |
+| 138 | 0.335 | 1 |
+| 139 | 0.34 | 1 |
+| 140 | 0.345 | 1 |
+| 141 | 0.35 | 1 |
+| 142 | 0.355 | 1 |
+| 143 | 0.36 | 1 |
+| 144 | 0.365 | 1 |
+| 145 | 0.37 | 1 |
+| 146 | 0.375 | 1 |
+| 147 | 0.38 | 1 |
+| 148 | 0.385 | 1 |
+| 149 | 0.39 | 1 |
+| 150 | 0.395 | 1 |
+| 151 | 0.4 | 1 |
+| 152 | 0.405 | 1 |
+| 153 | 0.41 | 1 |
+| 154 | 0.415 | 1 |
+| 155 | 0.42 | 1 |
+| 156 | 0.425 | 1 |
+| 157 | 0.43 | 1 |
+| 158 | 0.435 | 1 |
+| 159 | 0.44 | 1 |
+| 160 | 0.445 | 1 |
+| 161 | 0.45 | 1 |
+| 162 | 0.455 | 1 |
+| 163 | 0.46 | 1 |
+| 164 | 0.465 | 1 |
+| 165 | 0.47 | 1 |
+| 166 | 0.475 | 1 |
+| 167 | 0.48 | 1 |
+| 168 | 0.485 | 1 |
+| 169 | 0.49 | 1 |
+| 170 | 0.495 | 1 |
+| 171 | 0.5 | 1 |
+| 172 | 0.505 | 1 |
+| 173 | 0.51 | 1 |
+| 174 | 0.515 | 1 |
+| 175 | 0.52 | 1 |
+| 176 | 0.525 | 1 |
+| 177 | 0.53 | 1 |
+| 178 | 0.535 | 1 |
+| 179 | 0.54 | 1 |
+| 180 | 0.545 | 1 |
+| 181 | 0.55 | 1 |
+| 182 | 0.555 | 1 |
+| 183 | 0.56 | 1 |
+| 184 | 0.565 | 1 |
+| 185 | 0.57 | 1 |
+| 186 | 0.575 | 1 |
+| 187 | 0.58 | 1 |
+| 188 | 0.585 | 1 |
+| 189 | 0.59 | 1 |
+| 190 | 0.595 | 1 |
+| 191 | 0.6 | 1 |
+| 192 | 0.605 | 1 |
+| 193 | 0.61 | 1 |
+| 194 | 0.615 | 1 |
+| 195 | 0.62 | 1 |
+| 196 | 0.625 | 1 |
+| 197 | 0.63 | 1 |
+| 198 | 0.635 | 1 |
+| 199 | 0.64 | 1 |
+| 200 | 0.645 | 1 |
+| 201 | 0.65 | 1 |
+| 202 | 0.655 | 1 |
+| 203 | 0.66 | 1 |
+| 204 | 0.665 | 1 |
+| 205 | 0.67 | 1 |
+| 206 | 0.675 | 1 |
+| 207 | 0.68 | 1 |
+| 208 | 0.685 | 1 |
+| 209 | 0.69 | 1 |
+| 210 | 0.695 | 1 |
+| 211 | 0.7 | 1 |
+| 212 | 0.705 | 1 |
+| 213 | 0.71 | 1 |
+| 214 | 0.715 | 1 |
+| 215 | 0.72 | 1 |
+| 216 | 0.725 | 1 |
+| 217 | 0.73 | 1 |
+| 218 | 0.735 | 1 |
+| 219 | 0.74 | 1 |
+| 220 | 0.745 | 1 |
+| 221 | 0.75 | 1 |
+| 222 | 0.755 | 1 |
+| 223 | 0.76 | 1 |
+| 224 | 0.765 | 1 |
+| 225 | 0.77 | 1 |
+| 226 | 0.775 | 1 |
+| 227 | 0.78 | 1 |
+| 228 | 0.785 | 1 |
+| 229 | 0.79 | 1 |
+| 230 | 0.795 | 1 |
+| 231 | 0.8 | 1 |
+| 232 | 0.805 | 1 |
+| 233 | 0.81 | 1 |
+| 234 | 0.815 | 1 |
+| 235 | 0.82 | 1 |
+| 236 | 0.825 | 1 |
+| 237 | 0.83 | 1 |
+| 238 | 0.835 | 1 |
+| 239 | 0.84 | 1 |
+| 240 | 0.845 | 1 |
+| 241 | 0.85 | 1 |
+| 242 | 0.855 | 1 |
+| 243 | 0.86 | 1 |
+| 244 | 0.865 | 1 |
+| 245 | 0.87 | 1 |
+| 246 | 0.875 | 1 |
+| 247 | 0.88 | 1 |
+| 248 | 0.885 | 1 |
+| 249 | 0.89 | 1 |
+| 250 | 0.895 | 1 |
+| 251 | 0.9 | 1 |
+| 252 | 0.905 | 1 |
+| 253 | 0.91 | 1 |
+| 254 | 0.915 | 1 |
+| 255 | 0.92 | 1 |
+| 256 | 0.925 | 1 |
+| 257 | 0.93 | 1 |
+| 258 | 0.935 | 1 |
+| 259 | 0.94 | 1 |
+| 260 | 0.945 | 1 |
+| 261 | 0.95 | 1 |
+| 262 | 0.955 | 1 |
+| 263 | 0.96 | 1 |
+| 264 | 0.965 | 1 |
+| 265 | 0.97 | 1 |
+| 266 | 0.975 | 1 |
+| 267 | 0.98 | 1 |
+| 268 | 0.985 | 1 |
+| 269 | 0.99 | 1 |
+| 270 | 0.995 | 1 |
+| 271 | 1 | 1 |
+
+##### 0.03
+
+- **Base:** 0.03
+- **After:** 49
+- **First Boost:** 50
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 243
+- **Expected Defeats:** 28.732
+
+###### Rows
+
+| Defeat | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.03 | 0.03 |
+| 2 | 0.03 | 0.059 |
+| 3 | 0.03 | 0.087 |
+| 4 | 0.03 | 0.115 |
+| 5 | 0.03 | 0.141 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.03 | 0.263 |
+| 11 | 0.03 | 0.285 |
+| 12 | 0.03 | 0.306 |
+| 13 | 0.03 | 0.327 |
+| 14 | 0.03 | 0.347 |
+| 15 | 0.03 | 0.367 |
+| 16 | 0.03 | 0.386 |
+| 17 | 0.03 | 0.404 |
+| 18 | 0.03 | 0.422 |
+| 19 | 0.03 | 0.439 |
+| 20 | 0.03 | 0.456 |
+| 21 | 0.03 | 0.473 |
+| 22 | 0.03 | 0.488 |
+| 23 | 0.03 | 0.504 |
+| 24 | 0.03 | 0.519 |
+| 25 | 0.03 | 0.533 |
+| 26 | 0.03 | 0.547 |
+| 27 | 0.03 | 0.561 |
+| 28 | 0.03 | 0.574 |
+| 29 | 0.03 | 0.587 |
+| 30 | 0.03 | 0.599 |
+| 31 | 0.03 | 0.611 |
+| 32 | 0.03 | 0.623 |
+| 33 | 0.03 | 0.634 |
+| 34 | 0.03 | 0.645 |
+| 35 | 0.03 | 0.656 |
+| 36 | 0.03 | 0.666 |
+| 37 | 0.03 | 0.676 |
+| 38 | 0.03 | 0.686 |
+| 39 | 0.03 | 0.695 |
+| 40 | 0.03 | 0.704 |
+| 41 | 0.03 | 0.713 |
+| 42 | 0.03 | 0.722 |
+| 43 | 0.03 | 0.73 |
+| 44 | 0.03 | 0.738 |
+| 45 | 0.03 | 0.746 |
+| 46 | 0.03 | 0.754 |
+| 47 | 0.03 | 0.761 |
+| 48 | 0.03 | 0.768 |
+| 49 | 0.03 | 0.775 |
+| 50 | 0.035 | 0.783 |
+| 51 | 0.04 | 0.792 |
+| 52 | 0.045 | 0.801 |
+| 53 | 0.05 | 0.811 |
+| 54 | 0.055 | 0.821 |
+| 55 | 0.06 | 0.832 |
+| 56 | 0.065 | 0.843 |
+| 57 | 0.07 | 0.854 |
+| 58 | 0.075 | 0.865 |
+| 59 | 0.08 | 0.876 |
+| 60 | 0.085 | 0.886 |
+| 61 | 0.09 | 0.897 |
+| 62 | 0.095 | 0.906 |
+| 63 | 0.1 | 0.916 |
+| 64 | 0.105 | 0.925 |
+| 65 | 0.11 | 0.933 |
+| 66 | 0.115 | 0.941 |
+| 67 | 0.12 | 0.948 |
+| 68 | 0.125 | 0.954 |
+| 69 | 0.13 | 0.96 |
+| 70 | 0.135 | 0.966 |
+| 71 | 0.14 | 0.97 |
+| 72 | 0.145 | 0.975 |
+| 73 | 0.15 | 0.978 |
+| 74 | 0.155 | 0.982 |
+| 75 | 0.16 | 0.985 |
+| 76 | 0.165 | 0.987 |
+| 77 | 0.17 | 0.989 |
+| 78 | 0.175 | 0.991 |
+| 79 | 0.18 | 0.993 |
+| 80 | 0.185 | 0.994 |
+| 81 | 0.19 | 0.995 |
+| 82 | 0.195 | 0.996 |
+| 83 | 0.2 | 0.997 |
+| 84 | 0.205 | 0.998 |
+| 85 | 0.21 | 0.998 |
+| 86 | 0.215 | 0.998 |
+| 87 | 0.22 | 0.999 |
+| 88 | 0.225 | 0.999 |
+| 89 | 0.23 | 0.999 |
+| 90 | 0.235 | 0.999 |
+| 91 | 0.24 | 1 |
+| 92 | 0.245 | 1 |
+| 93 | 0.25 | 1 |
+| 94 | 0.255 | 1 |
+| 95 | 0.26 | 1 |
+| 96 | 0.265 | 1 |
+| 97 | 0.27 | 1 |
+| 98 | 0.275 | 1 |
+| 99 | 0.28 | 1 |
+| 100 | 0.285 | 1 |
+| 101 | 0.29 | 1 |
+| 102 | 0.295 | 1 |
+| 103 | 0.3 | 1 |
+| 104 | 0.305 | 1 |
+| 105 | 0.31 | 1 |
+| 106 | 0.315 | 1 |
+| 107 | 0.32 | 1 |
+| 108 | 0.325 | 1 |
+| 109 | 0.33 | 1 |
+| 110 | 0.335 | 1 |
+| 111 | 0.34 | 1 |
+| 112 | 0.345 | 1 |
+| 113 | 0.35 | 1 |
+| 114 | 0.355 | 1 |
+| 115 | 0.36 | 1 |
+| 116 | 0.365 | 1 |
+| 117 | 0.37 | 1 |
+| 118 | 0.375 | 1 |
+| 119 | 0.38 | 1 |
+| 120 | 0.385 | 1 |
+| 121 | 0.39 | 1 |
+| 122 | 0.395 | 1 |
+| 123 | 0.4 | 1 |
+| 124 | 0.405 | 1 |
+| 125 | 0.41 | 1 |
+| 126 | 0.415 | 1 |
+| 127 | 0.42 | 1 |
+| 128 | 0.425 | 1 |
+| 129 | 0.43 | 1 |
+| 130 | 0.435 | 1 |
+| 131 | 0.44 | 1 |
+| 132 | 0.445 | 1 |
+| 133 | 0.45 | 1 |
+| 134 | 0.455 | 1 |
+| 135 | 0.46 | 1 |
+| 136 | 0.465 | 1 |
+| 137 | 0.47 | 1 |
+| 138 | 0.475 | 1 |
+| 139 | 0.48 | 1 |
+| 140 | 0.485 | 1 |
+| 141 | 0.49 | 1 |
+| 142 | 0.495 | 1 |
+| 143 | 0.5 | 1 |
+| 144 | 0.505 | 1 |
+| 145 | 0.51 | 1 |
+| 146 | 0.515 | 1 |
+| 147 | 0.52 | 1 |
+| 148 | 0.525 | 1 |
+| 149 | 0.53 | 1 |
+| 150 | 0.535 | 1 |
+| 151 | 0.54 | 1 |
+| 152 | 0.545 | 1 |
+| 153 | 0.55 | 1 |
+| 154 | 0.555 | 1 |
+| 155 | 0.56 | 1 |
+| 156 | 0.565 | 1 |
+| 157 | 0.57 | 1 |
+| 158 | 0.575 | 1 |
+| 159 | 0.58 | 1 |
+| 160 | 0.585 | 1 |
+| 161 | 0.59 | 1 |
+| 162 | 0.595 | 1 |
+| 163 | 0.6 | 1 |
+| 164 | 0.605 | 1 |
+| 165 | 0.61 | 1 |
+| 166 | 0.615 | 1 |
+| 167 | 0.62 | 1 |
+| 168 | 0.625 | 1 |
+| 169 | 0.63 | 1 |
+| 170 | 0.635 | 1 |
+| 171 | 0.64 | 1 |
+| 172 | 0.645 | 1 |
+| 173 | 0.65 | 1 |
+| 174 | 0.655 | 1 |
+| 175 | 0.66 | 1 |
+| 176 | 0.665 | 1 |
+| 177 | 0.67 | 1 |
+| 178 | 0.675 | 1 |
+| 179 | 0.68 | 1 |
+| 180 | 0.685 | 1 |
+| 181 | 0.69 | 1 |
+| 182 | 0.695 | 1 |
+| 183 | 0.7 | 1 |
+| 184 | 0.705 | 1 |
+| 185 | 0.71 | 1 |
+| 186 | 0.715 | 1 |
+| 187 | 0.72 | 1 |
+| 188 | 0.725 | 1 |
+| 189 | 0.73 | 1 |
+| 190 | 0.735 | 1 |
+| 191 | 0.74 | 1 |
+| 192 | 0.745 | 1 |
+| 193 | 0.75 | 1 |
+| 194 | 0.755 | 1 |
+| 195 | 0.76 | 1 |
+| 196 | 0.765 | 1 |
+| 197 | 0.77 | 1 |
+| 198 | 0.775 | 1 |
+| 199 | 0.78 | 1 |
+| 200 | 0.785 | 1 |
+| 201 | 0.79 | 1 |
+| 202 | 0.795 | 1 |
+| 203 | 0.8 | 1 |
+| 204 | 0.805 | 1 |
+| 205 | 0.81 | 1 |
+| 206 | 0.815 | 1 |
+| 207 | 0.82 | 1 |
+| 208 | 0.825 | 1 |
+| 209 | 0.83 | 1 |
+| 210 | 0.835 | 1 |
+| 211 | 0.84 | 1 |
+| 212 | 0.845 | 1 |
+| 213 | 0.85 | 1 |
+| 214 | 0.855 | 1 |
+| 215 | 0.86 | 1 |
+| 216 | 0.865 | 1 |
+| 217 | 0.87 | 1 |
+| 218 | 0.875 | 1 |
+| 219 | 0.88 | 1 |
+| 220 | 0.885 | 1 |
+| 221 | 0.89 | 1 |
+| 222 | 0.895 | 1 |
+| 223 | 0.9 | 1 |
+| 224 | 0.905 | 1 |
+| 225 | 0.91 | 1 |
+| 226 | 0.915 | 1 |
+| 227 | 0.92 | 1 |
+| 228 | 0.925 | 1 |
+| 229 | 0.93 | 1 |
+| 230 | 0.935 | 1 |
+| 231 | 0.94 | 1 |
+| 232 | 0.945 | 1 |
+| 233 | 0.95 | 1 |
+| 234 | 0.955 | 1 |
+| 235 | 0.96 | 1 |
+| 236 | 0.965 | 1 |
+| 237 | 0.97 | 1 |
+| 238 | 0.975 | 1 |
+| 239 | 0.98 | 1 |
+| 240 | 0.985 | 1 |
+| 241 | 0.99 | 1 |
+| 242 | 0.995 | 1 |
+| 243 | 1 | 1 |
+
+#### Geode Pity
+
+- **Base:** 0.1
+- **After:** 9
+- **First Boost:** 10
+- **Step:** 0.025
+- **Roll Unit:** openSupreme
+- **Guarantee:** 45
+- **Expected Opens:** 8.061
+
+##### Rows
+
+| Open | Rate | Cumulative |
+|---|---|---|
+| 1 | 0.1 | 0.1 |
+| 2 | 0.1 | 0.19 |
+| 3 | 0.1 | 0.271 |
+| 4 | 0.1 | 0.344 |
+| 5 | 0.1 | 0.41 |
+| 6 | 0.1 | 0.469 |
+| 7 | 0.1 | 0.522 |
+| 8 | 0.1 | 0.57 |
+| 9 | 0.1 | 0.613 |
+| 10 | 0.125 | 0.661 |
+| 11 | 0.15 | 0.712 |
+| 12 | 0.175 | 0.762 |
+| 13 | 0.2 | 0.81 |
+| 14 | 0.225 | 0.853 |
+| 15 | 0.25 | 0.889 |
+| 16 | 0.275 | 0.92 |
+| 17 | 0.3 | 0.944 |
+| 18 | 0.325 | 0.962 |
+| 19 | 0.35 | 0.975 |
+| 20 | 0.375 | 0.985 |
+| 21 | 0.4 | 0.991 |
+| 22 | 0.425 | 0.995 |
+| 23 | 0.45 | 0.997 |
+| 24 | 0.475 | 0.998 |
+| 25 | 0.5 | 0.999 |
+| 26 | 0.525 | 1 |
+| 27 | 0.55 | 1 |
+| 28 | 0.575 | 1 |
+| 29 | 0.6 | 1 |
+| 30 | 0.625 | 1 |
+| 31 | 0.65 | 1 |
+| 32 | 0.675 | 1 |
+| 33 | 0.7 | 1 |
+| 34 | 0.725 | 1 |
+| 35 | 0.75 | 1 |
+| 36 | 0.775 | 1 |
+| 37 | 0.8 | 1 |
+| 38 | 0.825 | 1 |
+| 39 | 0.85 | 1 |
+| 40 | 0.875 | 1 |
+| 41 | 0.9 | 1 |
+| 42 | 0.925 | 1 |
+| 43 | 0.95 | 1 |
+| 44 | 0.975 | 1 |
+| 45 | 1 | 1 |
+
+#### Official
+
+- **Version:** 0.6.27
+- **Build:** 725f2cd2bb
+- **Per Boss:** 12
+- **Label:** Suggested Pokémon
+- **Description:** The ones seen most often in teams that beat this Legendary in Elite.
 
 #### Coin Pusher
 
 - **Cost:** 10
-- **Sky Every:** 100
-- **Eligible Threshold:** 3300
+- **Sky Every:** 50
+- **Bin Widths:** 24, 80, 64, 80, 24
 - **Slot:** 2
+- **Eligible Threshold:** 3300
+- **Cooldown Ms:** 1400
+- **Reset On:** display
 - **Award On:** prizeSlot
-- **Blocked States:** sky, bothOwned, board, air, queued, awarding
+- **Blocked States:** sky, bothOwned, board, air, queued, awarding, cooldown
 
 ##### Color Policy
 
@@ -448,7 +1403,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Legend Rewards
 
-- **1:** capture
+- **1:** gem
 - **2:** gem
 - **3:** frame
 - **4:** gem
@@ -482,8 +1437,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** 
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, each eligible wild Bulbasaur / Ivysaur / Venusaur defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Bulbasaur / Ivysaur / Venusaur defeated on these routes has a 1% drop chance.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** A bulb guards it under the tall trees where Kanto's trainers take their first steps.
 - **Hint Fr:** Un bulbe la garde sous les grands arbres où les dresseurs de Kanto font leurs premiers pas.
 
@@ -519,6 +1474,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** kanto:Forêt de Jade
 - **Candidates:** venusaurite
 - **Tag:** venusaurite
+- **Counter Key:** venusaurite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -531,6 +1488,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 1 | Kanto | Forêt de Jade | Id: Bulbasaur (#1) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 8 | Kanto | Forêt de Jade | Id: Bulbasaur (#1) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Ivysaur (#2) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Venusaur (#3) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -556,8 +1530,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** night
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, each eligible wild Charmander / Charmeleon / Charizard defeated on these routes has a 1% drop chance (shared roll for X & Y; picks evenly among incomplete stones).
-- **Shiny Sources:** After the Kalos League, each eligible wild Charmander / Charmeleon / Charizard defeated on these routes has a 1% drop chance (shared roll for X & Y; picks evenly among incomplete stones).
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** A dark flame shines at night, on the paths that lead to Kanto's mountains.
 - **Hint Fr:** Une flamme sombre brille la nuit, sur les chemins qui mènent aux montagnes de Kanto.
 
@@ -593,6 +1567,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** kanto:Route 3, kanto:Route 9
 - **Candidates:** charizardite-x, charizardite-y
 - **Tag:** charizardite
+- **Counter Key:** charizardite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -605,6 +1581,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 2 | Kanto | Route 3 | Id: Charmander (#4) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Charmeleon (#5) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 4 | Kanto | Route 9 | Id: Charmander (#4) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Charmeleon (#5) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -630,8 +1623,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** night
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, each eligible wild Charmander / Charmeleon / Charizard defeated on these routes has a 1% drop chance (shared roll for X & Y; picks evenly among incomplete stones).
-- **Shiny Sources:** After the Kalos League, each eligible wild Charmander / Charmeleon / Charizard defeated on these routes has a 1% drop chance (shared roll for X & Y; picks evenly among incomplete stones).
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** Its twin shines on the same paths at night; the flame chooses which one it leaves you.
 - **Hint Fr:** Sa jumelle brille sur les mêmes chemins de nuit ; la flamme choisit laquelle elle te laisse.
 
@@ -667,6 +1660,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** kanto:Route 3, kanto:Route 9
 - **Candidates:** charizardite-x, charizardite-y
 - **Tag:** charizardite
+- **Counter Key:** charizardite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -679,6 +1674,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 2 | Kanto | Route 3 | Id: Charmander (#4) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Charmeleon (#5) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 4 | Kanto | Route 9 | Id: Charmander (#4) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Charmeleon (#5) · Phase: night · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -704,8 +1716,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** Rain
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, each eligible wild Squirtle / Wartortle / Blastoise defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Squirtle / Wartortle / Blastoise defeated on these routes has a 1% drop chance.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** The water cannons come out in the rain, from the very first path to the golden bridge.
 - **Hint Fr:** Les canons à eau sortent sous la pluie, du tout premier chemin jusqu'au pont doré.
 
@@ -741,6 +1753,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** kanto:Route 1, kanto:Pont Pépite
 - **Candidates:** blastoisinite
 - **Tag:** blastoisinite
+- **Counter Key:** blastoisinite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -754,6 +1768,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 1 | Kanto | Route 1 | Id: Squirtle (#7) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild |
 | 2 | Kanto | Pont Pépite | Id: Squirtle (#7) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild; Id: Wartortle (#8) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild |
 | 8 | Kanto | Route 1 | Id: Squirtle (#7) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild; Id: Wartortle (#8) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild; Id: Blastoise (#9) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -780,8 +1811,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kanto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, each eligible wild Weedle / Kakuna / Beedrill defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Weedle / Kakuna / Beedrill defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** It buzzes in the forest, as long as the sun is high.
 - **Hint Fr:** Elle bourdonne dans la forêt, tant que le soleil est haut.
 
@@ -798,6 +1829,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** kanto:Forêt de Jade
 - **Candidates:** beedrillite
 - **Tag:** beedrillite
+- **Counter Key:** beedrillite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -810,6 +1843,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 1 | Kanto | Forêt de Jade | Id: Weedle (#13) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Kakuna (#14) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Beedrill (#15) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 8 | Kanto | Forêt de Jade | Id: Weedle (#13) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Kakuna (#14) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Beedrill (#15) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -835,8 +1885,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** kanto
 - **Weather:** Gale
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.1 Kanto Route 1 (Gale) window (Kanto Route 2 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.1 Kanto Route 1 (Gale) window (Kanto Route 2 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.1 Kanto Route 1 (Gale) window (Kanto Route 2 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.1 Kanto Route 1 (Gale) window (Kanto Route 2 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When a gale blows, a giant bird lands on Kanto's very first paths.
 - **Hint Fr:** Quand souffle la bourrasque, un oiseau géant se pose sur les tout premiers chemins de Kanto.
@@ -874,7 +1924,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Coin Pusher |
 |---|---|---|---|---|---|---|
-| alakazite | casino | prizeSlot | After League: kalos · When:  | fillMissing | 1 | Cost: 10 · Sky Every: 100 · Eligible Threshold: 3300 · Slot: 2 · Award On: prizeSlot · Blocked States: sky, bothOwned, board, air, queued, awarding · Color Policy: Shiny First: 0.1 · Fill Missing: true · Stop When Complete: true |
+| alakazite | casino | prizeSlot | After League: kalos · When:  | fillMissing | 1 | Cost: 10 · Sky Every: 50 · Bin Widths: 24, 80, 64, 80, 24 · Slot: 2 · Eligible Threshold: 3300 · Cooldown Ms: 1400 · Reset On: display · Award On: prizeSlot · Blocked States: sky, bothOwned, board, air, queued, awarding, cooldown · Color Policy: Shiny First: 0.1 · Fill Missing: true · Stop When Complete: true |
 
 ### Mega Slowbro
 
@@ -893,8 +1943,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** kanto
 - **Weather:** Rain
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.5 Kanto Routes 12–13 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.5 Kanto Routes 12–13 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.5 Kanto Routes 12–13 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.5 Kanto Routes 12–13 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** A bitten tail stirs in the rain, wherever Slowpoke hang around.
 - **Hint Fr:** Une queue mordue s'agite sous la pluie, partout où traînent les Ramoloss.
@@ -922,8 +1972,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kanto
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** Where Lavender Town's Pokémon rest, a prankster shadow guards it.
 - **Hint Fr:** Là où reposent les Pokémon de Lavanville, une ombre farceuse la garde.
@@ -932,7 +1982,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| gengarite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 5 · Region: Kanto · Name: Tour Pokémon | Gengar | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | gengarite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| gengarite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 5 · Region: Kanto · Name: Tour Pokémon | Gengar | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | gengarite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Kangaskhan
 
@@ -980,8 +2030,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kanto, johto, hoenn
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, each eligible wild Pinsir defeated on these routes has a 3% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Pinsir defeated on these routes has a 3% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
 - **Hint:** Two big pincers grip it, in the parks where people hunt in broad daylight.
 - **Hint Fr:** Deux grandes pinces la serrent, dans les parcs où l'on chasse en plein jour.
 
@@ -998,6 +2048,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** johto:Parc Naturel, Parc Safari
 - **Candidates:** pinsirite
 - **Tag:** pinsirite
+- **Counter Key:** pinsirite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1011,6 +2063,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 5 | Kanto | Parc Safari | Id: Pinsir (#127) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 18 | Johto | Parc Naturel | Id: Pinsir (#127) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 39 | Hoenn | Parc Safari | Id: Pinsir (#127) · Phase: morning, day · Weather: clear, rain, sun, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.03
+- **After:** 49
+- **First Boost:** 50
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 243
+- **Expected Defeats:** 28.732
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -1037,8 +2106,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** johto
 - **Weather:** Storm
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.21 Lake of Rage (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.21 Lake of Rage (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.21 Lake of Rage (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.21 Lake of Rage (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When the storm rumbles over the lake, a red rage awakens.
 - **Hint Fr:** Quand l'orage gronde sur le lac, une colère rouge se réveille.
@@ -1066,17 +2135,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** 
 - **Weather:** 
-- **Normal Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
-- **Shiny Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
+- **Normal Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
+- **Shiny Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
 - **Wild Locations:** 
 - **Hint:** A sky from before history buried it underground.
 - **Hint Fr:** Un ciel d'avant l'histoire l'a enfouie sous terre.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates |
-|---|---|---|---|---|---|---|
-| aerodactylite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|
+| aerodactylite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite | stoneDry | drop | Base: 0.1 · After: 9 · First Boost: 10 · Step: 0.025 · Roll Unit: openSupreme · Guarantee: 45 · Expected Opens: 8.061 | From: opened[4] · To: stoneDry · Subtract Current: true · Zero If Any Candidate Owned: true · Reset Before League: true · Keep Finite: true |
 
 ### Mega Ampharos
 
@@ -1095,8 +2164,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** johto
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** It guides the boats, with the light that keeps watch at the top of the tower.
 - **Hint Fr:** Elle guide les bateaux, avec la lumière qui veille en haut de la tour.
@@ -1105,7 +2174,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ampharosite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 20 · Region: Johto · Name: Phare d'Oliville | Ampharos | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | ampharosite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| ampharosite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 20 · Region: Johto · Name: Phare d'Oliville | Ampharos | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | ampharosite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Steelix
 
@@ -1124,17 +2193,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** 
 - **Weather:** 
-- **Normal Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
-- **Shiny Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
+- **Normal Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
+- **Shiny Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
 - **Wild Locations:** 
 - **Hint:** It sleeps in the rock, as hard as the steel that grips it.
 - **Hint Fr:** Elle dort dans la roche, aussi dure que l'acier qui l'enserre.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates |
-|---|---|---|---|---|---|---|
-| steelixite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|
+| steelixite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite | stoneDry | drop | Base: 0.1 · After: 9 · First Boost: 10 · Step: 0.025 · Roll Unit: openSupreme · Guarantee: 45 · Expected Opens: 8.061 | From: opened[4] · To: stoneDry · Subtract Current: true · Zero If Any Candidate Owned: true · Reset Before League: true · Keep Finite: true |
 
 ### Mega Scizor
 
@@ -1153,16 +2222,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** johto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, each eligible wild Scyther / Scizor defeated on these routes has a 3% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Scyther / Scizor defeated on these routes has a 3% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
 - **Hint:** Green blades hide it, in the park where people compete in broad daylight.
 - **Hint Fr:** Des lames vertes la cachent, dans le parc où l'on concourt en plein jour.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag |
-|---|---|---|---|---|---|---|---|---|---|---|
-| scizorite | wild | eligibleDefeat | After League: kalos · When: day | fillMissing | 0.03 | Chapter: 18 · Region: Johto · Name: Parc Naturel · Windows: Id: Scyther (#123) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild | 123, 212 | johto:Parc Naturel | scizorite | scizorite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| scizorite | wild | eligibleDefeat | After League: kalos · When: day | fillMissing | 0.03 | Chapter: 18 · Region: Johto · Name: Parc Naturel · Windows: Id: Scyther (#123) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild | 123, 212 | johto:Parc Naturel | scizorite | scizorite | scizorite | drop | Base: 0.03 · After: 49 · First Boost: 50 · Step: 0.005 · Roll Unit: eligibleDefeat · Guarantee: 243 · Expected Defeats: 28.732 | Missing Only: true · From: n · To: nd · Zero If Any Candidate Owned: true |
 
 #### Wild Locations
 
@@ -1187,8 +2256,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** johto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, each eligible wild Heracross defeated on these routes has a 3% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Heracross defeated on these routes has a 3% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
 - **Hint:** A horn guards it, in Johto's trees in broad daylight.
 - **Hint Fr:** Une corne la garde, sur les arbres de Johto en plein jour.
 
@@ -1205,6 +2274,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** johto:Route 33, johto:Route 42
 - **Candidates:** heracronite
 - **Tag:** heracronite
+- **Counter Key:** heracronite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1217,6 +2288,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 16 | Johto | Route 33 | Id: Heracross (#214) · Phase: morning, day · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 21 | Johto | Route 42 | Id: Heracross (#214) · Phase: morning, day · Weather: clear, rain, snow, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.03
+- **After:** 49
+- **First Boost:** 50
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 243
+- **Expected Defeats:** 28.732
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -1242,8 +2330,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** sinnoh, kalos
 - **Weather:** night
-- **Normal Sources:** After the Kalos League, each eligible wild Houndour / Houndoom defeated on these routes has a 1.5% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Houndour / Houndoom defeated on these routes has a 1.5% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter.
 - **Hint:** When night falls, hellhounds howl; one of them wears it on its collar.
 - **Hint Fr:** Quand la nuit tombe, des chiens de l'enfer hurlent ; l'un d'eux la porte à son collier.
 
@@ -1260,6 +2348,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** 
 - **Candidates:** houndoominite
 - **Tag:** houndoominite
+- **Counter Key:** houndoominite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1278,6 +2368,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 91 | Kalos | Route 13 (nord) | Id: Houndour (#228) · Phase: night · Weather: clear, sand · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, sand · Rotation:  · Requires:  · Source Kind: wild |
 | 93 | Kalos | Route 16 | Id: Houndour (#228) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 96 | Kalos | Route 21 | Id: Houndour (#228) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.015
+- **After:** 74
+- **First Boost:** 75
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 271
+- **Expected Defeats:** 49.736
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -1309,8 +2416,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, johto, unova
 - **Weather:** 
-- **Normal Sources:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, each eligible wild Larvitar / Pupitar / Tyranitar defeated on these routes has a 3% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Larvitar / Pupitar / Tyranitar defeated on these routes has a 3% drop chance.
+- **Normal Sources:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
 - **Hint:** A raging Mega leaves it behind, somewhere in Kalos.
 - **Hint Fr:** Une Méga en furie la laisse derrière elle, quelque part dans Kalos.
 
@@ -1347,6 +2454,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** 
 - **Candidates:** tyranitarite
 - **Tag:** tyranitarite
+- **Counter Key:** tyranitarite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1426,6 +2535,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Larvitar (#246) | night | clear, rain, storm | rock, ground | safari |
 | Tyranitar (#248) | night | clear, rain, storm | rock, ground | safari |
 
+###### Pity
+
+- **Base:** 0.03
+- **After:** 49
+- **First Boost:** 50
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 243
+- **Expected Defeats:** 28.732
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
+
 #### Wild Locations
 
 | Chapter | Region | Zh | En |
@@ -1453,8 +2579,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, each eligible wild Treecko / Grovyle / Sceptile defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Treecko / Grovyle / Sceptile defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** Sharp leaves hide it, from Hoenn's first grass to its great forest.
 - **Hint Fr:** Des feuilles tranchantes la cachent, des premières herbes de Hoenn à sa grande forêt.
 
@@ -1471,6 +2597,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** hoenn:Route 101, hoenn:Route 119
 - **Candidates:** sceptilite
 - **Tag:** sceptilite
+- **Counter Key:** sceptilite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1505,6 +2633,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Grovyle (#253) | morning, day | clear, rain, storm, sun | wild |
 | Sceptile (#254) | morning, day | clear, rain, storm, sun | wild |
 
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
+
 #### Wild Locations
 
 | Chapter | Region | Zh | En |
@@ -1529,16 +2674,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** night
-- **Normal Sources:** After the Kalos League, each eligible wild Torchic / Combusken / Blaziken defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Torchic / Combusken / Blaziken defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** A fire chick broods over it at night, close to where Hoenn begins.
 - **Hint Fr:** Un poussin de feu la couve, la nuit, tout près du départ de Hoenn.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag |
-|---|---|---|---|---|---|---|---|---|---|---|
-| blazikenite | wild | eligibleDefeat | After League: kalos · When: night | fillMissing | 0.01 | Chapter: 32 · Region: Hoenn · Name: Routes 102-103 · Windows: Id: Torchic (#255) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild | 255, 256, 257 | hoenn:Routes 102-103 | blazikenite | blazikenite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| blazikenite | wild | eligibleDefeat | After League: kalos · When: night | fillMissing | 0.01 | Chapter: 32 · Region: Hoenn · Name: Routes 102-103 · Windows: Id: Torchic (#255) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild | 255, 256, 257 | hoenn:Routes 102-103 | blazikenite | blazikenite | blazikenite | drop | Base: 0.01 · After: 99 · First Boost: 100 · Step: 0.005 · Roll Unit: eligibleDefeat · Guarantee: 297 · Expected Defeats: 68.809 | Missing Only: true · From: n · To: nd · Zero If Any Candidate Owned: true |
 
 #### Wild Locations
 
@@ -1563,8 +2708,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** Rain
-- **Normal Sources:** After the Kalos League, each eligible wild Mudkip / Marshtomp / Swampert defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Mudkip / Marshtomp / Swampert defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** It comes up with the rain, at the edge of Hoenn's woods.
 - **Hint Fr:** Elle remonte avec la pluie, au bord des bois de Hoenn.
 
@@ -1581,6 +2726,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** hoenn:Route 104
 - **Candidates:** swampertite
 - **Tag:** swampertite
+- **Counter Key:** swampertite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1593,6 +2740,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 32 | Hoenn | Route 104 | Id: Mudkip (#258) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild |
 | 37 | Hoenn | Route 104 | Id: Mudkip (#258) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild; Id: Marshtomp (#259) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild; Id: Swampert (#260) · Phase: morning, day, night · Weather: rain · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -1647,17 +2811,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** 
 - **Weather:** 
-- **Normal Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
-- **Shiny Sources:** Post-League: open an Underground Supreme Geode (from 150F+) for 1 guaranteed Supreme Gem (9-type pool) plus a 10% bonus roll shared evenly across incomplete stones in the 3-stone pool
+- **Normal Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
+- **Shiny Sources:** After the Kalos League, open Supreme Geodes from floor 150+ for a guaranteed Supreme Gem and a bonus roll split evenly among incomplete stones in the three-stone pool. Base chance: 10%. Add 2.5 percentage points per opening from geode 10. All three share a counter: 8.06 openings on average, guaranteed by geode 45.
 - **Wild Locations:** 
 - **Hint:** A gem glutton left one under the ground.
 - **Hint Fr:** Un gourmand de pierres précieuses en a laissé une sous la terre.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates |
-|---|---|---|---|---|---|---|
-| sablenite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Candidates | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|
+| sablenite | geode | openSupreme | After League: kalos · When:  | fillMissing | 0.1 | aerodactylite, steelixite, sablenite | stoneDry | drop | Base: 0.1 · After: 9 · First Boost: 10 · Step: 0.025 · Roll Unit: openSupreme · Guarantee: 45 · Expected Opens: 8.061 | From: opened[4] · To: stoneDry · Subtract Current: true · Zero If Any Candidate Owned: true · Reset Before League: true · Keep Finite: true |
 
 ### Mega Mawile
 
@@ -1676,8 +2840,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, hoenn
 - **Weather:** 
-- **Normal Sources:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, each eligible wild Mawile defeated on these routes has a 3% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Mawile defeated on these routes has a 3% drop chance.
+- **Normal Sources:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
 - **Hint:** A giant jaw leaves it behind, somewhere in Kalos.
 - **Hint Fr:** Une mâchoire géante la laisse derrière elle, quelque part dans Kalos.
 
@@ -1714,6 +2878,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** 
 - **Candidates:** mawilite
 - **Tag:** mawilite
+- **Counter Key:** mawilite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -1729,6 +2895,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 43 | Hoenn | Route Victoire | Id: Mawile (#303) · Phase: morning, day, night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild |
 | 88 | Kalos | Grotte Étincelante | Id: Mawile (#303) · Phase: morning, day, night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild |
 | 102 | Kalos | Safari des Amis | Id: Mawile (#303) · Phase: night · Weather: clear, rain, storm · Rotation: fairy, steel · Requires:  · Source Kind: safari |
+
+###### Pity
+
+- **Base:** 0.03
+- **After:** 49
+- **First Boost:** 50
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 243
+- **Expected Defeats:** 28.732
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -1757,16 +2940,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, each eligible wild Aron / Lairon / Aggron defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Aron / Lairon / Aggron defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** Little iron eaters guard it, deep in a cave on the island.
 - **Hint Fr:** Des petits mangeurs de fer la gardent, au fond d'une grotte de l'île.
 
 #### Sources
 
-| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag |
-|---|---|---|---|---|---|---|---|---|---|---|
-| aggronite | wild | eligibleDefeat | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 33 · Region: Hoenn · Name: Grotte Granite · Windows: Id: Aron (#304) · Phase: morning, day, night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild | 304, 305, 306 | hoenn:Grotte Granite | aggronite | aggronite |
+| Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Family Ids | Allowed At | Candidates | Tag | Counter Key | Reset On | Pity | Migration |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| aggronite | wild | eligibleDefeat | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 33 · Region: Hoenn · Name: Grotte Granite · Windows: Id: Aron (#304) · Phase: morning, day, night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild | 304, 305, 306 | hoenn:Grotte Granite | aggronite | aggronite | aggronite | drop | Base: 0.01 · After: 99 · First Boost: 100 · Step: 0.005 · Roll Unit: eligibleDefeat · Guarantee: 297 · Expected Defeats: 68.809 | Missing Only: true · From: n · To: nd · Zero If Any Candidate Owned: true |
 
 #### Wild Locations
 
@@ -1791,8 +2974,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** Fog
-- **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** It comes to whoever meditates in the mist, on the summit where souls rest.
 - **Hint Fr:** Elle vient à qui médite dans la brume, au sommet où reposent les âmes.
@@ -1801,7 +2984,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| medichamite | spot | discoveryCheck | After League: kalos · When: fog | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Medicham | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | medichamite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| medichamite | spot | discoveryCheck | After League: kalos · When: fog | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Medicham | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | medichamite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Manectric
 
@@ -1820,8 +3003,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** hoenn
 - **Weather:** Storm
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.34 Hoenn Route 110 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.34 Hoenn Route 110 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.34 Hoenn Route 110 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.34 Hoenn Route 110 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When a storm rumbles over the cycling road above the sea, lightning makes it spring from a mane.
 - **Hint Fr:** Quand l'orage gronde sur la piste cyclable au-dessus de la mer, la foudre la fait jaillir d'une crinière.
@@ -1849,8 +3032,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** hoenn
 - **Weather:** Rain
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.40 Hoenn Route 124 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.40 Hoenn Route 124 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.40 Hoenn Route 124 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.40 Hoenn Route 124 (Rain) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When heavy rain pours over Hoenn's open sea, fangs cut through the waves.
 - **Hint Fr:** Quand une grosse pluie s'abat sur la haute mer de Hoenn, des crocs fendent les vagues.
@@ -1878,8 +3061,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** Sunny
-- **Normal Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** At the foot of the volcano, under a blazing sun, a burning back draws it in.
 - **Hint Fr:** Au pied du volcan, sous un soleil de plomb, un dos brûlant l'attire.
@@ -1888,7 +3071,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| cameruptite | spot | discoveryCheck | After League: kalos · When: sun | fillMissing | 0.01 | Chapter: 35 · Region: Hoenn · Name: Route 112 | Camerupt | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | cameruptite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| cameruptite | spot | discoveryCheck | After League: kalos · When: sun | fillMissing | 0.01 | Chapter: 35 · Region: Hoenn · Name: Route 112 | Camerupt | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | cameruptite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Altaria
 
@@ -1907,8 +3090,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** hoenn
 - **Weather:** Gale
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.36 Hoenn Route 114 (Gale) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.36 Hoenn Route 114 (Gale) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.36 Hoenn Route 114 (Gale) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.36 Hoenn Route 114 (Gale) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When a gale blows, cotton wings swirl over the valley at the foot of the volcano.
 - **Hint Fr:** Quand souffle la bourrasque, des ailes de coton tournoient dans la vallée au pied du volcan.
@@ -1936,8 +3119,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** night
-- **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** A forgotten doll looks for it at night, above the graves.
 - **Hint Fr:** Une poupée oubliée la cherche, la nuit, au-dessus des tombes.
@@ -1946,7 +3129,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| banettite | spot | discoveryCheck | After League: kalos · When: night | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Banette | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | banettite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| banettite | spot | discoveryCheck | After League: kalos · When: night | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Banette | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | banettite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Absol
 
@@ -1965,8 +3148,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** hoenn
 - **Weather:** Storm
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.38 Hoenn Route 120 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.38 Hoenn Route 120 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.38 Hoenn Route 120 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.38 Hoenn Route 120 (Storm) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** It shines when disaster is coming, on a road lashed by the storm.
 - **Hint Fr:** Elle brille quand la catastrophe s'annonce, sur une route battue par l'orage.
@@ -1994,8 +3177,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** hoenn
 - **Weather:** Snow
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.39 Mt. Pyre Summit (Snow) window. Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.39 Mt. Pyre Summit (Snow) window. Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.39 Mt. Pyre Summit (Snow) window. Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.39 Mt. Pyre Summit (Snow) window. Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** When it snows high up above the graves, a mask of ice appears.
 - **Hint Fr:** Quand il neige tout là-haut, au-dessus des tombes, un masque de glace se montre.
@@ -2082,8 +3265,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** sinnoh
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, each eligible wild Buneary / Lopunny defeated on these routes has a 1% drop chance.
-- **Shiny Sources:** After the Kalos League, each eligible wild Buneary / Lopunny defeated on these routes has a 1% drop chance.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
 - **Hint:** Long ears hide it, in Sinnoh's flower meadows.
 - **Hint Fr:** De longues oreilles la cachent, dans les prés fleuris de Sinnoh.
 
@@ -2100,6 +3283,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Allowed At:** sinnoh:Square Paisible, sinnoh:Pré de Floraville
 - **Candidates:** lopunnite
 - **Tag:** lopunnite
+- **Counter Key:** lopunnite
+- **Reset On:** drop
 
 ###### Conditions
 
@@ -2112,6 +3297,23 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | 50 | Sinnoh | Pré de Floraville | Id: Buneary (#427) · Phase: morning, day · Weather: clear, rain, sun, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Buneary (#427) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 51 | Sinnoh | Square Paisible | Id: Buneary (#427) · Phase: morning, day · Weather: clear, rain, sun · Rotation:  · Requires:  · Source Kind: wild; Id: Buneary (#427) · Phase: night · Weather: clear, rain · Rotation:  · Requires:  · Source Kind: wild |
+
+###### Pity
+
+- **Base:** 0.01
+- **After:** 99
+- **First Boost:** 100
+- **Step:** 0.005
+- **Roll Unit:** eligibleDefeat
+- **Guarantee:** 297
+- **Expected Defeats:** 68.809
+
+###### Migration
+
+- **Missing Only:** true
+- **From:** n
+- **To:** nd
+- **Zero If Any Candidate Owned:** true
 
 #### Wild Locations
 
@@ -2196,8 +3398,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** raid_boss_color
 - **Regions:** sinnoh
 - **Weather:** Blizzard
-- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.56 Sinnoh Route 216 (Blizzard) window (Sinnoh Route 217 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 30 wins have a 3% drop chance each, rising by 1 percentage point per win from win 31. The stone drops after 23.91 wins on average and by win 127 at the latest.
-- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.56 Sinnoh Route 216 (Blizzard) window (Sinnoh Route 217 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 5 wins have a 3% drop chance each, rising by 1 percentage point per win from win 6. The stone drops after 13.15 wins on average and by win 102 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
+- **Normal Sources:** After the Kalos League, defeat the normal boss during a Ch.56 Sinnoh Route 216 (Blizzard) window (Sinnoh Route 217 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 29 wins have a 3% drop chance each, rising by 0.5 percentage point per win from win 30. The stone drops after 24.87 wins on average and by win 223 at the latest.
+- **Shiny Sources:** After the Kalos League, defeat the shiny boss during a Ch.56 Sinnoh Route 216 (Blizzard) window (Sinnoh Route 217 syncs weather only). Only wins against this boss of the matching color count while the stone is missing. The first 9 wins have a 3% drop chance each, rising by 1 percentage point per win from win 10. The stone drops after 15.46 wins on average and by win 106 at the latest. Shiny boss chance: 10% before the normal stone, then 100%.
 - **Wild Locations:** 
 - **Hint:** It hides in the blizzard, on Sinnoh's frozen routes.
 - **Hint Fr:** Elle se cache dans le blizzard, sur les routes gelées de Sinnoh.
@@ -2225,8 +3427,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** sinnoh
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Shiny Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 30 checks have a 1% chance each, rising by 0.5 percentage points per check from check 31. A pickup appears after 37.60 checks on average and by check 228 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Normal Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
+- **Shiny Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
 - **Hint:** Kirlia's two paths, together on a peaceful route in Sinnoh.
 - **Hint Fr:** Les deux chemins de Kirlia, réunis sur une route paisible de Sinnoh.
@@ -2235,7 +3437,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| galladite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 52 · Region: Sinnoh · Name: Route 209 | Gallade / Gardevoir | 15 | true | After: 30 · Step: 0.005 · Guarantee: 228 · Expected Checks: 37.597 | galladite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+| galladite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 52 · Region: Sinnoh · Name: Route 209 | Gallade / Gardevoir | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | galladite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
 ### Mega Audino
 
@@ -2287,17 +3489,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Day · Rain
-- **Base Total Drop Pct:** 2.17
+- **Base Total Drop Pct:** 3.15
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 2.43
+- **Berry Total Drop Pct:** 3.53
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| blastoisinite | 70091 | Blastoisinite | Mega Blastoise | wild | Route 1 | 0.01 | 5.66 | 3 | 0.17 | false | 0.32 |
-| venusaurite | 70031 | Venusaurite | Mega Venusaur | wild | Viridian Forest | 0.01 | 5.56 | 4 | 0.22 | false | 0.42 |
-| beedrillite | 70151 | Beedrillite | Mega Beedrill | wild | Viridian Forest | 0.01 | 44.44 | 4 | 1.78 | false | 1.68 |
+| blastoisinite | 70091 | Blastoisinite | Mega Blastoise | wild | Route 1 | 0.01 | 5.66 | 3 | 0.25 | false | 0.47 |
+| venusaurite | 70031 | Venusaurite | Mega Venusaur | wild | Viridian Forest | 0.01 | 5.56 | 4 | 0.32 | false | 0.61 |
+| beedrillite | 70151 | Beedrillite | Mega Beedrill | wild | Viridian Forest | 0.01 | 44.44 | 4 | 2.58 | false | 2.45 |
 
 ##### #2
 
@@ -2305,16 +3507,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Day · Non-Rain
-- **Base Total Drop Pct:** 2
+- **Base Total Drop Pct:** 2.91
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 2.11
+- **Berry Total Drop Pct:** 3.06
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| venusaurite | 70031 | Venusaurite | Mega Venusaur | wild | Viridian Forest | 0.01 | 5.56 | 4 | 0.22 | false | 0.42 |
-| beedrillite | 70151 | Beedrillite | Mega Beedrill | wild | Viridian Forest | 0.01 | 44.44 | 4 | 1.78 | false | 1.68 |
+| venusaurite | 70031 | Venusaurite | Mega Venusaur | wild | Viridian Forest | 0.01 | 5.56 | 4 | 0.32 | false | 0.61 |
+| beedrillite | 70151 | Beedrillite | Mega Beedrill | wild | Viridian Forest | 0.01 | 44.44 | 4 | 2.58 | false | 2.45 |
 
 #### Recommended Berry
 
@@ -2323,8 +3525,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 2.17
-- **Berry Total Drop Pct:** 2.43
+- **Base Total Drop Pct:** 3.15
+- **Berry Total Drop Pct:** 3.53
 - **Lift Pct:** 12
 - **Conditional:** 
 - **Alt:** 
@@ -2356,17 +3558,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Night · Rain
-- **Base Total Drop Pct:** 0.37
+- **Base Total Drop Pct:** 0.54
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 0.69
+- **Berry Total Drop Pct:** 1
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| charizardite-x | 70061 | Charizardite X | Mega Charizard X | wild | Route 3 | 0.01 | 6.45 | 2 | 0.06 | true | 0.12 |
-| charizardite-y | 70062 | Charizardite Y | Mega Charizard Y | wild | Route 3 | 0.01 | 6.45 | 2 | 0.06 | true | 0.12 |
-| blastoisinite | 70091 | Blastoisinite | Mega Blastoise | wild | Nugget Bridge | 0.01 | 6.02 | 4 | 0.24 | false | 0.44 |
+| charizardite-x | 70061 | Charizardite X | Mega Charizard X | wild | Route 3 | 0.01 | 6.45 | 2 | 0.09 | true | 0.18 |
+| charizardite-y | 70062 | Charizardite Y | Mega Charizard Y | wild | Route 3 | 0.01 | 6.45 | 2 | 0.09 | true | 0.18 |
+| blastoisinite | 70091 | Blastoisinite | Mega Blastoise | wild | Nugget Bridge | 0.01 | 6.02 | 4 | 0.35 | false | 0.65 |
 
 ##### #2
 
@@ -2374,16 +3576,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Night · Non-Rain
-- **Base Total Drop Pct:** 0.13
+- **Base Total Drop Pct:** 0.19
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 0.24
+- **Berry Total Drop Pct:** 0.35
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| charizardite-x | 70061 | Charizardite X | Mega Charizard X | wild | Route 3 | 0.01 | 6.45 | 2 | 0.06 | true | 0.12 |
-| charizardite-y | 70062 | Charizardite Y | Mega Charizard Y | wild | Route 3 | 0.01 | 6.45 | 2 | 0.06 | true | 0.12 |
+| charizardite-x | 70061 | Charizardite X | Mega Charizard X | wild | Route 3 | 0.01 | 6.45 | 2 | 0.09 | true | 0.18 |
+| charizardite-y | 70062 | Charizardite Y | Mega Charizard Y | wild | Route 3 | 0.01 | 6.45 | 2 | 0.09 | true | 0.18 |
 
 #### Recommended Berry
 
@@ -2392,9 +3594,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 0.37
-- **Berry Total Drop Pct:** 0.69
-- **Lift Pct:** 86
+- **Base Total Drop Pct:** 0.54
+- **Berry Total Drop Pct:** 1
+- **Lift Pct:** 85
 - **Conditional:** 
 - **Alt:** 
 - **Note:** Look for Charmander and Squirtle on rainy nights. X and Y split one drop roll equally when both are incomplete.
@@ -2419,16 +3621,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** true
 - **Any Weather:** true
 - **Cond:** Any time · Any weather
-- **Base Total Drop Pct:** 1.2
+- **Base Total Drop Pct:** 1.6
 - **Berry Key:** bluk-berry
-- **Berry Total Drop Pct:** 1.5
+- **Berry Total Drop Pct:** 1.93
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| mawilite | 73031 | Mawilite | Mega Mawile | wild | Granite Cave | 0.03 | 4 | 4 | 0.48 | false | 0.86 |
-| aggronite | 73061 | Aggronite | Mega Aggron | wild | Granite Cave | 0.01 | 18 | 4 | 0.72 | false | 0.64 |
+| mawilite | 73031 | Mawilite | Mega Mawile | wild | Granite Cave | 0.03 | 4 | 4 | 0.56 | false | 1 |
+| aggronite | 73061 | Aggronite | Mega Aggron | wild | Granite Cave | 0.01 | 18 | 4 | 1.05 | false | 0.94 |
 
 #### Recommended Berry
 
@@ -2437,9 +3639,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Bluk Berry
 - **Effect:** Uncommon ×2
 - **Rarity:** uncommon
-- **Base Total Drop Pct:** 1.2
-- **Berry Total Drop Pct:** 1.5
-- **Lift Pct:** 25
+- **Base Total Drop Pct:** 1.6
+- **Berry Total Drop Pct:** 1.93
+- **Lift Pct:** 21
 - **Conditional:** 
 - **Note:** Prioritize Mawile encounters. Switch to Cheri Berry when only Aggronite is missing.
 
@@ -2469,16 +3671,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** true
 - **Cond:** Day · Any weather
-- **Base Total Drop Pct:** 0.65
+- **Base Total Drop Pct:** 0.75
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 1.14
+- **Berry Total Drop Pct:** 1.32
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Team | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gengarite | 70941 | Gengarite | Mega Gengar | spot | Pokémon Tower | 0.01 |  |  |  | false | Gengar |  |
-| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | Safari Zone | 0.03 | 4.3 | 5 | 0.65 | false |  | 1.14 |
+| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | Safari Zone | 0.03 | 4.3 | 5 | 0.75 | false |  | 1.32 |
 
 #### Recommended Berry
 
@@ -2487,9 +3689,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 0.65
-- **Berry Total Drop Pct:** 1.14
-- **Lift Pct:** 75
+- **Base Total Drop Pct:** 0.75
+- **Berry Total Drop Pct:** 1.32
+- **Lift Pct:** 76
 - **Conditional:** 
 - **Alt:** 
 - **Note:** Boosts Pinsir encounters without changing Gengarite pickup checks.
@@ -2510,7 +3712,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Max Stones:** 2
 - **Best Ease:** 2
 - **Chapter Raids:** 
-- **Note:** Daytime with any weather: National Park farms both Pinsirite (3%) and Scizorite (3%) on the same node (Kanto Safari Zone does not drop Scizorite).
+- **Note:** Daytime with any weather: National Park farms both Pinsirite and Scizorite (3% base rate each) on the same node (Kanto Safari Zone does not drop Scizorite).
 
 #### Windows
 
@@ -2520,16 +3722,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** true
 - **Cond:** Day · Any weather
-- **Base Total Drop Pct:** 1.48
+- **Base Total Drop Pct:** 1.72
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 2.64
+- **Berry Total Drop Pct:** 3.06
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | National Park | 0.03 | 6.17 | 4 | 0.74 | false | 1.32 |
-| scizorite | 72121 | Scizorite | Mega Scizor | wild | National Park | 0.03 | 6.17 | 4 | 0.74 | false | 1.32 |
+| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | National Park | 0.03 | 6.17 | 4 | 0.86 | false | 1.53 |
+| scizorite | 72121 | Scizorite | Mega Scizor | wild | National Park | 0.03 | 6.17 | 4 | 0.86 | false | 1.53 |
 
 #### Recommended Berry
 
@@ -2538,8 +3740,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 1.48
-- **Berry Total Drop Pct:** 2.64
+- **Base Total Drop Pct:** 1.72
+- **Berry Total Drop Pct:** 3.06
 - **Lift Pct:** 78
 - **Conditional:** 
 - **Alt:** 
@@ -2565,16 +3767,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Night · Rain
-- **Base Total Drop Pct:** 0.44
+- **Base Total Drop Pct:** 0.64
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 0.83
+- **Berry Total Drop Pct:** 1.2
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| blazikenite | 72571 | Blazikenite | Mega Blaziken | wild | Routes 102-103 | 0.01 | 4.15 | 5 | 0.21 | false | 0.4 |
-| swampertite | 72601 | Swampertite | Mega Swampert | wild | Route 104 | 0.01 | 7.69 | 3 | 0.23 | false | 0.43 |
+| blazikenite | 72571 | Blazikenite | Mega Blaziken | wild | Routes 102-103 | 0.01 | 4.15 | 5 | 0.3 | false | 0.58 |
+| swampertite | 72601 | Swampertite | Mega Swampert | wild | Route 104 | 0.01 | 7.69 | 3 | 0.34 | false | 0.62 |
 
 ##### #2
 
@@ -2582,16 +3784,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Day · Rain
-- **Base Total Drop Pct:** 0.3
+- **Base Total Drop Pct:** 0.44
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 0.58
+- **Berry Total Drop Pct:** 0.84
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| sceptilite | 72541 | Sceptilite | Mega Sceptile | wild | Route 101 | 0.01 | 5.26 | 3 | 0.16 | false | 0.3 |
-| swampertite | 72601 | Swampertite | Mega Swampert | wild | Route 104 | 0.01 | 4.81 | 3 | 0.14 | false | 0.28 |
+| sceptilite | 72541 | Sceptilite | Mega Sceptile | wild | Route 101 | 0.01 | 5.26 | 3 | 0.23 | false | 0.44 |
+| swampertite | 72601 | Swampertite | Mega Swampert | wild | Route 104 | 0.01 | 4.81 | 3 | 0.21 | false | 0.4 |
 
 #### Recommended Berry
 
@@ -2600,9 +3802,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 0.44
-- **Berry Total Drop Pct:** 0.83
-- **Lift Pct:** 89
+- **Base Total Drop Pct:** 0.64
+- **Berry Total Drop Pct:** 1.2
+- **Lift Pct:** 87
 - **Conditional:** 
 - **Alt:** 
 - **Note:** Nanab Berry boosts Hoenn starter encounters by day and night in rain.
@@ -2626,15 +3828,15 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Any Time:** false
 - **Any Weather:** false
 - **Cond:** Day · Fog
-- **Base Total Drop Pct:** 0.42
+- **Base Total Drop Pct:** 0.49
 - **Berry Key:** nanab-berry
-- **Berry Total Drop Pct:** 0.79
+- **Berry Total Drop Pct:** 0.92
 
 ###### Stones
 
 | Key | Mega Id | Stone | Name | Kind | Node | Rate | Enc Pct | Wild Slots | Exp Drop Pct | Shared | Team | Berry Exp Drop Pct |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | Safari Zone | 0.03 | 3.53 | 4 | 0.42 | false |  | 0.79 |
+| pinsirite | 71271 | Pinsirite | Mega Pinsir | wild | Safari Zone | 0.03 | 3.53 | 4 | 0.49 | false |  | 0.92 |
 | medichamite | 73081 | Medichamite | Mega Medicham | spot | Mt. Pyre Summit | 0.01 |  |  |  | false | Medicham |  |
 
 ##### #2
@@ -2661,8 +3863,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **En:** Nanab Berry
 - **Effect:** Rare ×2
 - **Rarity:** rare
-- **Base Total Drop Pct:** 0.42
-- **Berry Total Drop Pct:** 0.79
+- **Base Total Drop Pct:** 0.49
+- **Berry Total Drop Pct:** 0.92
 - **Lift Pct:** 88
 - **Conditional:** Day+Fog only; none on Night+Fog
 - **Alt:** 
@@ -2717,10 +3919,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -2755,111 +3960,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -2870,103 +4174,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Slowbro
 
@@ -3009,10 +4317,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -3047,111 +4358,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -3162,103 +4572,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Gyarados
 
@@ -3301,10 +4715,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -3339,111 +4756,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -3454,103 +4970,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Manectric
 
@@ -3593,10 +5113,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -3631,111 +5154,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -3746,103 +5368,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Altaria
 
@@ -3885,10 +5511,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -3923,111 +5552,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -4038,103 +5766,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Absol
 
@@ -4177,10 +5909,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -4215,111 +5950,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -4330,103 +6164,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Glalie
 
@@ -4469,10 +6307,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -4507,111 +6348,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -4622,103 +6562,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Sharpedo
 
@@ -4761,10 +6705,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -4799,111 +6746,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -4914,103 +6960,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Abomasnow
 
@@ -5053,10 +7103,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ##### Normal
 
-- **After:** 30
-- **Step:** 0.01
-- **Guarantee:** 127
-- **Expected Wins:** 23.908
+- **Base:** 0.03
+- **After:** 29
+- **First Boost:** 30
+- **Step:** 0.005
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 223
+- **Expected Wins:** 24.872
 
 ###### Rows
 
@@ -5091,111 +7144,210 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 27 | 0.03 | 0.561 |
 | 28 | 0.03 | 0.574 |
 | 29 | 0.03 | 0.587 |
-| 30 | 0.03 | 0.599 |
-| 31 | 0.04 | 0.615 |
-| 32 | 0.05 | 0.634 |
-| 33 | 0.06 | 0.656 |
-| 34 | 0.07 | 0.68 |
-| 35 | 0.08 | 0.706 |
-| 36 | 0.09 | 0.732 |
-| 37 | 0.1 | 0.759 |
-| 38 | 0.11 | 0.786 |
-| 39 | 0.12 | 0.811 |
-| 40 | 0.13 | 0.836 |
-| 41 | 0.14 | 0.859 |
-| 42 | 0.15 | 0.88 |
-| 43 | 0.16 | 0.899 |
-| 44 | 0.17 | 0.916 |
-| 45 | 0.18 | 0.931 |
-| 46 | 0.19 | 0.944 |
-| 47 | 0.2 | 0.956 |
-| 48 | 0.21 | 0.965 |
-| 49 | 0.22 | 0.973 |
-| 50 | 0.23 | 0.979 |
-| 51 | 0.24 | 0.984 |
-| 52 | 0.25 | 0.988 |
-| 53 | 0.26 | 0.991 |
-| 54 | 0.27 | 0.994 |
-| 55 | 0.28 | 0.995 |
-| 56 | 0.29 | 0.997 |
-| 57 | 0.3 | 0.998 |
-| 58 | 0.31 | 0.998 |
-| 59 | 0.32 | 0.999 |
-| 60 | 0.33 | 0.999 |
-| 61 | 0.34 | 1 |
-| 62 | 0.35 | 1 |
-| 63 | 0.36 | 1 |
-| 64 | 0.37 | 1 |
-| 65 | 0.38 | 1 |
-| 66 | 0.39 | 1 |
-| 67 | 0.4 | 1 |
-| 68 | 0.41 | 1 |
-| 69 | 0.42 | 1 |
-| 70 | 0.43 | 1 |
-| 71 | 0.44 | 1 |
-| 72 | 0.45 | 1 |
-| 73 | 0.46 | 1 |
-| 74 | 0.47 | 1 |
-| 75 | 0.48 | 1 |
-| 76 | 0.49 | 1 |
-| 77 | 0.5 | 1 |
-| 78 | 0.51 | 1 |
-| 79 | 0.52 | 1 |
-| 80 | 0.53 | 1 |
-| 81 | 0.54 | 1 |
-| 82 | 0.55 | 1 |
-| 83 | 0.56 | 1 |
-| 84 | 0.57 | 1 |
-| 85 | 0.58 | 1 |
-| 86 | 0.59 | 1 |
-| 87 | 0.6 | 1 |
-| 88 | 0.61 | 1 |
-| 89 | 0.62 | 1 |
-| 90 | 0.63 | 1 |
-| 91 | 0.64 | 1 |
-| 92 | 0.65 | 1 |
-| 93 | 0.66 | 1 |
-| 94 | 0.67 | 1 |
-| 95 | 0.68 | 1 |
-| 96 | 0.69 | 1 |
-| 97 | 0.7 | 1 |
-| 98 | 0.71 | 1 |
-| 99 | 0.72 | 1 |
-| 100 | 0.73 | 1 |
-| 101 | 0.74 | 1 |
-| 102 | 0.75 | 1 |
-| 103 | 0.76 | 1 |
-| 104 | 0.77 | 1 |
-| 105 | 0.78 | 1 |
-| 106 | 0.79 | 1 |
-| 107 | 0.8 | 1 |
-| 108 | 0.81 | 1 |
-| 109 | 0.82 | 1 |
-| 110 | 0.83 | 1 |
-| 111 | 0.84 | 1 |
-| 112 | 0.85 | 1 |
-| 113 | 0.86 | 1 |
-| 114 | 0.87 | 1 |
-| 115 | 0.88 | 1 |
-| 116 | 0.89 | 1 |
-| 117 | 0.9 | 1 |
-| 118 | 0.91 | 1 |
-| 119 | 0.92 | 1 |
-| 120 | 0.93 | 1 |
-| 121 | 0.94 | 1 |
-| 122 | 0.95 | 1 |
-| 123 | 0.96 | 1 |
-| 124 | 0.97 | 1 |
-| 125 | 0.98 | 1 |
-| 126 | 0.99 | 1 |
-| 127 | 1 | 1 |
+| 30 | 0.035 | 0.601 |
+| 31 | 0.04 | 0.617 |
+| 32 | 0.045 | 0.634 |
+| 33 | 0.05 | 0.653 |
+| 34 | 0.055 | 0.672 |
+| 35 | 0.06 | 0.691 |
+| 36 | 0.065 | 0.711 |
+| 37 | 0.07 | 0.732 |
+| 38 | 0.075 | 0.752 |
+| 39 | 0.08 | 0.772 |
+| 40 | 0.085 | 0.791 |
+| 41 | 0.09 | 0.81 |
+| 42 | 0.095 | 0.828 |
+| 43 | 0.1 | 0.845 |
+| 44 | 0.105 | 0.861 |
+| 45 | 0.11 | 0.877 |
+| 46 | 0.115 | 0.891 |
+| 47 | 0.12 | 0.904 |
+| 48 | 0.125 | 0.916 |
+| 49 | 0.13 | 0.927 |
+| 50 | 0.135 | 0.937 |
+| 51 | 0.14 | 0.946 |
+| 52 | 0.145 | 0.953 |
+| 53 | 0.15 | 0.96 |
+| 54 | 0.155 | 0.967 |
+| 55 | 0.16 | 0.972 |
+| 56 | 0.165 | 0.977 |
+| 57 | 0.17 | 0.981 |
+| 58 | 0.175 | 0.984 |
+| 59 | 0.18 | 0.987 |
+| 60 | 0.185 | 0.989 |
+| 61 | 0.19 | 0.991 |
+| 62 | 0.195 | 0.993 |
+| 63 | 0.2 | 0.994 |
+| 64 | 0.205 | 0.996 |
+| 65 | 0.21 | 0.996 |
+| 66 | 0.215 | 0.997 |
+| 67 | 0.22 | 0.998 |
+| 68 | 0.225 | 0.998 |
+| 69 | 0.23 | 0.999 |
+| 70 | 0.235 | 0.999 |
+| 71 | 0.24 | 0.999 |
+| 72 | 0.245 | 0.999 |
+| 73 | 0.25 | 1 |
+| 74 | 0.255 | 1 |
+| 75 | 0.26 | 1 |
+| 76 | 0.265 | 1 |
+| 77 | 0.27 | 1 |
+| 78 | 0.275 | 1 |
+| 79 | 0.28 | 1 |
+| 80 | 0.285 | 1 |
+| 81 | 0.29 | 1 |
+| 82 | 0.295 | 1 |
+| 83 | 0.3 | 1 |
+| 84 | 0.305 | 1 |
+| 85 | 0.31 | 1 |
+| 86 | 0.315 | 1 |
+| 87 | 0.32 | 1 |
+| 88 | 0.325 | 1 |
+| 89 | 0.33 | 1 |
+| 90 | 0.335 | 1 |
+| 91 | 0.34 | 1 |
+| 92 | 0.345 | 1 |
+| 93 | 0.35 | 1 |
+| 94 | 0.355 | 1 |
+| 95 | 0.36 | 1 |
+| 96 | 0.365 | 1 |
+| 97 | 0.37 | 1 |
+| 98 | 0.375 | 1 |
+| 99 | 0.38 | 1 |
+| 100 | 0.385 | 1 |
+| 101 | 0.39 | 1 |
+| 102 | 0.395 | 1 |
+| 103 | 0.4 | 1 |
+| 104 | 0.405 | 1 |
+| 105 | 0.41 | 1 |
+| 106 | 0.415 | 1 |
+| 107 | 0.42 | 1 |
+| 108 | 0.425 | 1 |
+| 109 | 0.43 | 1 |
+| 110 | 0.435 | 1 |
+| 111 | 0.44 | 1 |
+| 112 | 0.445 | 1 |
+| 113 | 0.45 | 1 |
+| 114 | 0.455 | 1 |
+| 115 | 0.46 | 1 |
+| 116 | 0.465 | 1 |
+| 117 | 0.47 | 1 |
+| 118 | 0.475 | 1 |
+| 119 | 0.48 | 1 |
+| 120 | 0.485 | 1 |
+| 121 | 0.49 | 1 |
+| 122 | 0.495 | 1 |
+| 123 | 0.5 | 1 |
+| 124 | 0.505 | 1 |
+| 125 | 0.51 | 1 |
+| 126 | 0.515 | 1 |
+| 127 | 0.52 | 1 |
+| 128 | 0.525 | 1 |
+| 129 | 0.53 | 1 |
+| 130 | 0.535 | 1 |
+| 131 | 0.54 | 1 |
+| 132 | 0.545 | 1 |
+| 133 | 0.55 | 1 |
+| 134 | 0.555 | 1 |
+| 135 | 0.56 | 1 |
+| 136 | 0.565 | 1 |
+| 137 | 0.57 | 1 |
+| 138 | 0.575 | 1 |
+| 139 | 0.58 | 1 |
+| 140 | 0.585 | 1 |
+| 141 | 0.59 | 1 |
+| 142 | 0.595 | 1 |
+| 143 | 0.6 | 1 |
+| 144 | 0.605 | 1 |
+| 145 | 0.61 | 1 |
+| 146 | 0.615 | 1 |
+| 147 | 0.62 | 1 |
+| 148 | 0.625 | 1 |
+| 149 | 0.63 | 1 |
+| 150 | 0.635 | 1 |
+| 151 | 0.64 | 1 |
+| 152 | 0.645 | 1 |
+| 153 | 0.65 | 1 |
+| 154 | 0.655 | 1 |
+| 155 | 0.66 | 1 |
+| 156 | 0.665 | 1 |
+| 157 | 0.67 | 1 |
+| 158 | 0.675 | 1 |
+| 159 | 0.68 | 1 |
+| 160 | 0.685 | 1 |
+| 161 | 0.69 | 1 |
+| 162 | 0.695 | 1 |
+| 163 | 0.7 | 1 |
+| 164 | 0.705 | 1 |
+| 165 | 0.71 | 1 |
+| 166 | 0.715 | 1 |
+| 167 | 0.72 | 1 |
+| 168 | 0.725 | 1 |
+| 169 | 0.73 | 1 |
+| 170 | 0.735 | 1 |
+| 171 | 0.74 | 1 |
+| 172 | 0.745 | 1 |
+| 173 | 0.75 | 1 |
+| 174 | 0.755 | 1 |
+| 175 | 0.76 | 1 |
+| 176 | 0.765 | 1 |
+| 177 | 0.77 | 1 |
+| 178 | 0.775 | 1 |
+| 179 | 0.78 | 1 |
+| 180 | 0.785 | 1 |
+| 181 | 0.79 | 1 |
+| 182 | 0.795 | 1 |
+| 183 | 0.8 | 1 |
+| 184 | 0.805 | 1 |
+| 185 | 0.81 | 1 |
+| 186 | 0.815 | 1 |
+| 187 | 0.82 | 1 |
+| 188 | 0.825 | 1 |
+| 189 | 0.83 | 1 |
+| 190 | 0.835 | 1 |
+| 191 | 0.84 | 1 |
+| 192 | 0.845 | 1 |
+| 193 | 0.85 | 1 |
+| 194 | 0.855 | 1 |
+| 195 | 0.86 | 1 |
+| 196 | 0.865 | 1 |
+| 197 | 0.87 | 1 |
+| 198 | 0.875 | 1 |
+| 199 | 0.88 | 1 |
+| 200 | 0.885 | 1 |
+| 201 | 0.89 | 1 |
+| 202 | 0.895 | 1 |
+| 203 | 0.9 | 1 |
+| 204 | 0.905 | 1 |
+| 205 | 0.91 | 1 |
+| 206 | 0.915 | 1 |
+| 207 | 0.92 | 1 |
+| 208 | 0.925 | 1 |
+| 209 | 0.93 | 1 |
+| 210 | 0.935 | 1 |
+| 211 | 0.94 | 1 |
+| 212 | 0.945 | 1 |
+| 213 | 0.95 | 1 |
+| 214 | 0.955 | 1 |
+| 215 | 0.96 | 1 |
+| 216 | 0.965 | 1 |
+| 217 | 0.97 | 1 |
+| 218 | 0.975 | 1 |
+| 219 | 0.98 | 1 |
+| 220 | 0.985 | 1 |
+| 221 | 0.99 | 1 |
+| 222 | 0.995 | 1 |
+| 223 | 1 | 1 |
 
 ##### Shiny
 
-- **After:** 5
+- **Base:** 0.03
+- **After:** 9
+- **First Boost:** 10
 - **Step:** 0.01
-- **Guarantee:** 102
-- **Expected Wins:** 13.149
+- **Roll Unit:** missingColorWin
+- **Guarantee:** 106
+- **Expected Wins:** 15.464
 
 ###### Rows
 
@@ -5206,103 +7358,107 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 3 | 0.03 | 0.087 |
 | 4 | 0.03 | 0.115 |
 | 5 | 0.03 | 0.141 |
-| 6 | 0.04 | 0.176 |
-| 7 | 0.05 | 0.217 |
-| 8 | 0.06 | 0.264 |
-| 9 | 0.07 | 0.315 |
-| 10 | 0.08 | 0.37 |
-| 11 | 0.09 | 0.427 |
-| 12 | 0.1 | 0.484 |
-| 13 | 0.11 | 0.541 |
-| 14 | 0.12 | 0.596 |
-| 15 | 0.13 | 0.648 |
-| 16 | 0.14 | 0.698 |
-| 17 | 0.15 | 0.743 |
-| 18 | 0.16 | 0.784 |
-| 19 | 0.17 | 0.821 |
-| 20 | 0.18 | 0.853 |
-| 21 | 0.19 | 0.881 |
-| 22 | 0.2 | 0.905 |
-| 23 | 0.21 | 0.925 |
-| 24 | 0.22 | 0.941 |
-| 25 | 0.23 | 0.955 |
-| 26 | 0.24 | 0.966 |
-| 27 | 0.25 | 0.974 |
-| 28 | 0.26 | 0.981 |
-| 29 | 0.27 | 0.986 |
-| 30 | 0.28 | 0.99 |
-| 31 | 0.29 | 0.993 |
-| 32 | 0.3 | 0.995 |
-| 33 | 0.31 | 0.997 |
-| 34 | 0.32 | 0.998 |
-| 35 | 0.33 | 0.998 |
-| 36 | 0.34 | 0.999 |
-| 37 | 0.35 | 0.999 |
-| 38 | 0.36 | 1 |
-| 39 | 0.37 | 1 |
-| 40 | 0.38 | 1 |
-| 41 | 0.39 | 1 |
-| 42 | 0.4 | 1 |
-| 43 | 0.41 | 1 |
-| 44 | 0.42 | 1 |
-| 45 | 0.43 | 1 |
-| 46 | 0.44 | 1 |
-| 47 | 0.45 | 1 |
-| 48 | 0.46 | 1 |
-| 49 | 0.47 | 1 |
-| 50 | 0.48 | 1 |
-| 51 | 0.49 | 1 |
-| 52 | 0.5 | 1 |
-| 53 | 0.51 | 1 |
-| 54 | 0.52 | 1 |
-| 55 | 0.53 | 1 |
-| 56 | 0.54 | 1 |
-| 57 | 0.55 | 1 |
-| 58 | 0.56 | 1 |
-| 59 | 0.57 | 1 |
-| 60 | 0.58 | 1 |
-| 61 | 0.59 | 1 |
-| 62 | 0.6 | 1 |
-| 63 | 0.61 | 1 |
-| 64 | 0.62 | 1 |
-| 65 | 0.63 | 1 |
-| 66 | 0.64 | 1 |
-| 67 | 0.65 | 1 |
-| 68 | 0.66 | 1 |
-| 69 | 0.67 | 1 |
-| 70 | 0.68 | 1 |
-| 71 | 0.69 | 1 |
-| 72 | 0.7 | 1 |
-| 73 | 0.71 | 1 |
-| 74 | 0.72 | 1 |
-| 75 | 0.73 | 1 |
-| 76 | 0.74 | 1 |
-| 77 | 0.75 | 1 |
-| 78 | 0.76 | 1 |
-| 79 | 0.77 | 1 |
-| 80 | 0.78 | 1 |
-| 81 | 0.79 | 1 |
-| 82 | 0.8 | 1 |
-| 83 | 0.81 | 1 |
-| 84 | 0.82 | 1 |
-| 85 | 0.83 | 1 |
-| 86 | 0.84 | 1 |
-| 87 | 0.85 | 1 |
-| 88 | 0.86 | 1 |
-| 89 | 0.87 | 1 |
-| 90 | 0.88 | 1 |
-| 91 | 0.89 | 1 |
-| 92 | 0.9 | 1 |
-| 93 | 0.91 | 1 |
-| 94 | 0.92 | 1 |
-| 95 | 0.93 | 1 |
-| 96 | 0.94 | 1 |
-| 97 | 0.95 | 1 |
-| 98 | 0.96 | 1 |
-| 99 | 0.97 | 1 |
-| 100 | 0.98 | 1 |
-| 101 | 0.99 | 1 |
-| 102 | 1 | 1 |
+| 6 | 0.03 | 0.167 |
+| 7 | 0.03 | 0.192 |
+| 8 | 0.03 | 0.216 |
+| 9 | 0.03 | 0.24 |
+| 10 | 0.04 | 0.27 |
+| 11 | 0.05 | 0.307 |
+| 12 | 0.06 | 0.348 |
+| 13 | 0.07 | 0.394 |
+| 14 | 0.08 | 0.442 |
+| 15 | 0.09 | 0.493 |
+| 16 | 0.1 | 0.543 |
+| 17 | 0.11 | 0.594 |
+| 18 | 0.12 | 0.642 |
+| 19 | 0.13 | 0.689 |
+| 20 | 0.14 | 0.732 |
+| 21 | 0.15 | 0.773 |
+| 22 | 0.16 | 0.809 |
+| 23 | 0.17 | 0.841 |
+| 24 | 0.18 | 0.87 |
+| 25 | 0.19 | 0.895 |
+| 26 | 0.2 | 0.916 |
+| 27 | 0.21 | 0.933 |
+| 28 | 0.22 | 0.948 |
+| 29 | 0.23 | 0.96 |
+| 30 | 0.24 | 0.97 |
+| 31 | 0.25 | 0.977 |
+| 32 | 0.26 | 0.983 |
+| 33 | 0.27 | 0.988 |
+| 34 | 0.28 | 0.991 |
+| 35 | 0.29 | 0.994 |
+| 36 | 0.3 | 0.996 |
+| 37 | 0.31 | 0.997 |
+| 38 | 0.32 | 0.998 |
+| 39 | 0.33 | 0.999 |
+| 40 | 0.34 | 0.999 |
+| 41 | 0.35 | 0.999 |
+| 42 | 0.36 | 1 |
+| 43 | 0.37 | 1 |
+| 44 | 0.38 | 1 |
+| 45 | 0.39 | 1 |
+| 46 | 0.4 | 1 |
+| 47 | 0.41 | 1 |
+| 48 | 0.42 | 1 |
+| 49 | 0.43 | 1 |
+| 50 | 0.44 | 1 |
+| 51 | 0.45 | 1 |
+| 52 | 0.46 | 1 |
+| 53 | 0.47 | 1 |
+| 54 | 0.48 | 1 |
+| 55 | 0.49 | 1 |
+| 56 | 0.5 | 1 |
+| 57 | 0.51 | 1 |
+| 58 | 0.52 | 1 |
+| 59 | 0.53 | 1 |
+| 60 | 0.54 | 1 |
+| 61 | 0.55 | 1 |
+| 62 | 0.56 | 1 |
+| 63 | 0.57 | 1 |
+| 64 | 0.58 | 1 |
+| 65 | 0.59 | 1 |
+| 66 | 0.6 | 1 |
+| 67 | 0.61 | 1 |
+| 68 | 0.62 | 1 |
+| 69 | 0.63 | 1 |
+| 70 | 0.64 | 1 |
+| 71 | 0.65 | 1 |
+| 72 | 0.66 | 1 |
+| 73 | 0.67 | 1 |
+| 74 | 0.68 | 1 |
+| 75 | 0.69 | 1 |
+| 76 | 0.7 | 1 |
+| 77 | 0.71 | 1 |
+| 78 | 0.72 | 1 |
+| 79 | 0.73 | 1 |
+| 80 | 0.74 | 1 |
+| 81 | 0.75 | 1 |
+| 82 | 0.76 | 1 |
+| 83 | 0.77 | 1 |
+| 84 | 0.78 | 1 |
+| 85 | 0.79 | 1 |
+| 86 | 0.8 | 1 |
+| 87 | 0.81 | 1 |
+| 88 | 0.82 | 1 |
+| 89 | 0.83 | 1 |
+| 90 | 0.84 | 1 |
+| 91 | 0.85 | 1 |
+| 92 | 0.86 | 1 |
+| 93 | 0.87 | 1 |
+| 94 | 0.88 | 1 |
+| 95 | 0.89 | 1 |
+| 96 | 0.9 | 1 |
+| 97 | 0.91 | 1 |
+| 98 | 0.92 | 1 |
+| 99 | 0.93 | 1 |
+| 100 | 0.94 | 1 |
+| 101 | 0.95 | 1 |
+| 102 | 0.96 | 1 |
+| 103 | 0.97 | 1 |
+| 104 | 0.98 | 1 |
+| 105 | 0.99 | 1 |
+| 106 | 1 | 1 |
 
 ### Mega Lucario
 
@@ -5338,16 +7494,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ## Legendary Mega Raids
 
-| Rotation Order | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
+| Official Tips | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | fighting | 3.6 | 0.95 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
-| 2 | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | mist-ball | Mist Ball | dragon | psychic | 4.5 | 0.83 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| 3 | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | origin-pulse | Origin Pulse | water | water | 4.5 | 0.71 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
-| 4 | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Any weather | diamond-storm | Diamond Storm | rock | fairy | 6 | 1.68 | 1: 16267 · 2: 18697 · 3: 21532 · 4: 24772 · 5: 28485 · Chroma: 31320 |
-| 5 | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | psychic | 4.5 | 0.75 | 1: 18731 · 2: 21515 · 3: 24755 · 4: 28501 · 5: 32754 · Chroma: 36045 |
-| 6 | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | dragon-ascent | Dragon Ascent | dragon | flying | 4.5 | 0.68 | 1: 18630 · 2: 21414 · 3: 24603 · 4: 28299 · 5: 32551 · Chroma: 35791 |
-| 7 | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | luster-purge | Luster Purge | dragon | psychic | 4.5 | 0.87 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| 8 | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | precipice-blades | Precipice Blades | ground | fire | 4.5 | 0.79 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
+| Id: 249 · Name: Lugia; Id: 72821 · Name: Mega Gardevoir; Id: 655 · Name: Delphox; Id: 518 · Name: Musharna; Id: 671 · Name: Florges; Id: 700 · Name: Sylveon; Id: 282 · Name: Gardevoir; Id: 637 · Name: Volcarona; Id: 628 · Name: Braviary; Id: 521 · Name: Unfezant; Id: 715 · Name: Noivern; Id: 576 · Name: Gothitelle | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | fighting | 3.6 | 0.95 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 655 · Name: Delphox; Id: 376 · Name: Metagross; Id: 212 · Name: Scizor; Id: 282 · Name: Gardevoir; Id: 615 · Name: Cryogonal; Id: 518 · Name: Musharna; Id: 691 · Name: Dragalge; Id: 248 · Name: Tyranitar; Id: 635 · Name: Hydreigon | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | mist-ball | Mist Ball | dragon | psychic | 4.5 | 0.83 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
+| Id: 644 · Name: Zekrom; Id: 74601 · Name: Mega Abomasnow; Id: 154 · Name: Meganium; Id: 709 · Name: Trevenant; Id: 598 · Name: Ferrothorn; Id: 706 · Name: Goodra; Id: 673 · Name: Gogoat; Id: 3 · Name: Venusaur; Id: 70031 · Name: Mega Venusaur; Id: 591 · Name: Amoonguss; Id: 73 · Name: Tentacruel; Id: 569 · Name: Garbodor | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | origin-pulse | Origin Pulse | water | water | 4.5 | 0.71 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
+| Id: 72081 · Name: Mega Steelix; Id: 385 · Name: Jirachi; Id: 376 · Name: Metagross; Id: 530 · Name: Excadrill; Id: 598 · Name: Ferrothorn; Id: 601 · Name: Klinklang; Id: 34 · Name: Nidoking; Id: 208 · Name: Steelix; Id: 625 · Name: Bisharp; Id: 3 · Name: Venusaur; Id: 591 · Name: Amoonguss; Id: 589 · Name: Escavalier | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Any weather | diamond-storm | Diamond Storm | rock | fairy | 6 | 1.68 | 1: 16267 · 2: 18697 · 3: 21532 · 4: 24772 · 5: 28485 · Chroma: 31320 |
+| Id: 250 · Name: Ho-Oh; Id: 589 · Name: Escavalier; Id: 73761 · Name: Mega Metagross; Id: 212 · Name: Scizor; Id: 687 · Name: Malamar; Id: 655 · Name: Delphox; Id: 376 · Name: Metagross; Id: 197 · Name: Umbreon; Id: 553 · Name: Krookodile; Id: 717 · Name: Yveltal; Id: 709 · Name: Trevenant; Id: 73021 · Name: Mega Sableye | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | psychic | 4.5 | 0.75 | 1: 18731 · 2: 21515 · 3: 24755 · 4: 28501 · 5: 32754 · Chroma: 36045 |
+| Id: 72481 · Name: Mega Tyranitar; Id: 483 · Name: Dialga; Id: 699 · Name: Aurorus; Id: 713 · Name: Avalugg; Id: 614 · Name: Beartic; Id: 526 · Name: Gigalith; Id: 248 · Name: Tyranitar; Id: 584 · Name: Vanilluxe; Id: 615 · Name: Cryogonal; Id: 569 · Name: Garbodor; Id: 282 · Name: Gardevoir; Id: 703 · Name: Carbink | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | dragon-ascent | Dragon Ascent | dragon | flying | 4.5 | 0.68 | 1: 18630 · 2: 21414 · 3: 24603 · 4: 28299 · 5: 32551 · Chroma: 35791 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 212 · Name: Scizor; Id: 282 · Name: Gardevoir; Id: 518 · Name: Musharna; Id: 615 · Name: Cryogonal; Id: 561 · Name: Sigilyph; Id: 248 · Name: Tyranitar; Id: 691 · Name: Dragalge | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | luster-purge | Luster Purge | dragon | psychic | 4.5 | 0.87 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
+| Id: 70801 · Name: Mega Slowbro; Id: 382 · Name: Kyogre; Id: 130 · Name: Gyarados; Id: 503 · Name: Samurott; Id: 693 · Name: Clawitzer; Id: 581 · Name: Swanna; Id: 154 · Name: Meganium; Id: 549 · Name: Lilligant; Id: 576 · Name: Gothitelle; Id: 9 · Name: Blastoise; Id: 547 · Name: Whimsicott; Id: 537 · Name: Seismitoad | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | precipice-blades | Precipice Blades | ground | fire | 4.5 | 0.79 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
 
 ## Forms
 
@@ -5419,7 +7575,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|
 | mega | Mega Evolution Frame | Spinning Frame | Register 40 different Megas in Pokédex (out of 50; normal or shiny; releasing keeps progress) |
 | megashiny | Shiny Mega Frame | Animated Frame | Register 40 different Shiny Megas in Pokédex (out of 50) |
-| el-mega-raid-3 | Tuesday Legendary Mega Raid Frames (8) | Animated Frame | Clear Elite III for each of the 8 Legendary Mega Raid bosses to unlock its animated frame |
+| el-mega-raid-3 | Tuesday Legendary Mega Raid Frames (8) | Animated Frame | Clear Elite III for a boss to earn its animated frame. You don’t need to open the Frames page on raid day. |
 
 ### Looks
 

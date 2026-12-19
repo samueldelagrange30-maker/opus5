@@ -18,9 +18,18 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 - Ranked by solo floors at maxed R5, using Bare R0 when R5 is unavailable. Solo results are not team estimates.
 - Requires maxed Lv‹level› R‹rank› teams, a ‹floor›F start, ‹slots› idle slots and ‹n› trips left today. Pick caves in any order.
 - Wait for all listed caves. Let the whole wave finish naturally, then collect together.
+- Missing a Shiny Legendary? Keep the same species, form and slot in regular color. If you lack that form, replace the member. You can adjust multiple slots.
+- Changes are saved on this page only. Other teams exclude members already assigned today.
 - Missing a cave? Wait. Collecting a partial wave can change the next caves and leave you short of ten trips.
 - Clearing only affects this page. Restart only with four idle slots and ten trips left.
+- Includes today’s substitutes. Members without a color label are Shiny.
 - Either plan needs 30 Pokémon; prepare ‹n› to switch plans on different days. Team letters don’t carry over.
+- Over 10 trips, the selected plan yields ‹s› actual shards and ‹g› gems (tiers 0 to 4) per day on average.
+- Also: ‹c› Rare Candies, ‹x› XP from Exp. Candies, ‹m› coins and ‹f› fossils.
+- Assumes all regions, Mega Evolution and plate drops are unlocked. Shard value includes gems. Supreme Gems count as 5,000 each for comparison and are unavailable at the counter.
+- Fairy joins Dragon and Fighting in Ancient Cavern. With all regions unlocked, the wild pool grows from 37 to 53 and the guard pool from 5 to 6, adding Togekiss. The higher-yield plan skips this cave.
+- The faster plan keeps team H. From 150F it averaged ‹f›F and reached 300F in ‹n›/‹r› runs.
+- When all 17 plates are eligible, a plate drawn in Ancient Cavern has a 4/26 chance to be the Fairy Plate. Owned, converted and in-transit plates are excluded. Plate weights do not affect gem types.
 - Higher yield averaged ‹a›; faster averaged ‹b› (shard equivalents). Across ‹n› independent pairs the average gap was ‹d› (95% interval: ‹lo› to ‹hi›).
 - Elapsed run time is the sum of the longest trip in each wave, not the sum of all ten trips.
 - Natural-finish samples averaged ‹avg›; longest observed was ‹max› (not a guaranteed cap). Openings are weighted equally; manual delays and time away are excluded.

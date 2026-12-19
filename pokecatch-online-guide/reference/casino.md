@@ -2,7 +2,7 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/casino — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
-> PokeCatch Online v0.6.245 Game Corner: 32 regular prizes at six locations, Coin budgets, unlocks and costs for all five shiny Pachinko tiers, and how the Coin Pusher awards Alakazite.
+> PokeCatch Online Game Corner: 32 regular prizes at six locations, Coin budgets and five shiny Pachinko tiers. Eligible drop 3,300 releases Alakazite. Only the second and fourth bottom slots pay out.
 
 ## Notes shown on the page
 
@@ -11,9 +11,11 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 - Pachinko costs 5 Coins/ball and never refunds Coins. Farm Coins in Slots (use Auto or click Spin mid-roll to stop reels).
 - The unit cost is fixed. ×‹q› is fastest: ‹c› Coins per batch, ‹ms› ms between balls.
 - Each tier has its own Coin target. Progress carries across regions. Each reward is granted automatically once. Extra Coins count toward the next tier only if it is already unlocked.
-- Eligible drop ‹n› queues Alakazite at center and resets the counter. This is not a payout.
-- Every ‹n›th drop triggers a regular sky prize first and does not count. Counting also pauses while a stone is on the tray, airborne, queued or being awarded.
-- Only a prize slot awards the stone. If both colors are missing, the odds are 90% normal and 10% shiny. If you have one color, you get the other.
+- Eligible drop ‹n› releases Alakazite from the center and resets the counter. To win it, push the stone into the second or fourth bottom slot from the left.
+- Every ‹n›th drop triggers a regular sky prize and does not count toward Alakazite. With both counters at zero and no other pauses, the stone appears on drop ‹drops›, after spending ‹cost› Coins.
+- Bottom slot widths from left to right: ‹widths›. The center slot pays nothing.
+- Counting pauses while the stone is queued, airborne or on the tray. If it falls into an empty slot or off the side, you win nothing. Counting restarts after ‹s› seconds.
+- Color is decided at payout. If both colors are missing, the odds are 90% normal and 10% shiny. If you have one color, you get the other.
 - Stones in use count as owned. Counting stops once you own both colors. Redemptions and Pachinko do not advance this counter.
 
 ## Data
@@ -21,11 +23,14 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 ### Coin Pusher
 
 - **Cost:** 10
-- **Sky Every:** 100
-- **Eligible Threshold:** 3300
+- **Sky Every:** 50
+- **Bin Widths:** 24, 80, 64, 80, 24
 - **Slot:** 2
+- **Eligible Threshold:** 3300
+- **Cooldown Ms:** 1400
+- **Reset On:** display
 - **Award On:** prizeSlot
-- **Blocked States:** sky, bothOwned, board, air, queued, awarding
+- **Blocked States:** sky, bothOwned, board, air, queued, awarding, cooldown
 
 #### Color Policy
 
