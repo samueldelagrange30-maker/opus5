@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 

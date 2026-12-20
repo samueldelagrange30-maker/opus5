@@ -1,6 +1,6 @@
 # PokeCatch Online Guide — Home
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -11,6 +11,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game dat
 
 | Date | Kanto | Johto | Hoenn | Sinnoh | Unova | Kalos |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Omanyte (#138) | Shuckle (#213) | Lileep (#345) | Cranidos (#408) | Tirtouga (#564) | Tyrunt (#696) |
 | 2026-12-19 | Flareon (#136) | Houndoom (#229) | Slaking (#289) | Magmortar (#467) | Simisear (#514) | Pyroar (#668) |
 | 2026-12-18 | Pidgeot (#18) | Jumpluff (#189) | Masquerain (#284) | Yanmega (#469) | Swoobat (#528) | Talonflame (#663) |
 | 2026-12-17 | Meowth (#52) | Aipom (#190) | Whismur (#293) | Happiny (#440) | Lillipup (#506) | Helioptile (#694) |

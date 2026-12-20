@@ -1,6 +1,6 @@
 # Underground
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 

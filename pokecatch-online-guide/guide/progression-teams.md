@@ -1,10 +1,11 @@
 # Progression Teams (all 102 chapters)
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/progression-teams — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/progression-teams — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Since v0.6.21, all Kalos starters are rare wild encounters in Ch.85: Chespin (Route 2, daytime), Fennekin (Santalune Forest, sun) and Froakie (Route 3, rain). With the high-barrier pool off, only your chosen starter is included. With it on, all three are available across branches.
+- As of v0.6.29, your first win against each League trainer immediately pays 1.8× the base trainer gold. Repeat wins pay 0.5×, even before you clear the League.
 - Since v0.6.2, the Kalos League trainer XP multiplier has risen from 1.5× to 2.0×, matching Unova.
 - Since v0.6.2, you cannot share candies or evolution items with linked regions until you clear this region’s League.
 

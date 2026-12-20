@@ -1,8 +1,8 @@
 # Secrets & Puzzles
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/secrets — game data version 0.6.21 (build f4cf2d402b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/secrets — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
-> Find tablet solutions, quest Pokémon, Unown and winter Shiny Eggs. Compare World Trainer board offers with Shiny listings, including wishes, Vivillon patterns, acceptance chances, wait times, fees and daily limits. Check Mega Stone pity and Legendary Mega Raid catches.
+> Find tablet solutions, quest Pokémon, Unown, Vivillon patterns, winter Shiny Eggs, Mega Stone pity and Legendary Mega Raid catches. See the Trade Market for regular trades, Shiny trades and wishes.
 
 ## Tablet door riddles
 
