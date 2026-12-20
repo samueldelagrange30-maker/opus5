@@ -8,27 +8,19 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 - Beat Elite I for a chance to catch the normal form. If the catch fails, beat Elite I again.
 - Each Elite ‹tier› win gives you ‹balls› throw with a ‹rate› chance to catch the normal form. If it fails, beat Elite ‹retry› again.
-- Clear the Kalos League and own ‹base›. Battle at ‹zone› on this boss’s scheduled Tuesday.
-- Reach Kalos and match the stone to the base Pokémon’s color. Normal and shiny stones fill ‹n› collection slots.
-- Clear the Kalos League and own the base species to challenge the boss on its scheduled Tuesday.
-- The 42 stone forms use Uncommon or Rare Gems. Only the 8 Legendary or Primal forms need Supreme Gems.
-- Requires exact base species at any rank (preserves current Rank); normal stone for normal, shiny stone for shiny.
-- Blocked while in Day Care, Underground, trade/market, or if you already own that same form and color.
-- Keeps level, XP, Rank, Taste, banned moves, shiny status, origin region, and proportional HP.
-- Evolving from Mega Stones enforces the 1-Mega limit across active and saved teams.
-- Each of the 42 stones has a normal and a shiny slot, for 84 slots in total.
-- Available stones and stones in use both count as owned. Evolution requires an available stone of the matching color.
-- Loading an old save removes surplus available stones. An extra normal stone fills a missing shiny slot once.
-- Preserves level, XP, Rank, Taste, banned moves, shiny status, and Mega Pokédex registration.
-- Releasing a non-legendary Mega permanently deletes the Pokémon and its training. You do not get the base Pokémon back. Only its matching stone in use is refunded.
-- The 8 forms caught in Tuesday raids use no stones and do not grant refunds or extra family slots.
-- In Kalos, each available non-legendary Mega adds +1 family storage slot (+2 for Charizard X/Y).
-- You can either Mega Evolve an already-ranked base Pokémon directly (keeping its rank) or use the extra family slot to keep both base and Mega forms.
 - The 8 Legendary/Primal Megas also use the 1-Legendary slot in Elite modes
+- Note: In Chapter Mega Raids, Mega Slowbro, Mega Gyarados, Mega Absol, and Mega Abomasnow also play dedicated intro cutscenes on the first encounter of each hourly window.
 - All 50 Megas do not inflate regular or Shiny Dex denominators (Shiny denominators Kanto→Kalos: 146 / 94 / 125 / 91 / 138 / 66).
 - Registering a Shiny Mega credits its base species in that base species’ regional Shiny Dex.
 - Once Kalos opens, each Mega sits right after its base species in that species’ regional Pokédex. A Shiny Mega’s stat bonus uses its base species’ regional Shiny Dex (+2% per 10%, up to +20%; e.g., Kanto for Shiny Mega Charizard, Hoenn for Shiny Mega Metagross, Kalos for Shiny Mega Diancie).
 - v0.6.1 fixed Underground expeditions to apply Shiny Dex bonus; World Boss shield phase uses a flat +10% for shinies.
+- Existing miss counts, including zero, carry over. If a count is absent and you own any color in that pool, including stones in use, start at zero. Otherwise use past wild rolls for that group or previous Supreme Geode openings, excluding the current one. Opening a Supreme Geode before clearing the Kalos League resets its counter.
+- Existing counts, including zero, stay unchanged. If the new count is missing, owning either color (including one in use) starts it at zero. With neither color, use the stone’s previous nonnegative whole count, or zero if absent. Total battles do not count. Pending pickups retain their color.
+- Only bosses without color records inherit past wins. The normal count starts at total wins and the shiny count at 10% of that total, rounded down. Existing counts, including zero, stay unchanged. For the next matching win, add one to that color’s count. At or beyond the guarantee, the chance is 100%.
+- Excess gems: Older saves could get up to 15 Water Supreme Gems instead of 0 or 1. Loading a save reclaims only the excess, up to the current balance, and adds that amount back to the gems spent.
+- Rank refunds: In storage and Day Care, only Primal Kyogre with a matching catch record stay. Each removed Pokémon refunds the gems spent on its rank, such as 6 gems at Rank III.
+- Loading an old save removes surplus available stones. An extra normal stone fills a missing shiny slot once.
+- If your save already claimed the Elite I catch reward, you can continue to Elite II.
 - Added Kalos, Mega Stone case, 42 dual-color stones, 8 Tuesday Legendary Mega Raids, chapter Mega Raids, and 150F+ Tier-5 Geodes.
 - Fixed full-line move inheritance; added release refunds, high-tier gem fusion (temporarily removed in v0.6.2), pre-League stone side lock, and duplicate Charizardite cleanup.
 - Evolution from the stone case started checking party limits. Mega Mawile and Mega Tyranitar became mandatory bosses.
@@ -36,57 +28,50 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Weather raids count wins by boss and color. Team spots count checks per stone. In Tuesday raids, catch the normal form before challenging Elite I.
 - Weather raids track wins by boss and color. Team spots track eligible checks per stone. Catch the normal form in a Tuesday raid to unlock Elite II.
 - Shiny Mega combat bonus and Pokédex placement now follow the base species’ region (listed right after their base form). Chapter weather Mega Raids progress offline and resume the origin chapter after weather ends. Removed Supreme Gems from the Underground Counter and fixed ranked Megas resetting in expeditions. Audino alone with Ditto lays its own eggs again (watches over births only with another parent). Raised 9 base species to match their Megas’ rarities.
+- For each 100 loops, divide the expected eligible defeats by the average defeats per drop, including pity. This estimates long-run yields.
+- These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
+- Friend Safari rotates one type per day, so Larvitar/Pupitar (Rock/Ground) and Mawile (Steel/Fairy) never spawn on the same day; Houndour only spawns during daytime there, so Houndoominite (Night) cannot drop.
+- Bring Medicham and Banette on foggy nights. Each stone has its own counter. A pending Medichamite pickup does not block Banettite checks.
+- Post-Kalos League · Lv.100 6-slot uncatchable · Offline progress supported
+- 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
+- In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
+- Windows are client predictions. Only at the specified sites in unlocked raid chapters, natural storms become rain and blizzards become snow outside the window. Other sites are unaffected.
+- Drops start at ‹p› per matching win, with separate counters for normal and shiny.
 - 90 / 10 Missing-Color Fill (Wild, Spots, Coin Pusher, Supreme Geodes):
 - When missing both colors: 90% Normal / 10% Shiny. Owning one guarantees the other next; owning both removes it from the pool. Independent of foe/team shininess.
 - Once you own the normal stone, the boss is always shiny. Only matching wins for a missing color count toward that color’s guarantee.
 - Wild drops count eligible defeats. Spots count eligible checks. Each source tracks both colors together.
 - Each eligible wild defeat rolls independently, with no pity. Team spots count eligible checks per stone across both colors.
 - Story grants normal stones only; post-League Korrina guarantees shiny Lucarionite; Battle Tower 165F/200F; Rank 5 and Day Care match the Pokémon’s color.
-- Count eligible misses since the last drop or pickup spawn. For chapter raids, count only matching wins while missing that color. Losses do not count.
-- After the next eligible check, checking every ‹gap› battles takes another ‹avg› battles on average, at most ‹max›. This excludes the wait for that first check.
 - From zero, each miss adds one and a drop resets the count. Wild groups track misses separately even at the same rate. Charizard X and Y share one roll and counter. The three Supreme Geode stones share a separate counter. A guarantee covers the next stone, not a specific stone or color.
-- Existing miss counts, including zero, carry over. If a count is absent and you own any color in that pool, including stones in use, start at zero. Otherwise use past wild rolls for that group or previous Supreme Geode openings, excluding the current one. Opening a Supreme Geode before clearing the Kalos League resets its counter.
 - Starting from zero, each of the first ‹after› eligible checks has a ‹base› chance to spawn a pickup. From check ‹start›, the chance rises by ‹step› percentage points per check. A pickup takes ‹avg› eligible checks on average and is guaranteed by check ‹last›.
 - After the Kalos League, the location, party, time and weather must all match. The first check has no delay. Checks for the same stone must be at least ‹gap› battles apart. Extra battles do not bank more checks.
 - A miss increments only that stone’s counter. It resets as soon as a pickup appears. A pending pickup or owning both colors blocks checks for that stone only. Collecting it gives no extra check.
-- Existing counts, including zero, stay unchanged. If the new count is missing, owning either color (including one in use) starts it at zero. With neither color, use the stone’s previous nonnegative whole count, or zero if absent. Total battles do not count. Pending pickups retain their color.
-- For each 100 loops, divide the expected eligible defeats by the average defeats per drop, including pity. This estimates long-run yields.
-- These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
-- Friend Safari rotates one type per day, so Larvitar/Pupitar (Rock/Ground) and Mawile (Steel/Fairy) never spawn on the same day; Houndour only spawns during daytime there, so Houndoominite (Night) cannot drop.
-- Bring Medicham and Banette on foggy nights. Each stone has its own counter. A pending Medichamite pickup does not block Banettite checks.
-- Four story stones per save. Pick one of three Kanto starters in Ch.86. Charmander offers a choice of X or Y. Other stones can drop in the wild after the League.
-- Same source as Normal (90% Normal / 10% Shiny when missing both; guaranteed Shiny once Normal is owned)
-- Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
-- Check the in-game event page for this week’s boss. The roster does not indicate event dates.
-- The normal capture battle gives no stone and does not clear Elite I. If an older save already claimed the Elite I catch reward for that boss, continue to Elite II.
-- Normal and Shiny forms have separate capture battles. Neither has a guaranteed catch. Each Elite tier awards its prize only on the first clear.
-- A failed throw counts only as a battle win. There is no guaranteed catch. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
-- Boss Aura is off for both normal captures and Elite battles in Tuesday Legendary Mega Raids.
-- Clearing Elite V unlocks a separate shiny capture battle. You must catch the shiny form there.
-- Each list shows ‹n› Pokémon commonly seen on successful Elite teams, in game order. These are suggestions, not a team or solver ranking. Bring at most one Legendary or Mythical and exclude the boss’s base species.
-- Post-Kalos League · Lv.100 6-slot uncatchable · Offline progress supported
-- 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
-- In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
 - Once you own the normal stone, the boss is always shiny. Owning both colors stops drops. Stones in use count as owned.
 - Only wins against a matching boss while missing that color count. A miss increments that color alone. A drop resets only that color. Losses, other colors and waiting do not count.
 - Each of the first ‹after› matching wins has a ‹base› drop chance. From win ‹start›, it rises by ‹step› percentage point per win. Average: ‹avg› wins. Guaranteed by win ‹last›.
-- Only bosses without color records inherit past wins. The normal count starts at total wins and the shiny count at 10% of that total, rounded down. Existing counts, including zero, stay unchanged. For the next matching win, add one to that color’s count. At or beyond the guarantee, the chance is 100%.
-- Windows are client predictions. Only at the specified sites in unlocked raid chapters, natural storms become rain and blizzards become snow outside the window. Other sites are unaffected.
-- Drops start at ‹p› per matching win, with separate counters for normal and shiny.
-- Each Supreme Geode awards one Supreme Gem of a random type from the nine-type pool.
-- After the Kalos League, a bonus stone is chosen evenly among incomplete Aerodactylite, Steelixite and Sablenite, then its color is rolled.
-- Base chance: ‹base›. Add ‹step› percentage points per opening from geode ‹start›. Average: ‹avg› openings. Guaranteed by geode ‹last›. Any stone resets the shared counter. Lower tiers do not count.
-- Each drop costs ‹cost› Coins. Every ‹sky›th drop triggers a regular sky prize instead and does not count.
-- Drops count only while a color is missing and no stone is on the tray, airborne, queued or being awarded. Cooldown drops do not count. Eligible drop ‹n› queues the stone at center and resets the counter.
-- Starting both counters at zero with no other pauses, the stone first appears on drop ‹n› for ‹total› Coins. Only slots 2 and 4 from the left pay out. An empty slot or side exit pauses counting for ‹delay› seconds.
-- Only a prize slot awards the stone. With both missing, the split is 90% normal and 10% shiny. Otherwise you get the missing color. Stones in use count as owned.
-- Supreme Gems come from Supreme Geodes starting at floor 150 and Tuesday Legendary Mega Raids. Legendary Gems cannot fuse into Supreme Gems. Common and Uncommon Gems still fuse three to one, up to Rare.
-- Excess gems: Older saves could get up to 15 Water Supreme Gems instead of 0 or 1. Loading a save reclaims only the excess, up to the current balance, and adds that amount back to the gems spent.
-- Rank refunds: In storage and Day Care, only Primal Kyogre with a matching catch record stay. Each removed Pokémon refunds the gems spent on its rank, such as 6 gems at Rank III.
-- The 8 Legendary or Primal forms use Supreme Gems. Of the other 42, 16 use Uncommon Gems and 26 use Rare Gems.
-- Rank up with gems matching the current form. Dual types can mix both gems, using the more abundant type first. Mega Evolution preserves rank.
-- Each rank-up resets level to Lv.5; ranks above the current Elite tier count at 1/10 in Elite modes.
-- Note: In Chapter Mega Raids, Mega Slowbro, Mega Gyarados, Mega Absol, and Mega Abomasnow also play dedicated intro cutscenes on the first encounter of each hourly window.
+- Clear the Kalos League for non-story sources. Tap a portrait for the Pokédex.
+- Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
+- Check the in-game event page for this week’s boss. The roster does not indicate event dates.
+- The separate capture battle for the normal form uses Elite I battle stats. Retry it after a failed throw. Winning gives no stone and does not clear Elite I.
+- A failed throw counts only as a battle win. There is no guaranteed catch. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
+- Boss Aura is off for both normal captures and Elite battles in Tuesday Legendary Mega Raids.
+- These ‹n› common Elite picks appear in game order. Build a team with at most one Legendary or Mythical and exclude the boss’s base species.
+- After Unova, travel to Kalos. Use a stone of the same color in Collection › Mega Stones. Only Kalos-side Pokémon qualify before the League.
+- Pokémon from other regions now qualify. Non-story stones and Tuesday raids unlock.
+- Check that the stone is free and you don’t already own this form and color. Take the Pokémon out of Day Care, expeditions, trades or market listings.
+- Choose one Kanto starter in Ch.86 and pick X or Y for Charmander. Beat Mega Mawile in Ch.87, Korrina in Ch.90 and Mega Tyranitar in Ch.96.
+- Each of the 42 stones has a normal and shiny slot. The story fills four and the League unlocks the other 80. Stones in use count toward the one-per-color limit.
+- Evolve at any rank. Level, XP, rank, taste, banned moves, shiny status, origin and Dex records carry over. HP scales proportionally.
+- In Kalos, each available non-legendary Mega adds one family slot. You can keep the base and Mega together. Charizard X and Y add two slots in total.
+- Releasing a non-legendary Mega deletes it and its training. You get back only its matching stone in use. The base Pokémon is lost.
+- Evolving through the stone case removes conflicting Megas from your team.
+- Rank up at Lv.100. Each rank resets the level to 5. Reaching R5 costs 15 gems in total.
+- Match the current form’s types. Dual types can mix gems. Non-legendary Megas use Uncommon or Rare Gems. The eight Legendary and Primal forms use Supreme Gems.
+- 16 forms use Uncommon Gems and 26 use Rare Gems. Dual types spend the more abundant type first. Fuse three matching gems into one up to Rare. Supreme Gems cannot be fused.
+- In Elite Legendary, Elite League and Tuesday raids, ranks above the current tier count at one tenth of their usual value.
+- Tuesday first clears give a primary-type Supreme Gem at Elite I, II and IV and a secondary-type gem at V.
+- Tuesday first clears give a primary-type Supreme Gem at Elite II and IV and a secondary-type gem at V.
 
 ## How to unlock
 
@@ -1984,6 +1969,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gengarite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 5 · Region: Kanto · Name: Tour Pokémon | Gengar | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | gengarite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
+#### Pickup
+
+- **Place:** Ch.5 Kanto · Pokémon Tower
+- **Team:** Gengar
+- **When:** Any time and weather
+
 ### Mega Kangaskhan
 
 - **Key:** kangaskhanite
@@ -2175,6 +2166,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ampharosite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 20 · Region: Johto · Name: Phare d'Oliville | Ampharos | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | ampharosite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+
+#### Pickup
+
+- **Place:** Ch.20 Johto · Glitter Lighthouse
+- **Team:** Ampharos
+- **When:** Any time and weather
 
 ### Mega Steelix
 
@@ -2986,6 +2983,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | medichamite | spot | discoveryCheck | After League: kalos · When: fog | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Medicham | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | medichamite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
+#### Pickup
+
+- **Place:** Ch.39 Hoenn · Mt. Pyre Summit
+- **Team:** Medicham
+- **When:** Fog
+
 ### Mega Manectric
 
 - **Key:** manectite
@@ -3073,6 +3076,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | cameruptite | spot | discoveryCheck | After League: kalos · When: sun | fillMissing | 0.01 | Chapter: 35 · Region: Hoenn · Name: Route 112 | Camerupt | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | cameruptite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
 
+#### Pickup
+
+- **Place:** Ch.35 Hoenn · Route 112
+- **Team:** Camerupt
+- **When:** Sun
+
 ### Mega Altaria
 
 - **Key:** altarianite
@@ -3130,6 +3139,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | banettite | spot | discoveryCheck | After League: kalos · When: night | fillMissing | 0.01 | Chapter: 39 · Region: Hoenn · Name: Sommet du Mont Mémoria | Banette | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | banettite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+
+#### Pickup
+
+- **Place:** Ch.39 Hoenn · Mt. Pyre Summit
+- **Team:** Banette
+- **When:** Night
 
 ### Mega Absol
 
@@ -3438,6 +3453,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Stone Key | Channel | Roll Unit | Conditions | Color Rule | Rate | Locations | Team | Gap | Blocks Pending | Pity | Counter Key | Reset On | Migration |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | galladite | spot | discoveryCheck | After League: kalos · When:  | fillMissing | 0.01 | Chapter: 52 · Region: Sinnoh · Name: Route 209 | Gallade / Gardevoir | 15 | true | Base: 0.01 · After: 34 · First Boost: 35 · Step: 0.005 · Roll Unit: discoveryCheck · Guarantee: 232 · Expected Checks: 40.056 · Gap: 15 · Expected Additional Battles: 585.836 · Guaranteed Additional Battles: 3465 | galladite | spawn | Missing Only: true · From: q · To: qd · Zero If Owned: true · Pending To: wait |
+
+#### Pickup
+
+- **Place:** Ch.52 Sinnoh · Route 209
+- **Team:** Gallade + Gardevoir
+- **When:** Any time and weather
 
 ### Mega Audino
 

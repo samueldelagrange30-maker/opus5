@@ -14,7 +14,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 - Eligible drop ‹n› releases Alakazite from the center and resets the counter. To win it, push the stone into the second or fourth bottom slot from the left.
 - Every ‹n›th drop triggers a regular sky prize and does not count toward Alakazite. With both counters at zero and no other pauses, the stone appears on drop ‹drops›, after spending ‹cost› Coins.
 - Bottom slot widths from left to right: ‹widths›. The center slot pays nothing.
-- Counting pauses while the stone is queued, airborne or on the tray. If it falls into an empty slot or off the side, you win nothing. Counting restarts after ‹s› seconds.
+- Counting pauses while the stone is queued, airborne, on the tray or being awarded. If it falls into an empty slot or off the side, you win nothing. Counting restarts after ‹s› seconds.
 - Color is decided at payout. If both colors are missing, the odds are 90% normal and 10% shiny. If you have one color, you get the other.
 - Stones in use count as owned. Counting stops once you own both colors. Redemptions and Pachinko do not advance this counter.
 
