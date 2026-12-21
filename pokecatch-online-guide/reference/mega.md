@@ -50,7 +50,6 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Once you own the normal stone, the boss is always shiny. Owning both colors stops drops. Stones in use count as owned.
 - Only wins against a matching boss while missing that color count. A miss increments that color alone. A drop resets only that color. Losses, other colors and waiting do not count.
 - Each of the first ‹after› matching wins has a ‹base› drop chance. From win ‹start›, it rises by ‹step› percentage point per win. Average: ‹avg› wins. Guaranteed by win ‹last›.
-- Clear the Kalos League for non-story sources. Tap a portrait for the Pokédex.
 - Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
 - Check the in-game event page for this week’s boss. The roster does not indicate event dates.
 - The separate capture battle for the normal form uses Elite I battle stats. Retry it after a failed throw. Winning gives no stone and does not clear Elite I.

@@ -6,19 +6,19 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/hon
 
 ## Notes shown on the page
 
-- If this stop has Sunny weather during the day, the tree also attracts Sunshine Form Cherrim.
-- No forecast is available for today. Check the Honey Tree entry in the in-game Pokédex.
-- All dates use Paris time. The tree rotates at midnight in Paris (06:00 in Beijing during Paris summer time, 07:00 in winter).
-- Example: the tree is here and this location has Sunny weather during the day, in any season, without Berries or other boosts.
-- Example: the tree is here during the day in clear weather, in any season, without Berries or other boosts.
+- Find the Honey icon on the Sinnoh route and battle wild Pokémon there. No Honey or waiting required.
+- No natural Sunny weather here. For Sunshine Cherrim, try Ch.84 Route 12 on a Sunny day.
+- For Sunshine Cherrim, check for Sunny weather at this stop during the morning or day.
+- The location determines the cloak. Select a date to preview its rates.
+- Today is outside the forecast. Check Honey Tree in Munchlax’s in-game Pokédex entry.
+- Rotates at midnight in Paris. Confirm the stop in Munchlax’s in-game Pokédex entry under Honey Tree.
+- Assumes Sunny daytime weather without boosts. Check local weather in the game.
 - Only regular tree shares are available. Local encounter rates are unavailable.
 - View ‹name› in the Pokédex. Tree share: ‹tree›%. Local encounter rate: ‹local›.
 
 
 
 # Honey Tree
-
-Each day, **one of 14 locations in Sinnoh Chapters 50 to 54** adds Burmy, Munchlax and other Honey Tree Pokémon to its wild encounters. Battle there as usual. You don’t need to buy Honey, apply it or wait for a tree to shake.
 
 ### Locations
 
@@ -1871,43 +1871,26 @@ Each day, **one of 14 locations in Sinnoh Chapters 50 to 54** adds Burmy, Munchl
 | 2030-12-31 | Ch.50 Route 205 (south) | Burmy |
 
 
-## How to find the tree in game
+::: details Where can I find the tree and Sunshine Cherrim?
+One of 14 locations in Sinnoh Chapters 50–54 gets a Honey Tree each day. Check the Honey Tree row in Munchlax’s in-game Pokédex entry. Battle at the **Honey icon** on that chapter’s Adventure path. Only that stop gets the bonus, and regular encounters still happen.
 
-1. Open Munchlax’s in-game Pokédex entry and check the Honey Tree row for today’s location.
-2. Go to that chapter in Sinnoh and look for the **Honey icon** on the Adventure path. The bonus applies only to that stop.
-3. Repeat wild battles there. Regular encounters still happen, so a Honey Tree Pokémon is not guaranteed.
+The schedule predicts the stop. Check weather separately. **Sunshine Form Cherrim** joins the tree only in Sunny weather at that stop during the morning or day. Select **Sunny**, then select Cherrim to check its moves. **Ch.52 Route 215** is the only stop without natural Sunny weather. You can also try **Ch.84 Route 12** on a Sunny day regardless of the tree rotation.
+:::
 
-## Why is a listed Pokémon missing?
+::: details How do Burmy cloaks and evolution work?
+If the Pokédex says “Not today”, changing the time of day won’t help.
 
-The schedule predicts the tree’s location, not the weather. **Sunshine Form Cherrim** joins the tree only when that stop has Sunny weather during daylight hours, including the morning. Sunny weather elsewhere in the same chapter doesn’t count. To see the moves for Sunshine Form, choose **Sunny** below and select Cherrim.
+- **Sandy Cloak** alternates between Ch.51 Route 206 and Ch.54 Route 211.
+- **Trash Cloak** appears only in Ch.51 Amity Square. Route 208 in the same chapter gives Plant Cloak.
+- **Plant Cloak** appears at the other 11 stops, including Ch.54 Route 218. You can also try Ch.85 Route 3 or Ch.87 Route 7 in Kalos.
 
-Sunny weather occurs naturally at 13 of the 14 stops. The tree can rotate to **Ch.52 Route 215**, but that route never gets natural Sunny weather. You can also encounter Sunshine Form Cherrim on **Ch.84 Route 12** in Sunny weather during the day, regardless of the tree rotation.
+Amity Square rotates separately from the pair of Routes 206 and 211. Each group comes up every 7 to 14 days. The 14 stops have no fixed two-week cycle.
 
-Burmy’s cloak depends on the location. “Not today” means the active tree doesn’t offer that cloak. Changing the time of day won’t change it.
+Evolve Burmy at Lv.20 during the day for a Wormadam with the same cloak. At night, Burmy evolves into Mothim.
+:::
 
-- **Sandy Cloak** is exclusive to Ch.51 Route 206 and Ch.54 Route 211. These two routes take turns on Sandy Cloak days.
-- **Trash Cloak** only appears in Ch.51 Amity Square. A tree on Route 208 in the same chapter gives Plant Cloak instead.
-- **Plant Cloak** appears at the other 11 locations, including **Ch.54 Route 218**. You can also find it without waiting for the tree on Ch.85 Route 3 or Ch.87 Route 7 in Kalos.
+::: details How do tree share and local rate differ?
+**Tree share** compares the Pokémon added by the tree. The seven regular entries have a total weight of 100. Sunny weather adds Sunshine Form Cherrim with a weight of 10, giving it **10 ÷ 110 ≈ 9.09%** of the tree pool.
 
-Amity Square rotates separately from the pair of Routes 206 and 211. Each group comes up every 7 to 14 days. The 14 locations do not follow a fixed 14-day cycle.
-
-Evolve Burmy at Lv.20 during the day for a Wormadam with the same cloak. At night, Burmy evolves into Mothim instead.
-
-## Which Pokémon can appear?
-
-**Tree share** compares only the Pokémon added by the tree. The 7 regular entries have a total weight of 100. Sunny weather keeps all 7 and adds Sunshine Form Cherrim. The extra 10 is a weight, not a 10% chance. Cherrim’s tree share is **10 ÷ 110 ≈ 9.09%**.
-
-**Local encounter rate** is the chance of meeting that form in one wild encounter under the selected conditions. It is not a catch rate. Regular encounters of the same species and wild evolved forms also affect the result.
-
-| Pokemon | Share of Honey Tree pool | Share of area encounters |
-|---|---|---|
-| Burmy | 30% | 4.50% |
-| Combee | 25% | 3.75% |
-| Cherubi | 20% | 3.00% |
-| Wurmple | 10% | 1.50% |
-| Aipom | 8% | 1.20% |
-| Heracross | 5% | 0.75% |
-| Munchlax | 2% | 0.30% |
-
-
-The regular tree accounts for 15% of the combined base encounter weight. The game rounds individual weights and divides by the total active weight at that stop, so multiplying 15% by 9.09% won’t give the local rate. In the sunny daytime examples above, Sunshine Form Cherrim’s rate is about **1.482%** in Floaroma Meadow and **1.298%** on Route 210 (south).
+**Local rate** also accounts for regular encounters of the same species and wild evolved forms. The regular tree gets 15% of the combined base weight. The game rounds each entry and divides by the total active weight, so multiplying 15% by 9.09% won’t give the local rate. In Sunny daytime weather without boosts, Sunshine Form Cherrim’s rate is about **1.482%** in Floaroma Meadow and **1.298%** on Route 210 (south) in all seasons.
+:::

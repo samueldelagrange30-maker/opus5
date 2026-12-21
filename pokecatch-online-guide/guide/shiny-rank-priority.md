@@ -4,8 +4,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-r
 
 ## Notes shown on the page
 
-- Max one taste on key team members (up to +20% in one stat) and breed for shinies (+10% to all stats).
-- Start at R1 or R2. Take regular team members to R3 through R5. Each rank multiplies all stats by 1.15.
+- Ranked by historical score within each group. Filters keep original ranks.
 - Wild ‹w› → Daycare Base ‹b› → Shiny Parent ‹s› → Shiny Parent + Belue Berry ‹sb›
 - Egg laying ‹e›h + Hatching ‹h›h (Shiny parents yield ×10 Candy rate). When incubators are full, story/zone Egg drops (including Ch.70 Sunny first-visit Larvesta Egg) enter a waiting queue automatically.
 - Ditto permanently has 2 slots (the 2nd acts as a regular parent laying Ditto Eggs & earning family EXP). Spiritomb, Rotom, and all 5 Rotom forms can breed once their quests are completed, and Rotom forms hatch the same form.

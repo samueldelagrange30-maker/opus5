@@ -4,27 +4,24 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 
 ## Notes shown on the page
 
-- Solo ‹lead›: ‹total› more party XP. Two carries: ‹each› more XP per trainee.
+- Solo ‹lead› gives ‹total› more party XP. Two carries give ‹each› more XP per trainee.
 - Two carries give ‹each› more XP per trainee and ‹total› more party XP.
-- Endgame ranks use repeat income. League trainers pay 1.8× once, then 0.5×. Sell items to realize their value.
-- In 0.6.292, ranked Pokémon no longer jump to a higher-level duplicate’s level. Low-level duplicate catches can give less family XP. Daycare hatches are exempt from this XP cap. The training figures below were measured in 0.6.29.
-- Before clearing, disable looping to train in the current League chapter. Defeats or League looping can send you back to the first chapter.
+- Start at the first League chapter and loop only the League. Samples cover full hours after first rewards and before a clear.
+- Collect all eight regional badges, then loop this chapter for town events.
+- Catch the ‹n› required Ghost types, then defeat wild Ghosts in Sinnoh.
+- With ‹n› souls, visit Hallowed Tower at night (‹time›) for Lv.‹lv› Spiritomb. Drops stop at the cap or after claiming Spiritomb.
+- XP per trainee averages the trainee slots. Party XP sums all six. In 0.6.292, ranked Pokémon no longer match the level of higher-level duplicates. Low-level duplicates can award less family XP. Daycare hatches are exempt.
+- Expected drops use eligible events × probability. Observed drops are net bag gains.
+- The chart shows up to six locations by the main metric, then fills up to ten by the other. Use Linear to compare ratios.
+- Clear rate counts completed runs divided by completed runs plus retreats. Unfinished runs are excluded.
 - This table compares fixed regional teams of three carries and three trainees. Carries start at Lv.83 locally or Lv.100 after all clears.
 - These comparisons use fixed teams and progress, independent of chart investment filters. Online: 1120 ms per step. Offline: original settlement. League runs start in chapter one with only League looping. Only full hours without first clears qualify.
-- Catch the ‹n› required Ghost types, then defeat wild Ghosts in Sinnoh.
-- The top six by the main metric qualify first. The other metric fills the remaining places up to ten. Close ranks may vary by sample. Switch to Linear to compare ratios.
-- Clear rate counts completed runs divided by completed runs plus retreats. Unfinished runs are excluded.
-- Trainees start at Lv.5. Per-trainee XP is their average; party XP totals all six.
-- Per hour: ‹cash› wallet gold + ‹items› in new sellable items = ‹total› gold. Sell the items to receive that amount.
-- Active battle steps: about ‹min› min/h. Defeat rate across finished battles: ‹pct›%.
-- Expected drops use eligible events × probability. Observed drops are net bag gains.
-- With ‹n› souls, visit Hallowed Tower at night (‹time›) for Lv.‹lv› Spiritomb. Drops stop at the cap or after claiming Spiritomb.
 - First wins are tracked per trainer slot in each chapter. Before clearing, trainers pay 1.8× once, then 0.5×. After clearing they pay 0.5×. Bosses have separate records: base × 1.25, then 100% on first win, 50% on pre-clear repeats, 10% after clearing.
 - Totals below cover the four trainers in the first League chapter, excluding bosses, buffs and regional discounts. Add only the extra amount once to a progression budget.
 - First chapter in each region: ‹first› on first wins, ‹repeat› on repeats, ‹extra› extra once.
 - Offline play skips boss challenges. Before clearing, meeting a boss without looping restarts the current chapter. League-only looping may target its first chapter. Adding a normal chapter enables rotation. After clearing, the League advances chapter by chapter.
-- Before clearing Kanto or Unova, the regional Lv.83 team with three carries earned the same offline XP per trainee in both versions from the first League chapter with only the League selected.
-- Before a local clear, looping off, Lv.83 max-taste White Kyurem with five trainees. Ten one-hour runs per version, including resets from defeats.
+- Turn looping off to train offline midway through an uncleared League. A loss can still reset you to the first chapter.
+- Lv.83 White Kyurem with max taste and five trainees, looping off. 10 × 1 h per version, ‹a› → ‹b›.
 - Online at 1,120 ms per step, up to 15 minutes per run. Time, wallet gold and XP per trainee are averages of successful first clears. Gold includes one-time rewards and is excluded from hourly rankings.
 - Town events have a ‹s› s cooldown. Time and weather can affect speed. Odds depend on the item pool.
 - The Day Care uses one berry per egg to double shiny odds. Store up to four. After unlocking Unova and reaching Battle Tower floor 75, pay 250 BP per berry. Pinball also offers it in tier 4 at weight 2.5.
@@ -32,7 +29,6 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 - Day ‹day›, night ‹night›, in local game time. Online estimates use fixed step times. Actual speed depends on device, screen and animations.
 - Offline: up to ‹h› h, ‹ms› ms per step plus ‹s› s per capture event. XP and items both use 1×. No separate level-gain limit; regional caps and Lv.100 still apply. Offline play skips boss challenges.
 - Endgame uses Kalos progress. Gold multipliers for one, two or three or more regions behind: ‹rates›. Friend Safari averages all ‹n› types equally.
-- Win rate uses victories and losses, excluding unfinished battles. Attack steps contain at least one attack.
 
 ## Data
 

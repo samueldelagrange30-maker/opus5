@@ -5,10 +5,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-b
 ## Notes shown on the page
 
 - ‹rounds› rounds per day, ‹size› Pokémon each. Used Pokémon rest until tomorrow.
-- At Lv. 100, power is (2 × max(Atk, SpA) + 5) × Shiny multiplier × 1.15^Rank, rounded down. Shinies get a fixed 10% bonus. Regional Shiny Dex, Taste, moves, type matchups, Speed and defenses do not count. Shiny Rampardos and Slaking outrank most Legendaries. Moving excess power to uncapped teams can raise daily damage.
+- Power is (2 × max(Atk, SpA) + 5) × Shiny multiplier × 1.15^Rank, rounded down. Shinies get a fixed 10% bonus. Regional Shiny Dex, Taste, moves, type matchups, Speed and defenses do not count. Shiny Rampardos and Slaking outrank most Legendaries. Moving excess power to uncapped teams can raise daily damage.
 - Load the preset or add up to 18 Pokémon from the power ranking to see teams and expected damage.
 - Offline progress is capped at ‹h› h. No berries or guaranteed Master Ball catch. Reaching a 50%, 90% or 95% cumulative catch chance takes ‹a›, ‹b› or ‹c› wins respectively.
-- Arceus uses Future Sight (Psychic), Earth Power (Ground), and Judgment (Normal AOE Burst). Against Ghost immunities, Burst switches to Future Sight or Earth Power, and counters dynamically pick super-effective moves. Low-cost clears pair bulky Fighting/tank picks with single-flavor Taste and maxed Region Shiny Dex (+20%), while R2+ Fighting teams minimize turns per 100 wins.
+- Against Ghost types, Burst switches to Future Sight or Earth Power. Counters favor super-effective moves. Start with bulky Fighting types and tanks, then try high-damage Fighting teams at R2 or above.
 - Each World Boss edition allows 1 Normal Arceus catch. Giving a Plate consumes it and permanently changes Arceus’s type; you can own 1 Arceus per form and collect all 17 across editions.
 
 ## Data

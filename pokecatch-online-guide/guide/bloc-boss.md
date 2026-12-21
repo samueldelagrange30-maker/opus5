@@ -4,9 +4,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/bloc-bo
 
 ## Notes shown on the page
 
-- Keep all ‹n› in order. The first three get one extra special each if they survive the full fight.
-- Damage over ‹n›s: ‹a› on weekdays, ‹b› on weekends. Average weekday survival: ‹s›s.
-- Both teams draw from the core Underground and Pokéblock Boss rosters. Bare R0 uses non-Shiny Pokémon with no taste bonuses. Endgame Max uses Shiny R5 Pokémon with a 20% Shiny Dex bonus and a 20% bonus to one stat from taste. Shared Pokémon keep their Underground tastes.
+- All Lv.100 with a 20% regional Shiny Dex bonus. Match the flavors below.
+- Clear the Unova League to unlock this fight. Bring 1–10 Pokémon to attack together for up to 150 seconds. Avoid duplicates of the same form and color. Some forms cannot team up. Only one Mega or Primal form may join.
+- Speed does not affect your attack interval. In a full team that survives the whole fight, slots 1–3 use 13 specials each and the others use 12 each.
+- Rewards add up as you clear stages. Regular blocks match one flavor on weekdays and are split across five on weekends. Totals include both regular and rainbow blocks.
+- Teams are ranked by rainbow blocks, then regular blocks and stage chances. Match the boss and flavor in game. Import again after changing your roster or moves.
+- Public teams use the Underground and Pokéblock Boss core pool. Weekday averages cover all five flavors. Your result for a single flavor may differ.
 
 ## Data
 

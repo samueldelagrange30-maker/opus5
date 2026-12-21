@@ -4,10 +4,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 
 ## Notes shown on the page
 
-- One run per day before clearing the Kalos League, two after. Both runs can use the same team. The last column includes both runs.
-- Earn 5 Rare Candy at floors 10, 20 and 30, then 5 every 20 floors. No daily cap. Two 100-floor clears give 60 in total.
-- Based on ‹n› independent runs in v‹version›. Rewards use the floors cleared in each run.
-- Original v‹sample› teams, ‹n› runs each. Floors and clear rates are historical. Rewards use the v‹reward› rules and the reconstructed 5-floor distribution. Teams were not reranked.
+- After clearing the Kalos League, two runs with this team yield an estimated ‹rare› Rare Candy, ‹xl› XL Exp. Candy and ‹big› Mega XL Exp. Candy per day.
+- Clear the Hoenn League to unlock one run per day and the Kalos League for two. You can reuse the same team.
+- Every five floors you collect rewards and heal. You get 5 Rare Candy on floors 10, 20 and 30, then 5 more every 20 floors.
+- Clearing floor 48 or 49 pays through floor 45. Floor 50 adds 5 Rare Candy and 5 Mega XL Exp. Candy without a battle.
+- Floors and clear rates come from v‹sample›. Candy estimates use the historical reward floors and v‹reward› rewards.
+- Singles and Doubles use the same party order. With auto-switch on, the game picks active Pokémon to match the opponents.
+- Opponents change at midnight in Paris. Check the type in the game and generate again after the reset.
 
 ## Data
 

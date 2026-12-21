@@ -5,9 +5,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/progres
 ## Notes shown on the page
 
 - Since v0.6.21, all Kalos starters are rare wild encounters in Ch.85: Chespin (Route 2, daytime), Fennekin (Santalune Forest, sun) and Froakie (Route 3, rain). With the high-barrier pool off, only your chosen starter is included. With it on, all three are available across branches.
+- Set the full team before the first League battle. No swaps during the run.
 - As of v0.6.29, your first win against each League trainer immediately pays 1.8× the base trainer gold. Repeat wins pay 0.5×, even before you clear the League.
 - Since v0.6.2, the Kalos League trainer XP multiplier has risen from 1.5× to 2.0×, matching Unova.
-- Since v0.6.2, you cannot share candies or evolution items with linked regions until you clear this region’s League.
 
 **Ranking rule:** Lowest total EXP first (clear rate ≥ 80%, strict level cap; ties on total EXP prefer plans without season/weather restrictions; an "unrestricted only" filter is available)
 

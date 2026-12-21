@@ -2,6 +2,17 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/rank-priority — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
+## Notes shown on the page
+
+- Endgame scores weight Elite, Pokéblocks, Factory and Underground equally in v‹version›. Appearances count challenges, bosses, themes and Underground lineups, not wins.
+- Weekly changes use build ‹build›, changing one Pokémon on a Lv.100 team. Each setup uses ‹ug› Underground, ‹bloc› Pokéblock and ‹candy› Factory samples, covering 16 bosses and 18 themes.
+- Underground uses shard equivalents, bosses count base blocks and Factory counts candy XP. Negative values are sample losses. Small changes can reflect variation. Recheck after swapping teammates and avoid adding gains across Pokémon.
+- Resource scores weight existing contribution and gains equally, scaled to 100 within this pool. Only positive changes count toward the gain score.
+- All views use the selected step’s gem tier. Shards show the full purchase price. Gem time assumes 12 daily trips with drops, fusion and trades, excluding retraining to Lv.100. When included, longer waits reduce the resource score more.
+- Higher steps cover selected teams at that rank. A zero can mean the Pokémon was absent from that mode.
+- Breeding and fossils are suggested sources. Check quests, forms and evolutions in the Dex. Acquisition time is excluded.
+- Ties use the displayed primary value. Search keeps original ranks. Historical estimates use preset teams. Check in-game requirements before spending.
+
 ## Model
 
 - **Top K:** 20

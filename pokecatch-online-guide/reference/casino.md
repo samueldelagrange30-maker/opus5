@@ -6,11 +6,17 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 
 ## Notes shown on the page
 
-- Use the highest bet that allows 200 spins. Short runs are more likely to miss the 7-7-7 or BAR jackpot.
+- Each Coin costs about ‹g› ₽ on average. Spending 1M yields about ‹c› Coins. Unspent Gold stays in your wallet.
+- Pick the fastest bet that allows 200 spins. Even 200 spins can miss both the 7-7-7 and BAR jackpots.
 - At ×10 and above, reels run 2–5 times faster and skip the Pikachu intro. For example, a budget of 150M Gold allows ×250.
 - Pachinko costs 5 Coins/ball and never refunds Coins. Farm Coins in Slots (use Auto or click Spin mid-roll to stop reels).
+- This covers one tier from zero. Claim the previous reward and unlock this tier first.
+- Both counters start at zero with no extra pauses. Push the stone into slot 2 or 4 to win.
+- 20,000 simulated runs per bet with 1M ₽ each. Zero payout means no Coins over the entire run.
+- Check other sources first. If only an exchange is listed here, select the Pokémon to check evolution and other ways to get it.
 - The unit cost is fixed. ×‹q› is fastest: ‹c› Coins per batch, ‹ms› ms between balls.
 - Each tier has its own Coin target. Progress carries across regions. Each reward is granted automatically once. Extra Coins count toward the next tier only if it is already unlocked.
+- Fully charged bumpers grant bonus Exp. Candy (S, M, XL and Big in rotation).
 - Eligible drop ‹n› releases Alakazite from the center and resets the counter. To win it, push the stone into the second or fourth bottom slot from the left.
 - Every ‹n›th drop triggers a regular sky prize and does not count toward Alakazite. With both counters at zero and no other pauses, the stone appears on drop ‹drops›, after spending ‹cost› Coins.
 - Bottom slot widths from left to right: ‹widths›. The center slot pays nothing.

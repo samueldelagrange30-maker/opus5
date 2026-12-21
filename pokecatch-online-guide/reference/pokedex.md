@@ -6,6 +6,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 ## Notes shown on the page
 
+- Search by name for an evolution family. Use #550 for Red-Striped Basculin or #55001 for Blue-Striped. Check each form’s time and weather even at the same location.
 - Since v0.6.21, Megas follow their base species in the same region and do not count toward the regional total.
 - Kalos lists Kalos natives and Mega Diancie. The other ‹n› Megas appear in their base species’ regions.
 - When enabled, clicking a portrait directly toggles caught instead of opening the detail modal

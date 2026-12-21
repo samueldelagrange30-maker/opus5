@@ -5,21 +5,19 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ## Notes shown on the page
 
 - When off, excludes 29 RNG-farmed regular Megas. Keeps the 7-form story pool (4 guaranteed per save: 1 of 4 Kanto starters in Ch.86 plus Mawile/Lucario/Tyranitar; other 3 starters require wild drops; max 1 Kanto starter per team) and 6 milestone Megas.
-- Archived reference: generated on v‹g›, verified on native v‹v› (‹b›). Not revalidated on v0.6.232.
-- Ranked by average floor at maxed R5. Daily limits across teams are ignored. One Mega per team at most.
-- Start with ‹b› trips per day. With ‹s› slots, ‹m› trips need ‹u› distinct Pokémon. The floor limit is ‹f›.
-- Trips by slots: ‹steps›/day (‹s› slots ‹u› unique · unlock ‹c› shards)
-- Max 1 Mega/team · 1 trip/UID/day · Regional Shiny Dex bonus active (up to +20%; Shiny Megas use base species' region)
-- Supreme Gems come in 9 types for the 8 Legendary Megas. Temporarily removed from the counter; obtained only from 150F+ Supreme Geodes and Tuesday Legendary Mega Raids. Legend fusion is paused; Supreme Geodes use the ‹eq›-shard config reference value (10% Mega Stone rate after Kalos League).
-- Gardevoirite, Salamencite, and Garchompite unlock after raising their base form to R5.
+- Archived estimates from v‹g›, checked on v‹v›. Floors and yields may differ in the current version.
+- Ranked by average last floor cleared. All Shiny Lv.100 R5 with maxed taste and regional bonuses. Ignores daily limits across teams.
 - No max-push data for this filter combination yet. Switch filters to view available teams.
 - Starting at ‹f›F gives the most value per trip: ‹s› shard equivalents.
-- Evaluated at Maxed R5 (Lv100 · R5 · +20% Taste · +20% Shiny). Ranked by ‹r›-run holdout mean from ‹f›F, ignoring daily UID limits. Single-team rules still apply: at most one Mega, no conflicting forms or rivals.
 - Ranked by solo floors at maxed R5, using Bare R0 when R5 is unavailable. Solo results are not team estimates.
-- Requires maxed Lv‹level› R‹rank› teams, a ‹floor›F start, ‹slots› idle slots and ‹n› trips left today. Pick caves in any order.
-- Wait for all listed caves. Let the whole wave finish naturally, then collect together.
-- Missing a Shiny Legendary? Keep the same species, form and slot in regular color. If you lack that form, replace the member. You can adjust multiple slots.
-- Changes are saved on this page only. Other teams exclude members already assigned today.
+- Daily limits for 1 to 4 bays are ‹n› trips. Extra bays cost ‹c› shards in order. Send three distinct Pokémon per trip, once each per day. Ten trips require 30 Pokémon.
+- Mega and Primal forms share one team slot. Use the numbered slots. The game picks each fighter automatically. Shiny Pokémon use regional Dex bonuses, with Megas using their base region.
+- Supreme Gems come in 9 types for the 8 Legendary Megas. Temporarily removed from the counter; obtained only from 150F+ Supreme Geodes and Tuesday Legendary Mega Raids. Legend fusion is paused; Supreme Geodes use the ‹eq›-shard config reference value (10% Mega Stone rate after Kalos League).
+- Gardevoirite, Salamencite, and Garchompite unlock after raising their base form to R5.
+- Pick in any order. Requires ‹slots› idle bays, ‹n› trips left today and maxed Lv.‹level› R‹rank› teams starting at F‹floor›.
+- Original daily averages · ‹n› samples per plan · v‹v›. Times include natural finishes, excluding manual delays and time away.
+- Match every cave in this wave, then collect together once all teams finish. Use the numbered slots. The game picks each fighter automatically.
+- Missing a Shiny Legendary? Use its regular form in the same slot. Changes are saved here, reserving the member for this team.
 - Missing a cave? Wait. Collecting a partial wave can change the next caves and leave you short of ten trips.
 - Clearing only affects this page. Restart only with four idle slots and ten trips left.
 - Includes today’s substitutes. Members without a color label are Shiny.
@@ -30,13 +28,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 - Fairy joins Dragon and Fighting in Ancient Cavern. With all regions unlocked, the wild pool grows from 37 to 53 and the guard pool from 5 to 6, adding Togekiss. The higher-yield plan skips this cave.
 - The faster plan keeps team H. From 150F it averaged ‹f›F and reached 300F in ‹n›/‹r› runs.
 - When all 17 plates are eligible, a plate drawn in Ancient Cavern has a 4/26 chance to be the Fairy Plate. Owned, converted and in-transit plates are excluded. Plate weights do not affect gem types.
-- Higher yield averaged ‹a›; faster averaged ‹b› (shard equivalents). Across ‹n› independent pairs the average gap was ‹d› (95% interval: ‹lo› to ‹hi›).
-- Elapsed run time is the sum of the longest trip in each wave, not the sum of all ten trips.
-- Natural-finish samples averaged ‹avg›; longest observed was ‹max› (not a guaranteed cap). Openings are weighted equally; manual delays and time away are excluded.
+- The original higher-yield plan averaged ‹d› more in shard value across ‹n› paired samples.
+- The slowest team sets each wave’s duration. Times average all openings until you choose four caves, then use that opening’s schedule.
 - In ‹n› natural-finish opening and sample combinations, ‹k› reached or exceeded 24 hours. Actual time available also depends on how soon the Paris reset occurs.
 - For a strict deadline, use the earlier of Paris midnight and 24 hours after today’s first dispatch, then reserve ‹reserve› minutes. At the start of each wave, divide whole remaining minutes by the number of waves left, including this one. Round down and subtract ‹claim› minutes for collection to find this wave’s emergency wait time.
 - Dispatch the whole wave within ‹launch› minute. At the emergency cutoff, recall only unfinished trips and collect within ‹claim› minutes. If there are fewer than ‹min› minutes per remaining wave, don’t count on completing ten trips.
-- Expected floor is the absolute floor reached naturally from ‹f›F, averaged over independent samples, not a record. The maxed regional shiny-dex bonus is separate from each Pokémon’s shiny status.
+- Floors cleared include the starting floor. The last cleared floor is absolute. Team cards reflect the selected lineup. Daily estimates keep the original teams and full regional Shiny Dex bonuses.
 - Applies to v‹v› · ‹b›, with 150F unlocked and maxed R5 teams. Twenty-four hours is not necessarily time left today; if Paris midnight comes sooner, use that earlier deadline and leave a buffer. This page tracks manually; it does not read your save.
 - Match by cave, not slot number. Unused slots do not matter. Geodes use reference values; completed Plates retain draw weight and can yield nothing. Estimates are not actual shards. Optimality is limited to tested candidates.
 

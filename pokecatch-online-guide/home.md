@@ -4,8 +4,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game dat
 
 ## Notes shown on the page
 
-- Today’s raids are pending. Retrying in 1 minute. Showing bosses for ‹date›.
-- Unlocks after clearing the Kalos League. Mega Lucario stops appearing once you obtain Shiny Lucarionite.
+- Today’s raids are pending. Retrying every minute. History runs through ‹date›.
 
 ## Daily Shiny Raids (archive)
 
