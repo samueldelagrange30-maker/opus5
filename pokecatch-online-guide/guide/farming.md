@@ -1,12 +1,13 @@
 # AFK Farming
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.29 (build 921f27e475). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Solo ‹lead›: ‹total› more party XP. Two carries: ‹each› more XP per trainee.
 - Two carries give ‹each› more XP per trainee and ‹total› more party XP.
 - Endgame ranks use repeat income. League trainers pay 1.8× once, then 0.5×. Sell items to realize their value.
+- In 0.6.292, ranked Pokémon no longer jump to a higher-level duplicate’s level. Low-level duplicate catches can give less family XP. Daycare hatches are exempt from this XP cap. The training figures below were measured in 0.6.29.
 - Before clearing, disable looping to train in the current League chapter. Defeats or League looping can send you back to the first chapter.
 - This table compares fixed regional teams of three carries and three trainees. Carries start at Lv.83 locally or Lv.100 after all clears.
 - These comparisons use fixed teams and progress, independent of chart investment filters. Online: 1120 ms per step. Offline: original settlement. League runs start in chapter one with only League looping. Only full hours without first clears qualify.
