@@ -35,6 +35,20 @@ fs.rmSync(tmp, { recursive: true, force: true });
 // 3. gem tier list from its community site (kept as it is if the site does not answer)
 run('node', [path.resolve(HERE, '../../gemmes-tierlist/build.mjs'), '--fetch']);
 
+// 3b. game data for the Rank 5 advice (nukoahgnay/pokecatch-sim, MIT): replaced only by a valid, different file
+{
+  const file = path.resolve(HERE, '../../autres-guides/brut/pokecatch-sim_game-data.json');
+  const tmpFile = path.join(os.tmpdir(), `pcs-${process.pid}.json`);
+  try {
+    execFileSync('curl', ['-fsSL', '--max-time', '120', '-o', tmpFile, 'https://raw.githubusercontent.com/nukoahgnay/pokecatch-sim/main/src/game-data.json']);
+    const g = JSON.parse(fs.readFileSync(tmpFile, 'utf8'));
+    if (!g.pokedex || !g.bosses?.length || !g.underground?.THEMES) throw new Error('unexpected content');
+    const next = fs.readFileSync(tmpFile, 'utf8');
+    if (next !== fs.readFileSync(file, 'utf8')) { fs.writeFileSync(file, next); console.log('game data updated:', g.meta?.version, g.meta?.build); }
+  } catch (e) { console.warn('game data kept as it is:', e.message); }
+  fs.rmSync(tmpFile, { force: true });
+}
+
 // 4. add-on data; the sprite sheet only when the list of Pokémon changed
 const pokeKeys = () => { try { return Object.keys(JSON.parse(fs.readFileSync(path.join(ADDON, 'dist/data.json'), 'utf8')).poke).join(); } catch { return ''; } };
 const before = pokeKeys();

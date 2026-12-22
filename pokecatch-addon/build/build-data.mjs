@@ -203,12 +203,25 @@ function gemData() {
 }
 const gems = gemData();
 
+// ---------- Rank 5 advice: our own evaluation from the game's data (build/rank5.mjs) ----------
+// rows: [id, base id, gem rarity 0-4, flags (1 legendary, 2 Mega), global, boss, underground, tower, best zone, top-10 bosses, priority, top moves [fr, en]]
+const normMove = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const moveByNorm = new Map([...moveEn].map(([id, en]) => [normMove(en), [moveFrById.get(id) || en, en]]));
+const { rank5 } = await import('./rank5.mjs');
+let rank = null;
+try {
+  rank = rank5(path.resolve(HERE, '../../autres-guides/brut/pokecatch-sim_game-data.json'), {
+    has: (id) => Boolean(poke[id]),
+    moveName: (k) => moveByNorm.get(normMove(k)) || [k, k],
+  });
+} catch (e) { console.warn('rank5:', e.message); }
+
 const data = {
   version: lc.gameVersion, generated: lc.generatedAt, typeFr, poke, bosses, leagues, megaRaids, chapterRaids,
-  regionMeta, chapters, src: srcList, dex, daily, gems, fr
+  regionMeta, chapters, src: srcList, dex, daily, gems, rank, fr
 };
 const out = path.join(HERE, '..', 'dist', 'data.json');
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, JSON.stringify(data));
 const kb = (o) => (JSON.stringify(o).length / 1024).toFixed(0) + ' KB';
-console.log('data.json', kb(data), { poke: kb(poke), bosses: kb(bosses), leagues: kb(leagues), megaRaids: kb(megaRaids), chapterRaids: kb(chapterRaids), chapters: kb(chapters), src: kb(srcList), dex: kb(dex), daily: kb(daily), gems: kb(gems) });
+console.log('data.json', kb(data), { poke: kb(poke), bosses: kb(bosses), leagues: kb(leagues), megaRaids: kb(megaRaids), chapterRaids: kb(chapterRaids), chapters: kb(chapters), src: kb(srcList), dex: kb(dex), daily: kb(daily), gems: kb(gems), rank: kb(rank) });

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokeCatch Guide (overlay)
 // @namespace    pokecatch-guide-overlay
-// @version      2.1.0
+// @version      2.2.0
 // @description  Équipes recommandées (boss légendaires, ligues, méga-raids, progression), Pokédex et infos du jour, directement dans PokeCatch Online. Données du guide communautaire, mises à jour automatiquement.
 // @match        *://pokecatch-online.app/*
 // @match        *://*.pokecatch-online.app/*
@@ -155,6 +155,11 @@
   const GEM_RARS = [['legendary', 'Légendaire', 'Legendary'], ['mega', 'Méga', 'Mega'], ['rare', 'Rare', 'Rare'], ['uncommon', 'Peu commune', 'Uncommon'], ['common', 'Commune', 'Common']];
   const GEM_ACTS = [['boss', 'Boss', 'Boss'], ['underground', 'Souterrain', 'Underground'], ['tower', 'Tour', 'Tower']];
   const GEM_TYPES = ['poison', 'electric', 'bug', 'fairy', 'steel', 'psychic', 'ghost', 'water', 'ground', 'dark', 'fighting', 'flying', 'grass', 'dragon', 'fire', 'ice', 'normal', 'rock'];
+  // Rank 5 advice (build/rank5.mjs): gem rarities, Underground zones, views and sorts
+  const R5_RAR = [['Commune', 'Common'], ['Peu commune', 'Uncommon'], ['Rare', 'Rare'], ['Légendaire', 'Legendary'], ['Suprême', 'Supreme']];
+  const R5_ZONE = { flooded: ['Inondée', 'Flooded'], volcanic: ['Volcanique', 'Volcanic'], crystal: ['Cristal', 'Crystal'], dark: ['Obscure', 'Dark'], ancient: ['Antique', 'Ancient'], galleries: ['Galeries', 'Galleries'] };
+  const R5_VIEWS = [['conseil', 'Conseillés', 'Advised'], ['core', 'Non légendaires', 'Non-legendary'], ['mega', 'Méga', 'Mega'], ['legend', 'Légendaires', 'Legendary'], ['all', 'Tous', 'All']];
+  const R5_SORTS = [[10, 'Priorité', 'Priority'], [4, 'Global', 'Overall'], [5, 'Boss', 'Bosses'], [6, 'Souterrain', 'Underground'], [7, 'Tour', 'Tower']];
   const eff = (atk, defTypes) => defTypes.reduce((m, d) => m * (CHART[atk][d] ?? 1), 1);
   // weaknesses / resistances of a Pokémon with types `ts`, and which types shrug off its own (STAB) attacks
   function weakBlock(ts) {
@@ -255,7 +260,7 @@
     // stop the game from reacting to keys typed in the panel
     for (const ev of ['keydown', 'keyup', 'keypress', 'wheel']) panel.addEventListener(ev, (e) => e.stopPropagation());
 
-    const TABS = [['fav', '⭐', 'Favoris', 'Favourites'], ['boss', '🐉', 'Boss', 'Bosses'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['gems', '💠', 'Gemmes', 'Gems'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
+    const TABS = [['fav', '⭐', 'Favoris', 'Favourites'], ['boss', '🐉', 'Boss', 'Bosses'], ['league', '🏆', 'Ligues', 'Leagues'], ['mega', '💎', 'Méga-raids', 'Mega raids'], ['gems', '💠', 'Gemmes', 'Gems'], ['rank', '🏅', 'Rang 5', 'Rank 5'], ['prog', '🗺️', 'Progression', 'Progression'], ['dex', '📖', 'Pokédex', 'Pokédex'], ['today', '📅', "Aujourd'hui", 'Today']];
     let tab = S.get('tab', 'boss');
     if (tab === 'my') tab = 'boss';
     const st = S.get('state', {});
@@ -268,7 +273,7 @@
       nav.innerHTML = TABS.map(([k, i, fr, en]) => `<button data-tab="${k}" class="${k === tab && !gsearch.value.trim() ? 'on' : ''}">${i} ${T(fr, en)}</button>`).join('');
       nav.querySelectorAll('button').forEach((b) => (b.onclick = () => { go(b.dataset.tab); clearSearch(); render(); }));
       if (gsearch.value.trim()) renderSearch();
-      else ({ fav: renderFav, boss: renderBoss, league: renderLeague, mega: renderMega, gems: renderGems, prog: renderProg, dex: renderDex, today: renderToday, settings: renderSettings })[tab]();
+      else ({ fav: renderFav, boss: renderBoss, league: renderLeague, mega: renderMega, gems: renderGems, rank: renderRank, prog: renderProg, dex: renderDex, today: renderToday, settings: renderSettings })[tab]();
       body.prepend(detectBanner());
     }
 
@@ -287,6 +292,7 @@
       if (x.t === 'league') { go('league'); st.league = x.r; if (x.d) st.leagueDiff = x.d; }
       if (x.t === 'ch') { go('prog'); st.chapter = x.no; }
       if (x.t === 'dex') { go('dex'); st.dexId = x.id; }
+      if (x.t === 'rank') { go('rank'); if (x.v) st.r5v = x.v; st.r5hl = x.id || null; }
       if (x.t === 'gem') { go('gems'); if (x.r) st.gemR = x.r; if (x.a) st.gemA = x.a; st.gemT = x.type || null; }
       save(); render(); body.scrollTop = 0;
     }
@@ -534,6 +540,72 @@
         ${ranks.length ? `<ul class="where">${ranks.map(([rk, a, h]) => `<li><button class="lnk" data-open='${esc(JSON.stringify({ t: 'gem', r: rk, a }))}'>${h}</button></li>`).join('')}</ul>` : ''}`;
     }
 
+    // ----- Rank 5 tab: our own evaluation (level 100, Rank 5, recommended taste) against bosses, Underground and Tower -----
+    const r5row = (x, i, k) => {
+      const [id, base, tier, flags, tot, b, u, tw, zone, top, prio, mv] = x;
+      const z = R5_ZONE[DATA.rank.themes[zone]] || ['?', '?'];
+      return `<li class="r5${id === st.r5hl ? ' hl' : ''}" data-id="${id}"><span class="r5n">${i + 1}</span>
+        <button class="r5p" data-open='${esc(JSON.stringify({ t: 'dex', id }))}'>${spr(id, 38)}</button>
+        <div class="r5b"><div><button class="lnk" data-open='${esc(JSON.stringify({ t: 'dex', id }))}'>${esc(name(id))}</button></div>
+          <div class="small">💠 15 ${T('gemmes', 'gems')} ${typePills(types(id))} <b>${esc(T(...R5_RAR[tier]))}</b>${flags & 2 && base !== id ? ` · ${T('monte', 'rank up')} ${esc(name(base))} ${T('puis méga-évolue', 'then Mega Evolve')}` : ''}</div>
+          <div class="small muted">${[[10, T('Priorité', 'Priority'), prio], [4, T('Global', 'Overall'), tot], [5, 'Boss', b], [6, T('Souterrain', 'Underground'), `${u} (${esc(T(...z))})`], [7, T('Tour', 'Tower'), tw]].map(([c, l, val]) => (c === k ? `<b class="r5s">${l} ${val}</b>` : `${l} ${val}`)).join(' · ')} · ${T('top 10 contre', 'top 10 against')} ${top} boss</div>
+          ${mv.length ? `<div class="small muted">⚔️ ${mv.map((m) => esc(T(m[0], m[1]))).join(', ')}</div>` : ''}</div></li>`;
+    };
+    function renderRank() {
+      const R = DATA.rank;
+      if (!R) { body.innerHTML = `<p class="note">${T('Les conseils de rang 5 ne sont pas encore dans les données. Touche ⚙️ puis « Vérifier maintenant ».', 'The Rank 5 advice is not in the data yet. Tap ⚙️ then “Check now”.')}</p>`; return; }
+      const v = R5_VIEWS.some(([k]) => k === st.r5v) ? st.r5v : 'conseil';
+      const k = R5_SORTS.some(([c]) => c === st.r5k) ? st.r5k : 10;
+      const core = R.rows.filter((x) => !(x[3] & 3)), megas = R.rows.filter((x) => x[3] & 2 && x[2] < 4), legends = R.rows.filter((x) => x[3] === 1);
+      const by = (list, c) => [...list].sort((a, b) => b[c] - a[c]);
+      // the highlighted Pokémon (opened from its Pokédex card) is added after the list when it ranks lower
+      const list = (rows, c, n) => {
+        const all = by(rows, c), h = all.findIndex((x) => x[0] === st.r5hl);
+        return `<ol class="r5l">${all.slice(0, n).map((x, i) => r5row(x, i, c)).join('')}${h >= n ? `<li class="r5 muted">…</li>${r5row(all[h], h, c)}` : ''}</ol>`;
+      };
+      let main;
+      if (v === 'conseil') {
+        main = `<h3>1. ${T('Le cœur de l’équipe', 'The team core')}</h3>
+          <p class="small muted">${T('Ni légendaire ni Méga : au moins 4 places par équipe. C’est ici que le rang 5 rapporte le plus.', 'Neither legendary nor Mega: at least 4 slots per team. This is where Rank 5 pays off most.')}</p>${list(core, 10, 10)}
+          <h3>2. ${T('Une Méga (1 par équipe)', 'One Mega (1 per team)')}</h3>
+          <p class="small muted">${T('Monte la forme de base avec des gemmes normales : elle garde son rang en méga-évoluant.', 'Rank up the base form with regular gems: it keeps its rank when it Mega Evolves.')}</p>${list(megas, 10, 4)}
+          <h3>3. ${T('Un légendaire (1 par équipe)', 'One legendary (1 per team)')}</h3>
+          <p class="small muted">${T('Gemmes légendaires : 1 000 éclats chacune, pas de fusion, surtout gagnées en Élite.', 'Legendary gems: 1,000 shards each, no fusion, mostly won in Elite.')} ${T('Les Méga et Primo légendaires (gemmes suprêmes, très rares) sont dans la vue « Méga ».', 'Legendary Megas and Primal forms (Supreme gems, very rare) are in the “Mega” view.')}</p>${list(legends, 10, 5)}`;
+      } else {
+        const rows = v === 'core' ? core : v === 'mega' ? R.rows.filter((x) => x[3] & 2) : v === 'legend' ? legends : R.rows;
+        main = `<div class="diffs r5k">${R5_SORTS.map(([c, fr, en]) => `<button data-k="${c}" class="${c === k ? 'on' : ''}">${T(fr, en)}</button>`).join('')}</div>${list(rows, k, 40)}`;
+      }
+      body.innerHTML = `<p class="small muted">${T('Les Pokémon qui gagnent le plus à passer rang 5, d’après notre propre simulation avec les formules du jeu.', 'The Pokémon that gain the most from Rank 5, from our own simulation with the game’s formulas.')}</p>
+        <details class="r5rules"><summary>📌 ${T('Règles à connaître', 'Rules to know')}</summary><ul class="where">
+          <li>${T('Rang 5 = 15 gemmes du type et de la rareté du Pokémon (un des deux types s’il en a deux). Il doit être niveau 100 et revient niveau 5 à chaque rang.', 'Rank 5 = 15 gems of the Pokémon’s type and rarity (either type for dual types). It must be level 100 and goes back to level 5 at each rank.')}</li>
+          <li>${T('Chaque rang : stats ×1,15 (×2 au rang 5).', 'Each rank: stats ×1.15 (×2 at Rank 5).')}</li>
+          <li>${T('Élite I à V : 1 légendaire et 1 Méga maximum par équipe. Les rangs au-dessus du palier Élite ne comptent qu’à 1/10 : le rang 5 sert pleinement en Élite V, au Souterrain, à la Tour et au Pokébloc.', 'Elite I–V: at most 1 legendary and 1 Mega per team. Ranks above the Elite tier count only 1/10: Rank 5 fully counts in Elite V, the Underground, the Tower and Pokéblock.')}</li>
+          <li>${T('Fusion : 3 gemmes = 1 de la rareté au-dessus, jusqu’à Rare. Les gemmes légendaires et suprêmes ne se fusionnent pas.', 'Fusion: 3 gems = 1 of the next rarity, up to Rare. Legendary and Supreme gems cannot be fused.')}</li>
+          <li>${T('Si tu as un chromatique de l’espèce, monte-le : son bonus s’ajoute, et un rang 5 non chromatique rend les raids Méga de chapitre plus durs.', 'If you own a shiny of the species, rank that one: its bonus adds up, and a non-shiny Rank 5 makes chapter Mega raids harder.')}</li>
+        </ul></details>
+        <div class="diffs r5v">${R5_VIEWS.map(([c, fr, en]) => `<button data-k="${c}" class="${c === v ? 'on' : ''}">${T(fr, en)}</button>`).join('')}</div>
+        ${main}
+        <p class="small muted">${T('Méthode : chaque Pokémon niveau 100, rang 5, goût conseillé, sa meilleure attaque, en duel contre les', 'Method: each Pokémon level 100, Rank 5, recommended taste, its best move, in duels against the')} ${R.bosses} boss, ${T('les gardiens et sauvages des 6 zones du Souterrain et des adversaires de Tour. 100 = Pokémon moyen. Global = (2 × Boss + 2 × Souterrain + Tour) ÷ 5. Priorité = global, + bonus s’il est dans le top 10 contre beaucoup de boss, + bonus si ses gemmes sont moins chères. Statuts et synergie d’équipe non comptés.', 'the guards and wild Pokémon of the 6 Underground zones and Tower opponents. 100 = average Pokémon. Overall = (2 × Bosses + 2 × Underground + Tower) ÷ 5. Priority = overall, + bonus when top 10 against many bosses, + bonus for cheaper gems. Status effects and team synergy not counted.')}
+          ${T('Données du jeu', 'Game data')} ${esc(R.version || '')} (pokecatch-sim).</p>`;
+      body.querySelectorAll('.r5v button').forEach((bt) => (bt.onclick = () => { st.r5v = bt.dataset.k; st.r5hl = null; save(); renderRank(); }));
+      body.querySelectorAll('.r5k button').forEach((bt) => (bt.onclick = () => { st.r5k = +bt.dataset.k; save(); renderRank(); }));
+      const hl = st.r5hl && body.querySelector(`li.r5[data-id="${st.r5hl}"]`);
+      if (hl) setTimeout(() => hl.scrollIntoView({ block: 'center' }), 0);
+    }
+    // where a Pokémon sits in the Rank 5 advice (Pokédex card)
+    function rankBlock(id) {
+      const R = DATA.rank;
+      if (!R) return '';
+      const x = R.rows.find((r) => r[0] === id);
+      const mega = R.rows.filter((r) => r[3] & 2 && r[1] === id && r[0] !== id);
+      if (!x && !mega.length) return '';
+      const pos = x ? R.rows.indexOf(x) + 1 : 0;
+      const v = x ? (x[3] & 2 ? 'mega' : x[3] & 1 ? 'legend' : 'core') : 'mega';
+      const open = (i) => esc(JSON.stringify({ t: 'rank', id: i, v }));
+      return `<p><b>🏅 ${T('Rang 5', 'Rank 5')} :</b> ${x ? `${T('score global', 'overall score')} <b>${x[4]}</b> (${T('n°', '#')}${pos} / ${R.rows.length}) · Boss ${x[5]} · ${T('Souterrain', 'Underground')} ${x[6]} · ${T('Tour', 'Tower')} ${x[7]} · ${T('top 10 contre', 'top 10 against')} ${x[9]} boss <button class="lnk" data-open='${open(id)}'>${T('voir le classement', 'see the ranking')}</button>` : ''}
+        ${mega.map((m) => `${x ? '<br>' : ''}${T('En Méga', 'As a Mega')} : <button class="lnk" data-open='${open(m[0])}'>${spr(m[0], 24)}${esc(name(m[0]))}</button> ${T('score global', 'overall score')} <b>${m[4]}</b> (${T('il garde son rang en méga-évoluant', 'it keeps its rank when it Mega Evolves')})`).join('')}</p>`;
+    }
+
     // ----- Progression tab -----
     function renderProg() {
       const no = st.chapter || 1;
@@ -584,6 +656,7 @@
           ${p.moves.length ? `<p><b>${T('Meilleures attaques', 'Top moves')} :</b> ${p.moves.map(([n, t, pw]) => `${esc(n)} <span class="type t-${t}">${esc(typeLabel(t))}</span> ${pw}`).join(' · ')}</p>` : ''}
           ${p.taste ? `<p><b>${T('Goût conseillé', 'Recommended taste')} :</b> ${esc(cost(p.taste))}</p>` : ''}
           ${gemBlock(p.id)}
+          ${rankBlock(p.id)}
           ${weakBlock(types(p.id))}
         </article>`;
     }
@@ -709,6 +782,10 @@
   table.gems th,table.gems td{border-bottom:1px solid rgba(127,127,127,.2);padding:3px 1px;text-align:center;vertical-align:middle}
   table.gems thead th{font-size:12px}table.gems tbody th{width:64px;text-align:left}
   table.gems tr.hl{background:rgba(43,89,195,.14)}
+  .r5l{list-style:none;margin:4px 0 10px;padding:0}.r5{display:flex;gap:6px;align-items:flex-start;padding:5px 2px;border-bottom:1px solid rgba(127,127,127,.2)}
+  .r5.hl{background:rgba(43,89,195,.14);border-radius:8px}.r5n{min-width:18px;font-weight:700;color:#6b7385;padding-top:10px;text-align:right}
+  .r5p{border:0;background:transparent;padding:0;cursor:pointer}.r5b{flex:1;min-width:0;line-height:1.3}.r5b .type{font-size:10px}
+  .r5s{background:#2b59c3;color:#fff;border-radius:999px;padding:0 6px}.r5rules summary{cursor:pointer;font-weight:600;margin:4px 0}
   .gm{border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0;display:flex;flex-direction:column;align-items:center;gap:1px;width:100%;line-height:1.15;overflow-wrap:anywhere}
   .tier{font-weight:800}.tS{color:#e0a100}.tA{color:#2e9d4f}.tB{color:#2b78c3}.tC{color:#8a8f9c}
   .t-normal{background:#A8A77A}.t-fire{background:#EE8130}.t-water{background:#6390F0}.t-grass{background:#7AC74C}.t-electric{background:#F7D02C;color:#333}.t-ice{background:#96D9D6;color:#333}.t-fighting{background:#C22E28}.t-poison{background:#A33EA1}.t-ground{background:#E2BF65;color:#333}.t-flying{background:#A98FF3}.t-psychic{background:#F95587}.t-bug{background:#A6B91A}.t-rock{background:#B6A136}.t-ghost{background:#735797}.t-dragon{background:#6F35FC}.t-dark{background:#705746}.t-steel{background:#B7B7CE;color:#333}.t-fairy{background:#D685AD}
