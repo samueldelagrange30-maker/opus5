@@ -1,0 +1,5 @@
+EditorState:
+  ScreensOrder:
+    - scrTickets
+    - scrNouveau
+    - scrDetail

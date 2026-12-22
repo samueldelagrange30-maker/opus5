@@ -1,0 +1,87 @@
+App:
+  Properties:
+    Formulas: |-
+      =// ---------- Listes de choix (à garder identiques aux choix de la liste Microsoft Lists) ----------
+      fxStatuts = ["Nouveau", "En cours", "En attente", "Résolu", "Fermé"];
+      fxPriorites = ["Basse", "Moyenne", "Haute", "Critique"];
+      fxCategories = ["Matériel", "Logiciel", "Réseau", "Accès et comptes", "Autre"];
+      fxFiltreStatuts = ["Tous les statuts", "Nouveau", "En cours", "En attente", "Résolu", "Fermé"];
+      fxFiltrePriorites = ["Toutes les priorités", "Basse", "Moyenne", "Haute", "Critique"];
+
+      // ---------- Couleurs des pastilles ----------
+      fxCouleurs = Table(
+          {Nom: "Nouveau", Fond: RGBA(222, 236, 249, 1), Texte: RGBA(0, 90, 158, 1)},
+          {Nom: "En cours", Fond: RGBA(255, 244, 206, 1), Texte: RGBA(122, 77, 5, 1)},
+          {Nom: "En attente", Fond: RGBA(237, 231, 246, 1), Texte: RGBA(81, 45, 168, 1)},
+          {Nom: "Résolu", Fond: RGBA(223, 246, 221, 1), Texte: RGBA(16, 107, 16, 1)},
+          {Nom: "Fermé", Fond: RGBA(237, 235, 233, 1), Texte: RGBA(72, 70, 68, 1)},
+          {Nom: "Basse", Fond: RGBA(237, 235, 233, 1), Texte: RGBA(72, 70, 68, 1)},
+          {Nom: "Moyenne", Fond: RGBA(222, 236, 249, 1), Texte: RGBA(0, 90, 158, 1)},
+          {Nom: "Haute", Fond: RGBA(255, 233, 214, 1), Texte: RGBA(143, 61, 0, 1)},
+          {Nom: "Critique", Fond: RGBA(253, 231, 233, 1), Texte: RGBA(164, 38, 44, 1)}
+      );
+      fxGris = RGBA(97, 97, 97, 1);
+      fxFond = RGBA(245, 246, 250, 1);
+      fxBordure = RGBA(225, 225, 230, 1);
+
+      // ---------- Affichage responsive ----------
+      fxMobile = App.Width < 800;
+    OnStart: |-
+      =// DONNEES D'EXEMPLE : à supprimer lorsque la liste Microsoft Lists est connectée
+      ClearCollect(
+          colTickets,
+          {
+              Titre: "Mon PC ne démarre plus",
+              Numero: "TK-0001",
+              Description: "Écran noir au démarrage depuis ce matin, le voyant d'alimentation clignote.",
+              Categorie: {Value: "Matériel"},
+              Priorite: {Value: "Haute"},
+              Statut: {Value: "Nouveau"},
+              Demandeur: "Camille Martin",
+              DemandeurEmail: "camille.martin@exemple.fr",
+              DateCreation: DateAdd(Now(), -1, TimeUnit.Hours),
+              DateSouhaitee: DateAdd(Today(), 1, TimeUnit.Days),
+              Commentaire: ""
+          },
+          {
+              Titre: "Accès au dossier Comptabilité",
+              Numero: "TK-0002",
+              Description: "Besoin d'un accès en lecture au dossier partagé Comptabilité.",
+              Categorie: {Value: "Accès et comptes"},
+              Priorite: {Value: "Moyenne"},
+              Statut: {Value: "En cours"},
+              Demandeur: "Alex Bernard",
+              DemandeurEmail: "alex.bernard@exemple.fr",
+              DateCreation: DateAdd(Now(), -1, TimeUnit.Days),
+              DateSouhaitee: DateAdd(Today(), 3, TimeUnit.Days),
+              Commentaire: "Demande transmise au responsable du dossier."
+          },
+          {
+              Titre: "Wifi instable en salle de réunion",
+              Numero: "TK-0003",
+              Description: "Coupures régulières pendant les visioconférences.",
+              Categorie: {Value: "Réseau"},
+              Priorite: {Value: "Critique"},
+              Statut: {Value: "En attente"},
+              Demandeur: "Dominique Petit",
+              DemandeurEmail: "dominique.petit@exemple.fr",
+              DateCreation: DateAdd(Now(), -2, TimeUnit.Days),
+              DateSouhaitee: DateAdd(Today(), 2, TimeUnit.Days),
+              Commentaire: "En attente du remplacement de la borne."
+          },
+          {
+              Titre: "Installation de Visio",
+              Numero: "TK-0004",
+              Description: "Licence validée, installation à faire sur le poste.",
+              Categorie: {Value: "Logiciel"},
+              Priorite: {Value: "Basse"},
+              Statut: {Value: "Résolu"},
+              Demandeur: "Claude Moreau",
+              DemandeurEmail: "claude.moreau@exemple.fr",
+              DateCreation: DateAdd(Now(), -5, TimeUnit.Days),
+              DateSouhaitee: DateAdd(Today(), -1, TimeUnit.Days),
+              Commentaire: "Installé et testé."
+          }
+      )
+    StartScreen: =scrTickets
+    Theme: =PowerAppsTheme
