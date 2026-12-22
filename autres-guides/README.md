@@ -37,11 +37,20 @@ Copie hors ligne en Markdown des pages du site <https://pokecatchonline.com/> :
 
 Les parties qui se calculent en direct sur le site (météo de l’heure, planificateur de chasse) ne peuvent pas être copiées.
 
-### 3. Résumés — [resumes/](resumes/)
+### 3. Écrin PokéCatch (site français) — [ecrin/](ecrin/)
+
+| Page | Contenu |
+|---|---|
+| [Tier list des gemmes](ecrin/tier-list-gemmes.md) | Pour chaque rareté (Commune, Peu commune, Rare, Méga, Légendaire) et chaque contenu (Boss, Souterrain, Tour) : les 4 meilleurs Pokémon de chaque type, de S à C |
+| [Scores de tous les Pokémon](ecrin/scores-pokemon.md) | Score Boss, Tour, Souterrain et par zone du Souterrain pour chaque Pokémon |
+| [Souterrain](ecrin/souterrain.md) | Les 6 zones, leurs gardiens et les 10 meilleurs candidats par zone |
+| [Boss Pokébloc](ecrin/boss-pokebloc.md) | Les 16 boss du mode Pokébloc et leurs attaques |
+
+### 4. Résumés — [resumes/](resumes/)
 
 - [ZGameJP (article chinois)](resumes/zgamejp.md) : résumé en français, parce que l’article est « tous droits réservés ».
 
-### 4. Données brutes — [brut/](brut/)
+### 5. Données brutes — [brut/](brut/)
 
 Fichiers JSON d’origine (licence MIT), pour les outils :
 
@@ -57,6 +66,7 @@ Fichiers JSON d’origine (licence MIT), pour les outils :
 | [marvery-kj/pcg-sim](https://github.com/marvery-kj/pcg-sim) | Noms français (Pokémon, attaques, zones), conditions des légendaires, niveaux des Ligues, formes | MIT : [licences/LICENSE-pcg-sim.txt](licences/LICENSE-pcg-sim.txt) |
 | [yu-echo/pokecatch-assistant](https://github.com/yu-echo/pokecatch-assistant) | Données de jeu de son script (chapitres, méga-gemmes, casino, gemmes d’étoile, météo) | MIT : [licences/LICENSE-pokecatch-assistant.txt](licences/LICENSE-pokecatch-assistant.txt) |
 | [wddvictor/pokecatch-scorer](https://github.com/wddvictor/pokecatch-scorer) | Notes 0–200 par mode, recalculées depuis `scores.js` | Pas de licence : seuls les classements sont repris, avec la source citée ; le code n’est pas copié |
+| [aottinge/ecrin-pokecatch](https://github.com/aottinge/ecrin-pokecatch) | Tier list, scores, zones du Souterrain, boss Pokébloc (lus dans les tableaux de `index.html`) | Pas de licence : seules les données et les classements sont repris, avec la source ; le code n’est pas copié |
 | [pokecatchonline.com](https://pokecatchonline.com/) | 12 pages converties en Markdown | Pas de licence indiquée : copie pour consultation personnelle, avec la source en tête de chaque page |
 | [zgamejp.com/games/1318](https://zgamejp.com/games/1318/) | Résumé en français | « Tous droits réservés » : résumé seulement |
 
@@ -65,7 +75,8 @@ Fichiers JSON d’origine (licence MIT), pour les outils :
 - **PokeCatch Helper** (extension Firefox, site pokecatch-helper.pages.dev) : sa licence interdit de copier ou de réutiliser son contenu sans accord écrit des auteurs.
 - **SeaL773/pokecatch-tools** (MIT) : ce script lit les données en direct dans le jeu et ne contient pas de tableau de données. De plus, son auteur prévient que les règles du jeu le classent comme triche.
 - **hewitt99/pokecatch** : pas de données publiées dans le dépôt (elles sont générées en local) et pas de licence.
-- **aottinge/ecrin-pokecatch** (tier list de gemmes et Pokédex en français) et **23Byz/Pokecatch-guide** (outil chinois) : l’accès à ces dépôts a été refusé pendant la session, donc rien n’en a été copié.
+- **23Byz/Pokecatch-guide** (outil chinois) : l’accès à ce dépôt a été refusé pendant la session, donc rien n’en a été copié.
+- Écrin : les textes explicatifs de l’onglet Méga-Gemmes ne sont pas copiés (pas de licence) ; les sources des 42 méga-gemmes sont déjà dans [donnees-jeu/mega-gemmes.md](donnees-jeu/mega-gemmes.md).
 
 ## Mise à jour
 
