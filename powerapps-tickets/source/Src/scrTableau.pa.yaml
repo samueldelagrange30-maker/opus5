@@ -63,74 +63,98 @@ Screens:
                         Width: =220
                       Children:
                         - txtMarqueTableau:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Texte
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Bold
                               Height: =32
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =20
                               Text: ="Support"
                               VerticalAlign: =VerticalAlign.Middle
-                              Weight: ='TextCanvas.Weight'.Bold
                         - txtMarqueAideTableau:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Discret
+                              Color: =fxT.Discret
                               Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =12
                               Text: ="Gestion des tickets"
                               VerticalAlign: =VerticalAlign.Top
                         - btnMenuTableauTableau:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Primary
+                              Appearance: =ButtonAppearance.Primary
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Blanc
+                              BorderThickness: =0
+                              Color: =fxT.Blanc
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
-                              Icon: ="DataPie"
+                              Icon: ="Home"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Tableau de bord"
                         - btnMenuTicketsTableau:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              Appearance: =ButtonAppearance.Transparent
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =0
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
                               Icon: ="AppsListDetail"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Tickets"
                         - btnMenuNouveauTableau:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              Appearance: =ButtonAppearance.Transparent
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =0
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
                               Icon: ="Add"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Nouveau ticket"
                         - conMenuVideTableau:
                             Control: GroupContainer@1.4.0
@@ -148,32 +172,38 @@ Screens:
                               RadiusTopLeft: =0
                               RadiusTopRight: =0
                         - btnSombreTableau:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Outline
+                              Appearance: =ButtonAppearance.Outline
                               BasePaletteColor: =fxT.Accent
                               BorderColor: =fxT.Bordure
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =1
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =36
-                              Icon: =If(fxSombre, "WeatherSunny", "WeatherMoon")
+                              Icon: ="CircleHalfFill"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              OnSelect: |-
-                                =Set(varSombre, !fxSombre);
-                                ClearCollect(colPreferences, {Sombre: varSombre});
-                                SaveData(colPreferences, "GestionTickets-Preferences")
+                              OnSelect: =If(fxSombre, Set(varSombre, false), Set(varSombre, true))
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: =If(fxSombre, "Mode clair", "Mode sombre")
                         - txtProfilTableau:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Discret
+                              Color: =fxT.Discret
                               Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =13
                               Text: =User().FullName
                               VerticalAlign: =VerticalAlign.Middle
@@ -215,51 +245,61 @@ Screens:
                               RadiusTopRight: =0
                             Children:
                               - txtTitreTableau:
-                                  Control: Text@0.0.51
+                                  Control: ModernText@1.0.0
                                   Properties:
                                     AlignInContainer: =AlignInContainer.Center
+                                    Color: =fxT.Texte
                                     FillPortions: =1
-                                    FontColor: =fxT.Texte
-                                    Height: =36
+                                    FontWeight: =FontWeight.Bold
+                                    Height: =40
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    PaddingTop: =0
                                     Size: =If(fxMobile, 19, 24)
                                     Text: ="Tableau de bord"
                                     VerticalAlign: =VerticalAlign.Middle
-                                    Weight: ='TextCanvas.Weight'.Bold
                                     Wrap: =false
                               - txtDateJour:
-                                  Control: Text@0.0.51
+                                  Control: ModernText@1.0.0
                                   Properties:
-                                    Align: ='TextCanvas.Align'.End
+                                    Align: =Align.Right
                                     AlignInContainer: =AlignInContainer.Center
-                                    FontColor: =fxT.Discret
+                                    Color: =fxT.Discret
                                     Height: =24
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    PaddingTop: =0
                                     Size: =13
                                     Text: =Text(Today(), "dd/mm/yyyy")
                                     VerticalAlign: =VerticalAlign.Middle
                                     Visible: =!fxMobile
                                     Width: =110
                               - btnSombreMobileTableau:
-                                  Control: Button@0.0.45
+                                  Control: ModernButton@1.0.0
                                   Properties:
                                     AccessibleLabel: =If(fxSombre, "Passer en mode clair", "Passer en mode sombre")
                                     AlignInContainer: =AlignInContainer.Center
-                                    Appearance: ='ButtonCanvas.Appearance'.Outline
+                                    Appearance: =ButtonAppearance.Outline
                                     BasePaletteColor: =fxT.Accent
                                     BorderColor: =fxT.Bordure
-                                    BorderRadius: =8
-                                    FontColor: =fxT.Texte
-                                    FontSize: =12
+                                    BorderThickness: =1
+                                    Color: =fxT.Texte
+                                    FontWeight: =FontWeight.Semibold
                                     Height: =32
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
-                                    OnSelect: |-
-                                      =Set(varSombre, !fxSombre);
-                                      ClearCollect(colPreferences, {Sombre: varSombre});
-                                      SaveData(colPreferences, "GestionTickets-Preferences")
+                                    OnSelect: =If(fxSombre, Set(varSombre, false), Set(varSombre, true))
+                                    RadiusBottomLeft: =8
+                                    RadiusBottomRight: =8
+                                    RadiusTopLeft: =8
+                                    RadiusTopRight: =8
+                                    Size: =12
                                     Text: =If(fxSombre, "Clair", "Sombre")
                                     Visible: =fxMobile
                                     Width: =92
@@ -292,7 +332,7 @@ Screens:
                                     AlignInContainer: =AlignInContainer.Stretch
                                     DropShadow: =DropShadow.None
                                     FillPortions: =0
-                                    Height: =If(fxMobile, 244, 122)
+                                    Height: =If(fxMobile, 268, 134)
                                     LayoutAlignItems: =LayoutAlignItems.Stretch
                                     LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
                                     LayoutGap: =16
@@ -310,7 +350,7 @@ Screens:
                                           AlignInContainer: =AlignInContainer.Stretch
                                           DropShadow: =DropShadow.None
                                           FillPortions: =If(fxMobile, 0, 1)
-                                          Height: =If(fxMobile, 114, 122)
+                                          Height: =If(fxMobile, 126, 134)
                                           LayoutAlignItems: =LayoutAlignItems.Stretch
                                           LayoutDirection: =LayoutDirection.Horizontal
                                           LayoutGap: =16
@@ -331,7 +371,7 @@ Screens:
                                                 DropShadow: =DropShadow.None
                                                 Fill: =fxT.Surface
                                                 FillPortions: =1
-                                                Height: =If(fxMobile, 114, 122)
+                                                Height: =If(fxMobile, 126, 134)
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutGap: =2
@@ -347,38 +387,50 @@ Screens:
                                                 RadiusTopRight: =16
                                               Children:
                                                 - txtKpiOuverts:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =13
                                                       Text: ="Tickets ouverts"
                                                       VerticalAlign: =VerticalAlign.Middle
                                                       Wrap: =false
                                                 - txtKpiValeurOuverts:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
-                                                      Height: =40
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Bold
+                                                      Height: =48
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
-                                                      Size: =30
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
+                                                      Size: =28
                                                       Text: =Text(fxOuverts)
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Bold
                                                       Wrap: =false
                                                 - txtKpiAideOuverts:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="sur " & fxTotal & " au total"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -393,7 +445,7 @@ Screens:
                                                 DropShadow: =DropShadow.None
                                                 Fill: =fxT.Surface
                                                 FillPortions: =1
-                                                Height: =If(fxMobile, 114, 122)
+                                                Height: =If(fxMobile, 126, 134)
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutGap: =2
@@ -409,38 +461,50 @@ Screens:
                                                 RadiusTopRight: =16
                                               Children:
                                                 - txtKpiRetard:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =13
                                                       Text: ="En retard"
                                                       VerticalAlign: =VerticalAlign.Middle
                                                       Wrap: =false
                                                 - txtKpiValeurRetard:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =If(fxRetards > 0, fxT.Alerte, fxT.Texte)
-                                                      Height: =40
+                                                      Color: =If(fxRetards > 0, fxT.Alerte, fxT.Texte)
+                                                      FontWeight: =FontWeight.Bold
+                                                      Height: =48
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
-                                                      Size: =30
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
+                                                      Size: =28
                                                       Text: =Text(fxRetards)
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Bold
                                                       Wrap: =false
                                                 - txtKpiAideRetard:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="échéance dépassée"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -452,7 +516,7 @@ Screens:
                                           AlignInContainer: =AlignInContainer.Stretch
                                           DropShadow: =DropShadow.None
                                           FillPortions: =If(fxMobile, 0, 1)
-                                          Height: =If(fxMobile, 114, 122)
+                                          Height: =If(fxMobile, 126, 134)
                                           LayoutAlignItems: =LayoutAlignItems.Stretch
                                           LayoutDirection: =LayoutDirection.Horizontal
                                           LayoutGap: =16
@@ -473,7 +537,7 @@ Screens:
                                                 DropShadow: =DropShadow.None
                                                 Fill: =fxT.Surface
                                                 FillPortions: =1
-                                                Height: =If(fxMobile, 114, 122)
+                                                Height: =If(fxMobile, 126, 134)
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutGap: =2
@@ -489,38 +553,50 @@ Screens:
                                                 RadiusTopRight: =16
                                               Children:
                                                 - txtKpiCritiques:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =13
                                                       Text: ="Critiques ouverts"
                                                       VerticalAlign: =VerticalAlign.Middle
                                                       Wrap: =false
                                                 - txtKpiValeurCritiques:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =If(fxCritiques > 0, fxT.Alerte, fxT.Texte)
-                                                      Height: =40
+                                                      Color: =If(fxCritiques > 0, fxT.Alerte, fxT.Texte)
+                                                      FontWeight: =FontWeight.Bold
+                                                      Height: =48
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
-                                                      Size: =30
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
+                                                      Size: =28
                                                       Text: =Text(fxCritiques)
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Bold
                                                       Wrap: =false
                                                 - txtKpiAideCritiques:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="à traiter en priorité"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -535,7 +611,7 @@ Screens:
                                                 DropShadow: =DropShadow.None
                                                 Fill: =fxT.Surface
                                                 FillPortions: =1
-                                                Height: =If(fxMobile, 114, 122)
+                                                Height: =If(fxMobile, 126, 134)
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutGap: =2
@@ -551,38 +627,50 @@ Screens:
                                                 RadiusTopRight: =16
                                               Children:
                                                 - txtKpiTaux:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =13
                                                       Text: ="Taux de résolution"
                                                       VerticalAlign: =VerticalAlign.Middle
                                                       Wrap: =false
                                                 - txtKpiValeurTaux:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
-                                                      Height: =40
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Bold
+                                                      Height: =48
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
-                                                      Size: =30
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
+                                                      Size: =28
                                                       Text: =Text(Round(100 * (fxTotal - fxOuverts) / Max(fxTotal, 1), 0)) & " %"
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Bold
                                                       Wrap: =false
                                                 - txtKpiAideTaux:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="résolus ou fermés"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -637,7 +725,7 @@ Screens:
                                                 AlignInContainer: =AlignInContainer.Stretch
                                                 DropShadow: =DropShadow.None
                                                 FillPortions: =0
-                                                Height: =42
+                                                Height: =44
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutMinHeight: =0
@@ -648,25 +736,33 @@ Screens:
                                                 RadiusTopRight: =0
                                               Children:
                                                 - txtGraphJours:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =16
                                                       Text: =If(fxMobile, "Tickets créés, 7 derniers jours", "Tickets créés, 14 derniers jours")
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                 - txtGraphJoursAide:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="Nombre de nouveaux tickets par jour"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -722,18 +818,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 1).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur1:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 1).Nombre > 0, Text(LookUp(fxParJour, Rang = 1).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre1:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -770,14 +870,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour1:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 1).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -816,18 +920,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 2).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur2:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 2).Nombre > 0, Text(LookUp(fxParJour, Rang = 2).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre2:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -864,14 +972,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour2:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 2).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -910,18 +1022,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 3).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur3:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 3).Nombre > 0, Text(LookUp(fxParJour, Rang = 3).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre3:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -958,14 +1074,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour3:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 3).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1004,18 +1124,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 4).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur4:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 4).Nombre > 0, Text(LookUp(fxParJour, Rang = 4).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre4:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1052,14 +1176,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour4:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 4).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1098,18 +1226,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 5).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur5:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 5).Nombre > 0, Text(LookUp(fxParJour, Rang = 5).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre5:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1146,14 +1278,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour5:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 5).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1192,18 +1328,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 6).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur6:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 6).Nombre > 0, Text(LookUp(fxParJour, Rang = 6).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre6:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1240,14 +1380,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour6:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 6).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1286,18 +1430,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 7).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur7:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 7).Nombre > 0, Text(LookUp(fxParJour, Rang = 7).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre7:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1334,14 +1482,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour7:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 7).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1379,18 +1531,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 8).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur8:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 8).Nombre > 0, Text(LookUp(fxParJour, Rang = 8).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre8:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1427,14 +1583,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour8:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 8).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1472,18 +1632,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 9).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur9:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 9).Nombre > 0, Text(LookUp(fxParJour, Rang = 9).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre9:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1520,14 +1684,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour9:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 9).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1565,18 +1733,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 10).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur10:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 10).Nombre > 0, Text(LookUp(fxParJour, Rang = 10).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre10:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1613,14 +1785,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour10:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 10).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1658,18 +1834,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 11).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur11:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 11).Nombre > 0, Text(LookUp(fxParJour, Rang = 11).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre11:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1706,14 +1886,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour11:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 11).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1751,18 +1935,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 12).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur12:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 12).Nombre > 0, Text(LookUp(fxParJour, Rang = 12).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre12:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1799,14 +1987,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour12:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 12).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1844,18 +2036,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 13).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur13:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 13).Nombre > 0, Text(LookUp(fxParJour, Rang = 13).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre13:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1892,14 +2088,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour13:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 13).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -1937,18 +2137,22 @@ Screens:
                                                             RadiusTopRight: =0
                                                             Visible: =LookUp(fxParJour, Rang = 14).Nombre < Max(fxMaxJour, 1)
                                                       - txtJourValeur14:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =12
                                                             Text: =If(LookUp(fxParJour, Rang = 14).Nombre > 0, Text(LookUp(fxParJour, Rang = 14).Nombre), "")
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                       - conJourBarre14:
                                                           Control: GroupContainer@1.4.0
                                                           Variant: AutoLayout
@@ -1985,14 +2189,18 @@ Screens:
                                                             RadiusTopLeft: =0
                                                             RadiusTopRight: =0
                                                       - txtJour14:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.Center
+                                                            Align: =Align.Center
                                                             AlignInContainer: =AlignInContainer.Stretch
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =20
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =11
                                                             Text: =Text(LookUp(fxParJour, Rang = 14).Jour, "dd/mm")
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -2040,17 +2248,21 @@ Screens:
                                                 RadiusTopRight: =0
                                               Children:
                                                 - txtGraphStatuts:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =16
                                                       Text: ="Répartition par statut"
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                           - conSegments:
                                               Control: GroupContainer@1.4.0
                                               Variant: AutoLayout
@@ -2206,50 +2418,63 @@ Screens:
                                                             RadiusTopRight: =5
                                                             Width: =10
                                                       - txtStatutNom:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
                                                             AlignInContainer: =AlignInContainer.Center
+                                                            Color: =fxT.Texte
                                                             FillPortions: =1
-                                                            FontColor: =fxT.Texte
                                                             Height: =24
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =13
                                                             Text: =ThisItem.Nom
                                                             VerticalAlign: =VerticalAlign.Middle
                                                       - txtStatutNombre:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.End
+                                                            Align: =Align.Right
                                                             AlignInContainer: =AlignInContainer.Center
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
+                                                            FontWeight: =FontWeight.Semibold
                                                             Height: =24
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =13
                                                             Text: =Text(ThisItem.Nombre)
                                                             VerticalAlign: =VerticalAlign.Middle
-                                                            Weight: ='TextCanvas.Weight'.Semibold
                                                             Width: =40
                                                       - txtStatutPart:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
-                                                            Align: ='TextCanvas.Align'.End
+                                                            Align: =Align.Right
                                                             AlignInContainer: =AlignInContainer.Center
-                                                            FontColor: =fxT.Discret
+                                                            Color: =fxT.Discret
                                                             Height: =24
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =13
                                                             Text: =Text(Round(100 * ThisItem.Nombre / Max(fxTotal, 1), 0)) & " %"
                                                             VerticalAlign: =VerticalAlign.Middle
                                                             Width: =52
                                                 - btnStatutLigne:
-                                                    Control: Button@0.0.45
+                                                    Control: ModernButton@1.0.0
                                                     Properties:
                                                       AccessibleLabel: '=ThisItem.Nom & " : " & ThisItem.Nombre & " tickets, filtrer la liste"'
-                                                      Appearance: ='ButtonCanvas.Appearance'.Transparent
-                                                      BorderRadius: =8
+                                                      Appearance: =ButtonAppearance.Transparent
+                                                      BorderThickness: =0
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =Parent.TemplateHeight
                                                       OnSelect: |-
                                                         =Set(varFiltreStatut, "Tous");
@@ -2259,6 +2484,11 @@ Screens:
                                                         Set(varEnRetard, false);
                                                         Set(varFiltreStatut, ThisItem.Nom);
                                                         Navigate(scrTickets, ScreenTransition.None)
+                                                      RadiusBottomLeft: =8
+                                                      RadiusBottomRight: =8
+                                                      RadiusTopLeft: =8
+                                                      RadiusTopRight: =8
+                                                      Size: =14
                                                       Text: =""
                                                       Width: =Parent.TemplateWidth
                               - conGraphBas:
@@ -2268,7 +2498,7 @@ Screens:
                                     AlignInContainer: =AlignInContainer.Stretch
                                     DropShadow: =DropShadow.None
                                     FillPortions: =0
-                                    Height: =If(fxMobile, 524, 280)
+                                    Height: =If(fxMobile, 528, 282)
                                     LayoutAlignItems: =LayoutAlignItems.Stretch
                                     LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
                                     LayoutGap: =16
@@ -2289,7 +2519,7 @@ Screens:
                                           DropShadow: =DropShadow.None
                                           Fill: =fxT.Surface
                                           FillPortions: =If(fxMobile, 0, 1)
-                                          Height: =If(fxMobile, 272, 280)
+                                          Height: =If(fxMobile, 274, 282)
                                           LayoutAlignItems: =LayoutAlignItems.Stretch
                                           LayoutDirection: =LayoutDirection.Vertical
                                           LayoutGap: =12
@@ -2311,7 +2541,7 @@ Screens:
                                                 AlignInContainer: =AlignInContainer.Stretch
                                                 DropShadow: =DropShadow.None
                                                 FillPortions: =0
-                                                Height: =42
+                                                Height: =44
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutMinHeight: =0
@@ -2322,25 +2552,33 @@ Screens:
                                                 RadiusTopRight: =0
                                               Children:
                                                 - txtGraphCategories:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =16
                                                       Text: ="Tickets par catégorie"
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                 - txtGraphCategoriesAide:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="Sélectionnez une barre pour filtrer la liste"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -2378,13 +2616,17 @@ Screens:
                                                       Width: =Parent.TemplateWidth
                                                     Children:
                                                       - txtBarreNomCategorie:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
                                                             AlignInContainer: =AlignInContainer.Center
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
                                                             Height: =24
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =13
                                                             Text: =ThisItem.Nom
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -2426,17 +2668,21 @@ Screens:
                                                                   RadiusTopRight: =4
                                                                   Visible: =ThisItem.Nombre > 0
                                                             - txtBarreValeurCategorie:
-                                                                Control: Text@0.0.51
+                                                                Control: ModernText@1.0.0
                                                                 Properties:
                                                                   AlignInContainer: =AlignInContainer.Center
-                                                                  FontColor: =fxT.Texte
+                                                                  Color: =fxT.Texte
+                                                                  FontWeight: =FontWeight.Semibold
                                                                   Height: =24
                                                                   LayoutMinHeight: =0
                                                                   LayoutMinWidth: =0
+                                                                  PaddingBottom: =0
+                                                                  PaddingLeft: =0
+                                                                  PaddingRight: =0
+                                                                  PaddingTop: =0
                                                                   Size: =13
                                                                   Text: =Text(ThisItem.Nombre)
                                                                   VerticalAlign: =VerticalAlign.Middle
-                                                                  Weight: ='TextCanvas.Weight'.Semibold
                                                                   Width: =34
                                                                   Wrap: =false
                                                             - conResteCategorie:
@@ -2457,11 +2703,12 @@ Screens:
                                                                   RadiusTopRight: =0
                                                                   Visible: =ThisItem.Nombre < fxMaxCategorie
                                                 - btnBarreCategorie:
-                                                    Control: Button@0.0.45
+                                                    Control: ModernButton@1.0.0
                                                     Properties:
                                                       AccessibleLabel: '=ThisItem.Nom & " : " & ThisItem.Nombre & " tickets, filtrer la liste"'
-                                                      Appearance: ='ButtonCanvas.Appearance'.Transparent
-                                                      BorderRadius: =8
+                                                      Appearance: =ButtonAppearance.Transparent
+                                                      BorderThickness: =0
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =Parent.TemplateHeight
                                                       OnSelect: |-
                                                         =Set(varFiltreStatut, "Tous");
@@ -2471,6 +2718,11 @@ Screens:
                                                         Set(varEnRetard, false);
                                                         Set(varFiltreCategorie, ThisItem.Nom);
                                                         Navigate(scrTickets, ScreenTransition.None)
+                                                      RadiusBottomLeft: =8
+                                                      RadiusBottomRight: =8
+                                                      RadiusTopLeft: =8
+                                                      RadiusTopRight: =8
+                                                      Size: =14
                                                       Text: =""
                                                       Width: =Parent.TemplateWidth
                                     - conGraphPriorites:
@@ -2483,7 +2735,7 @@ Screens:
                                           DropShadow: =DropShadow.None
                                           Fill: =fxT.Surface
                                           FillPortions: =If(fxMobile, 0, 1)
-                                          Height: =If(fxMobile, 236, 244)
+                                          Height: =If(fxMobile, 238, 246)
                                           LayoutAlignItems: =LayoutAlignItems.Stretch
                                           LayoutDirection: =LayoutDirection.Vertical
                                           LayoutGap: =12
@@ -2505,7 +2757,7 @@ Screens:
                                                 AlignInContainer: =AlignInContainer.Stretch
                                                 DropShadow: =DropShadow.None
                                                 FillPortions: =0
-                                                Height: =42
+                                                Height: =44
                                                 LayoutAlignItems: =LayoutAlignItems.Stretch
                                                 LayoutDirection: =LayoutDirection.Vertical
                                                 LayoutMinHeight: =0
@@ -2516,25 +2768,33 @@ Screens:
                                                 RadiusTopRight: =0
                                               Children:
                                                 - txtGraphPriorites:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =16
                                                       Text: ="Tickets ouverts par priorité"
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                 - txtGraphPrioritesAide:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
-                                                      Height: =18
+                                                      Color: =fxT.Discret
+                                                      Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: ="Les tickets critiques sont mis en évidence"
                                                       VerticalAlign: =VerticalAlign.Middle
@@ -2572,13 +2832,17 @@ Screens:
                                                       Width: =Parent.TemplateWidth
                                                     Children:
                                                       - txtBarreNomPriorite:
-                                                          Control: Text@0.0.51
+                                                          Control: ModernText@1.0.0
                                                           Properties:
                                                             AlignInContainer: =AlignInContainer.Center
-                                                            FontColor: =fxT.Texte
+                                                            Color: =fxT.Texte
                                                             Height: =24
                                                             LayoutMinHeight: =0
                                                             LayoutMinWidth: =0
+                                                            PaddingBottom: =0
+                                                            PaddingLeft: =0
+                                                            PaddingRight: =0
+                                                            PaddingTop: =0
                                                             Size: =13
                                                             Text: =ThisItem.Nom
                                                             VerticalAlign: =VerticalAlign.Middle
@@ -2620,17 +2884,21 @@ Screens:
                                                                   RadiusTopRight: =4
                                                                   Visible: =ThisItem.Nombre > 0
                                                             - txtBarreValeurPriorite:
-                                                                Control: Text@0.0.51
+                                                                Control: ModernText@1.0.0
                                                                 Properties:
                                                                   AlignInContainer: =AlignInContainer.Center
-                                                                  FontColor: =fxT.Texte
+                                                                  Color: =fxT.Texte
+                                                                  FontWeight: =FontWeight.Semibold
                                                                   Height: =24
                                                                   LayoutMinHeight: =0
                                                                   LayoutMinWidth: =0
+                                                                  PaddingBottom: =0
+                                                                  PaddingLeft: =0
+                                                                  PaddingRight: =0
+                                                                  PaddingTop: =0
                                                                   Size: =13
                                                                   Text: =Text(ThisItem.Nombre)
                                                                   VerticalAlign: =VerticalAlign.Middle
-                                                                  Weight: ='TextCanvas.Weight'.Semibold
                                                                   Width: =34
                                                                   Wrap: =false
                                                             - conRestePriorite:
@@ -2651,11 +2919,12 @@ Screens:
                                                                   RadiusTopRight: =0
                                                                   Visible: =ThisItem.Nombre < fxMaxPriorite
                                                 - btnBarrePriorite:
-                                                    Control: Button@0.0.45
+                                                    Control: ModernButton@1.0.0
                                                     Properties:
                                                       AccessibleLabel: '=ThisItem.Nom & " : " & ThisItem.Nombre & " tickets, filtrer la liste"'
-                                                      Appearance: ='ButtonCanvas.Appearance'.Transparent
-                                                      BorderRadius: =8
+                                                      Appearance: =ButtonAppearance.Transparent
+                                                      BorderThickness: =0
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =Parent.TemplateHeight
                                                       OnSelect: |-
                                                         =Set(varFiltreStatut, "Tous");
@@ -2665,6 +2934,11 @@ Screens:
                                                         Set(varEnRetard, false);
                                                         Set(varFiltrePriorite, ThisItem.Nom);
                                                         Navigate(scrTickets, ScreenTransition.None)
+                                                      RadiusBottomLeft: =8
+                                                      RadiusBottomRight: =8
+                                                      RadiusTopLeft: =8
+                                                      RadiusTopRight: =8
+                                                      Size: =14
                                                       Text: =""
                                                       Width: =Parent.TemplateWidth
             - conBasTableau:
@@ -2692,50 +2966,65 @@ Screens:
                   Visible: =fxMobile
                 Children:
                   - btnBasTableauTableau:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Primary
+                        Appearance: =ButtonAppearance.Primary
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Blanc
                         FillPortions: =1
-                        FontColor: =fxT.Blanc
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
-                        Icon: ="DataPie"
+                        Icon: ="Home"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Accueil"
                   - btnBasTicketsTableau:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        Appearance: =ButtonAppearance.Transparent
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Texte
                         FillPortions: =1
-                        FontColor: =fxT.Texte
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
                         Icon: ="AppsListDetail"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Tickets"
                   - btnBasNouveauTableau:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        Appearance: =ButtonAppearance.Transparent
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Texte
                         FillPortions: =1
-                        FontColor: =fxT.Texte
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
                         Icon: ="Add"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Nouveau"

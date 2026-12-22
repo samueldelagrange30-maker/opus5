@@ -63,74 +63,98 @@ Screens:
                         Width: =220
                       Children:
                         - txtMarqueListe:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Texte
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Bold
                               Height: =32
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =20
                               Text: ="Support"
                               VerticalAlign: =VerticalAlign.Middle
-                              Weight: ='TextCanvas.Weight'.Bold
                         - txtMarqueAideListe:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Discret
+                              Color: =fxT.Discret
                               Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =12
                               Text: ="Gestion des tickets"
                               VerticalAlign: =VerticalAlign.Top
                         - btnMenuTableauListe:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              Appearance: =ButtonAppearance.Transparent
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =0
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
-                              Icon: ="DataPie"
+                              Icon: ="Home"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Tableau de bord"
                         - btnMenuTicketsListe:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Primary
+                              Appearance: =ButtonAppearance.Primary
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Blanc
+                              BorderThickness: =0
+                              Color: =fxT.Blanc
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
                               Icon: ="AppsListDetail"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Tickets"
                         - btnMenuNouveauListe:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              Appearance: =ButtonAppearance.Transparent
                               BasePaletteColor: =fxT.Accent
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =0
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =40
                               Icon: ="Add"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: ="Nouveau ticket"
                         - conMenuVideListe:
                             Control: GroupContainer@1.4.0
@@ -148,32 +172,38 @@ Screens:
                               RadiusTopLeft: =0
                               RadiusTopRight: =0
                         - btnSombreListe:
-                            Control: Button@0.0.45
+                            Control: ModernButton@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              Appearance: ='ButtonCanvas.Appearance'.Outline
+                              Appearance: =ButtonAppearance.Outline
                               BasePaletteColor: =fxT.Accent
                               BorderColor: =fxT.Bordure
-                              BorderRadius: =8
-                              FontColor: =fxT.Texte
+                              BorderThickness: =1
+                              Color: =fxT.Texte
+                              FontWeight: =FontWeight.Semibold
                               Height: =36
-                              Icon: =If(fxSombre, "WeatherSunny", "WeatherMoon")
+                              Icon: ="CircleHalfFill"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              OnSelect: |-
-                                =Set(varSombre, !fxSombre);
-                                ClearCollect(colPreferences, {Sombre: varSombre});
-                                SaveData(colPreferences, "GestionTickets-Preferences")
+                              OnSelect: =If(fxSombre, Set(varSombre, false), Set(varSombre, true))
+                              RadiusBottomLeft: =8
+                              RadiusBottomRight: =8
+                              RadiusTopLeft: =8
+                              RadiusTopRight: =8
+                              Size: =14
                               Text: =If(fxSombre, "Mode clair", "Mode sombre")
                         - txtProfilListe:
-                            Control: Text@0.0.51
+                            Control: ModernText@1.0.0
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              FontColor: =fxT.Discret
+                              Color: =fxT.Discret
                               Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingBottom: =0
                               PaddingLeft: =8
+                              PaddingRight: =0
+                              PaddingTop: =0
                               Size: =13
                               Text: =User().FullName
                               VerticalAlign: =VerticalAlign.Middle
@@ -215,50 +245,60 @@ Screens:
                               RadiusTopRight: =0
                             Children:
                               - txtTitreListe:
-                                  Control: Text@0.0.51
+                                  Control: ModernText@1.0.0
                                   Properties:
                                     AlignInContainer: =AlignInContainer.Center
+                                    Color: =fxT.Texte
                                     FillPortions: =1
-                                    FontColor: =fxT.Texte
-                                    Height: =36
+                                    FontWeight: =FontWeight.Bold
+                                    Height: =40
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    PaddingTop: =0
                                     Size: =If(fxMobile, 19, 24)
                                     Text: ="Tickets"
                                     VerticalAlign: =VerticalAlign.Middle
-                                    Weight: ='TextCanvas.Weight'.Bold
                                     Wrap: =false
                               - txtNombreListe:
-                                  Control: Text@0.0.51
+                                  Control: ModernText@1.0.0
                                   Properties:
-                                    Align: ='TextCanvas.Align'.End
+                                    Align: =Align.Right
                                     AlignInContainer: =AlignInContainer.Center
-                                    FontColor: =fxT.Discret
+                                    Color: =fxT.Discret
                                     Height: =24
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    PaddingTop: =0
                                     Size: =13
                                     Text: =galTickets.AllItemsCount & If(galTickets.AllItemsCount > 1, " tickets", " ticket")
                                     VerticalAlign: =VerticalAlign.Middle
                                     Width: =90
                               - btnSombreMobileListe:
-                                  Control: Button@0.0.45
+                                  Control: ModernButton@1.0.0
                                   Properties:
                                     AccessibleLabel: =If(fxSombre, "Passer en mode clair", "Passer en mode sombre")
                                     AlignInContainer: =AlignInContainer.Center
-                                    Appearance: ='ButtonCanvas.Appearance'.Outline
+                                    Appearance: =ButtonAppearance.Outline
                                     BasePaletteColor: =fxT.Accent
                                     BorderColor: =fxT.Bordure
-                                    BorderRadius: =8
-                                    FontColor: =fxT.Texte
-                                    FontSize: =12
+                                    BorderThickness: =1
+                                    Color: =fxT.Texte
+                                    FontWeight: =FontWeight.Semibold
                                     Height: =32
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
-                                    OnSelect: |-
-                                      =Set(varSombre, !fxSombre);
-                                      ClearCollect(colPreferences, {Sombre: varSombre});
-                                      SaveData(colPreferences, "GestionTickets-Preferences")
+                                    OnSelect: =If(fxSombre, Set(varSombre, false), Set(varSombre, true))
+                                    RadiusBottomLeft: =8
+                                    RadiusBottomRight: =8
+                                    RadiusTopLeft: =8
+                                    RadiusTopRight: =8
+                                    Size: =12
                                     Text: =If(fxSombre, "Clair", "Sombre")
                                     Visible: =fxMobile
                                     Width: =92
@@ -320,17 +360,18 @@ Screens:
                                           RadiusTopRight: =0
                                         Children:
                                           - inpRecherche:
-                                              Control: TextInput@0.0.54
+                                              Control: ModernTextInput@1.0.0
                                               Properties:
                                                 AccessibleLabel: ="Rechercher un ticket"
                                                 AlignInContainer: =AlignInContainer.Center
+                                                Color: =fxT.Texte
                                                 Fill: =fxT.Creux
                                                 FillPortions: =1
-                                                FontColor: =fxT.Texte
                                                 Height: =36
                                                 LayoutMinWidth: =0
                                                 Placeholder: ="Rechercher par titre ou numéro"
-                                                TriggerOutput: ='TextInputCanvas.TriggerOutput'.Keypress
+                                                Size: =14
+                                                TriggerOutput: =TriggerOutput.Keypress
                                     - conRapides:
                                         Control: GroupContainer@1.4.0
                                         Variant: AutoLayout
@@ -351,51 +392,66 @@ Screens:
                                           Width: =350
                                         Children:
                                           - btnMesTickets:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AlignInContainer: =AlignInContainer.Center
-                                                Appearance: =If(Coalesce(varMesTickets, false), 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                Appearance: =If(Coalesce(varMesTickets, false), ButtonAppearance.Primary, ButtonAppearance.Outline)
                                                 BasePaletteColor: =fxT.Accent
                                                 BorderColor: =If(Coalesce(varMesTickets, false), fxT.Accent, fxT.Bordure)
-                                                BorderRadius: =8
-                                                FontColor: =If(Coalesce(varMesTickets, false), fxT.Blanc, fxT.Texte)
-                                                FontSize: =13
+                                                BorderThickness: =1
+                                                Color: =If(Coalesce(varMesTickets, false), fxT.Blanc, fxT.Texte)
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =36
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
                                                 OnSelect: =Set(varMesTickets, !Coalesce(varMesTickets, false))
+                                                RadiusBottomLeft: =8
+                                                RadiusBottomRight: =8
+                                                RadiusTopLeft: =8
+                                                RadiusTopRight: =8
+                                                Size: =13
                                                 Text: ="Mes tickets"
                                                 Width: =If(fxMobile, 98, 118)
                                           - btnEnRetard:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AlignInContainer: =AlignInContainer.Center
-                                                Appearance: =If(Coalesce(varEnRetard, false), 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                Appearance: =If(Coalesce(varEnRetard, false), ButtonAppearance.Primary, ButtonAppearance.Outline)
                                                 BasePaletteColor: =fxT.Accent
                                                 BorderColor: =If(Coalesce(varEnRetard, false), fxT.Accent, fxT.Bordure)
-                                                BorderRadius: =8
-                                                FontColor: =If(Coalesce(varEnRetard, false), fxT.Blanc, fxT.Texte)
-                                                FontSize: =13
+                                                BorderThickness: =1
+                                                Color: =If(Coalesce(varEnRetard, false), fxT.Blanc, fxT.Texte)
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =36
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
                                                 OnSelect: =Set(varEnRetard, !Coalesce(varEnRetard, false))
+                                                RadiusBottomLeft: =8
+                                                RadiusBottomRight: =8
+                                                RadiusTopLeft: =8
+                                                RadiusTopRight: =8
+                                                Size: =13
                                                 Text: ="En retard"
                                                 Width: =If(fxMobile, 84, 104)
                                           - btnFiltres:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AlignInContainer: =AlignInContainer.Center
-                                                Appearance: =If(Coalesce(varPanneau, false), 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                Appearance: =If(Coalesce(varPanneau, false), ButtonAppearance.Primary, ButtonAppearance.Outline)
                                                 BasePaletteColor: =fxT.Accent
                                                 BorderColor: =If(Coalesce(varPanneau, false), fxT.Accent, fxT.Bordure)
-                                                BorderRadius: =8
-                                                FontColor: =If(Coalesce(varPanneau, false), fxT.Blanc, fxT.Texte)
-                                                FontSize: =13
+                                                BorderThickness: =1
+                                                Color: =If(Coalesce(varPanneau, false), fxT.Blanc, fxT.Texte)
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =36
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
                                                 OnSelect: =Set(varPanneau, !Coalesce(varPanneau, false))
+                                                RadiusBottomLeft: =8
+                                                RadiusBottomRight: =8
+                                                RadiusTopLeft: =8
+                                                RadiusTopRight: =8
+                                                Size: =13
                                                 Text: =If(fxNombreFiltres > 0, "Filtres (" & fxNombreFiltres & ")", "Filtres")
                                                 Width: =If(fxMobile, 92, 112)
                               - galFiltreStatut:
@@ -415,17 +471,22 @@ Screens:
                                     WrapCount: =If(fxMobile, 3, 6)
                                   Children:
                                     - btnFiltreStatut:
-                                        Control: Button@0.0.45
+                                        Control: ModernButton@1.0.0
                                         Properties:
                                           AccessibleLabel: =ThisItem.Value & If(ThisItem.Value = fxStatutActif, ", sélectionné", "")
-                                          Appearance: =If(ThisItem.Value = fxStatutActif, 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                          Appearance: =If(ThisItem.Value = fxStatutActif, ButtonAppearance.Primary, ButtonAppearance.Outline)
                                           BasePaletteColor: =fxT.Accent
                                           BorderColor: =If(ThisItem.Value = fxStatutActif, fxT.Accent, fxT.Bordure)
-                                          BorderRadius: =16
-                                          FontColor: =If(ThisItem.Value = fxStatutActif, fxT.Blanc, fxT.Texte)
-                                          FontSize: =13
+                                          BorderThickness: =1
+                                          Color: =If(ThisItem.Value = fxStatutActif, fxT.Blanc, fxT.Texte)
+                                          FontWeight: =FontWeight.Semibold
                                           Height: =32
                                           OnSelect: =Set(varFiltreStatut, ThisItem.Value)
+                                          RadiusBottomLeft: =16
+                                          RadiusBottomRight: =16
+                                          RadiusTopLeft: =16
+                                          RadiusTopRight: =16
+                                          Size: =13
                                           Text: =ThisItem.Value
                                           Width: =Parent.TemplateWidth - 6
                                           X: =0
@@ -457,17 +518,21 @@ Screens:
                                     Visible: =Coalesce(varPanneau, false)
                                   Children:
                                     - txtFiltrePriorite:
-                                        Control: Text@0.0.51
+                                        Control: ModernText@1.0.0
                                         Properties:
                                           AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxT.Texte
+                                          Color: =fxT.Texte
+                                          FontWeight: =FontWeight.Semibold
                                           Height: =20
                                           LayoutMinHeight: =0
                                           LayoutMinWidth: =0
+                                          PaddingBottom: =0
+                                          PaddingLeft: =0
+                                          PaddingRight: =0
+                                          PaddingTop: =0
                                           Size: =13
                                           Text: ="Priorité"
                                           VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
                                     - galFiltrePriorite:
                                         Control: Gallery@2.15.0
                                         Variant: Vertical
@@ -485,33 +550,42 @@ Screens:
                                           WrapCount: =If(fxMobile, 3, 5)
                                         Children:
                                           - btnFiltrePriorite:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AccessibleLabel: =ThisItem.Value & If(ThisItem.Value = fxPrioriteActive, ", sélectionné", "")
-                                                Appearance: =If(ThisItem.Value = fxPrioriteActive, 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                Appearance: =If(ThisItem.Value = fxPrioriteActive, ButtonAppearance.Primary, ButtonAppearance.Outline)
                                                 BasePaletteColor: =fxT.Accent
                                                 BorderColor: =If(ThisItem.Value = fxPrioriteActive, fxT.Accent, fxT.Bordure)
-                                                BorderRadius: =16
-                                                FontColor: =If(ThisItem.Value = fxPrioriteActive, fxT.Blanc, fxT.Texte)
-                                                FontSize: =13
+                                                BorderThickness: =1
+                                                Color: =If(ThisItem.Value = fxPrioriteActive, fxT.Blanc, fxT.Texte)
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =32
                                                 OnSelect: =Set(varFiltrePriorite, ThisItem.Value)
+                                                RadiusBottomLeft: =16
+                                                RadiusBottomRight: =16
+                                                RadiusTopLeft: =16
+                                                RadiusTopRight: =16
+                                                Size: =13
                                                 Text: =ThisItem.Value
                                                 Width: =Parent.TemplateWidth - 6
                                                 X: =0
                                                 Y: =3
                                     - txtFiltreCategorie:
-                                        Control: Text@0.0.51
+                                        Control: ModernText@1.0.0
                                         Properties:
                                           AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxT.Texte
+                                          Color: =fxT.Texte
+                                          FontWeight: =FontWeight.Semibold
                                           Height: =20
                                           LayoutMinHeight: =0
                                           LayoutMinWidth: =0
+                                          PaddingBottom: =0
+                                          PaddingLeft: =0
+                                          PaddingRight: =0
+                                          PaddingTop: =0
                                           Size: =13
                                           Text: ="Catégorie"
                                           VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
                                     - galFiltreCategorie:
                                         Control: Gallery@2.15.0
                                         Variant: Vertical
@@ -529,31 +603,36 @@ Screens:
                                           WrapCount: =If(fxMobile, 2, 6)
                                         Children:
                                           - btnFiltreCategorie:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AccessibleLabel: =ThisItem.Value & If(ThisItem.Value = fxCategorieActive, ", sélectionné", "")
-                                                Appearance: =If(ThisItem.Value = fxCategorieActive, 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                Appearance: =If(ThisItem.Value = fxCategorieActive, ButtonAppearance.Primary, ButtonAppearance.Outline)
                                                 BasePaletteColor: =fxT.Accent
                                                 BorderColor: =If(ThisItem.Value = fxCategorieActive, fxT.Accent, fxT.Bordure)
-                                                BorderRadius: =16
-                                                FontColor: =If(ThisItem.Value = fxCategorieActive, fxT.Blanc, fxT.Texte)
-                                                FontSize: =13
+                                                BorderThickness: =1
+                                                Color: =If(ThisItem.Value = fxCategorieActive, fxT.Blanc, fxT.Texte)
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =32
                                                 OnSelect: =Set(varFiltreCategorie, ThisItem.Value)
+                                                RadiusBottomLeft: =16
+                                                RadiusBottomRight: =16
+                                                RadiusTopLeft: =16
+                                                RadiusTopRight: =16
+                                                Size: =13
                                                 Text: =ThisItem.Value
                                                 Width: =Parent.TemplateWidth - 6
                                                 X: =0
                                                 Y: =3
                                     - btnVider:
-                                        Control: Button@0.0.45
+                                        Control: ModernButton@1.0.0
                                         Properties:
                                           AlignInContainer: =AlignInContainer.Start
-                                          Appearance: ='ButtonCanvas.Appearance'.Outline
+                                          Appearance: =ButtonAppearance.Outline
                                           BasePaletteColor: =fxT.Accent
                                           BorderColor: =fxT.Bordure
-                                          BorderRadius: =8
-                                          FontColor: =fxT.Texte
-                                          FontSize: =13
+                                          BorderThickness: =1
+                                          Color: =fxT.Texte
+                                          FontWeight: =FontWeight.Semibold
                                           Height: =32
                                           Icon: ="ArrowReset"
                                           LayoutMinHeight: =0
@@ -565,17 +644,27 @@ Screens:
                                             Set(varMesTickets, false);
                                             Set(varEnRetard, false);
                                             Reset(inpRecherche)
+                                          RadiusBottomLeft: =8
+                                          RadiusBottomRight: =8
+                                          RadiusTopLeft: =8
+                                          RadiusTopRight: =8
+                                          Size: =13
                                           Text: ="Réinitialiser les filtres"
                                           Width: =190
                               - txtAucunTicket:
-                                  Control: Text@0.0.51
+                                  Control: ModernText@1.0.0
                                   Properties:
-                                    Align: ='TextCanvas.Align'.Center
+                                    Align: =Align.Center
                                     AlignInContainer: =AlignInContainer.Stretch
-                                    FontColor: =fxT.Discret
+                                    Color: =fxT.Discret
                                     Height: =48
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    PaddingTop: =0
+                                    Size: =14
                                     Text: ="Aucun ticket ne correspond à votre recherche."
                                     VerticalAlign: =VerticalAlign.Middle
                                     Visible: =galTickets.AllItemsCount = 0
@@ -590,7 +679,7 @@ Screens:
                                       =Sort(
                                           Filter(
                                               colTickets,
-                                              (IsBlank(inpRecherche.Value) || StartsWith(Titre, inpRecherche.Value) || StartsWith(Numero, inpRecherche.Value)) &&
+                                              (IsBlank(inpRecherche.Text) || StartsWith(Titre, inpRecherche.Text) || StartsWith(Numero, inpRecherche.Text)) &&
                                               (fxStatutActif = "Tous" || Statut.Value = fxStatutActif) &&
                                               (fxPrioriteActive = "Toutes" || Priorite.Value = fxPrioriteActive) &&
                                               (fxCategorieActive = "Toutes" || Categorie.Value = fxCategorieActive) &&
@@ -645,52 +734,68 @@ Screens:
                                                 RadiusTopRight: =0
                                               Children:
                                                 - txtLigneTitre:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Texte
+                                                      Color: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =If(fxMobile, 14, 15)
                                                       Text: =ThisItem.Titre
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                       Wrap: =false
                                                 - txtLigneInfos:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Stretch
-                                                      FontColor: =fxT.Discret
+                                                      Color: =fxT.Discret
                                                       Height: =20
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: =ThisItem.Numero & If(fxMobile, "", "  |  " & ThisItem.Demandeur) & "  |  " & Text(ThisItem.DateCreation, "dd/mm/yyyy")
                                                       VerticalAlign: =VerticalAlign.Middle
                                                       Wrap: =false
                                           - txtLigneRetard:
-                                              Control: Text@0.0.51
+                                              Control: ModernText@1.0.0
                                               Properties:
                                                 AlignInContainer: =AlignInContainer.Center
-                                                FontColor: =fxT.Alerte
+                                                Color: =fxT.Alerte
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =24
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
+                                                PaddingBottom: =0
+                                                PaddingLeft: =0
+                                                PaddingRight: =0
+                                                PaddingTop: =0
                                                 Size: =12
                                                 Text: ="En retard"
                                                 VerticalAlign: =VerticalAlign.Middle
                                                 Visible: =!fxMobile && !IsBlank(ThisItem.DateSouhaitee) && ThisItem.DateSouhaitee < Today() && ThisItem.Statut.Value <> "Résolu" && ThisItem.Statut.Value <> "Fermé"
-                                                Weight: ='TextCanvas.Weight'.Semibold
                                                 Width: =68
                                           - txtLigneCategorie:
-                                              Control: Text@0.0.51
+                                              Control: ModernText@1.0.0
                                               Properties:
                                                 AlignInContainer: =AlignInContainer.Center
-                                                FontColor: =fxT.Discret
+                                                Color: =fxT.Discret
                                                 Height: =24
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
+                                                PaddingBottom: =0
+                                                PaddingLeft: =0
+                                                PaddingRight: =0
+                                                PaddingTop: =0
                                                 Size: =13
                                                 Text: =ThisItem.Categorie.Value
                                                 VerticalAlign: =VerticalAlign.Middle
@@ -739,18 +844,22 @@ Screens:
                                                       RadiusTopRight: =4
                                                       Width: =8
                                                 - txtPastillePriorite:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Center
+                                                      Color: =fxT.Texte
                                                       FillPortions: =1
-                                                      FontColor: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: =ThisItem.Priorite.Value
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                       Wrap: =false
                                           - conPastilleStatut:
                                               Control: GroupContainer@1.4.0
@@ -793,47 +902,63 @@ Screens:
                                                       RadiusTopRight: =4
                                                       Width: =8
                                                 - txtPastilleStatut:
-                                                    Control: Text@0.0.51
+                                                    Control: ModernText@1.0.0
                                                     Properties:
                                                       AlignInContainer: =AlignInContainer.Center
+                                                      Color: =fxT.Texte
                                                       FillPortions: =1
-                                                      FontColor: =fxT.Texte
+                                                      FontWeight: =FontWeight.Semibold
                                                       Height: =24
                                                       LayoutMinHeight: =0
                                                       LayoutMinWidth: =0
+                                                      PaddingBottom: =0
+                                                      PaddingLeft: =0
+                                                      PaddingRight: =0
+                                                      PaddingTop: =0
                                                       Size: =12
                                                       Text: =ThisItem.Statut.Value
                                                       VerticalAlign: =VerticalAlign.Middle
-                                                      Weight: ='TextCanvas.Weight'.Semibold
                                                       Wrap: =false
                                           - btnLigneFleche:
-                                              Control: Button@0.0.45
+                                              Control: ModernButton@1.0.0
                                               Properties:
                                                 AccessibleLabel: ="Ouvrir le ticket " & ThisItem.Numero
                                                 AlignInContainer: =AlignInContainer.Center
-                                                Appearance: ='ButtonCanvas.Appearance'.Transparent
+                                                Appearance: =ButtonAppearance.Transparent
                                                 BasePaletteColor: =fxT.Accent
-                                                BorderRadius: =8
-                                                FontColor: =fxT.Discret
+                                                BorderThickness: =0
+                                                Color: =fxT.Discret
+                                                FontWeight: =FontWeight.Semibold
                                                 Height: =32
                                                 Icon: ="ChevronRight"
-                                                Layout: ='ButtonCanvas.Layout'.IconOnly
+                                                Layout: =ButtonLayout.IconOnly
                                                 LayoutMinHeight: =0
                                                 LayoutMinWidth: =0
                                                 OnSelect: =Select(btnLigneOuvrir)
+                                                RadiusBottomLeft: =8
+                                                RadiusBottomRight: =8
+                                                RadiusTopLeft: =8
+                                                RadiusTopRight: =8
+                                                Size: =14
                                                 Text: ="Ouvrir"
                                                 Visible: =!fxMobile
                                                 Width: =32
                                     - btnLigneOuvrir:
-                                        Control: Button@0.0.45
+                                        Control: ModernButton@1.0.0
                                         Properties:
                                           AccessibleLabel: ="Ouvrir le ticket " & ThisItem.Numero & " " & ThisItem.Titre
-                                          Appearance: ='ButtonCanvas.Appearance'.Transparent
-                                          BorderRadius: =8
+                                          Appearance: =ButtonAppearance.Transparent
+                                          BorderThickness: =0
+                                          FontWeight: =FontWeight.Semibold
                                           Height: =Parent.TemplateHeight
                                           OnSelect: |-
                                             =Set(varTicket, ThisItem);
                                             Navigate(scrDetail, ScreenTransition.None)
+                                          RadiusBottomLeft: =8
+                                          RadiusBottomRight: =8
+                                          RadiusTopLeft: =8
+                                          RadiusTopRight: =8
+                                          Size: =14
                                           Text: =""
                                           Width: =Parent.TemplateWidth
             - conBasListe:
@@ -861,50 +986,65 @@ Screens:
                   Visible: =fxMobile
                 Children:
                   - btnBasTableauListe:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        Appearance: =ButtonAppearance.Transparent
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Texte
                         FillPortions: =1
-                        FontColor: =fxT.Texte
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
-                        Icon: ="DataPie"
+                        Icon: ="Home"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Accueil"
                   - btnBasTicketsListe:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Primary
+                        Appearance: =ButtonAppearance.Primary
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Blanc
                         FillPortions: =1
-                        FontColor: =fxT.Blanc
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
                         Icon: ="AppsListDetail"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Tickets"
                   - btnBasNouveauListe:
-                      Control: Button@0.0.45
+                      Control: ModernButton@1.0.0
                       Properties:
                         AlignInContainer: =AlignInContainer.Center
-                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        Appearance: =ButtonAppearance.Transparent
                         BasePaletteColor: =fxT.Accent
-                        BorderRadius: =8
+                        BorderThickness: =0
+                        Color: =fxT.Texte
                         FillPortions: =1
-                        FontColor: =fxT.Texte
-                        FontSize: =12
+                        FontWeight: =FontWeight.Semibold
                         Height: =40
                         Icon: ="Add"
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
                         OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                        Size: =12
                         Text: ="Nouveau"

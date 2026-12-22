@@ -11,6 +11,7 @@ App:
 
       // ---------- Affichage responsive et mode sombre ----------
       fxMobile = App.Width < 800;
+      // Pour démarrer en mode sombre : remplacez false par true
       fxSombre = Coalesce(varSombre, false);
       fxT = If(
           fxSombre,
@@ -67,11 +68,7 @@ App:
       fxMoisAffiche = Coalesce(varMois, Date(Year(Today()), Month(Today()), 1));
       fxPremierJour = DateAdd(fxMoisAffiche, 1 - Weekday(fxMoisAffiche, StartOfWeek.Monday), TimeUnit.Days);
     OnStart: |-
-      =// Préférence d'affichage mémorisée sur l'appareil (à conserver)
-      LoadData(colPreferences, "GestionTickets-Preferences", true);
-      Set(varSombre, Coalesce(First(colPreferences).Sombre, false));
-
-      // ===== DONNEES D'EXEMPLE : supprimez tout ce qui suit lorsque votre liste est connectée =====
+      =// ===== DONNEES D'EXEMPLE : supprimez toute cette formule lorsque votre liste est connectée =====
       ClearCollect(
           colTickets,
           ForAll(

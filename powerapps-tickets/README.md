@@ -8,7 +8,7 @@
 - **Tickets** : recherche, statut, « Mes tickets », « En retard », filtres par priorité et catégorie.
 - **Nouveau ticket** : champs obligatoires signalés, calendrier intégré.
 - **Détail** : statut, priorité et commentaire de suivi.
-- **Mode sombre** : bouton dans le menu (en haut sur mobile), mémorisé sur l'appareil.
+- **Mode sombre** : bouton dans le menu (en haut sur mobile). L'application démarre en mode clair ; pour démarrer en sombre, voir `fxSombre` dans **App > Formulas**.
 
 ## Ouvrir l'application
 
@@ -37,7 +37,7 @@ Les noms sont sans accent ni espace. Si votre site est en anglais, la colonne `T
 
 ## Relier la liste
 
-1. **App > OnStart** : supprimez tout ce qui suit la ligne `DONNEES D'EXEMPLE`. Gardez les lignes du dessus (mode sombre).
+1. **App > OnStart** : supprimez toute la formule (données d'exemple).
 2. **Données > Ajouter des données > SharePoint** : choisissez le site puis la liste.
 3. **Rechercher** (menu de gauche) : remplacez `colTickets` par le nom de votre liste dans toute l'application
    (entre apostrophes s'il contient un espace : `'Mes tickets'`).
