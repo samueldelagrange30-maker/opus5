@@ -1,7 +1,14 @@
 # Gestion des tickets (Power Apps)
 
-`GestionTickets.msapp` : application canevas responsive (PC et mobile), 3 écrans, contrôles modernes Fluent.
-La liste utilise la Galerie standard : c'est le seul contrôle classique.
+`GestionTickets.msapp` : application canevas responsive (PC et mobile) en contrôles modernes Fluent
+(les listes utilisent la Galerie standard, qui n'a pas d'équivalent moderne).
+
+- **Tableau de bord** : 4 indicateurs, tickets créés par jour, répartition par statut, par catégorie, et tickets ouverts par priorité.
+  Un clic sur un statut ou une barre horizontale ouvre la liste filtrée.
+- **Tickets** : recherche, statut, « Mes tickets », « En retard », filtres par priorité et catégorie.
+- **Nouveau ticket** : champs obligatoires signalés, calendrier intégré.
+- **Détail** : statut, priorité et commentaire de suivi.
+- **Mode sombre** : bouton dans le menu (en haut sur mobile), mémorisé sur l'appareil.
 
 ## Ouvrir l'application
 
@@ -30,15 +37,16 @@ Les noms sont sans accent ni espace. Si votre site est en anglais, la colonne `T
 
 ## Relier la liste
 
-1. **App > OnStart** : effacez toute la formule (données d'exemple).
+1. **App > OnStart** : supprimez tout ce qui suit la ligne `DONNEES D'EXEMPLE`. Gardez les lignes du dessus (mode sombre).
 2. **Données > Ajouter des données > SharePoint** : choisissez le site puis la liste.
 3. **Rechercher** (menu de gauche) : remplacez `colTickets` par le nom de votre liste dans toute l'application
    (entre apostrophes s'il contient un espace : `'Mes tickets'`).
 
-Les choix affichés sont dans **App > Formulas** (`fxStatuts`, `fxPriorites`, `fxCategories`).
+Les choix affichés sont dans **App > Formulas** : `fxStatuts`, `fxPriorites`, `fxCategories` et leurs équivalents `fxFiltre...`.
+Les couleurs des deux modes y sont aussi (`fxT`, `fxCouleurs`). La répartition par statut affiche 5 statuts au maximum.
 
-Limite : les compteurs du haut (`CountIf`, `CountRows`) ne sont pas délégués à SharePoint ; au-delà de 500 tickets
-(2 000 au maximum dans les paramètres), ils deviennent approximatifs.
+Limite : les indicateurs et graphiques ne sont pas délégués à SharePoint ; au-delà de 500 tickets
+(2 000 au maximum dans les paramètres), ils ne portent que sur une partie de la liste.
 
 ## Modifier les sources
 
@@ -48,4 +56,4 @@ Limite : les compteurs du haut (`CountIf`, `CountRows`) ne sont pas délégués 
 pac canvas pack --sources source --msapp GestionTickets.msapp --layout SourceCode --overwrite
 ```
 
-`outils/generer_ecrans.py` régénère les trois écrans YAML.
+`outils/generer_ecrans.py` régénère les quatre écrans YAML.

@@ -1,5 +1,6 @@
 EditorState:
   ScreensOrder:
+    - scrTableau
     - scrTickets
     - scrNouveau
     - scrDetail

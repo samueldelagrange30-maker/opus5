@@ -1,11 +1,11 @@
 Screens:
   scrDetail:
     Properties:
-      Fill: =fxFond
-      LoadingSpinnerColor: =App.Theme.Colors.Primary
+      Fill: =fxT.Fond
+      LoadingSpinnerColor: =fxT.Serie
       OnVisible: |-
-        =Reset(ddDetailStatut);
-        Reset(ddDetailPriorite);
+        =Set(varStatutChoisi, varTicket.Statut.Value);
+        Set(varPrioriteChoisie, varTicket.Priorite.Value);
         Reset(inpCommentaire)
     Children:
       - conRacineDetail:
@@ -24,54 +24,6 @@ Screens:
             RadiusTopRight: =0
             Width: =Parent.Width
           Children:
-            - conEnteteDetail:
-                Control: GroupContainer@1.4.0
-                Variant: AutoLayout
-                Properties:
-                  AlignInContainer: =AlignInContainer.Stretch
-                  DropShadow: =DropShadow.None
-                  Fill: =App.Theme.Colors.Primary
-                  FillPortions: =0
-                  Height: =64
-                  LayoutAlignItems: =LayoutAlignItems.Center
-                  LayoutDirection: =LayoutDirection.Horizontal
-                  LayoutGap: =12
-                  LayoutMinHeight: =0
-                  LayoutMinWidth: =0
-                  PaddingLeft: =If(fxMobile, 16, 24)
-                  PaddingRight: =If(fxMobile, 16, 24)
-                  RadiusBottomLeft: =0
-                  RadiusBottomRight: =0
-                  RadiusTopLeft: =0
-                  RadiusTopRight: =0
-                Children:
-                  - btnRetourDetail:
-                      Control: Button@0.0.45
-                      Properties:
-                        AccessibleLabel: ="Retour à la liste des tickets"
-                        Appearance: ='ButtonCanvas.Appearance'.Transparent
-                        FontColor: =Color.White
-                        Height: =36
-                        Icon: ="ArrowLeft"
-                        Layout: ='ButtonCanvas.Layout'.IconOnly
-                        LayoutMinHeight: =0
-                        LayoutMinWidth: =0
-                        OnSelect: =Navigate(scrTickets, ScreenTransition.UnCoverRight)
-                        Text: ="Retour"
-                        Width: =40
-                  - txtTitreDetail:
-                      Control: Text@0.0.51
-                      Properties:
-                        FillPortions: =1
-                        FontColor: =Color.White
-                        Height: =32
-                        LayoutMinHeight: =0
-                        LayoutMinWidth: =0
-                        Size: =If(fxMobile, 16, 20)
-                        Text: ="Ticket " & varTicket.Numero
-                        VerticalAlign: =VerticalAlign.Middle
-                        Weight: ='TextCanvas.Weight'.Semibold
-                        Wrap: =false
             - conCorpsDetail:
                 Control: GroupContainer@1.4.0
                 Variant: AutoLayout
@@ -79,465 +31,891 @@ Screens:
                   AlignInContainer: =AlignInContainer.Stretch
                   DropShadow: =DropShadow.None
                   FillPortions: =1
-                  LayoutAlignItems: =LayoutAlignItems.Center
-                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  LayoutDirection: =LayoutDirection.Horizontal
                   LayoutMinHeight: =0
                   LayoutMinWidth: =0
-                  LayoutOverflowY: =LayoutOverflow.Scroll
-                  PaddingBottom: =If(fxMobile, 16, 24)
-                  PaddingTop: =If(fxMobile, 16, 24)
                   RadiusBottomLeft: =0
                   RadiusBottomRight: =0
                   RadiusTopLeft: =0
                   RadiusTopRight: =0
                 Children:
-                  - conCarteDetail:
+                  - conMenuDetail:
                       Control: GroupContainer@1.4.0
                       Variant: AutoLayout
                       Properties:
-                        AlignInContainer: =AlignInContainer.Center
-                        BorderColor: =fxBordure
+                        AlignInContainer: =AlignInContainer.Stretch
+                        BorderColor: =fxT.Bordure
                         BorderThickness: =1
                         DropShadow: =DropShadow.None
-                        Fill: =Color.White
+                        Fill: =fxT.Surface
                         FillPortions: =0
-                        Height: =If(fxMobile, 906, 672)
                         LayoutAlignItems: =LayoutAlignItems.Stretch
                         LayoutDirection: =LayoutDirection.Vertical
-                        LayoutGap: =16
+                        LayoutGap: =6
                         LayoutMinHeight: =0
                         LayoutMinWidth: =0
-                        PaddingBottom: =If(fxMobile, 16, 28)
-                        PaddingLeft: =If(fxMobile, 16, 28)
-                        PaddingRight: =If(fxMobile, 16, 28)
-                        PaddingTop: =If(fxMobile, 16, 28)
-                        RadiusBottomLeft: =14
-                        RadiusBottomRight: =14
-                        RadiusTopLeft: =14
-                        RadiusTopRight: =14
-                        Width: =Min(760, Parent.Width - If(fxMobile, 32, 48))
+                        PaddingBottom: =16
+                        PaddingLeft: =16
+                        PaddingRight: =16
+                        PaddingTop: =16
+                        RadiusBottomLeft: =0
+                        RadiusBottomRight: =0
+                        RadiusTopLeft: =0
+                        RadiusTopRight: =0
+                        Visible: =!fxMobile
+                        Width: =220
                       Children:
-                        - txtDetailTitre:
+                        - txtMarqueDetail:
                             Control: Text@0.0.51
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              Height: =If(fxMobile, 52, 34)
+                              FontColor: =fxT.Texte
+                              Height: =32
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              Size: =If(fxMobile, 18, 22)
-                              Text: =varTicket.Titre
+                              PaddingLeft: =8
+                              Size: =20
+                              Text: ="Support"
                               VerticalAlign: =VerticalAlign.Middle
-                              Weight: ='TextCanvas.Weight'.Semibold
-                        - conPaireInfos1:
-                            Control: GroupContainer@1.4.0
-                            Variant: AutoLayout
+                              Weight: ='TextCanvas.Weight'.Bold
+                        - txtMarqueAideDetail:
+                            Control: Text@0.0.51
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              DropShadow: =DropShadow.None
-                              FillPortions: =0
-                              Height: =If(fxMobile, 144, 64)
-                              LayoutAlignItems: =LayoutAlignItems.Stretch
-                              LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
-                              LayoutGap: =16
+                              FontColor: =fxT.Discret
+                              Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              RadiusBottomLeft: =0
-                              RadiusBottomRight: =0
-                              RadiusTopLeft: =0
-                              RadiusTopRight: =0
-                            Children:
-                              - conChampDetailDemandeur:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailDemandeur:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Demandeur"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - txtDetailDemandeur:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxGris
-                                          Height: =36
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Text: =varTicket.Demandeur
-                                          VerticalAlign: =VerticalAlign.Top
-                              - conChampDetailCategorie:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailCategorie:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Catégorie"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - txtDetailCategorie:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxGris
-                                          Height: =36
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Text: =varTicket.Categorie.Value
-                                          VerticalAlign: =VerticalAlign.Top
-                        - conPaireInfos2:
-                            Control: GroupContainer@1.4.0
-                            Variant: AutoLayout
+                              PaddingLeft: =8
+                              Size: =12
+                              Text: ="Gestion des tickets"
+                              VerticalAlign: =VerticalAlign.Top
+                        - btnMenuTableauDetail:
+                            Control: Button@0.0.45
                             Properties:
+                              Align: =Align.Left
                               AlignInContainer: =AlignInContainer.Stretch
-                              DropShadow: =DropShadow.None
-                              FillPortions: =0
-                              Height: =If(fxMobile, 144, 64)
-                              LayoutAlignItems: =LayoutAlignItems.Stretch
-                              LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
-                              LayoutGap: =16
+                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              BasePaletteColor: =fxT.Accent
+                              BorderRadius: =8
+                              FontColor: =fxT.Texte
+                              Height: =40
+                              Icon: ="DataPie"
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              RadiusBottomLeft: =0
-                              RadiusBottomRight: =0
-                              RadiusTopLeft: =0
-                              RadiusTopRight: =0
-                            Children:
-                              - conChampDetailCreation:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailCreation:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Créé le"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - txtDetailCreation:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxGris
-                                          Height: =36
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Text: =Text(varTicket.DateCreation, "dd/mm/yyyy hh:mm")
-                                          VerticalAlign: =VerticalAlign.Top
-                              - conChampDetailSouhaitee:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailSouhaitee:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Résolution souhaitée le"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - txtDetailSouhaitee:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          FontColor: =fxGris
-                                          Height: =36
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Text: =If(IsBlank(varTicket.DateSouhaitee), "Non précisée", Text(varTicket.DateSouhaitee, "dd/mm/yyyy"))
-                                          VerticalAlign: =VerticalAlign.Top
-                        - conChampDetailDescription:
+                              OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                              Text: ="Tableau de bord"
+                        - btnMenuTicketsDetail:
+                            Control: Button@0.0.45
+                            Properties:
+                              Align: =Align.Left
+                              AlignInContainer: =AlignInContainer.Stretch
+                              Appearance: ='ButtonCanvas.Appearance'.Primary
+                              BasePaletteColor: =fxT.Accent
+                              BorderRadius: =8
+                              FontColor: =fxT.Blanc
+                              Height: =40
+                              Icon: ="AppsListDetail"
+                              LayoutMinHeight: =0
+                              LayoutMinWidth: =0
+                              OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                              Text: ="Tickets"
+                        - btnMenuNouveauDetail:
+                            Control: Button@0.0.45
+                            Properties:
+                              Align: =Align.Left
+                              AlignInContainer: =AlignInContainer.Stretch
+                              Appearance: ='ButtonCanvas.Appearance'.Transparent
+                              BasePaletteColor: =fxT.Accent
+                              BorderRadius: =8
+                              FontColor: =fxT.Texte
+                              Height: =40
+                              Icon: ="Add"
+                              LayoutMinHeight: =0
+                              LayoutMinWidth: =0
+                              OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                              Text: ="Nouveau ticket"
+                        - conMenuVideDetail:
                             Control: GroupContainer@1.4.0
                             Variant: AutoLayout
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
                               DropShadow: =DropShadow.None
-                              FillPortions: =0
-                              Height: =128
+                              FillPortions: =1
                               LayoutAlignItems: =LayoutAlignItems.Stretch
                               LayoutDirection: =LayoutDirection.Vertical
-                              LayoutGap: =4
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
                               RadiusBottomLeft: =0
                               RadiusBottomRight: =0
                               RadiusTopLeft: =0
                               RadiusTopRight: =0
-                            Children:
-                              - lblChampDetailDescription:
-                                  Control: Text@0.0.51
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    Height: =22
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    Size: =13
-                                    Text: ="Description"
-                                    VerticalAlign: =VerticalAlign.Middle
-                                    Weight: ='TextCanvas.Weight'.Semibold
-                              - inpDetailDescription:
-                                  Control: TextInput@0.0.54
-                                  Properties:
-                                    AccessibleLabel: ="Description du ticket"
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DisplayMode: =DisplayMode.View
-                                    Height: =100
-                                    Mode: ='TextInputCanvas.Mode'.Multiline
-                                    Value: =varTicket.Description
-                        - conPaireStatutPriorite:
-                            Control: GroupContainer@1.4.0
-                            Variant: AutoLayout
+                        - btnSombreDetail:
+                            Control: Button@0.0.45
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              DropShadow: =DropShadow.None
-                              FillPortions: =0
-                              Height: =If(fxMobile, 144, 64)
-                              LayoutAlignItems: =LayoutAlignItems.Stretch
-                              LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
-                              LayoutGap: =16
+                              Appearance: ='ButtonCanvas.Appearance'.Outline
+                              BasePaletteColor: =fxT.Accent
+                              BorderColor: =fxT.Bordure
+                              BorderRadius: =8
+                              FontColor: =fxT.Texte
+                              Height: =36
+                              Icon: =If(fxSombre, "WeatherSunny", "WeatherMoon")
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              RadiusBottomLeft: =0
-                              RadiusBottomRight: =0
-                              RadiusTopLeft: =0
-                              RadiusTopRight: =0
-                            Children:
-                              - conChampDetailStatut:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailStatut:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Statut"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - ddDetailStatut:
-                                        Control: DropDown@0.0.45
-                                        Properties:
-                                          AccessibleLabel: ="Statut"
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          DefaultSelectedItems: =[varTicket.Statut.Value]
-                                          Height: =36
-                                          Items: =fxStatuts
-                              - conChampDetailPriorite:
-                                  Control: GroupContainer@1.4.0
-                                  Variant: AutoLayout
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    DropShadow: =DropShadow.None
-                                    FillPortions: =1
-                                    Height: =64
-                                    LayoutAlignItems: =LayoutAlignItems.Stretch
-                                    LayoutDirection: =LayoutDirection.Vertical
-                                    LayoutGap: =4
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    RadiusBottomLeft: =0
-                                    RadiusBottomRight: =0
-                                    RadiusTopLeft: =0
-                                    RadiusTopRight: =0
-                                  Children:
-                                    - lblChampDetailPriorite:
-                                        Control: Text@0.0.51
-                                        Properties:
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          Height: =22
-                                          LayoutMinHeight: =0
-                                          LayoutMinWidth: =0
-                                          Size: =13
-                                          Text: ="Priorité"
-                                          VerticalAlign: =VerticalAlign.Middle
-                                          Weight: ='TextCanvas.Weight'.Semibold
-                                    - ddDetailPriorite:
-                                        Control: DropDown@0.0.45
-                                        Properties:
-                                          AccessibleLabel: ="Priorité"
-                                          AlignInContainer: =AlignInContainer.Stretch
-                                          DefaultSelectedItems: =[varTicket.Priorite.Value]
-                                          Height: =36
-                                          Items: =fxPriorites
-                        - conChampCommentaire:
-                            Control: GroupContainer@1.4.0
-                            Variant: AutoLayout
+                              OnSelect: |-
+                                =Set(varSombre, !fxSombre);
+                                ClearCollect(colPreferences, {Sombre: varSombre});
+                                SaveData(colPreferences, "GestionTickets-Preferences")
+                              Text: =If(fxSombre, "Mode clair", "Mode sombre")
+                        - txtProfilDetail:
+                            Control: Text@0.0.51
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
-                              DropShadow: =DropShadow.None
-                              FillPortions: =0
-                              Height: =118
-                              LayoutAlignItems: =LayoutAlignItems.Stretch
-                              LayoutDirection: =LayoutDirection.Vertical
-                              LayoutGap: =4
+                              FontColor: =fxT.Discret
+                              Height: =28
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
-                              RadiusBottomLeft: =0
-                              RadiusBottomRight: =0
-                              RadiusTopLeft: =0
-                              RadiusTopRight: =0
-                            Children:
-                              - lblChampCommentaire:
-                                  Control: Text@0.0.51
-                                  Properties:
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    Height: =22
-                                    LayoutMinHeight: =0
-                                    LayoutMinWidth: =0
-                                    Size: =13
-                                    Text: ="Commentaire de suivi"
-                                    VerticalAlign: =VerticalAlign.Middle
-                                    Weight: ='TextCanvas.Weight'.Semibold
-                              - inpCommentaire:
-                                  Control: TextInput@0.0.54
-                                  Properties:
-                                    AccessibleLabel: ="Commentaire de suivi"
-                                    AlignInContainer: =AlignInContainer.Stretch
-                                    Height: =90
-                                    Mode: ='TextInputCanvas.Mode'.Multiline
-                                    Placeholder: ="Actions réalisées, solution apportée..."
-                                    Value: =varTicket.Commentaire
-                        - conActionsDetail:
+                              PaddingLeft: =8
+                              Size: =13
+                              Text: =User().FullName
+                              VerticalAlign: =VerticalAlign.Middle
+                              Wrap: =false
+                  - conPrincipalDetail:
+                      Control: GroupContainer@1.4.0
+                      Variant: AutoLayout
+                      Properties:
+                        AlignInContainer: =AlignInContainer.Stretch
+                        DropShadow: =DropShadow.None
+                        FillPortions: =1
+                        LayoutAlignItems: =LayoutAlignItems.Stretch
+                        LayoutDirection: =LayoutDirection.Vertical
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        RadiusBottomLeft: =0
+                        RadiusBottomRight: =0
+                        RadiusTopLeft: =0
+                        RadiusTopRight: =0
+                      Children:
+                        - conEnteteDetail:
                             Control: GroupContainer@1.4.0
                             Variant: AutoLayout
                             Properties:
                               AlignInContainer: =AlignInContainer.Stretch
                               DropShadow: =DropShadow.None
                               FillPortions: =0
-                              Height: =44
+                              Height: =If(fxMobile, 56, 68)
                               LayoutAlignItems: =LayoutAlignItems.Center
                               LayoutDirection: =LayoutDirection.Horizontal
                               LayoutGap: =12
-                              LayoutJustifyContent: =LayoutJustifyContent.End
                               LayoutMinHeight: =0
                               LayoutMinWidth: =0
+                              PaddingLeft: =If(fxMobile, 16, 24)
+                              PaddingRight: =If(fxMobile, 16, 24)
                               RadiusBottomLeft: =0
                               RadiusBottomRight: =0
                               RadiusTopLeft: =0
                               RadiusTopRight: =0
                             Children:
-                              - btnFermerDetail:
+                              - btnRetour:
                                   Control: Button@0.0.45
                                   Properties:
+                                    AccessibleLabel: ="Retour à la liste"
+                                    AlignInContainer: =AlignInContainer.Center
                                     Appearance: ='ButtonCanvas.Appearance'.Outline
+                                    BasePaletteColor: =fxT.Accent
+                                    BorderColor: =fxT.Bordure
+                                    BorderRadius: =8
+                                    FontColor: =fxT.Texte
+                                    Height: =36
+                                    Icon: ="ChevronLeft"
+                                    Layout: =If(fxMobile, 'ButtonCanvas.Layout'.IconOnly, 'ButtonCanvas.Layout'.IconBefore)
+                                    LayoutMinHeight: =0
+                                    LayoutMinWidth: =0
+                                    OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                                    Text: ="Retour"
+                                    Width: =If(fxMobile, 40, 104)
+                              - txtTitreDetail:
+                                  Control: Text@0.0.51
+                                  Properties:
+                                    AlignInContainer: =AlignInContainer.Center
+                                    FillPortions: =1
+                                    FontColor: =fxT.Texte
                                     Height: =36
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
-                                    OnSelect: =Navigate(scrTickets, ScreenTransition.UnCoverRight)
-                                    Text: ="Annuler"
-                                    Width: =120
-                              - btnEnregistrer:
+                                    Size: =If(fxMobile, 14, 24)
+                                    Text: =If(fxMobile, "", "Ticket ") & varTicket.Numero
+                                    VerticalAlign: =VerticalAlign.Middle
+                                    Weight: ='TextCanvas.Weight'.Bold
+                                    Wrap: =false
+                              - btnSombreMobileDetail:
                                   Control: Button@0.0.45
                                   Properties:
-                                    Height: =36
-                                    Icon: ="Save"
+                                    AccessibleLabel: =If(fxSombre, "Passer en mode clair", "Passer en mode sombre")
+                                    AlignInContainer: =AlignInContainer.Center
+                                    Appearance: ='ButtonCanvas.Appearance'.Outline
+                                    BasePaletteColor: =fxT.Accent
+                                    BorderColor: =fxT.Bordure
+                                    BorderRadius: =8
+                                    FontColor: =fxT.Texte
+                                    FontSize: =12
+                                    Height: =32
                                     LayoutMinHeight: =0
                                     LayoutMinWidth: =0
                                     OnSelect: |-
-                                      =IfError(
-                                          Patch(
-                                              colTickets,
-                                              LookUp(colTickets, Numero = varTicket.Numero),
-                                              {
-                                                  Statut: {Value: ddDetailStatut.Selected.Value},
-                                                  Priorite: {Value: ddDetailPriorite.Selected.Value},
-                                                  Commentaire: Trim(inpCommentaire.Value)
-                                              }
-                                          ),
-                                          Notify("Le ticket n'a pas pu être enregistré. " & FirstError.Message, NotificationType.Error),
-                                          Notify("Ticket mis à jour.", NotificationType.Success);
-                                          Navigate(scrTickets, ScreenTransition.UnCoverRight)
-                                      )
-                                    Text: ="Enregistrer"
-                                    Width: =150
+                                      =Set(varSombre, !fxSombre);
+                                      ClearCollect(colPreferences, {Sombre: varSombre});
+                                      SaveData(colPreferences, "GestionTickets-Preferences")
+                                    Text: =If(fxSombre, "Clair", "Sombre")
+                                    Visible: =fxMobile
+                                    Width: =92
+                        - conPageDetail:
+                            Control: GroupContainer@1.4.0
+                            Variant: AutoLayout
+                            Properties:
+                              AlignInContainer: =AlignInContainer.Stretch
+                              DropShadow: =DropShadow.None
+                              FillPortions: =1
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =16
+                              LayoutMinHeight: =0
+                              LayoutMinWidth: =0
+                              LayoutOverflowY: =LayoutOverflow.Scroll
+                              PaddingBottom: =If(fxMobile, 16, 24)
+                              PaddingLeft: =If(fxMobile, 16, 24)
+                              PaddingRight: =If(fxMobile, 16, 24)
+                              PaddingTop: =8
+                              RadiusBottomLeft: =0
+                              RadiusBottomRight: =0
+                              RadiusTopLeft: =0
+                              RadiusTopRight: =0
+                            Children:
+                              - conDetail:
+                                  Control: GroupContainer@1.4.0
+                                  Variant: AutoLayout
+                                  Properties:
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    DropShadow: =DropShadow.None
+                                    FillPortions: =0
+                                    Height: =If(fxMobile, 964, 462)
+                                    LayoutAlignItems: =LayoutAlignItems.Stretch
+                                    LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
+                                    LayoutGap: =16
+                                    LayoutMinHeight: =0
+                                    LayoutMinWidth: =0
+                                    RadiusBottomLeft: =0
+                                    RadiusBottomRight: =0
+                                    RadiusTopLeft: =0
+                                    RadiusTopRight: =0
+                                  Children:
+                                    - conCarteInfos:
+                                        Control: GroupContainer@1.4.0
+                                        Variant: AutoLayout
+                                        Properties:
+                                          AlignInContainer: =AlignInContainer.Stretch
+                                          BorderColor: =fxT.Bordure
+                                          BorderThickness: =1
+                                          DropShadow: =DropShadow.None
+                                          Fill: =fxT.Surface
+                                          FillPortions: =If(fxMobile, 0, 1)
+                                          Height: =If(fxMobile, 456, 404)
+                                          LayoutAlignItems: =LayoutAlignItems.Stretch
+                                          LayoutDirection: =LayoutDirection.Vertical
+                                          LayoutGap: =16
+                                          LayoutMinHeight: =0
+                                          LayoutMinWidth: =0
+                                          PaddingBottom: =If(fxMobile, 16, 20)
+                                          PaddingLeft: =If(fxMobile, 16, 20)
+                                          PaddingRight: =If(fxMobile, 16, 20)
+                                          PaddingTop: =If(fxMobile, 16, 20)
+                                          RadiusBottomLeft: =16
+                                          RadiusBottomRight: =16
+                                          RadiusTopLeft: =16
+                                          RadiusTopRight: =16
+                                        Children:
+                                          - txtDetailTitre:
+                                              Control: Text@0.0.51
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                FontColor: =fxT.Texte
+                                                Height: =If(fxMobile, 52, 34)
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                Size: =If(fxMobile, 18, 20)
+                                                Text: =varTicket.Titre
+                                                VerticalAlign: =VerticalAlign.Middle
+                                                Weight: ='TextCanvas.Weight'.Bold
+                                          - conInfos1:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =If(fxMobile, 96, 42)
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
+                                                LayoutGap: =12
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - conInfoDemandeur:
+                                                    Control: GroupContainer@1.4.0
+                                                    Variant: AutoLayout
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      DropShadow: =DropShadow.None
+                                                      FillPortions: =If(fxMobile, 0, 1)
+                                                      Height: =42
+                                                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                      LayoutDirection: =LayoutDirection.Vertical
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      RadiusBottomLeft: =0
+                                                      RadiusBottomRight: =0
+                                                      RadiusTopLeft: =0
+                                                      RadiusTopRight: =0
+                                                    Children:
+                                                      - lblInfoDemandeur:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Discret
+                                                            Height: =18
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =12
+                                                            Text: ="Demandeur"
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                      - txtInfoDemandeur:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Texte
+                                                            Height: =24
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =14
+                                                            Text: =varTicket.Demandeur
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                            Weight: ='TextCanvas.Weight'.Semibold
+                                                            Wrap: =false
+                                                - conInfoCategorie:
+                                                    Control: GroupContainer@1.4.0
+                                                    Variant: AutoLayout
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      DropShadow: =DropShadow.None
+                                                      FillPortions: =If(fxMobile, 0, 1)
+                                                      Height: =42
+                                                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                      LayoutDirection: =LayoutDirection.Vertical
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      RadiusBottomLeft: =0
+                                                      RadiusBottomRight: =0
+                                                      RadiusTopLeft: =0
+                                                      RadiusTopRight: =0
+                                                    Children:
+                                                      - lblInfoCategorie:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Discret
+                                                            Height: =18
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =12
+                                                            Text: ="Catégorie"
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                      - txtInfoCategorie:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Texte
+                                                            Height: =24
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =14
+                                                            Text: =varTicket.Categorie.Value
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                            Weight: ='TextCanvas.Weight'.Semibold
+                                                            Wrap: =false
+                                          - conInfos2:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =If(fxMobile, 96, 42)
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =If(fxMobile, LayoutDirection.Vertical, LayoutDirection.Horizontal)
+                                                LayoutGap: =12
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - conInfoCreation:
+                                                    Control: GroupContainer@1.4.0
+                                                    Variant: AutoLayout
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      DropShadow: =DropShadow.None
+                                                      FillPortions: =If(fxMobile, 0, 1)
+                                                      Height: =42
+                                                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                      LayoutDirection: =LayoutDirection.Vertical
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      RadiusBottomLeft: =0
+                                                      RadiusBottomRight: =0
+                                                      RadiusTopLeft: =0
+                                                      RadiusTopRight: =0
+                                                    Children:
+                                                      - lblInfoCreation:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Discret
+                                                            Height: =18
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =12
+                                                            Text: ="Créé le"
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                      - txtInfoCreation:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Texte
+                                                            Height: =24
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =14
+                                                            Text: =Text(varTicket.DateCreation, "dd/mm/yyyy hh:mm")
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                            Weight: ='TextCanvas.Weight'.Semibold
+                                                            Wrap: =false
+                                                - conInfoSouhaitee:
+                                                    Control: GroupContainer@1.4.0
+                                                    Variant: AutoLayout
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      DropShadow: =DropShadow.None
+                                                      FillPortions: =If(fxMobile, 0, 1)
+                                                      Height: =42
+                                                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                      LayoutDirection: =LayoutDirection.Vertical
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      RadiusBottomLeft: =0
+                                                      RadiusBottomRight: =0
+                                                      RadiusTopLeft: =0
+                                                      RadiusTopRight: =0
+                                                    Children:
+                                                      - lblInfoSouhaitee:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Discret
+                                                            Height: =18
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =12
+                                                            Text: ="Résolution souhaitée le"
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                      - txtInfoSouhaitee:
+                                                          Control: Text@0.0.51
+                                                          Properties:
+                                                            AlignInContainer: =AlignInContainer.Stretch
+                                                            FontColor: =fxT.Texte
+                                                            Height: =24
+                                                            LayoutMinHeight: =0
+                                                            LayoutMinWidth: =0
+                                                            Size: =14
+                                                            Text: =If(IsBlank(varTicket.DateSouhaitee), "Non précisée", Text(varTicket.DateSouhaitee, "dd/mm/yyyy"))
+                                                            VerticalAlign: =VerticalAlign.Middle
+                                                            Weight: ='TextCanvas.Weight'.Semibold
+                                                            Wrap: =false
+                                          - conDescription:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                Fill: =fxT.Creux
+                                                FillPortions: =0
+                                                Height: =If(fxMobile, 130, 196)
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =LayoutDirection.Vertical
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                LayoutOverflowY: =LayoutOverflow.Scroll
+                                                PaddingBottom: =14
+                                                PaddingLeft: =14
+                                                PaddingRight: =14
+                                                PaddingTop: =14
+                                                RadiusBottomLeft: =12
+                                                RadiusBottomRight: =12
+                                                RadiusTopLeft: =12
+                                                RadiusTopRight: =12
+                                              Children:
+                                                - txtDescription:
+                                                    Control: Text@0.0.51
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      AutoHeight: =true
+                                                      FontColor: =fxT.Texte
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      Size: =14
+                                                      Text: =varTicket.Description
+                                                      VerticalAlign: =VerticalAlign.Top
+                                    - conCarteSuivi:
+                                        Control: GroupContainer@1.4.0
+                                        Variant: AutoLayout
+                                        Properties:
+                                          AlignInContainer: =AlignInContainer.Stretch
+                                          BorderColor: =fxT.Bordure
+                                          BorderThickness: =1
+                                          DropShadow: =DropShadow.None
+                                          Fill: =fxT.Surface
+                                          FillPortions: =If(fxMobile, 0, 1)
+                                          Height: =If(fxMobile, 492, 462)
+                                          LayoutAlignItems: =LayoutAlignItems.Stretch
+                                          LayoutDirection: =LayoutDirection.Vertical
+                                          LayoutGap: =16
+                                          LayoutMinHeight: =0
+                                          LayoutMinWidth: =0
+                                          PaddingBottom: =If(fxMobile, 16, 20)
+                                          PaddingLeft: =If(fxMobile, 16, 20)
+                                          PaddingRight: =If(fxMobile, 16, 20)
+                                          PaddingTop: =If(fxMobile, 16, 20)
+                                          RadiusBottomLeft: =16
+                                          RadiusBottomRight: =16
+                                          RadiusTopLeft: =16
+                                          RadiusTopRight: =16
+                                        Children:
+                                          - txtSuivi:
+                                              Control: Text@0.0.51
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                FontColor: =fxT.Texte
+                                                Height: =26
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                Size: =16
+                                                Text: ="Suivi"
+                                                VerticalAlign: =VerticalAlign.Middle
+                                                Weight: ='TextCanvas.Weight'.Semibold
+                                          - conChampDetailStatut:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =104
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =LayoutDirection.Vertical
+                                                LayoutGap: =4
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - lblChampDetailStatut:
+                                                    Control: Text@0.0.51
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      FontColor: =fxT.Texte
+                                                      Height: =22
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      Size: =13
+                                                      Text: ="Statut"
+                                                      VerticalAlign: =VerticalAlign.Middle
+                                                      Weight: ='TextCanvas.Weight'.Semibold
+                                                - galDetailStatut:
+                                                    Control: Gallery@2.15.0
+                                                    Variant: Vertical
+                                                    Properties:
+                                                      AccessibleLabel: ="Statut"
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      FillPortions: =0
+                                                      Height: =78
+                                                      Items: =fxStatuts
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      ShowScrollbar: =false
+                                                      TemplatePadding: =0
+                                                      TemplateSize: =38
+                                                      WrapCount: =3
+                                                    Children:
+                                                      - btnDetailStatut:
+                                                          Control: Button@0.0.45
+                                                          Properties:
+                                                            AccessibleLabel: =ThisItem.Value & If(ThisItem.Value = varStatutChoisi, ", sélectionné", "")
+                                                            Appearance: =If(ThisItem.Value = varStatutChoisi, 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                            BasePaletteColor: =fxT.Accent
+                                                            BorderColor: =If(ThisItem.Value = varStatutChoisi, fxT.Accent, fxT.Bordure)
+                                                            BorderRadius: =16
+                                                            FontColor: =If(ThisItem.Value = varStatutChoisi, fxT.Blanc, fxT.Texte)
+                                                            FontSize: =13
+                                                            Height: =32
+                                                            OnSelect: =Set(varStatutChoisi, ThisItem.Value)
+                                                            Text: =ThisItem.Value
+                                                            Width: =Parent.TemplateWidth - 6
+                                                            X: =0
+                                                            Y: =3
+                                          - conChampDetailPriorite:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =If(fxMobile, 104, 66)
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =LayoutDirection.Vertical
+                                                LayoutGap: =4
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - lblChampDetailPriorite:
+                                                    Control: Text@0.0.51
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      FontColor: =fxT.Texte
+                                                      Height: =22
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      Size: =13
+                                                      Text: ="Priorité"
+                                                      VerticalAlign: =VerticalAlign.Middle
+                                                      Weight: ='TextCanvas.Weight'.Semibold
+                                                - galDetailPriorite:
+                                                    Control: Gallery@2.15.0
+                                                    Variant: Vertical
+                                                    Properties:
+                                                      AccessibleLabel: ="Priorité"
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      FillPortions: =0
+                                                      Height: =If(fxMobile, 78, 40)
+                                                      Items: =fxPriorites
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      ShowScrollbar: =false
+                                                      TemplatePadding: =0
+                                                      TemplateSize: =38
+                                                      WrapCount: =If(fxMobile, 2, 4)
+                                                    Children:
+                                                      - btnDetailPriorite:
+                                                          Control: Button@0.0.45
+                                                          Properties:
+                                                            AccessibleLabel: =ThisItem.Value & If(ThisItem.Value = varPrioriteChoisie, ", sélectionné", "")
+                                                            Appearance: =If(ThisItem.Value = varPrioriteChoisie, 'ButtonCanvas.Appearance'.Primary, 'ButtonCanvas.Appearance'.Outline)
+                                                            BasePaletteColor: =fxT.Accent
+                                                            BorderColor: =If(ThisItem.Value = varPrioriteChoisie, fxT.Accent, fxT.Bordure)
+                                                            BorderRadius: =16
+                                                            FontColor: =If(ThisItem.Value = varPrioriteChoisie, fxT.Blanc, fxT.Texte)
+                                                            FontSize: =13
+                                                            Height: =32
+                                                            OnSelect: =Set(varPrioriteChoisie, ThisItem.Value)
+                                                            Text: =ThisItem.Value
+                                                            Width: =Parent.TemplateWidth - 6
+                                                            X: =0
+                                                            Y: =3
+                                          - conChampCommentaire:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =116
+                                                LayoutAlignItems: =LayoutAlignItems.Stretch
+                                                LayoutDirection: =LayoutDirection.Vertical
+                                                LayoutGap: =4
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - lblChampCommentaire:
+                                                    Control: Text@0.0.51
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      FontColor: =fxT.Texte
+                                                      Height: =22
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      Size: =13
+                                                      Text: ="Commentaire de suivi"
+                                                      VerticalAlign: =VerticalAlign.Middle
+                                                      Weight: ='TextCanvas.Weight'.Semibold
+                                                - inpCommentaire:
+                                                    Control: TextInput@0.0.54
+                                                    Properties:
+                                                      AccessibleLabel: ="Commentaire de suivi"
+                                                      AlignInContainer: =AlignInContainer.Stretch
+                                                      Fill: =fxT.Creux
+                                                      FontColor: =fxT.Texte
+                                                      Height: =90
+                                                      LayoutMinWidth: =0
+                                                      Mode: ='TextInputCanvas.Mode'.Multiline
+                                                      Placeholder: ="Actions réalisées, solution apportée..."
+                                                      Value: =varTicket.Commentaire
+                                          - conActionsDetail:
+                                              Control: GroupContainer@1.4.0
+                                              Variant: AutoLayout
+                                              Properties:
+                                                AlignInContainer: =AlignInContainer.Stretch
+                                                DropShadow: =DropShadow.None
+                                                FillPortions: =0
+                                                Height: =44
+                                                LayoutAlignItems: =LayoutAlignItems.Center
+                                                LayoutDirection: =LayoutDirection.Horizontal
+                                                LayoutGap: =12
+                                                LayoutJustifyContent: =LayoutJustifyContent.End
+                                                LayoutMinHeight: =0
+                                                LayoutMinWidth: =0
+                                                RadiusBottomLeft: =0
+                                                RadiusBottomRight: =0
+                                                RadiusTopLeft: =0
+                                                RadiusTopRight: =0
+                                              Children:
+                                                - btnFermerDetail:
+                                                    Control: Button@0.0.45
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Center
+                                                      Appearance: ='ButtonCanvas.Appearance'.Outline
+                                                      BasePaletteColor: =fxT.Accent
+                                                      BorderColor: =fxT.Bordure
+                                                      BorderRadius: =8
+                                                      FontColor: =fxT.Texte
+                                                      Height: =40
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                                                      Text: ="Annuler"
+                                                      Width: =110
+                                                - btnEnregistrer:
+                                                    Control: Button@0.0.45
+                                                    Properties:
+                                                      AlignInContainer: =AlignInContainer.Center
+                                                      BasePaletteColor: =fxT.Accent
+                                                      BorderRadius: =8
+                                                      FontColor: =fxT.Blanc
+                                                      Height: =40
+                                                      Icon: ="Checkmark"
+                                                      LayoutMinHeight: =0
+                                                      LayoutMinWidth: =0
+                                                      OnSelect: |-
+                                                        =IfError(
+                                                            Patch(
+                                                                colTickets,
+                                                                LookUp(colTickets, Numero = varTicket.Numero),
+                                                                {
+                                                                    Statut: {Value: varStatutChoisi},
+                                                                    Priorite: {Value: varPrioriteChoisie},
+                                                                    Commentaire: Trim(inpCommentaire.Value)
+                                                                }
+                                                            ),
+                                                            Notify("Le ticket n'a pas pu être enregistré. " & FirstError.Message, NotificationType.Error),
+                                                            Notify("Ticket mis à jour.", NotificationType.Success);
+                                                            Navigate(scrTickets, ScreenTransition.None)
+                                                        )
+                                                      Text: ="Enregistrer"
+                                                      Width: =140
+            - conBasDetail:
+                Control: GroupContainer@1.4.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  BorderColor: =fxT.Bordure
+                  BorderThickness: =1
+                  DropShadow: =DropShadow.None
+                  Fill: =fxT.Surface
+                  FillPortions: =0
+                  Height: =60
+                  LayoutAlignItems: =LayoutAlignItems.Center
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =6
+                  LayoutMinHeight: =0
+                  LayoutMinWidth: =0
+                  PaddingLeft: =8
+                  PaddingRight: =8
+                  RadiusBottomLeft: =0
+                  RadiusBottomRight: =0
+                  RadiusTopLeft: =0
+                  RadiusTopRight: =0
+                  Visible: =fxMobile
+                Children:
+                  - btnBasTableauDetail:
+                      Control: Button@0.0.45
+                      Properties:
+                        AlignInContainer: =AlignInContainer.Center
+                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        BasePaletteColor: =fxT.Accent
+                        BorderRadius: =8
+                        FillPortions: =1
+                        FontColor: =fxT.Texte
+                        FontSize: =12
+                        Height: =40
+                        Icon: ="DataPie"
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        OnSelect: =Navigate(scrTableau, ScreenTransition.None)
+                        Text: ="Accueil"
+                  - btnBasTicketsDetail:
+                      Control: Button@0.0.45
+                      Properties:
+                        AlignInContainer: =AlignInContainer.Center
+                        Appearance: ='ButtonCanvas.Appearance'.Primary
+                        BasePaletteColor: =fxT.Accent
+                        BorderRadius: =8
+                        FillPortions: =1
+                        FontColor: =fxT.Blanc
+                        FontSize: =12
+                        Height: =40
+                        Icon: ="AppsListDetail"
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        OnSelect: =Navigate(scrTickets, ScreenTransition.None)
+                        Text: ="Tickets"
+                  - btnBasNouveauDetail:
+                      Control: Button@0.0.45
+                      Properties:
+                        AlignInContainer: =AlignInContainer.Center
+                        Appearance: ='ButtonCanvas.Appearance'.Transparent
+                        BasePaletteColor: =fxT.Accent
+                        BorderRadius: =8
+                        FillPortions: =1
+                        FontColor: =fxT.Texte
+                        FontSize: =12
+                        Height: =40
+                        Icon: ="Add"
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        OnSelect: =Navigate(scrNouveau, ScreenTransition.None)
+                        Text: ="Nouveau"

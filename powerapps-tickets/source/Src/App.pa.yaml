@@ -3,85 +3,108 @@ App:
     Formulas: |-
       =// ---------- Listes de choix (à garder identiques aux choix de la liste Microsoft Lists) ----------
       fxStatuts = ["Nouveau", "En cours", "En attente", "Résolu", "Fermé"];
-      fxPriorites = ["Basse", "Moyenne", "Haute", "Critique"];
+      fxPriorites = ["Critique", "Haute", "Moyenne", "Basse"];
       fxCategories = ["Matériel", "Logiciel", "Réseau", "Accès et comptes", "Autre"];
-      fxFiltreStatuts = ["Tous les statuts", "Nouveau", "En cours", "En attente", "Résolu", "Fermé"];
-      fxFiltrePriorites = ["Toutes les priorités", "Basse", "Moyenne", "Haute", "Critique"];
+      fxFiltreStatuts = ["Tous", "Nouveau", "En cours", "En attente", "Résolu", "Fermé"];
+      fxFiltrePriorites = ["Toutes", "Critique", "Haute", "Moyenne", "Basse"];
+      fxFiltreCategories = ["Toutes", "Matériel", "Logiciel", "Réseau", "Accès et comptes", "Autre"];
 
-      // ---------- Couleurs des pastilles ----------
-      fxCouleurs = Table(
-          {Nom: "Nouveau", Fond: RGBA(222, 236, 249, 1), Texte: RGBA(0, 90, 158, 1)},
-          {Nom: "En cours", Fond: RGBA(255, 244, 206, 1), Texte: RGBA(122, 77, 5, 1)},
-          {Nom: "En attente", Fond: RGBA(237, 231, 246, 1), Texte: RGBA(81, 45, 168, 1)},
-          {Nom: "Résolu", Fond: RGBA(223, 246, 221, 1), Texte: RGBA(16, 107, 16, 1)},
-          {Nom: "Fermé", Fond: RGBA(237, 235, 233, 1), Texte: RGBA(72, 70, 68, 1)},
-          {Nom: "Basse", Fond: RGBA(237, 235, 233, 1), Texte: RGBA(72, 70, 68, 1)},
-          {Nom: "Moyenne", Fond: RGBA(222, 236, 249, 1), Texte: RGBA(0, 90, 158, 1)},
-          {Nom: "Haute", Fond: RGBA(255, 233, 214, 1), Texte: RGBA(143, 61, 0, 1)},
-          {Nom: "Critique", Fond: RGBA(253, 231, 233, 1), Texte: RGBA(164, 38, 44, 1)}
-      );
-      fxGris = RGBA(97, 97, 97, 1);
-      fxFond = RGBA(245, 246, 250, 1);
-      fxBordure = RGBA(225, 225, 230, 1);
-
-      // ---------- Affichage responsive ----------
+      // ---------- Affichage responsive et mode sombre ----------
       fxMobile = App.Width < 800;
+      fxSombre = Coalesce(varSombre, false);
+      fxT = If(
+          fxSombre,
+          {
+              Fond: RGBA(15, 17, 21, 1), Surface: RGBA(28, 31, 38, 1), Creux: RGBA(42, 46, 56, 1), Bordure: RGBA(52, 57, 69, 1),
+              Texte: RGBA(239, 239, 239, 1), Discret: RGBA(166, 171, 182, 1), Accent: RGBA(35, 112, 205, 1), Serie: RGBA(51, 140, 237, 1),
+              Neutre: RGBA(108, 114, 127, 1), Alerte: RGBA(235, 98, 99, 1), Blanc: RGBA(255, 255, 255, 1)
+          },
+          {
+              Fond: RGBA(245, 247, 251, 1), Surface: RGBA(255, 255, 255, 1), Creux: RGBA(240, 242, 247, 1), Bordure: RGBA(226, 229, 236, 1),
+              Texte: RGBA(25, 25, 25, 1), Discret: RGBA(91, 96, 107, 1), Accent: RGBA(35, 112, 205, 1), Serie: RGBA(37, 125, 224, 1),
+              Neutre: RGBA(150, 155, 166, 1), Alerte: RGBA(196, 43, 45, 1), Blanc: RGBA(255, 255, 255, 1)
+          }
+      );
+      fxCouleurs = Table(
+          {Nom: "Nouveau", Teinte: If(fxSombre, RGBA(51, 140, 237, 1), RGBA(37, 125, 224, 1))},
+          {Nom: "En cours", Teinte: If(fxSombre, RGBA(231, 102, 36, 1), RGBA(244, 114, 48, 1))},
+          {Nom: "En attente", Teinte: If(fxSombre, RGBA(152, 135, 239, 1), RGBA(106, 76, 226, 1))},
+          {Nom: "Résolu", Teinte: If(fxSombre, RGBA(10, 172, 35, 1), RGBA(0, 138, 23, 1))},
+          {Nom: "Fermé", Teinte: fxT.Neutre}
+      );
+
+      // ---------- Filtres actifs ----------
+      fxStatutActif = Coalesce(varFiltreStatut, "Tous");
+      fxPrioriteActive = Coalesce(varFiltrePriorite, "Toutes");
+      fxCategorieActive = Coalesce(varFiltreCategorie, "Toutes");
+      fxNombreFiltres = If(fxStatutActif <> "Tous", 1, 0) + If(fxPrioriteActive <> "Toutes", 1, 0) + If(fxCategorieActive <> "Toutes", 1, 0) + If(Coalesce(varMesTickets, false), 1, 0) + If(Coalesce(varEnRetard, false), 1, 0);
+
+      // ---------- Données des graphiques ----------
+      fxDonnees = ForAll(
+          colTickets As T,
+          {
+              Etat: T.Statut.Value,
+              Urgence: T.Priorite.Value,
+              Famille: T.Categorie.Value,
+              Ouvert: T.Statut.Value <> "Résolu" && T.Statut.Value <> "Fermé",
+              Retard: T.Statut.Value <> "Résolu" && T.Statut.Value <> "Fermé" && !IsBlank(T.DateSouhaitee) && T.DateSouhaitee < Today(),
+              Age: DateDiff(T.DateCreation, Today(), TimeUnit.Days)
+          }
+      );
+      fxTotal = CountRows(fxDonnees);
+      fxOuverts = CountIf(fxDonnees, Ouvert);
+      fxRetards = CountIf(fxDonnees, Retard);
+      fxCritiques = CountIf(fxDonnees, Ouvert && Urgence = "Critique");
+      fxParStatut = ForAll(fxStatuts As S, {Nom: S.Value, Nombre: CountIf(fxDonnees, Etat = S.Value)});
+      fxParCategorie = Sort(ForAll(fxCategories As C, {Nom: C.Value, Nombre: CountIf(fxDonnees, Famille = C.Value)}), Nombre, SortOrder.Descending);
+      fxParPriorite = ForAll(fxPriorites As P, {Nom: P.Value, Nombre: CountIf(fxDonnees, Ouvert && Urgence = P.Value)});
+      fxParJour = ForAll(Sequence(14) As N, {Rang: N.Value, Jour: DateAdd(Today(), N.Value - 14, TimeUnit.Days), Nombre: CountIf(fxDonnees, Age = 14 - N.Value)});
+      fxMaxCategorie = Max(fxParCategorie, Nombre);
+      fxMaxPriorite = Max(fxParPriorite, Nombre);
+      fxMaxJour = Max(fxParJour, Nombre);
+
+      // ---------- Calendrier : lundi de la première semaine affichée ----------
+      fxMoisAffiche = Coalesce(varMois, Date(Year(Today()), Month(Today()), 1));
+      fxPremierJour = DateAdd(fxMoisAffiche, 1 - Weekday(fxMoisAffiche, StartOfWeek.Monday), TimeUnit.Days);
     OnStart: |-
-      =// DONNEES D'EXEMPLE : à supprimer lorsque la liste Microsoft Lists est connectée
+      =// Préférence d'affichage mémorisée sur l'appareil (à conserver)
+      LoadData(colPreferences, "GestionTickets-Preferences", true);
+      Set(varSombre, Coalesce(First(colPreferences).Sombre, false));
+
+      // ===== DONNEES D'EXEMPLE : supprimez tout ce qui suit lorsque votre liste est connectée =====
       ClearCollect(
           colTickets,
-          {
-              Titre: "Mon PC ne démarre plus",
-              Numero: "TK-0001",
-              Description: "Écran noir au démarrage depuis ce matin, le voyant d'alimentation clignote.",
-              Categorie: {Value: "Matériel"},
-              Priorite: {Value: "Haute"},
-              Statut: {Value: "Nouveau"},
-              Demandeur: "Camille Martin",
-              DemandeurEmail: "camille.martin@exemple.fr",
-              DateCreation: DateAdd(Now(), -1, TimeUnit.Hours),
-              DateSouhaitee: DateAdd(Today(), 1, TimeUnit.Days),
-              Commentaire: ""
-          },
-          {
-              Titre: "Accès au dossier Comptabilité",
-              Numero: "TK-0002",
-              Description: "Besoin d'un accès en lecture au dossier partagé Comptabilité.",
-              Categorie: {Value: "Accès et comptes"},
-              Priorite: {Value: "Moyenne"},
-              Statut: {Value: "En cours"},
-              Demandeur: "Alex Bernard",
-              DemandeurEmail: "alex.bernard@exemple.fr",
-              DateCreation: DateAdd(Now(), -1, TimeUnit.Days),
-              DateSouhaitee: DateAdd(Today(), 3, TimeUnit.Days),
-              Commentaire: "Demande transmise au responsable du dossier."
-          },
-          {
-              Titre: "Wifi instable en salle de réunion",
-              Numero: "TK-0003",
-              Description: "Coupures régulières pendant les visioconférences.",
-              Categorie: {Value: "Réseau"},
-              Priorite: {Value: "Critique"},
-              Statut: {Value: "En attente"},
-              Demandeur: "Dominique Petit",
-              DemandeurEmail: "dominique.petit@exemple.fr",
-              DateCreation: DateAdd(Now(), -2, TimeUnit.Days),
-              DateSouhaitee: DateAdd(Today(), 2, TimeUnit.Days),
-              Commentaire: "En attente du remplacement de la borne."
-          },
-          {
-              Titre: "Installation de Visio",
-              Numero: "TK-0004",
-              Description: "Licence validée, installation à faire sur le poste.",
-              Categorie: {Value: "Logiciel"},
-              Priorite: {Value: "Basse"},
-              Statut: {Value: "Résolu"},
-              Demandeur: "Claude Moreau",
-              DemandeurEmail: "claude.moreau@exemple.fr",
-              DateCreation: DateAdd(Now(), -5, TimeUnit.Days),
-              DateSouhaitee: DateAdd(Today(), -1, TimeUnit.Days),
-              Commentaire: "Installé et testé."
-          }
+          ForAll(
+              Table(
+                  {N: 1, T: "Mon PC ne démarre plus", C: "Matériel", P: "Haute", S: "Nouveau", Q: "Camille Martin", J: 0, E: 1, D: "Écran noir au démarrage depuis ce matin, le voyant d'alimentation clignote.", K: ""},
+                  {N: 2, T: "Accès au dossier Comptabilité", C: "Accès et comptes", P: "Moyenne", S: "En cours", Q: "Alex Bernard", J: 1, E: 3, D: "Besoin d'un accès en lecture au dossier partagé Comptabilité.", K: "Demande transmise au responsable du dossier."},
+                  {N: 3, T: "Wifi instable en salle de réunion", C: "Réseau", P: "Critique", S: "En attente", Q: "Dominique Petit", J: 2, E: -1, D: "Coupures régulières pendant les visioconférences.", K: "En attente du remplacement de la borne."},
+                  {N: 4, T: "Installation de Visio", C: "Logiciel", P: "Basse", S: "Résolu", Q: "Claude Moreau", J: 5, E: -1, D: "Licence validée, installation à faire sur le poste.", K: "Installé et testé."},
+                  {N: 5, T: "Imprimante du 2e étage en panne", C: "Matériel", P: "Moyenne", S: "Nouveau", Q: "Camille Martin", J: 0, E: 4, D: "Bourrage papier permanent, même après redémarrage.", K: ""},
+                  {N: 6, T: "Mot de passe expiré", C: "Accès et comptes", P: "Haute", S: "Résolu", Q: "Alex Bernard", J: 3, E: -2, D: "Impossible de me connecter depuis lundi.", K: "Mot de passe réinitialisé."},
+                  {N: 7, T: "Teams ne partage plus l'écran", C: "Logiciel", P: "Haute", S: "En cours", Q: "Maxime Roux", J: 1, E: 1, D: "Le partage d'écran reste noir pour les participants.", K: "Mise à jour en cours de déploiement."},
+                  {N: 8, T: "Demande d'un second écran", C: "Matériel", P: "Basse", S: "En attente", Q: "Claude Moreau", J: 6, E: 7, D: "Second écran 27 pouces pour le poste comptable.", K: "Commande en cours."},
+                  {N: 9, T: "VPN très lent en télétravail", C: "Réseau", P: "Haute", S: "En cours", Q: "Dominique Petit", J: 4, E: -1, D: "Débit très faible chaque après-midi.", K: ""},
+                  {N: 10, T: "Création du compte d'une nouvelle recrue", C: "Accès et comptes", P: "Moyenne", S: "Fermé", Q: "Maxime Roux", J: 11, E: -6, D: "Arrivée prévue lundi, compte et messagerie à créer.", K: "Compte créé."},
+                  {N: 11, T: "Batterie de portable à remplacer", C: "Matériel", P: "Basse", S: "Fermé", Q: "Alex Bernard", J: 12, E: -5, D: "Autonomie inférieure à 30 minutes.", K: "Batterie remplacée."},
+                  {N: 12, T: "Excel se ferme tout seul", C: "Logiciel", P: "Moyenne", S: "Résolu", Q: "Camille Martin", J: 8, E: -4, D: "Fermeture à l'ouverture des fichiers volumineux.", K: "Complément défectueux désactivé."},
+                  {N: 13, T: "Badge d'accès refusé", C: "Autre", P: "Haute", S: "Nouveau", Q: "Maxime Roux", J: 1, E: 2, D: "Le badge n'ouvre plus la porte du parking.", K: ""},
+                  {N: 14, T: "Clavier défectueux", C: "Matériel", P: "Basse", S: "Résolu", Q: "Dominique Petit", J: 9, E: -3, D: "Plusieurs touches ne répondent plus.", K: "Clavier remplacé."}
+              ) As X,
+              {
+                  Titre: X.T,
+                  Numero: "TK-" & Text(X.N, "0000"),
+                  Description: X.D,
+                  Categorie: {Value: X.C},
+                  Priorite: {Value: X.P},
+                  Statut: {Value: X.S},
+                  Demandeur: X.Q,
+                  DemandeurEmail: Lower(Substitute(X.Q, " ", ".")) & "@exemple.fr",
+                  DateCreation: DateAdd(Now(), -X.J, TimeUnit.Days),
+                  DateSouhaitee: DateAdd(Today(), X.E, TimeUnit.Days),
+                  Commentaire: X.K
+              }
+          )
       )
-    StartScreen: =scrTickets
+    StartScreen: =scrTableau
     Theme: =PowerAppsTheme
