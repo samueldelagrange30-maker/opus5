@@ -8,6 +8,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 - Clear the Hoenn League to unlock one run per day and the Kalos League for two. You can reuse the same team.
 - Every five floors you collect rewards and heal. You get 5 Rare Candy on floors 10, 20 and 30, then 5 more every 20 floors.
 - Clearing floor 48 or 49 pays through floor 45. Floor 50 adds 5 Rare Candy and 5 Mega XL Exp. Candy without a battle.
+- The simulation uses opponents for the selected Paris date. It defaults to daytime, auto-switch on and no disabled moves. Changing these settings leaves the historical estimates above unchanged.
 - Floors and clear rates come from v‹sample›. Candy estimates use the historical reward floors and v‹reward› rewards.
 - Singles and Doubles use the same party order. With auto-switch on, the game picks active Pokémon to match the opponents.
 - Opponents change at midnight in Paris. Check the type in the game and generate again after the reset.

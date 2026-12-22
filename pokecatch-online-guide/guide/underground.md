@@ -7,9 +7,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 - When off, excludes 29 RNG-farmed regular Megas. Keeps the 7-form story pool (4 guaranteed per save: 1 of 4 Kanto starters in Ch.86 plus Mawile/Lucario/Tyranitar; other 3 starters require wild drops; max 1 Kanto starter per team) and 6 milestone Megas.
 - Archived estimates from v‹g›, checked on v‹v›. Floors and yields may differ in the current version.
 - Ranked by average last floor cleared. All Shiny Lv.100 R5 with maxed taste and regional bonuses. Ignores daily limits across teams.
+- Replay the selected team for a single trip under current rules, using 1,000 simulations.
 - No max-push data for this filter combination yet. Switch filters to view available teams.
 - Starting at ‹f›F gives the most value per trip: ‹s› shard equivalents.
-- Ranked by solo floors at maxed R5, using Bare R0 when R5 is unavailable. Solo results are not team estimates.
+- Ranked by solo floors at maxed R5, using Bare R0 when R5 is unavailable. To simulate a complete team, choose a daily or push lineup.
 - Daily limits for 1 to 4 bays are ‹n› trips. Extra bays cost ‹c› shards in order. Send three distinct Pokémon per trip, once each per day. Ten trips require 30 Pokémon.
 - Mega and Primal forms share one team slot. Use the numbered slots. The game picks each fighter automatically. Shiny Pokémon use regional Dex bonuses, with Megas using their base region.
 - Supreme Gems come in 9 types for the 8 Legendary Megas. Temporarily removed from the counter; obtained only from 150F+ Supreme Geodes and Tuesday Legendary Mega Raids. Legend fusion is paused; Supreme Geodes use the ‹eq›-shard config reference value (10% Mega Stone rate after Kalos League).
