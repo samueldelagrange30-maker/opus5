@@ -1,6 +1,6 @@
 # Mega Evolution
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > PokeCatch Online Mega Evolution: 50 forms and 84 color slots for 42 stones. Estimate remaining attempts from past misses and check Tuesday bosses, capture requirements, Elite rewards and official suggestions.
 
@@ -9,6 +9,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Beat Elite I for a chance to catch the normal form. If the catch fails, beat Elite I again.
 - Each Elite ‹tier› win gives you ‹balls› throw with a ‹rate› chance to catch the normal form. If it fails, beat Elite ‹retry› again.
 - The 8 Legendary/Primal Megas also use the 1-Legendary slot in Elite modes
+- Sign in and beat the League in both the battle region and the borrowed Pokémon’s home region. Legendary zones and their Elite tiers, Elite Leagues, chapter and Legendary Mega Raids, and Underground trips allow 1 loan per team. Daily Shiny Raids have 4 support slots.
 - Note: In Chapter Mega Raids, Mega Slowbro, Mega Gyarados, Mega Absol, and Mega Abomasnow also play dedicated intro cutscenes on the first encounter of each hourly window.
 - All 50 Megas do not inflate regular or Shiny Dex denominators (Shiny denominators Kanto→Kalos: 146 / 94 / 125 / 91 / 138 / 66).
 - Registering a Shiny Mega credits its base species in that base species’ regional Shiny Dex.
@@ -32,14 +33,14 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
 - Friend Safari rotates one type per day, so Larvitar/Pupitar (Rock/Ground) and Mawile (Steel/Fairy) never spawn on the same day; Houndour only spawns during daytime there, so Houndoominite (Night) cannot drop.
 - Bring Medicham and Banette on foggy nights. Each stone has its own counter. A pending Medichamite pickup does not block Banettite checks.
-- Post-Kalos League · Lv.100 6-slot uncatchable · Offline progress supported
+- After the Kalos League · Lv.100 · 6 slots, up to 1 loan · No capture · Offline progress supported
 - 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
 - In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
 - Windows are client predictions. Only at the specified sites in unlocked raid chapters, natural storms become rain and blizzards become snow outside the window. Other sites are unaffected.
 - Drops start at ‹p› per matching win, with separate counters for normal and shiny.
 - 90 / 10 Missing-Color Fill (Wild, Spots, Coin Pusher, Supreme Geodes):
 - When missing both colors: 90% Normal / 10% Shiny. Owning one guarantees the other next; owning both removes it from the pool. Independent of foe/team shininess.
-- Once you own the normal stone, the boss is always shiny. Only matching wins for a missing color count toward that color’s guarantee.
+- A loss also advances the next boss color roll. Once you own the normal stone, the boss is always Shiny. Only wins against the matching color count toward a missing stone’s guarantee.
 - Wild drops count eligible defeats. Spots count eligible checks. Each source tracks both colors together.
 - Each eligible wild defeat rolls independently, with no pity. Team spots count eligible checks per stone across both colors.
 - Story grants normal stones only; post-League Korrina guarantees shiny Lucarionite; Battle Tower 165F/200F; Rank 5 and Day Care match the Pokémon’s color.
@@ -65,6 +66,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - In Kalos, each available non-legendary Mega adds one family slot. You can keep the base and Mega together. Charizard X and Y add two slots in total.
 - Releasing a non-legendary Mega deletes it and its training. You get back only its matching stone in use. The base Pokémon is lost.
 - Evolving through the stone case removes conflicting Megas from your team.
+- Your Pokémon and borrowed allies share 1 Mega slot. The team can include at most 1 Legendary or Mythical.
 - Rank up at Lv.100. Each rank resets the level to 5. Reaching R5 costs 15 gems in total.
 - Match the current form’s types. Dual types can mix gems. Non-legendary Megas use Uncommon or Rare Gems. The eight Legendary and Primal forms use Supreme Gems.
 - 16 forms use Uncommon Gems and 26 use Rare Gems. Dual types spend the more abundant type first. Fuse three matching gems into one up to Rare. Supreme Gems cannot be fused.
@@ -1327,8 +1329,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Official
 
-- **Version:** 0.6.292
-- **Build:** 34d9d7d808
+- **Version:** 0.6.31
+- **Build:** 3414d6b575
 - **Per Boss:** 12
 - **Label:** Suggested Pokémon
 - **Description:** The ones seen most often in teams that beat this Legendary in Elite.
@@ -3918,10 +3920,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** Kanto Route 2
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 1.138
-- **Hp Mult:** 7.56
-- **Normal Hp:** 25821
-- **Shiny Hp:** 28347
+- **Power:** 0.896
+- **Hp Mult:** 7.4
+- **Normal Hp:** 25274
+- **Shiny Hp:** 27747
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule

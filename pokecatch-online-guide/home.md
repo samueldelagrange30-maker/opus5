@@ -1,6 +1,6 @@
 # PokeCatch Online Guide — Home
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -130,10 +130,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** Kanto Route 2
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 1.138
-- **Hp Mult:** 7.56
-- **Normal Hp:** 25821
-- **Shiny Hp:** 28347
+- **Power:** 0.896
+- **Hp Mult:** 7.4
+- **Normal Hp:** 25274
+- **Shiny Hp:** 27747
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule

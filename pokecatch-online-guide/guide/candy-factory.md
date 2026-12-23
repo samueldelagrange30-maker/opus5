@@ -1,11 +1,14 @@
 # Candy Factory
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
+- The simulation uses the opponent pool after the Kalos League. Earlier in the game, you may face different opponents on the same day.
 - After clearing the Kalos League, two runs with this team yield an estimated ‹rare› Rare Candy, ‹xl› XL Exp. Candy and ‹big› Mega XL Exp. Candy per day.
 - Clear the Hoenn League to unlock one run per day and the Kalos League for two. You can reuse the same team.
+- At a stalemate or the turn limit, your score is the remaining HP of all survivors divided by their total max HP, times the number of survivors divided by six. One survivor at full HP scores 16.67%. You must beat the HP ratio of the opposing team. A tie or loss ends the run and you keep earlier rewards.
+- Electric-type Pokémon on either side cannot be paralyzed. Attacks that can cause paralysis still deal damage based on type matchups.
 - Every five floors you collect rewards and heal. You get 5 Rare Candy on floors 10, 20 and 30, then 5 more every 20 floors.
 - Clearing floor 48 or 49 pays through floor 45. Floor 50 adds 5 Rare Candy and 5 Mega XL Exp. Candy without a battle.
 - The simulation uses opponents for the selected Paris date. It defaults to daytime, auto-switch on and no disabled moves. Changing these settings leaves the historical estimates above unchanged.

@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.292 (build 34d9d7d808). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
@@ -10,6 +10,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - Since v0.6.21, Megas follow their base species in the same region and do not count toward the regional total.
 - Kalos lists Kalos natives and Mega Diancie. The other ‹n› Megas appear in their base species’ regions.
 - When enabled, clicking a portrait directly toggles caught instead of opening the detail modal
+- As on the in-game Pokédex ring, Unown and Vivillon each count once. You can mark each letter and pattern separately.
 - Any form counts toward the Johto Pokédex. To complete the Unown collection, catch all 28 forms separately.
 - A Rainbow Pokéblock rolls one Favorite (+10.0%) and one Disliked stat (−20.0%). Feeding matching blocks gives +10.9% at 1, +14.9% at 6, and +20.0% at 16. Switching flavors takes 10 blocks to start and 25 to cap. Up to two stats can be boosted, for a combined maximum of +20%.
 - Once Kalos is linked, a winter egg from Christmas Gifts can give a Pokémon from the ‹name› family.
@@ -7675,7 +7676,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Height:** 3.2
 - **Weight:** 320
 - **Guide Links:** /guide/world-boss, /guide/underground, /reference/secrets?id=493#col-arceus
-- **Acquisition:** Zh: World boss Open 后, 若 Arceus 已登 battles or Pokédex 已有 History, 可在 Underground 第 25 F 及以上挖墙 or 击败守卫, 有机会获得对应 Types 的 Plates. 在 Arceus 本体的资料卡选择" Give a plate ", 会消耗 Plates 并永久改变 Forms. 每种 Forms 限持有一. · En: Once the World Boss is unlocked, Arceus must have appeared or be in your Pokédex. Dig into walls or defeat guards in the Underground on floor 25 or higher for a chance to find the matching Plate. Choosing Give Plate on base Arceus’s summary consumes the Plate and permanently changes Arceus’s form. You can own only one of each form.
+- **Acquisition:** Zh: World boss Open 后, 若 Arceus 已登 battles or Pokédex 已有 History, 可在 Underground 第 25 F 及以上挖墙 or 击败守卫, 有机会获得对应 Types 的 Plates. 在 Arceus 本体的资料卡 Choose " Give a plate ", 会消耗 Plates 并永久改变 Forms. 每种 Forms 限持有一. · En: Once the World Boss is unlocked, Arceus must have appeared or be in your Pokédex. Dig into walls or defeat guards in the Underground on floor 25 or higher for a chance to find the matching Plate. Choosing Give Plate on base Arceus’s summary consumes the Plate and permanently changes Arceus’s form. You can own only one of each form.
 
 ### #494 Victini
 
