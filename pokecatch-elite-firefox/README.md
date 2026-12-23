@@ -9,6 +9,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
+- détaille un Pokémon **rang par rang** (R1 → R5, et ses niveaux) : stats, meilleure équipe et % de victoire à chaque étape.
 
 Les combats sont simulés par le moteur open source
 [pokecatch-sim](https://github.com/nukoahgnay/pokecatch-sim) (licence MIT), qui reproduit au chiffre près le moteur du jeu.
@@ -104,6 +105,24 @@ de la victoire. Compte 10 à 30 secondes sur ordinateur, davantage sur télépho
 
 À savoir : en Élite N, un rang au-dessus de N ne compte que pour 1/10. En Élite I, monter un Pokémon déjà R1 rapporte donc peu,
 alors qu'un R0 qui passe R1 gagne beaucoup. Après chaque amélioration, refais le calcul : l'ordre peut changer.
+
+#### Rang par rang
+
+Le bouton **📈 Rang par rang** (sur chaque ligne de la liste, ou en choisissant n'importe quel Pokémon dans la liste
+« Ou un Pokémon précis ») détaille un Pokémon étape par étape, par exemple Méga-Tyranocif R1 :
+
+- **Aujourd'hui**, puis **Rang 2, 3, 4, 5** (au niveau actuel), puis les **niveaux** jusqu'au max s'il n'y est pas,
+  puis **niveau max et rang 5** ensemble ;
+- pour chaque étape : ses stats (PV, Atq, Déf, Atq Spé, Déf Spé, Vit), ce qu'elles gagnent (avec la règle du 1/10 en Élite),
+  **la meilleure équipe** avec lui à ce rang (il est entouré en jaune ; s'il n'y entre pas, son résultat quand on le force
+  dans l'équipe), le % de victoire (ou les PV du boss si tu ne gagnes pas encore) et le gain par rapport à l'étape d'avant
+  et depuis aujourd'hui, avec sa marge d'erreur ;
+- un conseil : l'étape qui rapporte le plus, le gain total jusqu'au rang 5 ou au niveau max.
+
+À chaque étape, la meilleure équipe est **recherchée à nouveau** avec le Pokémon amélioré (pas un simple échange de place),
+puis toutes les étapes choisissent parmi les mêmes équipes, rejouées sur les mêmes 1 000 combats : un gain vient de
+l'amélioration, pas d'une équipe trouvée par chance. Toutes les équipes respectent **1 légendaire et 1 Méga au plus**,
+même en mode Normal. Compte 20 à 50 secondes sur ordinateur, davantage sur téléphone.
 
 ### Mettre une équipe dans le jeu
 

@@ -55,6 +55,20 @@ label.check{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
 .up .g small{display:block;font-size:11.5px;font-weight:400;color:var(--mute);white-space:normal}
 .up.flat .g{color:var(--mute)}
 .up-base{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.lad-b{margin-top:5px;font-size:12.5px;padding:4px 9px}
+.lad{border-top:1px solid var(--line);margin-top:14px;padding-top:8px}
+.lad h3{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.lad h4{margin:14px 0 4px}
+.step{display:grid;grid-template-columns:minmax(0,1.3fr) auto minmax(118px,auto);gap:10px;align-items:center;background:var(--soft);border-radius:10px;padding:7px 10px;margin:6px 0}
+.step.now{outline:2px solid var(--blue)}
+.step.off{opacity:.8}
+.step .s3{text-align:right}
+.step .s3 .wr{font-size:19px}
+.step .s3 small{display:block;color:var(--mute);font-size:11.5px}
+.step .s3 small b{color:var(--hi)}
+.lad-team{display:inline-flex;flex-wrap:wrap;gap:1px;max-width:168px}
+.lad-team span{border-radius:6px}
+.lad-team span.me{background:#ffe08a;box-shadow:0 0 0 2px #e0a800}
 .team{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
 .team-h{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
 .wr{font-size:22px;font-weight:800}
@@ -127,9 +141,13 @@ label.check{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
   .up{gap:7px;padding:6px 8px}
   .up .n{min-width:14px}
   .up .g{font-size:16px;max-width:108px}
+  .step{grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}
+  .step .s1{grid-column:1/-1}
+  .step .s3 small{max-width:150px;margin-left:auto}
+  .lad-pick select{max-width:100%}
 }
 @media (prefers-color-scheme:dark){
   .pce{--bg:#141823;--card:#1d2231;--ink:#e8ecf4;--mute:#9aa3b8;--line:#323a4f;--soft:#262d40}
   .pce .boss.on{background:#2a3a66}.tip{background:#3a3320}.tag{background:#323a4f;color:#dfe5f2}
-  .tag.leg{background:#5a4613;color:#ffe7a8}.tag.mega{background:#3d2d6b;color:#e2d6ff}.pce tr.inteam td{background:#1f3526}.pce .sweep tr.on td{background:#2a3a66}.advice{background:#1f3526}
+  .tag.leg{background:#5a4613;color:#ffe7a8}.tag.mega{background:#3d2d6b;color:#e2d6ff}.pce tr.inteam td{background:#1f3526}.pce .sweep tr.on td{background:#2a3a66}.advice{background:#1f3526}.lad-team span.me{background:#5a4613}
 }

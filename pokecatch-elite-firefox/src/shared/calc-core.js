@@ -93,12 +93,17 @@ function template(mode) {
         <h2>4. Qui monter en priorité</h2>
         <p class="small muted" id="up-intro"></p>
         <button id="go-up" type="button">🚀 Trouver qui monter en priorité</button>
+        <div class="row lad-pick">
+          <label>Ou un Pokémon précis : <select id="lad-sel"></select></label>
+          <button id="go-lad" type="button">📈 Rang par rang</button>
+        </div>
         <div id="up-progress" class="progress" hidden>
           <div class="bar"><i></i></div>
           <span class="ptxt"></span>
           <button id="up-stop" class="ghost" type="button">Arrêter</button>
         </div>
         <div id="up-out"></div>
+        <div id="lad-out"></div>
       </section>
 
       <section class="card">
@@ -341,6 +346,7 @@ async function start(env) {
         scores = new Map(r.out.map(([uid, s, surv, mv]) => [uid, { s, surv, mv }]));
         scoreBest = Math.max(1e-9, ...r.out.map((x) => x[1]));
         renderBox();
+        renderLadSel();
       } catch (e) { toast('Erreur du calcul : ' + e.message); }
     }
 
@@ -526,7 +532,7 @@ async function start(env) {
 
     function setBusy(on) {
       busy = on;
-      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up']) $(id).disabled = on;
+      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad']) $(id).disabled = on;
       $('#progress').hidden = !on;
       if (on) progress(2, 'Préparation…');
     }
@@ -575,7 +581,7 @@ async function start(env) {
     const upShown = () => upRes.get(upKey()) || null;
     function setUpBusy(on) {
       busy = on;
-      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up']) $(id).disabled = on;
+      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad']) $(id).disabled = on;
       $('#up-progress').hidden = !on;
       if (on) upProgress(1, 'Préparation…');
     }
@@ -617,9 +623,13 @@ async function start(env) {
       const cap = zoneLv(b, tier);
       $('#up-intro').innerHTML = `Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[tier]}</b> : quel Pokémon rapporte le plus de % de victoire
         si tu le montes <b>au niveau ${cap}</b> (avec des bonbons) ou <b>d’un rang</b>. Chaque amélioration est essayée sur ta meilleure équipe,
-        et sur les Pokémon de ta boîte qui pourraient y entrer.`;
+        et sur les Pokémon de ta boîte qui pourraient y entrer. « 📈 Rang par rang » détaille un Pokémon de son rang actuel au rang ${C.RANK_MAX},
+        en cherchant à chaque étape la meilleure équipe. Toujours 1 légendaire et 1 Méga au plus par équipe.`;
       const u = upShown();
       $('#up-out').innerHTML = u ? upsHtml(u) : '';
+      renderLadSel();
+      const l = ladShown();
+      $('#lad-out').innerHTML = l ? ladHtml(l) : '';
     }
     function upsHtml(u) {
       const r = u.res;
@@ -646,7 +656,8 @@ async function start(env) {
           ? `−${num(x.dHp * 100, 1)} % PV<small>± ${num(1.96 * x.seHp * 100, 1)} · le boss garde ${pc(x.before.hpLeft, 0)} → ${pc(x.after.hpLeft, 0)}${x.after.winRate > 0 ? ` · ${pc(x.after.winRate)} de victoire` : ''}</small>`
           : `+${num(x.dWin * 100, 1)} pt${x.dWin >= 0.02 ? 's' : ''}<small>± ${num(1.96 * x.seWin * 100, 1)} · ${pc(x.before.winRate)} → ${pc(x.after.winRate)}</small>`;
         return `<div class="up"><span class="n">${i + 1}</span>${spr(m.id, 40)}<div class="w"><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''} ${where}
-          <div><b>${what}</b>${why ? ` <span class="small muted">· ${esc(why)}</span>` : ''}</div>${already}</div><div class="g">${gain}</div></div>`;
+          <div><b>${what}</b>${why ? ` <span class="small muted">· ${esc(why)}</span>` : ''}</div>${already}
+          <button type="button" class="ghost lad-b" data-lad="${esc(x.uid)}">📈 Rang par rang</button></div><div class="g">${gain}</div></div>`;
       };
       const notes = [
         `Chaque gain est mesuré sur ${num(r.runs, 0)} combats rejoués avec les mêmes tirages qu’avant l’amélioration ; « ± » est sa marge d’erreur. Seuls les gains nets sont listés.`,
@@ -659,6 +670,129 @@ async function start(env) {
         : `<p>Monter un seul Pokémon ne change presque rien contre ce boss (aucun gain net sur ${r.tried} essais) : ${lose
           ? 'il te faut des Pokémon plus forts, ou essaie une Élite plus basse.' : 'ta meilleure équipe est déjà presque au maximum de ce qu’elle peut faire.'}</p>`;
       return `${head}${body}<p class="small muted">${notes.map(esc).join('<br>')} · calculé en ${num(u.ms / 1000, 1)} s.</p>`;
+    }
+
+    // ---------- one Pokémon, rank by rank ----------
+    const ladRes = new Map(); // context|uid → { res, ms }
+    const ladTeams = new Map(); // context → the teams (lists of uids) found so far, shared by the next calculations
+    let ladUid = null; // the Pokémon chosen in the list
+    const ladCtx = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${savedAt}`;
+    const ladShown = () => (ladUid ? ladRes.get(`${ladCtx()}|${ladUid}`) || null : null);
+    function renderLadSel() {
+      const pool = poolMons();
+      const sc = (m) => scores?.get(m.uid)?.s ?? -1;
+      const list = [...pool].sort((a, b) => sc(b) - sc(a) || nameOf(a.id).localeCompare(nameOf(b.id), 'fr'));
+      const keep = ladUid && list.some((m) => m.uid === ladUid) ? ladUid : list[0]?.uid;
+      $('#lad-sel').innerHTML = list.map((m) => `<option value="${esc(m.uid)}"${m.uid === keep ? ' selected' : ''}>${esc(nameOf(m.id))}${m.shiny ? ' ★' : ''} · R${engine.rankOf(m)} · Niv. ${m.level}${m._source === 'pension' ? ' · pension' : m._source === 'under' ? ' · Souterrain' : ''}</option>`).join('');
+    }
+    async function runLadder(uid) {
+      if (!BOX.length || busy || !uid) return;
+      ladUid = uid;
+      const sel = $('#lad-sel');
+      if ([...sel.options].some((o) => o.value === uid)) sel.value = uid;
+      const done = ladShown();
+      if (done) { renderUps(); $('#lad-out').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+      const b = currentBoss();
+      const tier = pref.tier;
+      const top = last && last.boss === b.key && last.tier === tier && last.results && last.results[0];
+      const team = top && top.mons.every((m) => byUid(m.uid)) ? top.mons : null;
+      const ctx = ladCtx();
+      setUpBusy(true);
+      $('#lad-out').innerHTML = '';
+      const t0 = performance.now();
+      const p = call({ type: 'ladder', pool: poolMons(), boss: b.key, tier, cap: zoneLv(b, tier), rankMax: C.RANK_MAX, team, uid, extra: ladTeams.get(ctx) || [] },
+        (m) => upProgress(m.pct, m.text || ''));
+      running = p.id;
+      try {
+        const r = await p;
+        if (r.result) {
+          ladRes.set(`${ctx}|${uid}`, { tier, given: !!team, res: r.result, ms: performance.now() - t0 });
+          ladTeams.set(ctx, r.result.shapes.slice(0, 60));
+          renderUps();
+          $('#lad-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          toast('Calcul arrêté.');
+        }
+      } catch (e) {
+        $('#lad-out').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
+      } finally {
+        running = null;
+        setUpBusy(false);
+      }
+    }
+    function ladHtml(l) {
+      const r = l.res;
+      const tier = l.tier;
+      const b = currentBoss();
+      const zl = zoneLv(b, tier);
+      const steps = r.steps;
+      const now = steps[0];
+      if (!now) return '<p class="err">Aucune équipe possible avec ce Pokémon.</p>';
+      const X = byUid(r.uid) || now.mon;
+      const lose = steps.every((x) => x.view.winRate < 0.02);
+      const pts = (d) => `${d >= 0 ? '+' : '−'}${num(Math.abs(d) * 100, 1)} pt${Math.abs(d) >= 0.02 ? 's' : ''}`;
+      const hpTxt = (d) => `${d >= 0 ? '−' : '+'}${num(Math.abs(d) * 100, 1)} % PV du boss`;
+      const flat = (g) => Math.abs(lose ? g.dHp : g.dWin) < 0.0005 && (lose ? g.seHp : g.seWin) < 0.0005;
+      const gainOf = (g) => (flat(g) ? 'aucun changement' : lose ? hpTxt(g.dHp) : pts(g.dWin));
+      const marginOf = (g) => (flat(g) ? '' : `± ${num(1.96 * (lose ? g.seHp : g.seWin) * 100, 1)}`);
+      const clear = (g) => (lose ? g.dHp >= 0.005 && g.dHp > 2 * g.seHp : g.dWin >= 0.005 && g.dWin > 2 * g.seWin);
+      const better0 = (a, c) => a.winRate - c.winRate > 0.0005 || (a.winRate === c.winRate && c.hpLeft - a.hpLeft > 0.0005);
+      const statLine = (mon) => { const st = engine.statsOf(mon, zl, tier); return STATS.map((k) => `${STAT_FR[k]} ${st[k]}`).join(' · '); };
+      const total = (mon) => { const st = engine.statsOf(mon, zl, tier); return STATS.reduce((a, k) => a + st[k], 0); };
+      const effTxt = (st, prev) => {
+        const d = total(st.mon) / total(prev.mon) - 1;
+        const eff = engine.effectiveRank(st.mon, tier);
+        const tenth = st.key === 'rank' && tier && st.rank > Math.min(tier, 5);
+        return `${d >= 0 ? '+' : '−'}${num(Math.abs(d) * 100, 1)} % de stats${tenth ? ` · ce rang ne compte que pour 1/10 en ${TIER_FR[tier]} (rang effectif ${num(eff, 1)})` : ''}`;
+      };
+      const teamHtml = (t) => `<span class="lad-team">${t.map((m) => `<span class="${m.uid === r.uid ? 'me' : ''}" title="${esc(nameOf(m.id))}">${spr(m.id, 26)}</span>`).join('')}</span>`;
+      const byIdx = (key) => steps.filter((x) => x.key === key);
+      const row = (st) => {
+        const prev = steps.find((x) => x.label === st.prevLabel) || now;
+        const main = lose ? `<span class="wr lo">${pc(st.view.hpLeft, 0)}</span><small>de PV au boss</small>` : `<span class="wr ${wrClass(st.view.winRate)}">${pc(st.view.winRate)}</span><small>de victoire</small>`;
+        const gains = st.key === 'now' ? '' : `<small>${st.vsPrev ? `${clear(st.vsPrev) ? '<b>' : ''}${gainOf(st.vsPrev)}${clear(st.vsPrev) ? '</b>' : ''} ${marginOf(st.vsPrev)} vs ${esc(prev.label.toLowerCase())}` : ''}${st.vsNow && st.prevLabel !== now.label ? `<br>${gainOf(st.vsNow)} depuis aujourd’hui` : ''}</small>`;
+        const teamTxt = st.withX ? teamHtml(st.team)
+          : `<span class="small muted">Il n’entre pas dans la meilleure équipe${st.forced ? ` (avec lui forcé : ${lose ? `boss à ${pc(st.forced.hpLeft, 0)} de PV` : `${pc(st.forced.winRate)} de victoire`})` : ''}.</span>${teamHtml(st.team)}`;
+        return `<div class="step${st.withX ? '' : ' off'}${st.key === 'now' ? ' now' : ''}">
+          <div class="s1"><b>${esc(st.label)}</b> <span class="small muted">R${st.rank} · Niv. ${st.level}</span>
+            ${st.key === 'now' ? '' : `<div class="small">${effTxt(st, prev)}</div>`}
+            <div class="small muted">${statLine(st.mon)}</div></div>
+          <div class="s2">${teamTxt}</div>
+          <div class="s3">${main}${gains}</div></div>`;
+      };
+      // the advice
+      const adv = [];
+      const nexts = steps.filter((x) => x.key !== 'now' && x.vsPrev);
+      const bestStep = [...nexts].sort((a, b2) => (lose ? b2.vsPrev.dHp - a.vsPrev.dHp : b2.vsPrev.dWin - a.vsPrev.dWin))[0];
+      const top = now.view.winRate >= 0.995 && steps.every((x) => x.view.winRate >= 0.995);
+      if (top) adv.push('Tu gagnes déjà presque à coup sûr contre ce boss : l’améliorer ne change rien ici. Essaie une Élite plus haute.');
+      if (!top && bestStep && clear(bestStep.vsPrev) && (lose ? bestStep.vsPrev.dHp : bestStep.vsPrev.dWin) >= 0.01) adv.push(`👉 L’étape qui rapporte le plus : <b>${esc(bestStep.label)}</b> (${gainOf(bestStep.vsPrev)} par rapport à ${esc(bestStep.prevLabel.toLowerCase())}).`);
+      const lastRank = byIdx('rank').slice(-1)[0];
+      if (!top && lastRank && lastRank.vsNow) adv.push(`Du rang ${now.rank} au rang ${lastRank.rank} : ${gainOf(lastRank.vsNow)} (${lose ? `boss à ${pc(now.view.hpLeft, 0)} → ${pc(lastRank.view.hpLeft, 0)} de PV` : `${pc(now.view.winRate)} → ${pc(lastRank.view.winRate)}`}).`);
+      const lastLv = byIdx('level').slice(-1)[0];
+      if (!top && lastLv && lastLv.vsNow) adv.push(`Du niveau ${now.level} au niveau ${lastLv.level} : ${gainOf(lastLv.vsNow)}.`);
+      const mx = byIdx('max')[0];
+      if (!top && mx && mx.vsNow) adv.push(`Tout au max (niveau ${mx.level}, rang ${mx.rank}) : ${gainOf(mx.vsNow)} (${lose ? `boss à ${pc(mx.view.hpLeft, 0)} de PV` : `${pc(mx.view.winRate)} de victoire`}).`);
+      if (tier && now.rank >= Math.min(tier, 5) && byIdx('rank').length) adv.push(`En ${TIER_FR[tier]}, ses rangs au-dessus de ${Math.min(tier, 5)} ne comptent que pour 1/10 : chaque rang ne lui ajoute qu’environ 1,4 % de stats.`);
+      else if (tier && byIdx('rank').some((x) => x.rank > Math.min(tier, 5))) adv.push(`En ${TIER_FR[tier]}, ses rangs au-dessus de ${Math.min(tier, 5)} ne comptent que pour 1/10 : les premiers rangs rapportent bien plus que les derniers.`);
+      if (!steps.some((x) => x.withX)) adv.push('Même amélioré, il n’entre pas dans ta meilleure équipe contre ce boss : mieux vaut améliorer un autre Pokémon.');
+      if (steps.every((x) => x.key === 'now')) adv.push('Il est déjà au rang et au niveau maximum.');
+      const st0 = r.start;
+      if (l.given && st0 && now.team.map((m) => m.uid).join() !== st0.uids.join() && better0(now.view, st0.view)) {
+        adv.push(`ℹ️ Sur ces ${num(r.runs, 0)} combats, l’équipe d’« Aujourd’hui » fait un peu mieux que la 1re des meilleures équipes plus haut
+          (${lose ? `boss à ${pc(now.view.hpLeft, 0)} de PV contre ${pc(st0.view.hpLeft, 0)}` : `${pc(now.view.winRate)} contre ${pc(st0.view.winRate)}`}). Les gains ci-dessous partent de cette équipe-là.`);
+      }
+      const sec = (title, list) => (list.length ? `<h4>${title}</h4>${list.map(row).join('')}` : '');
+      return `<div class="lad"><h3>📈 ${spr(X.id, 40)} ${esc(nameOf(X.id))}${X.shiny ? ' <span class="shiny">★</span>' : ''} ${kindTag(X)}${whereTag(X)}</h3>
+        <p class="small muted">Contre ${esc(nameOf(b.foeId))} en ${TIER_FR[tier]}. À chaque étape, la meilleure équipe est recherchée avec lui amélioré
+          (1 légendaire et 1 Méga au plus) parmi ${r.teams} équipes trouvées pendant le calcul, puis rejouée sur ${num(r.runs, 0)} combats
+          avec les mêmes tirages ; « ± » est la marge d’erreur. Les gains en gras sont nets ; les autres peuvent venir du hasard.</p>
+        ${adv.length ? `<div class="advice">${adv.join('<br>')}</div>` : ''}
+        ${row(now)}
+        ${sec(`Rangs (au niveau ${now.level})`, byIdx('rank'))}
+        ${sec(`Niveau (au rang ${now.rank}, avec des bonbons)`, byIdx('level'))}
+        ${sec('Tout au max', byIdx('max'))}
+        <p class="small muted">Calculé en ${num(l.ms / 1000, 1)} s.</p></div>`;
     }
 
     async function runSweep(kind) {
@@ -853,6 +987,8 @@ async function start(env) {
     $('#go-tiers').addEventListener('click', () => runSweep('tiers'));
     $('#go-all').addEventListener('click', () => runSweep('bosses'));
     $('#go-up').addEventListener('click', runUpgrades);
+    $('#go-lad').addEventListener('click', () => runLadder($('#lad-sel').value));
+    $('#up-out').addEventListener('click', (e) => { const l = e.target.closest('[data-lad]'); if (l) runLadder(l.dataset.lad); });
     $('#up-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
     $('#stop').addEventListener('click', () => {
       if (sweep && !sweep.done) sweep.stopped = true;
