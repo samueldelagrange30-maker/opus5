@@ -7,6 +7,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - **trouve les 3 équipes avec le meilleur % de victoire** contre le légendaire choisi, en Normal, en Élite I à V ou en Élite ✦ chromatique. Il respecte les règles de l'Élite : 1 légendaire ou fabuleux, 1 Méga, pas deux fois la même espèce ;
 - calcule **toutes les Élites d'un coup** : les Élites I à V d'un légendaire, ou la prochaine Élite à battre de **tous tes légendaires**, pour voir où tu as le plus de chances de gagner ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
+- **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
 
 Les combats sont simulés par le moteur open source
 [pokecatch-sim](https://github.com/nukoahgnay/pokecatch-sim) (licence MIT), qui reproduit au chiffre près le moteur du jeu.
@@ -86,6 +87,29 @@ Pour tout calculer d'un coup :
 
 Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 
+### Mettre une équipe dans le jeu
+
+Sous chaque équipe proposée (et dans « Tester ta propre équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
+la place dans l'équipe du légendaire, dans le jeu, à ta place :
+
+1. Le calculateur se ferme. Si la page du légendaire n'est pas ouverte dans le jeu, un message en bas de l'écran te demande
+   d'ouvrir sa zone sur la carte (celle avec le bouton « Composer l'équipe »). Tu as 5 minutes, et **Annuler** arrête tout.
+2. L'addon ouvre « Composer l'équipe », retire l'ancienne équipe et touche les 6 Pokémon dans l'ordre proposé
+   (le premier part en premier), exactement comme tu le ferais à la main. Ça prend quelques secondes.
+3. Un message dit combien de Pokémon sont placés. Vérifie l'équipe, ferme la fenêtre et lance le combat.
+
+Ce qu'il faut savoir :
+
+- Le jeu garde **une seule équipe par légendaire**, pour toutes les difficultés : la nouvelle équipe remplace celle qui y était.
+- Le jeu ne prend que les Pokémon du PC. Ceux en pension ou au Souterrain ne sont pas placés : le calculateur le signale
+  sous l'équipe, et le message de fin dit lesquels ajouter à la main. Pour ne chercher que dans le PC, décoche
+  « Inclure les Pokémon en pension et au Souterrain ».
+- L'addon ne touche jamais à ta sauvegarde : c'est le jeu qui enregistre chaque changement, comme quand tu joues.
+- Dans Firefox, le calculateur est dans un autre onglet : il envoie l'équipe à l'onglet du jeu et le met devant.
+  Si le jeu n'est pas ouvert (ou a été ouvert avant d'installer l'addon), recharge l'onglet du jeu.
+- Si le jeu change sa fenêtre « Composer l'équipe » dans une mise à jour, le placement peut ne plus marcher : le message
+  le dira, et tu pourras toujours placer l'équipe à la main.
+
 Ce que tu peux faire ensuite :
 
 - **Réglages** : par défaut, les niveaux sont ceux de ta boîte. « Tous niveau 100 » sert à savoir quels Pokémon valent la peine d'être montés.
@@ -104,7 +128,8 @@ La seule connexion de l'addon télécharge la dernière version des données du 
 ## Pour les développeurs
 
 ```
-src/shared/               calculateur (calc-core.js), simulation des combats (calc-handler.js), styles (calc.css)
+src/shared/               calculateur (calc-core.js), simulation des combats (calc-handler.js), styles (calc.css),
+                          placement d'une équipe dans le jeu (game-team.js)
 src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, manifest
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes

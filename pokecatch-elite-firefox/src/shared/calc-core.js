@@ -11,6 +11,7 @@
 //   onSaveChange(cb) calls cb(raw) when a fresher save arrives (optional)
 //   createRunner(DATA) -> object with postMessage(msg) and onmessage / onerror, answering like calc-handler.js
 //   onClose()      closes the panel (overlay only)
+//   applyTeam(job) puts a team into the game (optional; see game-team.js) and returns a message for the player, if any
 // }
 'use strict';
 globalThis.PCECalc = { start };
@@ -95,6 +96,7 @@ function template(mode) {
           <button id="load-team" type="button">Charger mon équipe du jeu</button>
           <button id="clear-team" class="ghost" type="button">Vider</button>
           <button id="sim" type="button">▶️ Simuler 1 000 combats</button>
+          <button id="apply-custom" type="button" class="game" hidden>🎮 Mettre dans le jeu</button>
         </div>
         <div id="sim-out"></div>
       </section>
@@ -396,6 +398,15 @@ async function start(env) {
     const bestTxt = (m) => (m.best != null ? ` Meilleure équipe pour l’instant : ${num(m.best)} %.` : '');
     const bossByKey = (k) => BOSSES.find((x) => x.key === k);
 
+    // the game only takes Pokémon from the PC
+    function awayNote(mons) {
+      const away = mons.map((m) => byUid(m.uid) || m).filter((m) => m._source === 'pension' || m._source === 'under');
+      if (!away.length) return '';
+      const one = (m) => `<b>${esc(nameOf(m.id))}</b> ${m._source === 'pension' ? 'est en pension' : 'est au Souterrain'}`;
+      const many = away.length > 1;
+      return `<div class="tip">⚠️ ${away.map(one).join(', ')} : ${many ? 'reprends-les' : 'reprends-le'} d’abord dans le jeu, sinon ${many ? 'ils ne seront pas placés' : 'il ne sera pas placé'}. Pour ne chercher que dans le PC, décoche « Inclure les Pokémon en pension et au Souterrain » plus haut.</div>`;
+    }
+
     function teamCard(r, i) {
       const s = r.stats;
       const total = s.perMon.reduce((a, p) => a + p.avgDealt + p.avgDot, 0) || 1;
@@ -405,7 +416,7 @@ async function start(env) {
       const mems = r.mons.map((m, j) => {
         const pm = s.perMon[j] || { avgDealt: 0, avgDot: 0, koRate: 0 };
         const rank = engine.rankOf(m), eff = engine.effectiveRank(m, last.tier);
-        return `<div class="mem">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
+        return `<div class="mem" data-uid="${esc(m.uid)}">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
           <div class="small">${rankTxt(rank, eff)} · Niv. ${m.level}${m._origLevel != null ? ` (vraiment ${m._origLevel})` : ''} ${whereTag(m)}</div>
           <div class="small muted">${pc((pm.avgDealt + pm.avgDot) / total, 0)} des dégâts · mis K.O. ${pc(pm.koRate, 0)} du temps</div></div></div>`;
       }).join('');
@@ -413,7 +424,9 @@ async function start(env) {
       return `<div class="team" data-i="${i}"><div class="team-h"><b>Équipe ${i + 1}</b><span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span>
         <span class="small muted">de victoire (± ${num(s.margin95 * 100, 1)}) · ${line}</span></div>
         <div class="mems">${mems}</div>${tips}
-        <div class="row"><button type="button" data-use="${i}">Copier dans « Tester ta propre équipe »</button>
+        ${env.applyTeam ? awayNote(r.mons) : ''}
+        <div class="row">${env.applyTeam ? `<button type="button" class="game" data-apply="${i}">🎮 Mettre cette équipe dans le jeu</button>` : ''}
+        <button type="button" data-use="${i}">Copier dans « Tester ta propre équipe »</button>
         <button type="button" class="ghost" data-verify="${i}">Revérifier sur 3 000 combats</button><span class="small muted" data-vout="${i}"></span></div></div>`;
     }
 
@@ -635,7 +648,29 @@ async function start(env) {
       $('#custom').innerHTML = slots.join('');
       const v = engine.validateTeam(mons, pref.tier);
       $('#sim').disabled = !mons.length || !v.ok;
+      $('#apply-custom').hidden = !env.applyTeam;
+      $('#apply-custom').disabled = !mons.length || !v.ok;
       $('#sim-out').innerHTML = mons.length && !v.ok ? `<p class="err">${[...new Set(v.errors.map(errFr))].map(esc).join('<br>')}</p>` : '';
+    }
+
+    // ---------- into the game ----------
+    function jobOf(mons, bossKey, tier) {
+      const b = bossByKey(bossKey);
+      return {
+        zoneId: b.zoneId,
+        boss: nameOf(b.foeId),
+        tier: TIER_FR[tier],
+        tierNum: tier,
+        mons: mons.map((m) => ({ uid: m.uid, id: m.id, num: DEX[m.id]?.num ?? m.id, name: nameOf(m.id), where: (byUid(m.uid) || m)._source || 'pc' })),
+      };
+    }
+    async function applyTeam(mons, bossKey, tier) {
+      try {
+        const msg = await env.applyTeam(jobOf(mons, bossKey, tier));
+        if (msg) toast(msg);
+      } catch (e) {
+        toast('Impossible d’envoyer l’équipe au jeu : ' + e.message);
+      }
     }
 
     const simulate = (mons, runs, seed) => call({ type: 'simulate', team: mons, boss: currentBoss().key, tier: pref.tier, runs, seed });
@@ -725,6 +760,11 @@ async function start(env) {
         $('#results .details-h')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
       }
+      const put = e.target.closest('[data-apply]');
+      if (put) {
+        applyTeam(last.results[+put.dataset.apply].mons, last.boss, last.tier);
+        return;
+      }
       const use = e.target.closest('[data-use]');
       if (use) {
         pref.custom = last.results[+use.dataset.use].mons.map((m) => m.uid);
@@ -749,6 +789,7 @@ async function start(env) {
       pref.custom = uids.slice(0, TEAM_SIZE); savePref(); renderCustom(); renderBox();
     });
     $('#clear-team').addEventListener('click', () => { pref.custom = []; savePref(); renderCustom(); renderBox(); $('#sim-out').innerHTML = ''; });
+    $('#apply-custom').addEventListener('click', () => applyTeam(customMons(), currentBoss().key, pref.tier));
     $('#sim').addEventListener('click', async () => {
       const mons = customMons();
       $('#sim').disabled = true;

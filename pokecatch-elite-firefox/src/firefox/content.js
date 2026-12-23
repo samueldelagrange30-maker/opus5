@@ -1,5 +1,6 @@
 // Runs on the game page: copies the game's save (browser storage of the page, key "gachamon-save-v1")
-// into the add-on's own storage, and adds a small 🧮 button that opens the calculator.
+// into the add-on's own storage, adds a small 🧮 button that opens the calculator, and puts in the game the teams
+// sent from the calculator (game-team.js).
 // The save never leaves the browser.
 (() => {
   'use strict';
@@ -47,5 +48,16 @@
   // keep the copy fresh while playing
   setTimeout(sync, 4000);
   setInterval(sync, 60000);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) sync(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) sync(); else api.runtime.sendMessage({ type: 'game-here' }).catch(() => {});
+  });
+
+  // a team chosen in the calculator, to put in the game (game-team.js)
+  api.runtime.sendMessage({ type: 'game-here' }).catch(() => {});
+  api.runtime.onMessage.addListener((msg, sender, sendResponse) => {
+    if (msg?.type !== 'apply-team') return undefined;
+    globalThis.PCEGameTeam.start(msg.job);
+    sendResponse({ ok: true });
+    return undefined;
+  });
 })();

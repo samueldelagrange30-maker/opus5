@@ -3,7 +3,8 @@
 //   dist/orion/     + dist/pokecatch-elite-orion.zip      Orion: everything on the game page, in a panel over the game
 //   dist/pokecatch-elite.user.js                          the Orion version as a single userscript (Tampermonkey…)
 // Sources:
-//   src/shared/               calculator (calc-core.js), battle runner (calc-handler.js), styles
+//   src/shared/               calculator (calc-core.js), battle runner (calc-handler.js), styles,
+//                             placing a team in the game (game-team.js)
 //   src/firefox/, src/orion/  what differs between the two add-ons; icons/ the icons
 //   vendor/pokecatch-sim/     battle engine (MIT), copied unchanged
 //   ../autres-guides/brut/    game data from pokecatch-sim (refreshed daily by the repository's workflow)
@@ -54,6 +55,7 @@ JSON.parse(sprText);
 const engineSrc = read('vendor/pokecatch-sim/engine.js');
 const handlerSrc = read('src/shared/calc-handler.js');
 const coreSrc = read('src/shared/calc-core.js');
+const gameTeamSrc = read('src/shared/game-team.js');
 const cssText = read('src/shared/calc.css');
 const licenseText = read('vendor/pokecatch-sim/LICENSE');
 
@@ -96,6 +98,7 @@ copyIcons(FF);
 put(FF, 'engine.js', engineSrc);
 put(FF, 'calc-handler.js', handlerSrc);
 put(FF, 'calc-core.js', coreSrc);
+put(FF, 'game-team.js', gameTeamSrc);
 put(FF, 'calc.css', cssText);
 put(FF, 'LICENSE-pokecatch-sim.txt', licenseText);
 put(FF, 'data/game-data.json', gameText);
@@ -119,6 +122,7 @@ put(OR, 'engine.js', engineSrc);
 put(OR, 'calc-handler.js', handlerSrc);
 put(OR, 'calc-core.js', coreSrc);
 put(OR, 'data.js', dataJs);
+put(OR, 'game-team.js', gameTeamSrc);
 put(OR, 'overlay.js', overlaySrc);
 put(OR, 'LICENSE-pokecatch-sim.txt', licenseText);
 const ZIP = path.join(DIST, 'pokecatch-elite-orion.zip');
@@ -145,7 +149,7 @@ const header = [
 ].join('\n');
 // "module" is hidden so that the engine always registers itself as a global
 const USER = path.join(DIST, 'pokecatch-elite.user.js');
-fs.writeFileSync(USER, `${header}(function () {\n  var module;\n${engineSrc}\n;\n${handlerSrc}\n;\n${coreSrc}\n;\n${dataJs}\n;\n${overlaySrc}\n})();\n`);
+fs.writeFileSync(USER, `${header}(function () {\n  var module;\n${engineSrc}\n;\n${handlerSrc}\n;\n${coreSrc}\n;\n${dataJs}\n;\n${gameTeamSrc}\n;\n${overlaySrc}\n})();\n`);
 
 console.log(`data: game ${game.meta?.version} · ${Object.keys(poke).length} names · ${Object.keys(moves).length} moves (${missing} without French name)`);
 console.log(`firefox: ${nFF} files · ${path.relative(REPO, XPI)} ${kb(XPI)}`);

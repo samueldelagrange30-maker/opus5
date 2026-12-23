@@ -2,7 +2,7 @@
 // panel over the game. The save is read straight from the page (browser storage, key "gachamon-save-v1") and never
 // leaves the browser. The battles run in a background Worker when the browser allows it, otherwise on the page
 // between short pauses.
-// Needs, loaded before: engine.js (PCBossEngine), calc-handler.js (PCECalcHandler), calc-core.js (PCECalc)
+// Needs, loaded before: engine.js (PCBossEngine), calc-handler.js (PCECalcHandler), calc-core.js (PCECalc), game-team.js (PCEGameTeam)
 // and data.js (__PCE_ASSETS: game data, French names, sprites and styles as text, parsed only on first open).
 (() => {
   'use strict';
@@ -116,6 +116,12 @@
         storeSave(raw, at) { pasted = { raw, at }; },
         createRunner,
         onClose: closePanel,
+        // the panel closes and the team is placed on the game page, in the legendary's "Composer l'équipe" window
+        applyTeam(job) {
+          closePanel();
+          globalThis.PCEGameTeam.start(job);
+          return null;
+        },
       });
       // where the 🧮 button sits on the game page
       const set = document.createElement('section');

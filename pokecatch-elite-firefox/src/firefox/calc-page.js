@@ -28,6 +28,13 @@
       });
     },
     createRunner: () => new Worker('worker.js'),
+    // sent to the game's tab, which opens the legendary's "Composer l'équipe" window and places the team
+    async applyTeam(job) {
+      const r = await api.runtime.sendMessage({ type: 'apply-team', job });
+      return r?.ok
+        ? 'Équipe envoyée : regarde l’onglet du jeu.'
+        : 'Ouvre d’abord le jeu dans un onglet de Firefox (ou recharge-le), puis réessaie.';
+    },
   });
 
   // the toolbar button or the game's 🧮 button brings this tab to the front
