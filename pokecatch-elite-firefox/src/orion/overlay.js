@@ -79,6 +79,7 @@
   }
 
   async function openPanel() {
+    act.done = false;
     if (panel) {
       panel.style.display = 'block';
       place();
@@ -115,6 +116,9 @@
         },
         storeSave(raw, at) { pasted = { raw, at }; },
         createRunner,
+        version: A.version,
+        flavor: A.flavor,
+        onActivity,
         onClose: closePanel,
         // the panel closes and the team is placed on the game page, in the legendary's "Composer l'équipe" window
         applyTeam(job) {
@@ -144,6 +148,17 @@
     place();
   }
 
+  // ---------- a calculation going on while the panel is closed ----------
+  // The battles go on when the panel is closed (it is only hidden): the 🧮 button then shows how far they are, and
+  // ✓ with "Calcul terminé" when they are done. iPhone browsers pause a page that is not on screen, so the
+  // calculation waits while another app is open.
+  const act = { busy: false, pct: 0, done: false };
+  function onActivity(st) {
+    const hidden = !panel || panel.style.display === 'none';
+    if (st.busy) { act.busy = true; act.pct = st.pct || 0; act.done = false; } else if (act.busy) { act.busy = false; act.done = hidden; }
+    paintFab();
+  }
+
   // ---------- the 🧮 button ----------
   // On the right, half-way down by default, out of the game's menu bar. It can be dragged anywhere with a finger
   // (or the mouse); a short tap opens the calculator. The place is kept on this device.
@@ -157,6 +172,7 @@
   const place = () => {
     const t = Math.min(0.94, Math.max(0.04, top));
     fab.style.cssText = `position:fixed;z-index:2147483646;top:calc(${(t * 100).toFixed(2)}vh - 20px);${side}:6px;display:${panel && panel.style.display !== 'none' ? 'none' : 'block'};`;
+    if (typeof paintFab === 'function') paintFab();
   };
   const savePos = () => ls.set('pce-fab2', JSON.stringify({ side, top }));
   function setFab(where) {
@@ -171,9 +187,32 @@
       padding:0;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.35);opacity:.85;touch-action:none;-webkit-user-select:none;user-select:none;
       -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
     button:hover,button.drag{opacity:1;background:#2b59c3}
-    button.drag{transform:scale(1.12);box-shadow:0 6px 18px rgba(0,0,0,.45)}</style>
-    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)">🧮</button>`;
+    button.drag{transform:scale(1.12);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+    button.run{font:700 12px -apple-system,system-ui,sans-serif;opacity:1;background:conic-gradient(#2fbf71 var(--p,0%),rgba(43,89,195,.95) 0)}
+    button.done{opacity:1;background:#1f9d55;animation:pce-pulse 1.2s ease-in-out 3}
+    @keyframes pce-pulse{50%{transform:scale(1.15)}}
+    .tip{position:absolute;top:44px;white-space:nowrap;font:600 12px -apple-system,system-ui,sans-serif;background:#1f9d55;color:#fff;border-radius:8px;
+      padding:4px 8px;box-shadow:0 3px 10px rgba(0,0,0,.3);pointer-events:none}
+    .tip[hidden]{display:none}</style>
+    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)">🧮</button>
+    <span class="tip" hidden>Calcul terminé ✓</span>`;
   const btn = fr.querySelector('button');
+  const tipEl = fr.querySelector('.tip');
+  let tipTimer = null;
+  function paintFab() {
+    const hidden = !panel || panel.style.display === 'none';
+    const run = act.busy && hidden;
+    const done = act.done && hidden && !act.busy;
+    btn.classList.toggle('run', run);
+    btn.classList.toggle('done', done);
+    btn.style.setProperty('--p', `${Math.max(3, Math.min(100, act.pct)).toFixed(0)}%`);
+    btn.textContent = run ? `${Math.round(act.pct)}%` : done ? '✓' : '🧮';
+    btn.title = run ? 'Calcul en cours : touche pour voir' : done ? 'Calcul terminé : touche pour voir le résultat' : 'Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)';
+    const showTip = done && tipEl.hidden;
+    tipEl.hidden = !done;
+    tipEl.style.cssText = side === 'left' ? 'left:0' : 'right:0';
+    if (showTip) { clearTimeout(tipTimer); tipTimer = setTimeout(() => { tipEl.hidden = true; }, 10000); }
+  }
   let drag = null;
   const startDrag = (x, y) => { drag = { x, y, moved: false }; };
   const moveDrag = (x, y) => {

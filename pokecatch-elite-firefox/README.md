@@ -9,6 +9,8 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
 - cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
+- te dit **quels Pokémon aller chercher** : ceux qui te manquent et qui feraient le plus monter ton %, avec où les trouver ;
+- suit ton **Pokédex chromatique** région par région : le bonus de stats qu'il te donne et combien il en manque pour le suivant ;
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
 - détaille un Pokémon **rang par rang** (R1 → R5, et ses niveaux) : stats, meilleure équipe et % de victoire à chaque étape.
 
@@ -88,6 +90,17 @@ Pour tout calculer d'un coup :
   pour 70 légendaires sur ordinateur, plusieurs minutes de plus sur téléphone. Garde l'écran allumé pendant le calcul.
   Le temps restant s'affiche pendant le calcul, et **Arrêter** garde ce qui est déjà calculé.
 
+Ces deux calculs font 2 ou 3 légendaires (ou Élites) **en même temps** quand l'appareil a plusieurs cœurs : « Toutes les Élites »
+passe d'environ 40 à 17 secondes sur un ordinateur à 4 cœurs.
+
+**Pendant un calcul, tu peux fermer le panneau et continuer à jouer** : le bouton 🧮 affiche l'avancement (« 37% »), puis ✓ et
+« Calcul terminé » ; touche-le pour voir le résultat. Sur iPhone, le calcul se met en pause si tu passes à une autre app,
+et reprend quand tu reviens sur le jeu. Dans Firefox, le titre de l'onglet montre l'avancement.
+
+**Les résultats sont gardés** quand tu fermes le panneau, recharges le jeu ou le rouvres plus tard (dans le stockage
+du navigateur pour cette page, à part de la sauvegarde du jeu). Si tes Pokémon ont changé depuis, l'addon l'indique
+(« calculé avec ta boîte d'avant ») : relance le calcul pour le mettre à jour.
+
 Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 
 ### L'équipe idéale (tous les Pokémon du jeu)
@@ -105,6 +118,28 @@ La section **4. L'équipe idéale** cherche la meilleure équipe possible contre
 
 Pour chaque Pokémon : son goût (nom et effet), son attaque principale, sa part des dégâts, et s'il est **dans ta boîte**
 (avec son rang et son niveau). Compte 5 à 20 secondes sur ordinateur, davantage sur téléphone.
+
+### Les Pokémon à aller chercher
+
+Dans la section 4, **🎯 Quels Pokémon aller chercher** cherche, parmi les Pokémon qui **ne sont pas dans ta boîte**, ceux qui
+feraient le plus monter ton % contre le légendaire et l'Élite choisis :
+
+- chaque Pokémon est essayé dans ta meilleure équipe, à la place qui lui va le mieux (un légendaire ou un Méga seulement à la
+  place de celui de l'équipe), comme s'il venait d'être attrapé puis monté au niveau max : rang choisi (R0 par défaut),
+  sans goût, pas chromatique ;
+- les meilleurs sont rejoués sur 1 000 combats avec les mêmes tirages que ton équipe : le gain et sa marge d'erreur (« ± ») ;
+- **le meilleur duo** : les 2 Pokémon qui, ensemble, font le plus monter ton % ;
+- pour chacun, **où le trouver** (chapitre et lieu, comment rencontrer un légendaire, de quoi il évolue), d'après les données du guide.
+
+Compte 10 à 20 secondes sur ordinateur.
+
+### Pokédex chromatique
+
+La section **6. Pokédex chromatique** montre, pour chaque région : combien de chromatiques différents tu as attrapés,
+le **bonus de stats** que ça donne à tous tes Pokémon chromatiques de cette région (+2 % par tranche de 10 % du Pokédex,
+jusqu'à +20 %), **combien il en manque pour le palier suivant**, et combien de tes chromatiques en profitent (dont ceux de ta
+meilleure équipe). Un conseil indique la région la plus rentable. **Voir les … qui manquent** liste les espèces à attraper en
+chromatique, les plus faciles d'abord, avec où les trouver.
 
 ### Qui monter en priorité
 
@@ -178,8 +213,17 @@ Ce que tu peux faire ensuite :
 ## Vie privée
 
 La sauvegarde est lue dans la page du jeu et reste dans ton navigateur. Elle n'est jamais envoyée sur Internet.
-La seule connexion de l'addon télécharge la dernière version des données du jeu publiée par pokecatch-sim sur GitHub
-(`raw.githubusercontent.com`). Si elle échoue, l'addon utilise les données qu'il contient.
+L'addon se connecte seulement à GitHub (`raw.githubusercontent.com`), pour deux fichiers publics : la dernière version
+des données du jeu publiée par pokecatch-sim (s'il échoue, l'addon utilise les données qu'il contient), et
+`dist/version.json` de ce dépôt (au plus deux fois par jour), pour savoir si une nouvelle version de l'addon existe.
+
+## Mises à jour
+
+- **Script (Violentmonkey, Tampermonkey…)** : le script contient son adresse de mise à jour (`@updateURL`) ; ton
+  gestionnaire de scripts installe les nouvelles versions tout seul.
+- **Orion et Firefox** : un navigateur n'installe pas tout seul une extension installée depuis un fichier. Le calculateur
+  t'affiche donc **« 🆕 Nouvelle version disponible »**, avec les nouveautés et le bouton pour télécharger le fichier ; il ne
+  reste qu'à le réinstaller. « Plus tard » masque l'annonce jusqu'à la version suivante.
 
 ## Pour les développeurs
 
@@ -190,8 +234,12 @@ src/firefox/              version Firefox : onglet du calculateur, Worker, scrip
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes
 vendor/pokecatch-sim/     moteur de combat (MIT), copié sans modification : voir SOURCE.md
-build/build.mjs           assemble dist/extension/, dist/orion/ et les fichiers à installer
+src/changes.json          nouveautés de chaque version (dist/version.json, lu par l'annonce de mise à jour)
+build/build.mjs           assemble dist/extension/, dist/orion/, les fichiers à installer et dist/version.json
 ```
+
+Nombre de calculs en même temps : 3 si l'appareil annonce au moins 6 cœurs, sinon 2. Pour le forcer (1 à 4), mets
+`pce-par` dans le stockage local de la page du jeu (par exemple `localStorage.setItem('pce-par', '1')` dans la console).
 
 `node build/build.mjs` reconstruit les trois versions. Il prend :
 - les données du jeu dans `../autres-guides/brut/pokecatch-sim_game-data.json`, mises à jour chaque jour par le workflow du dépôt ;

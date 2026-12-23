@@ -1,0 +1,34 @@
+[
+  {
+    "version": "1.7.0",
+    "date": "2026-12-23",
+    "notes": [
+      "« 🎯 Les Pokémon à aller chercher » : ceux qui te manquent et qui feraient le plus monter ton % (et le meilleur duo), avec où les trouver.",
+      "Nouvelle section « Pokédex chromatique » : ta progression par région, le bonus de stats et combien il en manque pour le prochain palier.",
+      "Plus rapide : « Toutes les Élites » et « Tous mes légendaires » calculent plusieurs combats en parallèle.",
+      "Tu peux fermer le panneau pendant un calcul : le bouton 🧮 montre l’avancement puis ✓ quand c’est fini.",
+      "Les résultats sont gardés quand tu fermes ou recharges le jeu.",
+      "Le calculateur te prévient quand une nouvelle version existe."
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-12-23",
+    "notes": ["Nouvelle section « L’équipe idéale » parmi tous les Pokémon du jeu, avec le meilleur goût de chacun."]
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-12-23",
+    "notes": ["« 📈 Rang par rang » : un Pokémon détaillé du rang actuel au rang 5, avec la meilleure équipe à chaque étape."]
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-12-22",
+    "notes": ["Nouvelle section « Qui monter en priorité »."]
+  },
+  {
+    "version": "1.3.1",
+    "date": "2026-12-22",
+    "notes": ["La zone du légendaire s’ouvre toute seule pour placer l’équipe."]
+  }
+]

@@ -407,6 +407,118 @@ globalThis.PCECalcHandler = function (EngineModule) {
     return { teams: out, count: ids.length, rank, shiny: bonus, runs: K.N, byIdUsed: byId.size };
   }
 
+  // The Pokémon missing from the box that would raise the win rate the most once caught (m.pool the box, m.team its
+  // best team when known, m.cap level, m.rank the rank assumed for a new Pokémon, no taste, not shiny): each species the
+  // box lacks is scored quickly, the most promising are tried in the places of the team where they fit best (the
+  // weakest members first; a legendary or a Méga only instead of the team's own), then on 1,000 paired battles. The
+  // best pair is tried too. The gain counts the team as it is; a team rebuilt around the newcomer could do better.
+  async function missing(m, boss, post) {
+    const K = kit(m, boss, post);
+    const { tier, stop, say, breathe } = K;
+    const DEX = DATA.pokedex;
+    const team = await K.startTeam(25);
+    if (!team) return null;
+    const share0 = m.team && m.team.length ? 2 : 25;
+    say(share0, 'Combats de ta meilleure équipe…');
+    const B = await K.battles(team);
+    if (!B) return null;
+    const base = K.view(B);
+    const isLeg = (x) => !!DEX[x.id]?.legend;
+    const isMega = (x) => engine.isMegaMon(x);
+    // which members do the least: they are tried first
+    const meter = engine.simulateTeam(team, boss, { eliteTier: tier, runs: 200, seed: K.SEED + 3, meter: true });
+    const share = meter.perMon.map((p, i) => ({ i, v: p.avgDealt + p.avgDot * 1.15 - p.koRate * 1e-6 }));
+    const weakest = share.sort((a, b) => a.v - b.v).map((x) => x.i);
+    const slotsFor = (c) => {
+      const out = new Set(weakest.slice(0, 3));
+      team.forEach((y, i) => { if ((isLeg(c) && isLeg(y)) || (isMega(c) && isMega(y))) out.add(i); });
+      return [...out].filter((i) => K.rulesOk(K.swap(team, i, c)));
+    };
+    const quickSlot = (t, c, slots) => {
+      let best = null;
+      for (const i of slots) {
+        const tt = K.swap(t, i, c);
+        if (!K.rulesOk(tt)) continue;
+        const q = K.quick(tt);
+        if (!best || K.better(q, best.q) > 0) best = { i, q, t: tt };
+      }
+      return best;
+    };
+
+    // 1. the species the box lacks, as a newly caught Pokémon raised to the level cap
+    const owned = new Set(m.pool.map((x) => x.id));
+    const rank = Math.max(0, Math.min(DATA.config.RANK_MAX, m.rank || 0));
+    const fresh = (id) => ({ uid: 'new-' + id, id, level: m.cap, rank, shiny: false, taste: null, _source: 'new' });
+    const scored = [];
+    const ids = Object.keys(DEX).map(Number).filter((id) => !owned.has(id));
+    for (let i = 0; i < ids.length; i++) {
+      const c = fresh(ids[i]);
+      scored.push({ c, s: K.scoreOf(c) });
+      if (i % 40 === 39) { say(share0 + 4 * i / ids.length, 'Tri des Pokémon qui te manquent…'); await breathe(); if (stop()) return null; }
+    }
+    scored.sort((a, b) => b.s - a.s);
+    const pick = new Map();
+    for (const x of scored.slice(0, 26)) pick.set(x.c.id, x.c);
+    for (const x of scored.filter((y) => isLeg(y.c)).slice(0, 5)) pick.set(x.c.id, x.c);
+    for (const x of scored.filter((y) => isMega(y.c)).slice(0, 5)) pick.set(x.c.id, x.c);
+    const cands = [...pick.values()];
+
+    // 2. each in its best place (quick battles), then the most promising on 1,000 paired battles
+    const tried = [];
+    for (let k = 0; k < cands.length; k++) {
+      if (stop()) return null;
+      say(share0 + 6 + 44 * k / cands.length, `Essai des Pokémon qui te manquent (${k + 1} sur ${cands.length})…`);
+      await breathe();
+      const c = cands[k];
+      const b = quickSlot(team, c, slotsFor(c));
+      if (b) tried.push({ c, ...b });
+    }
+    tried.sort((a, b) => K.better(b.q, a.q));
+    const top = tried.slice(0, 8);
+    const singles = [];
+    for (let k = 0; k < top.length; k++) {
+      say(50 + 30 * k / top.length, 'Combats des meilleurs candidats…');
+      const x = top[k];
+      const bb = await K.battles(x.t);
+      if (!bb) return null;
+      singles.push({ id: x.c.id, replaces: team[x.i].uid, slot: x.i, after: K.view(bb), ...K.paired(B, bb), b: bb, t: x.t });
+    }
+    singles.sort((a, b) => K.better(b.after, a.after));
+
+    // 3. the best pair among the best four
+    let pair = null;
+    const four = singles.filter((x) => x.dWin > 0 || x.dHp > 0).slice(0, 4);
+    const pairs = [];
+    for (let i = 0; i < four.length; i++) {
+      for (let j = 0; j < four.length; j++) {
+        if (i === j) continue;
+        const a = four[i], c = four[j];
+        const slots = slotsFor(fresh(c.id)).filter((s) => s !== a.slot);
+        const extra = a.t.map((_, s) => s).filter((s) => s !== a.slot && !slots.includes(s));
+        const b = quickSlot(a.t, fresh(c.id), [...slots, ...extra]);
+        if (b) pairs.push({ ids: [a.id, c.id], t: b.t, q: b.q });
+      }
+      await breathe();
+      if (stop()) return null;
+    }
+    if (pairs.length) {
+      say(85, 'Essai du meilleur duo…');
+      pairs.sort((x, y) => K.better(y.q, x.q));
+      const pb = await K.battles(pairs[0].t);
+      if (!pb) return null;
+      const bestSingle = singles[0];
+      const pv = K.view(pb);
+      if (!bestSingle || K.better(pv, bestSingle.after) > 0) {
+        pair = { ids: pairs[0].ids, team: pairs[0].t.map((y) => ({ id: y.id, uid: y.uid, rank: y.rank, level: y.level, shiny: y.shiny })), after: pv, ...K.paired(B, pb) };
+      }
+    }
+    say(100, 'Terminé');
+    return {
+      team: team.map((y) => y.uid), base, runs: K.N, rank, cap: m.cap, tried: cands.length, lacking: ids.length,
+      list: singles.map(({ b, t, ...x }) => x), pair,
+    };
+  }
+
   return async function handle(m, post) {
     try {
       if (m.type === 'init') {
@@ -464,8 +576,8 @@ globalThis.PCECalcHandler = function (EngineModule) {
         return;
       }
 
-      if (m.type === 'upgrades' || m.type === 'ladder' || m.type === 'dream') {
-        const result = await ({ upgrades, ladder, dream })[m.type](m, boss, post);
+      if (m.type === 'upgrades' || m.type === 'ladder' || m.type === 'dream' || m.type === 'missing') {
+        const result = await ({ upgrades, ladder, dream, missing })[m.type](m, boss, post);
         post({ type: m.type, id: m.id, result });
         cancelled.delete(m.id);
         return;

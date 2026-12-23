@@ -27,6 +27,7 @@ function template(mode) {
     ${overlay ? '<button type="button" id="reread" class="hb" title="Relire ma boîte dans le jeu">🔄</button><button type="button" id="close" class="hb" title="Fermer">✕</button>' : ''}
   </header>
   <div class="pce-main">
+    <div id="upd" class="card upd" hidden></div>
     <p id="loading" class="card">Chargement des données du jeu…</p>
 
     <section id="nosave" class="card warn" hidden>
@@ -90,7 +91,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>4. L’équipe idéale (tous les Pokémon du jeu)</h2>
+        <h2>4. L’équipe idéale et les Pokémon à aller chercher</h2>
         <p class="small muted" id="dr-intro"></p>
         <div class="row dr-opts">
           <label>Rang de chaque Pokémon : <select id="dr-rank"></select></label>
@@ -107,6 +108,18 @@ function template(mode) {
           <button id="dr-stop" class="ghost" type="button">Arrêter</button>
         </div>
         <div id="dr-out"></div>
+        <h3 class="sub">🎯 Les Pokémon à aller chercher</h3>
+        <p class="small muted" id="ms-intro"></p>
+        <div class="row dr-opts">
+          <button id="go-miss" type="button">🎯 Quels Pokémon aller chercher</button>
+          <label>Rang supposé : <select id="ms-rank"></select></label>
+        </div>
+        <div id="ms-progress" class="progress" hidden>
+          <div class="bar"><i></i></div>
+          <span class="ptxt"></span>
+          <button id="ms-stop" class="ghost" type="button">Arrêter</button>
+        </div>
+        <div id="ms-out"></div>
       </section>
 
       <section class="card">
@@ -127,7 +140,12 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>6. Tester ta propre équipe</h2>
+        <h2>6. Pokédex chromatique</h2>
+        <div id="sd-out"></div>
+      </section>
+
+      <section class="card">
+        <h2>7. Tester ta propre équipe</h2>
         <div id="custom" class="slots"></div>
         <div class="row">
           <button id="load-team" type="button">Charger mon équipe du jeu</button>
@@ -139,7 +157,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>7. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <h2>8. Ma boîte <span id="box-count" class="muted"></span></h2>
         <p class="small muted" id="box-note"></p>
         <div class="row">
           <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
@@ -192,7 +210,7 @@ async function start(env) {
     const PREF_KEY = 'pce-prefs';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
-    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2' }, saved);
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0 }, saved);
     const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
 
     // ---------- data: bundled with the add-on, replaced by a newer copy from GitHub when there is one ----------
@@ -251,38 +269,143 @@ async function start(env) {
       return `${ups.join(' ') || '+0'} / −${STAT_FR[t.h]} ${Math.round((DATA.tastes?.dis0 ?? 0.2) * 100)} %`;
     };
 
-    // ---------- the runner that plays the battles ----------
-    const runner = env.createRunner(DATA);
+    // ---------- the runners that play the battles ----------
+    // One runner for everything; the sweeps ("all tiers", "all my legendaries") also use 1 or 2 more, made when first
+    // needed, when the battles run in a Worker (on the page, several at once would not be faster).
     let seq = 0;
-    const pending = new Map();
-    const progressCb = new Map();
-    runner.onmessage = ({ data: m }) => {
-      if (m.type === 'progress') { progressCb.get(m.id)?.(m); return; }
-      const p = pending.get(m.id);
-      if (!p) return;
-      pending.delete(m.id);
-      progressCb.delete(m.id);
-      if (m.type === 'error') p.reject(new Error(m.error)); else p.resolve(m);
-    };
-    runner.onerror = (e) => {
-      for (const p of pending.values()) p.reject(new Error(e.message || 'erreur du calcul'));
-      pending.clear();
-    };
-    function call(msg, onProgress) {
-      const id = ++seq;
-      const promise = new Promise((resolve, reject) => pending.set(id, { resolve, reject }));
-      if (onProgress) progressCb.set(id, onProgress);
-      runner.postMessage({ ...msg, id });
-      promise.id = id;
-      return promise;
+    const inflight = new Map(); // id of a calculation → its channel, to stop it
+    function channel(r) {
+      const ch = { r, pending: new Map(), progressCb: new Map(), dead: false };
+      r.onmessage = ({ data: m }) => {
+        if (m.type === 'progress') { ch.progressCb.get(m.id)?.(m); return; }
+        const p = ch.pending.get(m.id);
+        if (!p) return;
+        ch.pending.delete(m.id);
+        ch.progressCb.delete(m.id);
+        inflight.delete(m.id);
+        if (m.type === 'error') p.reject(new Error(m.error)); else p.resolve(m);
+      };
+      r.onerror = (e) => {
+        ch.dead = true;
+        for (const [id, p] of ch.pending) { inflight.delete(id); p.reject(new Error(e.message || 'erreur du calcul')); }
+        ch.pending.clear();
+      };
+      ch.call = (msg, onProgress) => {
+        const id = ++seq;
+        const promise = new Promise((resolve, reject) => ch.pending.set(id, { resolve, reject }));
+        if (onProgress) ch.progressCb.set(id, onProgress);
+        inflight.set(id, ch);
+        r.postMessage({ ...msg, id });
+        promise.id = id;
+        return promise;
+      };
+      return ch;
+    }
+    const main = channel(env.createRunner(DATA));
+    const runner = main.r;
+    const call = main.call;
+    // stops every calculation in progress
+    const cancelAll = () => { for (const [id, ch] of inflight) ch.r.postMessage({ type: 'cancel', target: id }); };
+    const HC = (typeof navigator !== 'undefined' && navigator.hardwareConcurrency) || 4;
+    // runners for a sweep; "pce-par" in the page's storage forces a number (1 to 4), to compare or if a phone struggles
+    const PAR = (() => { try { const v = +localStorage.getItem('pce-par'); if (v >= 1 && v <= 4) return Math.floor(v); } catch { /* storage blocked */ } return HC >= 6 ? 3 : HC >= 2 ? 2 : 1; })();
+    const helpers = [];
+    async function lanes(n) {
+      const want = Math.min(n, PAR) - 1;
+      if (runner.kind === 'page' || want <= 0) return [main];
+      while (helpers.length < want) {
+        let ch;
+        try {
+          ch = channel(env.createRunner(DATA));
+          await Promise.race([ch.call({ type: 'init', data: DATA }), new Promise((_, no) => setTimeout(() => no(new Error('trop lent')), 20000))]);
+        } catch { break; }
+        if (ch.r.kind === 'page') break; // no Worker for this one: not faster
+        if (SAVE) ch.r.postMessage({ type: 'save', raw: SAVE.raw || null });
+        helpers.push(ch);
+      }
+      return [main, ...helpers.filter((h) => !h.dead).slice(0, want)];
     }
     await call({ type: 'init', data: DATA });
+
+    // ---------- what the calculator tells the page around it (the 🧮 button, the tab's title) ----------
+    const activity = (state) => { try { if (env.onActivity) env.onActivity(state); } catch { /* nothing to show */ } };
+
+    // ---------- results kept between visits: IndexedDB of this page (never the game's own storage) ----------
+    const store = (() => {
+      let dbp = null;
+      const open = () => (dbp ||= new Promise((res, rej) => {
+        if (typeof indexedDB === 'undefined') { rej(new Error('no IndexedDB')); return; }
+        const rq = indexedDB.open('pce-calculateur', 1);
+        rq.onupgradeneeded = () => rq.result.createObjectStore('kv');
+        rq.onsuccess = () => res(rq.result);
+        rq.onerror = () => rej(rq.error);
+      }));
+      const run = async (mode, fn) => {
+        const db = await open();
+        return new Promise((res, rej) => {
+          const t = db.transaction('kv', mode);
+          const rq = fn(t.objectStore('kv'));
+          t.oncomplete = () => res(rq.result);
+          t.onerror = () => rej(t.error);
+          t.onabort = () => rej(t.error);
+        });
+      };
+      return {
+        get: (k) => run('readonly', (st) => st.get(k)).catch(() => null),
+        set: (k, v) => run('readwrite', (st) => st.put(v, k)).catch(() => null),
+      };
+    })();
+    const KEEP_KEY = 'results-v1';
+    let keepTimer = null;
+    // called after each calculation: everything on screen is written a moment later
+    function keep() {
+      clearTimeout(keepTimer);
+      keepTimer = setTimeout(() => {
+        const lastOf = (map, n) => [...map.entries()].slice(-n);
+        let data;
+        try {
+          data = JSON.parse(JSON.stringify({
+            v: 1, data: DATA.meta?.version || '', at: Date.now(),
+            last, sweep: sweep && sweep.done ? sweep : null,
+            up: lastOf(upRes, 20), lad: lastOf(ladRes, 20), ladTeams: lastOf(ladTeams, 10), dr: lastOf(drRes, 20), ms: lastOf(msRes, 20),
+          }));
+        } catch { return; }
+        store.set(KEEP_KEY, data);
+      }, 400);
+    }
+    async function restore() {
+      const k = await store.get(KEEP_KEY);
+      if (!k || k.v !== 1 || k.data !== (DATA.meta?.version || '')) return;
+      for (const [map, list] of [[upRes, k.up], [ladRes, k.lad], [ladTeams, k.ladTeams], [drRes, k.dr], [msRes, k.ms]]) {
+        for (const [key, val] of list || []) if (!map.has(key)) map.set(key, val);
+      }
+      if (!last && k.last) last = k.last;
+      if (!sweep && k.sweep) sweep = k.sweep;
+    }
+    const agoTxt = (at) => {
+      const min = Math.round((Date.now() - at) / 60000);
+      return min < 1 ? 'à l’instant' : min < 60 ? `il y a ${min} min` : min < 48 * 60 ? `il y a ${Math.round(min / 60)} h` : `il y a ${Math.round(min / 1440)} jours`;
+    };
+    // a result computed with another box (or other settings) than the one on screen
+    const staleOf = (r) => !!r && (r.fp !== boxFp || r.lv !== pref.lv || r.away !== pref.away);
+    const stamp = () => ({ fp: boxFp, lv: pref.lv, away: pref.away, at: Date.now() });
 
     // ---------- the save ----------
     let SAVE = null;
     let BOX = [];
     let TEAM = new Set();
     let savedAt = 0;
+    // what the results depend on: the box (each Pokémon as it is), the shiny Pokédex bonuses and the game data.
+    // Results stay valid while it does not change, whenever the save was written.
+    let boxFp = '';
+    function fingerprint() {
+      let h = 2166136261;
+      const add = (str) => { for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } };
+      for (const m of BOX) add(`${m.uid}|${m.id}|${m.level}|${m.rank}|${m.shiny ? 1 : 0}|${m._source}|${JSON.stringify(m.taste || 0)}|${(m.ban || []).join(',')};`);
+      for (const r of Object.keys(REGION_FR)) add(`${r}:${engine.shinyDexInfo(r).bonus};`);
+      add(DATA.meta?.version || '');
+      return `${(h >>> 0).toString(36)}.${BOX.length}`;
+    }
     let saveError = '';
     let currentRaw = null; // the save text in use, to skip reloading an unchanged save
     function loadSave(raw, at) {
@@ -292,8 +415,10 @@ async function start(env) {
       savedAt = at || Date.now();
       engine.setShinyDexSave(u.raw || null);
       runner.postMessage({ type: 'save', raw: u.raw || null });
+      for (const h of helpers) h.r.postMessage({ type: 'save', raw: u.raw || null });
       BOX = u.mons.filter((m) => DEX[m.id]);
       TEAM = new Set((u.team || []).filter(Boolean));
+      boxFp = fingerprint();
       currentRaw = raw;
     }
     const frError = (e) => (e instanceof SyntaxError || /[^\u0000-\u024f\s]/.test(e.message) ? 'ce texte n’est pas une sauvegarde complète du jeu.' : e.message);
@@ -357,7 +482,7 @@ async function start(env) {
     let scoreBest = 1;
     async function refreshScores() {
       if (!BOX.length) return;
-      const key = `${pref.boss}|${pref.tier}|${pref.lv}|${savedAt}`;
+      const key = `${pref.boss}|${pref.tier}|${pref.lv}|${boxFp}`;
       if (key === scoreFor) return;
       scoreFor = key;
       try {
@@ -475,7 +600,7 @@ async function start(env) {
     function fromSweep() {
       const sw = sweepShown();
       const row = sw && sw.rows.find((r) => r.boss === pref.boss && r.tier === pref.tier && r.status === 'done');
-      return row ? { boss: row.boss, tier: row.tier, results: row.results, ms: row.ms, quick: sw.kind === 'bosses' } : null;
+      return row ? { boss: row.boss, tier: row.tier, results: row.results, ms: row.ms, quick: sw.kind === 'bosses', fp: sw.fp, lv: sw.lv, away: sw.away, at: sw.at } : null;
     }
 
     function sweepHtml(sw) {
@@ -523,12 +648,14 @@ async function start(env) {
         notes.push('Chaque Élite : les 3 meilleures équipes, vérifiées sur 600 combats. Touche « Voir » pour les détails.');
       }
       if (sw.stopped) notes.push(`Calcul arrêté : ${done.length} sur ${sw.rows.length} calculés.`);
+      if (sw.done && staleOf(sw)) notes.unshift(`⚠️ Calculé ${sw.at ? agoTxt(sw.at) : 'plus tôt'} avec ta boîte d’avant : relance pour mettre à jour.`);
       return `<div class="sweep"><h3>${head}</h3>${advice.map((a) => `<div class="advice">${a}</div>`).join('')}
         <div class="table-wrap"><table><thead><tr><th class="l">${sw.kind === 'tiers' ? 'Élite' : 'Légendaire'}</th><th class="l">Meilleure équipe</th><th>Victoire</th><th></th></tr></thead>
         <tbody>${rows.map(tr).join('')}</tbody></table></div><p class="small muted">${notes.join(' ')}</p></div>`;
     }
 
     function renderResults() {
+      if (SAVE) renderShiny();
       const out = $('#results');
       const sw = sweepShown();
       let html = sw ? sweepHtml(sw) : '';
@@ -540,6 +667,7 @@ async function start(env) {
       }
       const b = bossByKey(last.boss);
       if (sw) html += `<h3 class="details-h">Détails : ${esc(nameOf(b.foeId))} en ${TIER_FR[last.tier]}</h3>`;
+      if (staleOf(last)) html += `<p class="tip">⚠️ Calculé ${last.at ? agoTxt(last.at) : 'plus tôt'} avec ta boîte d’avant : tes Pokémon ont changé depuis. Relance le calcul pour le mettre à jour.</p>`;
       if (!last.results.length) {
         out.innerHTML = html + '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
         return;
@@ -550,9 +678,10 @@ async function start(env) {
       out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${last.results.map(teamCard).join('')}`;
     }
 
-    const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream'];
+    const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream', '#go-miss'];
     function setBusy(on) {
       busy = on;
+      if (!on) activity({ busy: false });
       for (const id of GO_BTNS) $(id).disabled = on;
       $('#progress').hidden = !on;
       if (on) progress(2, 'Préparation…');
@@ -560,6 +689,7 @@ async function start(env) {
     function progress(pct, text) {
       $('#progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
       $('#progress .ptxt').textContent = text;
+      activity({ busy: true, pct, text });
     }
     // one search; null if it was stopped
     async function runOne(bossKey, tier, opts, onProgress) {
@@ -582,7 +712,8 @@ async function start(env) {
       try {
         const r = await runOne(b.key, tier, null, (m) => progress(m.pct, stageText(m.pct) + bestTxt(m)));
         if (r) {
-          last = { boss: b.key, tier, ...r };
+          last = { boss: b.key, tier, ...r, ...stamp() };
+          keep();
           // keep the summary of a sweep in step with this more precise result
           const row = sweepShown()?.rows.find((x) => x.boss === b.key && x.tier === tier);
           if (row && sweep.kind === 'tiers') Object.assign(row, r, { status: 'done' });
@@ -598,10 +729,11 @@ async function start(env) {
     // ---------- which Pokémon to level up or rank up first ----------
     // one list per legendary, Élite and settings, for the save it was computed with: { tier, lv, res, ms }
     const upRes = new Map();
-    const upKey = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${savedAt}`;
+    const upKey = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${boxFp}`;
     const upShown = () => upRes.get(upKey()) || null;
     function setUpBusy(on) {
       busy = on;
+      if (!on) activity({ busy: false });
       for (const id of GO_BTNS) $(id).disabled = on;
       $('#up-progress').hidden = !on;
       if (on) upProgress(1, 'Préparation…');
@@ -609,6 +741,7 @@ async function start(env) {
     function upProgress(pct, text) {
       $('#up-progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
       $('#up-progress .ptxt').textContent = text;
+      activity({ busy: true, pct, text });
     }
     async function runUpgrades() {
       if (!BOX.length || busy) return;
@@ -625,7 +758,8 @@ async function start(env) {
       try {
         const r = await p;
         if (r.result) {
-          upRes.set(`${b.key}|${tier}|${pref.lv}|${pref.away}|${savedAt}`, { tier, lv: pref.lv, res: r.result, ms: performance.now() - t0 });
+          upRes.set(`${b.key}|${tier}|${pref.lv}|${pref.away}|${boxFp}`, { tier, lv: pref.lv, res: r.result, ms: performance.now() - t0 });
+          keep();
           renderUps();
           $('#up-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
@@ -698,6 +832,7 @@ async function start(env) {
     const drKey = () => `${pref.boss}|${pref.tier}|${pref.drRank}|${pref.drShiny}`;
     function setDrBusy(on) {
       busy = on;
+      if (!on) activity({ busy: false });
       for (const id of GO_BTNS) $(id).disabled = on;
       $('#dr-progress').hidden = !on;
       if (on) drProgress(1, 'Préparation…');
@@ -705,6 +840,7 @@ async function start(env) {
     function drProgress(pct, text) {
       $('#dr-progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
       $('#dr-progress .ptxt').textContent = text;
+      activity({ busy: true, pct, text });
     }
     async function runDream() {
       if (busy) return;
@@ -719,6 +855,7 @@ async function start(env) {
         const r = await p;
         if (r.result) {
           drRes.set(key, { tier: pref.tier, res: r.result, ms: performance.now() - t0 });
+          keep();
           renderDream();
           $('#dr-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
@@ -744,6 +881,13 @@ async function start(env) {
         au rang choisi, chromatique si tu le veux, avec le meilleur goût pour ce boss. 1 légendaire et 1 Méga au plus.${over}`;
       const d = drRes.get(drKey());
       $('#dr-out').innerHTML = d ? dreamHtml(d) : '';
+      $('#ms-rank').innerHTML = Array.from({ length: C.RANK_MAX + 1 }, (_, r) => r)
+        .map((r) => `<option value="${r}"${r === +pref.msRank ? ' selected' : ''}>R${r}${r === 0 ? ' (tout juste attrapé)' : ''}</option>`).join('');
+      $('#ms-intro').innerHTML = `Les Pokémon qui <b>ne sont pas dans ta boîte</b> et qui feraient le plus monter ton % contre ${esc(nameOf(b.foeId))}
+        en ${TIER_FR[tier]}, et le meilleur duo. Chacun est essayé dans ta meilleure équipe comme s’il venait d’être attrapé puis monté
+        au niveau ${zoneLv(b, tier)}, au rang choisi, sans goût et pas chromatique ; avec où le trouver.`;
+      const u = msShown();
+      $('#ms-out').innerHTML = u ? missHtml(u) : '';
     }
     // the copies of this Pokémon in the box, the strongest first
     const ownedOf = (id) => BOX.filter((m) => m.id === id).sort((a, c) => engine.rankOf(c) - engine.rankOf(a) || c.level - a.level || (c.shiny ? 1 : 0) - (a.shiny ? 1 : 0));
@@ -793,11 +937,191 @@ async function start(env) {
       return `${r.teams.map(card).join('')}<p class="small muted">${notes.join(' ')}</p>`;
     }
 
+    // ---------- a newer version of the add-on ----------
+    // dist/version.json on GitHub says which version is the latest and what changed; read at most twice a day.
+    // The add-on cannot install itself: the notice gives the file to download (the userscript managers update by themselves).
+    const UPDATE_URL = 'https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/version.json';
+    const newer = (a, b) => {
+      const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number);
+      for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
+      return false;
+    };
+    async function checkUpdate() {
+      if (!env.version) return;
+      let st = {};
+      try { st = JSON.parse(localStorage.getItem('pce-update') || '{}') || {}; } catch { /* storage blocked */ }
+      let info = st.info;
+      if (!info || Date.now() - (st.at || 0) > 12 * 3600e3) {
+        info = await getJSON(UPDATE_URL, 8000).catch(() => null) || info;
+        try { localStorage.setItem('pce-update', JSON.stringify({ ...st, at: Date.now(), info })); } catch { /* storage blocked */ }
+      }
+      if (!info || !info.version || !newer(info.version, env.version) || st.later === info.version) return;
+      const files = info.files || {};
+      const flavor = env.flavor || 'orion';
+      const link = flavor === 'firefox' ? files.firefox : flavor === 'userscript' ? files.userscript : files.orion;
+      const what = flavor === 'firefox' ? 'Télécharger pour Firefox (.xpi)' : flavor === 'userscript' ? 'Mettre à jour le script' : 'Télécharger pour Orion (.zip)';
+      const how = flavor === 'userscript'
+        ? 'Ton gestionnaire de scripts l’installe en général tout seul ; sinon, touche le bouton.'
+        : flavor === 'firefox' ? 'Télécharge le fichier puis ouvre-le avec Firefox.'
+          : 'Télécharge le fichier, puis dans Orion : réglages des extensions, retire l’ancienne version et installe le nouveau fichier.';
+      const notes = (info.changes || []).filter((c) => newer(c.version, env.version)).flatMap((c) => c.notes || []).slice(0, 8);
+      const box = $('#upd');
+      box.innerHTML = `<b>🆕 Nouvelle version ${esc(info.version)} disponible</b> <span class="small muted">(tu as la ${esc(env.version)})</span>
+        ${notes.length ? `<ul class="small">${notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+        <p class="small muted">${how}</p>
+        <div class="row">${link && /^https:\/\/raw\.githubusercontent\.com\//.test(link) ? `<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">${what}</a>` : ''}
+        <button type="button" class="ghost" id="upd-later">Plus tard</button></div>`;
+      box.hidden = false;
+      $('#upd-later').addEventListener('click', () => {
+        box.hidden = true;
+        try { localStorage.setItem('pce-update', JSON.stringify({ ...st, at: Date.now(), info, later: info.version })); } catch { /* storage blocked */ }
+      });
+    }
+
+    // ---------- the Pokémon to go and get ----------
+    const msRes = new Map(); // boss|tier|lv|away|box|rank → { tier, res, ms }
+    const msKey = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${boxFp}|${pref.msRank}`;
+    const msShown = () => msRes.get(msKey()) || null;
+    function setMsBusy(on) {
+      busy = on;
+      if (!on) activity({ busy: false });
+      for (const id of GO_BTNS) $(id).disabled = on;
+      $('#ms-progress').hidden = !on;
+      if (on) msProgress(1, 'Préparation…');
+    }
+    function msProgress(pct, text) {
+      $('#ms-progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
+      $('#ms-progress .ptxt').textContent = text;
+      activity({ busy: true, pct, text });
+    }
+    async function runMissing() {
+      if (!BOX.length || busy) return;
+      const b = currentBoss();
+      const tier = pref.tier;
+      const top = last && last.boss === b.key && last.tier === tier && !staleOf(last) && last.results && last.results[0];
+      const team = top && top.mons.every((m) => byUid(m.uid)) ? top.mons : null;
+      const key = msKey();
+      setMsBusy(true);
+      $('#ms-out').innerHTML = '';
+      const t0 = performance.now();
+      const p = call({ type: 'missing', pool: poolMons(), boss: b.key, tier, cap: zoneLv(b, tier), rank: +pref.msRank, team }, (m) => msProgress(m.pct, m.text || ''));
+      try {
+        const r = await p;
+        if (r.result) {
+          msRes.set(key, { tier, res: r.result, ms: performance.now() - t0 });
+          keep();
+          renderDream();
+          $('#ms-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          toast('Calcul arrêté.');
+        }
+      } catch (e) {
+        $('#ms-out').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
+      } finally {
+        setMsBusy(false);
+      }
+    }
+    // where to find a Pokémon (from the guide's data): a few places, how a legendary is met, what it evolves from
+    function whereOf(id) {
+      const w = FR.where?.[id] || {};
+      const out = [];
+      if (w.l) out.push(`Légendaire : ${w.l}`);
+      for (const x of w.w || []) out.push(x);
+      if (w.more) out.push(`et ${w.more} autre${w.more > 1 ? 's' : ''} endroit${w.more > 1 ? 's' : ''}`);
+      if (w.f) out.push(`Évolue de ${nameOf(w.f[0])} (${w.f[1]})`);
+      if (!out.length && DEX[id]?.base && DEX[id].base !== id && FR.where?.[DEX[id].base]) return whereOf(DEX[id].base).map((x) => `${nameOf(DEX[id].base)} : ${x}`);
+      return out;
+    }
+    const whereHtml = (id, n = 4) => {
+      const w = whereOf(id);
+      const cut = (x) => (x.length > 150 ? `<li title="${esc(x)}">${esc(x.slice(0, 147).replace(/\s+\S*$/, ''))}…</li>` : `<li>${esc(x)}</li>`);
+      return w.length ? `<ul class="where">${w.slice(0, n).map(cut).join('')}</ul>` : '<div class="small muted">Lieu inconnu dans le guide (événement ?).</div>';
+    };
+    function missHtml(u) {
+      const r = u.res;
+      const lose = r.base.winRate < 0.02;
+      const memb = (uid) => byUid(uid);
+      const gainTxt = (x) => (lose
+        ? `−${num(x.dHp * 100, 1)} % PV<small>± ${num(1.96 * x.seHp * 100, 1)} · le boss garde ${pc(r.base.hpLeft, 0)} → ${pc(x.after.hpLeft, 0)}</small>`
+        : `${x.dWin >= 0 ? '+' : '−'}${num(Math.abs(x.dWin) * 100, 1)} pts<small>± ${num(1.96 * x.seWin * 100, 1)} · ${pc(r.base.winRate)} → ${pc(x.after.winRate)}</small>`);
+      const clear = (x) => (lose ? x.dHp >= 0.005 && x.dHp > 2 * x.seHp : x.dWin >= 0.005 && x.dWin > 2 * x.seWin);
+      const list = r.list.filter(clear);
+      const head = `<p class="small">Ta meilleure équipe : <b>${lose ? `le boss garde ${pc(r.base.hpLeft, 0)} de ses PV` : `${pc(r.base.winRate)} de victoire`}</b>
+        sur ${num(r.runs, 0)} combats. ${r.lacking} Pokémon ne sont pas dans ta boîte ; les ${r.tried} plus prometteurs ont été essayés.</p>`;
+      let pairHtml = '';
+      if (r.pair && clear(r.pair)) {
+        const out = r.team.filter((uid) => !r.pair.team.some((y) => y.uid === uid)).map(memb).filter(Boolean);
+        pairHtml = `<div class="advice">🎯 Le meilleur duo : ${r.pair.ids.map((id) => `${spr(id, 28)}<b>${esc(nameOf(id))}</b>`).join(' + ')}
+          ${out.length ? `à la place de ${out.map((m) => esc(nameOf(m.id))).join(' et ')}` : ''} :
+          <b>${lose ? `le boss garde ${pc(r.base.hpLeft, 0)} → ${pc(r.pair.after.hpLeft, 0)} de PV` : `${pc(r.base.winRate)} → ${pc(r.pair.after.winRate)}`}</b>
+          (${lose ? `−${num(r.pair.dHp * 100, 1)} % PV` : `+${num(r.pair.dWin * 100, 1)} pts`}).</div>`;
+      }
+      const rows = list.slice(0, 8).map((x, i) => {
+        const out = memb(x.replaces);
+        const mon = { id: x.id };
+        return `<div class="up ms"><span class="n">${i + 1}</span>${spr(x.id, 40)}<div class="w"><b>${esc(nameOf(x.id))}</b>${kindTag(mon)}
+          ${out ? `<span class="small muted"> · à la place de ${esc(nameOf(out.id))}</span>` : ''}${whereHtml(x.id, 3)}</div>
+          <div class="g">${gainTxt(x)}</div></div>`;
+      }).join('');
+      const none = list.length ? '' : `<p class="small muted">Aucun Pokémon qui te manque ne ferait monter nettement ton % avec ces réglages${pref.msRank ? '' : ' (essaie un rang supposé plus haut)'}.</p>`;
+      const notes = `<p class="small muted">« ± » est la marge d’erreur sur ${num(r.runs, 0)} combats rejoués avec les mêmes tirages ; seuls les gains nets sont listés.
+        Le gain compte ton équipe telle qu’elle est, avec le nouveau à la meilleure place : en refaisant le calcul ⚡ après l’avoir attrapé, l’équipe peut encore s’améliorer.
+        Calculé en ${num(u.ms / 1000, 1)} s.</p>`;
+      return `${head}${pairHtml}<div class="ups">${rows}</div>${none}${notes}`;
+    }
+
+    // ---------- shiny Pokédex ----------
+    let sdOpen = null; // the region whose missing shinies are listed
+    const FORMS_OF = {};
+    for (const d of Object.values(DEX)) if (d.base && d.base !== d.id) (FORMS_OF[d.base] ||= []).push(d.id);
+    const shinyRegion = (id) => { const d = DEX[id]; return d?.mega && d.base && DEX[d.base] ? DEX[d.base].region : d?.region; };
+    function renderShiny() {
+      const out = $('#sd-out');
+      if (!SAVE) { out.innerHTML = ''; return; }
+      const dex = SAVE.raw?.dex || null;
+      const has = (id) => !!(dex && (dex[id]?.shiny || (FORMS_OF[id] || []).some((f) => dex[f]?.shiny)));
+      const top = last && !staleOf(last) && last.results?.[0] ? new Set(last.results[0].mons.map((m) => m.uid)) : new Set();
+      const rows = (DATA.regions || []).filter((r) => r.key && r.shinyDexIds?.length).map((r) => {
+        const info = engine.shinyDexInfo(r.key);
+        const mine = BOX.filter((m) => m.shiny && shinyRegion(m.id) === r.key);
+        const inTeam = mine.filter((m) => top.has(m.uid)).length;
+        return { r, info, mine, inTeam, missing: r.shinyDexIds.filter((id) => !has(id)) };
+      });
+      const pct = (x) => `${Math.round(x * 100)} %`;
+      const best = rows.filter((x) => x.info.step < x.info.steps && x.mine.length)
+        .map((x) => ({ x, v: (x.mine.length + 3 * x.inTeam) / Math.max(1, x.info.need) })).sort((a, c) => c.v - a.v)[0];
+      const advice = best
+        ? `👉 Le plus rentable : <b>${esc(REGION_FR[best.x.r.key] || best.x.r.key)}</b> — encore <b>${best.x.info.need}</b> chromatique${best.x.info.need > 1 ? 's' : ''}
+          pour +${pct(best.x.info.per)} de stats sur tes ${best.x.mine.length} chromatique${best.x.mine.length > 1 ? 's' : ''} de cette région${best.x.inTeam ? ` (dont ${best.x.inTeam} dans ta meilleure équipe)` : ''}.`
+        : '';
+      const cards = rows.map((x) => {
+        const done = x.info.step >= x.info.steps;
+        const open = sdOpen === x.r.key;
+        return `<div class="sdr${open ? ' on' : ''}"><div class="sdh"><b>${esc(REGION_FR[x.r.key] || x.r.key)}</b>
+            <span class="sdbar"><i style="width:${(100 * x.info.n / x.info.all).toFixed(1)}%"></i></span><span class="small">${x.info.n} / ${x.info.all}</span>
+            <b class="sdb">+${pct(x.info.bonus)}</b></div>
+          <div class="small">${done ? '✓ complet : bonus maximum' : `Encore <b>${x.info.need}</b> pour passer à +${pct(x.info.bonus + x.info.per)}`}</div>
+          <div class="small muted">${x.mine.length ? `${x.mine.length} chromatique${x.mine.length > 1 ? 's' : ''} de cette région dans ta boîte${x.inTeam ? `, dont ${x.inTeam} dans ta meilleure équipe` : ''}` : 'Aucun chromatique de cette région dans ta boîte'}</div>
+          ${x.missing.length ? `<button type="button" class="ghost" data-sd="${x.r.key}">${open ? 'Masquer la liste' : `Voir les ${x.missing.length} qui manquent`}</button>` : ''}</div>`;
+      }).join('');
+      const opened = rows.find((x) => x.r.key === sdOpen);
+      const list = opened
+        ? `<h3 class="sub">${esc(REGION_FR[opened.r.key] || opened.r.key)} : les ${opened.missing.length} chromatiques qui manquent <span class="small muted">(les plus faciles à attraper d’abord)</span></h3>
+          <div class="sdmiss">${[...opened.missing].sort((a, c) => (FR.where?.[c]?.c || 0) - (FR.where?.[a]?.c || 0) || a - c)
+            .map((id) => `<div class="sdm">${spr(id, 32)}<div><b>${esc(nameOf(id))}</b>${whereHtml(id, 2)}</div></div>`).join('')}</div>`
+        : '';
+      out.innerHTML = `<p class="small muted">Chaque tranche de 10 % du Pokédex chromatique d’une région donne <b>+${pct(rows[0]?.info.per || 0.02)} de stats</b>
+        à tous tes Pokémon chromatiques de cette région (Méga compris), jusqu’à +${pct((rows[0]?.info.per || 0.02) * (rows[0]?.info.steps || 10))} quand il est complet.
+        Une forme compte pour son espèce.${dex ? '' : ' <b>Ta sauvegarde ne dit pas quels chromatiques tu as attrapés.</b>'}</p>
+        ${advice ? `<div class="advice">${advice}</div>` : ''}
+        <div class="sdgrid">${cards}</div>${list}`;
+    }
+
     // ---------- one Pokémon, rank by rank ----------
     const ladRes = new Map(); // context|uid → { res, ms }
     const ladTeams = new Map(); // context → the teams (lists of uids) found so far, shared by the next calculations
     let ladUid = null; // the Pokémon chosen in the list
-    const ladCtx = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${savedAt}`;
+    const ladCtx = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${boxFp}`;
     const ladShown = () => (ladUid ? ladRes.get(`${ladCtx()}|${ladUid}`) || null : null);
     function renderLadSel() {
       const pool = poolMons();
@@ -829,6 +1153,7 @@ async function start(env) {
         if (r.result) {
           ladRes.set(`${ctx}|${uid}`, { tier, given: !!team, res: r.result, ms: performance.now() - t0 });
           ladTeams.set(ctx, r.result.shapes.slice(0, 60));
+          keep();
           renderUps();
           $('#lad-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
@@ -935,7 +1260,7 @@ async function start(env) {
           return;
         }
       }
-      const token = { kind, boss: pref.boss, rows, cleared, done: false, stopped: false };
+      const token = { kind, boss: pref.boss, rows, cleared, done: false, stopped: false, ...stamp() };
       sweep = token;
       last = null;
       setBusy(true);
@@ -944,31 +1269,45 @@ async function start(env) {
       const n = rows.length;
       const t0 = performance.now();
       let doneN = 0;
-      try {
-        for (const row of rows) {
-          if (sweep !== token || token.stopped) break;
+      // several rows at once when there are several runners; each takes the next row when it is free
+      const chans = await lanes(n);
+      const pool = poolMons();
+      const frac = new Map();
+      const eta = () => {
+        if (!doneN) return '';
+        const min = Math.round(((performance.now() - t0) / doneN) * (n - doneN) / 60000);
+        return min >= 1 ? ` · encore environ ${min} min` : ' · moins d’une minute restante';
+      };
+      const show = (m) => {
+        const part = rows.reduce((a, r) => a + (r.status === 'run' ? frac.get(r) || 0 : 0), 0);
+        const runningRows = rows.filter((r) => r.status === 'run');
+        const what = runningRows.map((r) => (kind === 'tiers' ? TIER_FR[r.tier] : `${nameOf(bossByKey(r.boss).foeId)} ${TIER_FR[r.tier]}`)).join(', ');
+        const par = chans.length > 1 ? ` · ${chans.length} calculs en même temps` : '';
+        progress(((doneN + part) / n) * 100, `${what} (${doneN + runningRows.length}/${n})${par}${eta()}.${chans.length === 1 && m ? bestTxt(m) : ''}`);
+      };
+      let next = 0;
+      const lane = async (ch) => {
+        while (next < rows.length && sweep === token && !token.stopped) {
+          const row = rows[next++];
           row.status = 'run';
-          renderResults();
-          const b = bossByKey(row.boss);
-          const label = kind === 'tiers' ? TIER_FR[row.tier] : `${nameOf(b.foeId)} en ${TIER_FR[row.tier]}`;
-          const eta = () => {
-            if (!doneN) return '';
-            const min = Math.round(((performance.now() - t0) / doneN) * (n - doneN) / 60000);
-            return min >= 1 ? ` · encore environ ${min} min` : ' · moins d’une minute restante';
-          };
+          if (sweep === token) renderResults();
+          const t1 = performance.now();
           try {
-            const r = await runOne(row.boss, row.tier, kind === 'bosses' ? QUICK : null, (m) => {
-              progress(((doneN + m.pct / 100) / n) * 100, `${label} (${doneN + 1}/${n})${eta()}.${bestTxt(m)}`);
-            });
-            if (!r) { row.status = 'wait'; token.stopped = true; break; }
-            Object.assign(row, r, { status: 'done' });
+            const p = ch.call({ type: 'search', pool, boss: row.boss, tier: row.tier, opts: kind === 'bosses' ? QUICK : null }, (m) => { frac.set(row, m.pct / 100); show(m); });
+            const r = await p;
+            if (!r.results) { row.status = 'wait'; token.stopped = true; break; }
+            Object.assign(row, { results: r.results, ms: performance.now() - t1, status: 'done' });
           } catch (e) {
             row.status = 'error';
             row.error = e.message;
           }
           doneN++;
+          show(null);
           if (sweep === token) renderResults();
         }
+      };
+      try {
+        await Promise.all(chans.map(lane));
       } finally {
         token.done = true;
         for (const r of rows) if (r.status === 'run') r.status = 'wait';
@@ -977,6 +1316,7 @@ async function start(env) {
           last = fromSweep();
           renderResults();
           if (!token.stopped) toast(kind === 'tiers' ? 'Toutes les Élites sont calculées.' : 'Tous tes légendaires sont calculés.');
+          keep();
         }
       }
     }
@@ -1061,6 +1401,7 @@ async function start(env) {
       renderResults();
       renderUps();
       renderDream();
+      renderShiny();
       renderCustom();
       renderBox();
       refreshScores();
@@ -1110,15 +1451,25 @@ async function start(env) {
     $('#go-all').addEventListener('click', () => runSweep('bosses'));
     $('#go-up').addEventListener('click', runUpgrades);
     $('#go-dream').addEventListener('click', runDream);
-    $('#dr-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
+    $('#go-miss').addEventListener('click', runMissing);
+    $('#ms-stop').addEventListener('click', cancelAll);
+    $('#ms-rank').addEventListener('change', (e) => { pref.msRank = +e.target.value; savePref(); renderDream(); });
+    $('#sd-out').addEventListener('click', (e) => {
+      const d = e.target.closest('[data-sd]');
+      if (!d) return;
+      sdOpen = sdOpen === d.dataset.sd ? null : d.dataset.sd;
+      renderShiny();
+      if (sdOpen) $('#sd-out h3.sub')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $('#dr-stop').addEventListener('click', cancelAll);
     $('#dr-rank').addEventListener('change', (e) => { pref.drRank = +e.target.value; savePref(); renderDream(); });
     $('#dr-shiny').addEventListener('change', (e) => { pref.drShiny = e.target.value; savePref(); renderDream(); });
     $('#go-lad').addEventListener('click', () => runLadder($('#lad-sel').value));
     $('#up-out').addEventListener('click', (e) => { const l = e.target.closest('[data-lad]'); if (l) runLadder(l.dataset.lad); });
-    $('#up-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
+    $('#up-stop').addEventListener('click', cancelAll);
     $('#stop').addEventListener('click', () => {
       if (sweep && !sweep.done) sweep.stopped = true;
-      if (running) runner.postMessage({ type: 'cancel', target: running });
+      cancelAll();
     });
     $('#results').addEventListener('click', async (e) => {
       const open = e.target.closest('[data-sw]');
@@ -1225,7 +1576,9 @@ async function start(env) {
       });
     }
 
+    await restore();
     renderAll();
+    checkUpdate();
     return {
       // the overlay re-reads the save each time it is opened
       async refresh() {
