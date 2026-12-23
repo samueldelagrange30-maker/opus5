@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokeCatch Élite – Calculateur d'équipe
 // @namespace    pokecatch-guide
-// @version      1.3.0
+// @version      1.3.1
 // @description  Lit ta boîte PokeCatch et trouve l'équipe avec le meilleur % de victoire contre un légendaire en Élite.
 // @match        *://pokecatch-online.app/*
 // @match        *://*.pokecatch-online.app/*
@@ -4549,6 +4549,8 @@ async function start(env) {
       const b = bossByKey(bossKey);
       return {
         zoneId: b.zoneId,
+        region: b.region,
+        mega: !!b.mega,
         boss: nameOf(b.foeId),
         tier: TIER_FR[tier],
         tierNum: tier,
@@ -4776,29 +4778,30 @@ globalThis.__PCE_ASSETS = {
 // legendary's "Composer l'équipe" window (the team the game keeps for each legendary zone, used in Élite too),
 // takes the current members out and taps the chosen Pokémon in order ("Un clic ajoute / retire" in the game).
 // The game itself records each change; the save is never written by the add-on.
-// If the legendary's page is not open in the game, a banner asks the player to open it and the team is placed as soon
-// as its button appears.
-// PCEGameTeam.start(job) with job = { zoneId, boss, tier (text), tierNum (0 normal, 1-5 Élite, 6 shiny Élite),
-//   mons: [{ uid, id, num, name, where }] }
+// If the legendary's page is not open, it is opened the way a player would: the chapter card opens the game's map,
+// then the region, then the legendary's zone. If that fails (or for a Méga raid), a banner asks the player to open it
+// and the team is placed as soon as its button appears.
+// PCEGameTeam.start(job) with job = { zoneId, region, mega, boss, tier (text), tierNum (0 normal, 1-5 Élite,
+//   6 shiny Élite), mons: [{ uid, id, num, name, where }] }
 'use strict';
 globalThis.PCEGameTeam = (() => {
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const WAIT_PAGE_MS = 5 * 60 * 1000;
   let current = null; // the job in progress: { job, cancelled }
 
-  // ---------- the banner at the bottom of the game (the team window shows the team at the top) ----------
-  // taps go through it to the game, all but its own button
+  // ---------- the banner ----------
+  // At the top while the game's pages are in view (its menu bar is at the bottom), at the bottom while the team window is
+  // open (it shows the team at the top). Taps go through it to the game, all but its own button.
   let host = null;
   let bannerTimer = null;
-  function banner(html, { busy = false, cancel = false, autoHide = 0 } = {}) {
+  function banner(html, { busy = false, cancel = false, autoHide = 0, top = false } = {}) {
     if (!host) {
       host = document.createElement('div');
       host.id = 'pce-job';
-      host.style.cssText = 'position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483645;width:min(94vw,460px);pointer-events:none;';
       const sh = host.attachShadow({ mode: 'open' });
       sh.innerHTML = `<style>:host{all:initial}
-        .b{pointer-events:none;display:flex;gap:10px;align-items:center;background:#1d2433;color:#fff;border:2px solid #2b59c3;border-radius:14px;padding:10px 12px;
-          font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;box-shadow:0 6px 22px rgba(0,0,0,.45)}
+        .b{pointer-events:none;display:flex;gap:10px;align-items:center;background:rgba(29,36,51,.94);color:#fff;border:2px solid #2b59c3;border-radius:14px;padding:8px 10px;
+          font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;box-shadow:0 6px 22px rgba(0,0,0,.45)}
         .t{flex:1}.t b{color:#ffd76a}
         .sp{width:18px;height:18px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:r 1s linear infinite;flex:none}
         @keyframes r{to{transform:rotate(360deg)}}
@@ -4811,6 +4814,8 @@ globalThis.PCEGameTeam = (() => {
       });
       (document.body || document.documentElement).appendChild(host);
     }
+    host.style.cssText = `position:fixed;left:50%;transform:translateX(-50%);z-index:2147483645;width:min(94vw,460px);pointer-events:none;${
+      top ? 'top:max(8px,env(safe-area-inset-top))' : 'bottom:max(14px,env(safe-area-inset-bottom))'}`;
     const sh = host.shadowRoot;
     sh.querySelector('.t').innerHTML = html;
     sh.querySelector('.sp').style.display = busy ? '' : 'none';
@@ -4922,11 +4927,40 @@ globalThis.PCEGameTeam = (() => {
 
   // The game keeps one team per legendary zone, for every level; its button is shown in the zone's view, with the Élite
   // level on display (data-lz-tier, data-lz-chroma for the shiny Élite). The button of the right level is preferred.
+  // A Méga raid has its own page (Raids, Méga), whose button is data-mr-team (data-mr-tier: 1-5 Élite, 6 shiny, 7 normal).
   function teamButton(job) {
-    const all = [...document.querySelectorAll(`[data-lz-team="${CSS.escape(String(job.zoneId))}"]`)].filter((b) => b.isConnected);
-    if (!all.length) return null;
+    const id = CSS.escape(String(job.zoneId));
+    const zone = [...document.querySelectorAll(`[data-lz-team="${id}"]`)];
     const lvl = (b) => (b.dataset.lzChroma ? 6 : +b.dataset.lzTier || 0);
-    return all.find((b) => lvl(b) === job.tierNum) || all.find((b) => (lvl(b) > 0) === (job.tierNum > 0)) || all[0];
+    const raid = [...document.querySelectorAll(`[data-mr-team="${id}"]`)];
+    const lvlR = (b) => (+b.dataset.mrTier === 7 ? 0 : +b.dataset.mrTier || 0);
+    const pickOf = (all, f) => all.find((b) => f(b) === job.tierNum) || all.find((b) => (f(b) > 0) === (job.tierNum > 0)) || all[0];
+    return zone.length ? pickOf(zone, lvl) : raid.length ? pickOf(raid, lvlR) : null;
+  }
+
+  // the game's map: the chapter card opens it, then the region, then the legendary's zone (only pages are opened, nothing
+  // is started)
+  async function openZone(job, me) {
+    if (job.mega) return false; // a Méga raid is not on the map
+    const row = () => document.querySelector(`.mp-row[data-ch="Z${CSS.escape(String(job.zoneId))}"]`);
+    if (!document.querySelector('#screen-map.active') || !row()) {
+      if (!document.querySelector('#screen-map.active')) {
+        const card = document.querySelector('#chapter-btn');
+        if (!card) return false;
+        card.click();
+        if (!(await until(() => me.cancelled || document.querySelector('#screen-map.active'), 2500)) || me.cancelled) return false;
+        await wait(300);
+      }
+      if (!row()) {
+        const region = document.querySelector(`.rg.open[data-rg="${CSS.escape(String(job.region || ''))}"]`);
+        if (!region) return false;
+        region.click();
+        if (!(await until(row, 2500)) || me.cancelled) return false;
+        await wait(250);
+      }
+    }
+    row().click();
+    return !!(await until(() => me.cancelled || teamButton(job), 3000)) && !me.cancelled;
   }
 
   const whereTxt = (m) => (m.refused ? 'a été refusé par le jeu (regarde son message)'
@@ -4937,7 +4971,7 @@ globalThis.PCEGameTeam = (() => {
     const me = { job, cancelled: false, done: false };
     current = me;
     const label = `<b>${esc(job.boss)}</b>${job.tier ? ` (${esc(job.tier)})` : ''}`;
-    banner(`Préparation de l’équipe de ${label}…`, { busy: true, cancel: true });
+    banner(`Préparation de l’équipe de ${label}…`, { busy: true, cancel: true, top: true });
     try {
       // the window of another team may be open: it is closed first
       const other = openPicker();
@@ -4947,10 +4981,18 @@ globalThis.PCEGameTeam = (() => {
       }
       let btn = teamButton(job);
       if (!btn) {
-        banner(`Dans le jeu, ouvre la zone de ${label} sur la carte : l’équipe se placera toute seule.`, { busy: true, cancel: true });
+        banner(`Ouverture de la zone de ${label} sur la carte…`, { busy: true, cancel: true, top: true });
+        await openZone(job, me).catch(() => false);
+        if (me.cancelled) return { ok: false };
+        btn = teamButton(job);
+      }
+      if (!btn) {
+        banner(job.mega
+          ? `Ouvre le raid Méga de ${label} (Raids, puis Méga) : l’équipe s’y placera toute seule.`
+          : `Ouvre la zone de ${label} sur la carte : l’équipe s’y placera toute seule.`, { busy: true, cancel: true, top: true });
         btn = await until(() => me.cancelled || teamButton(job), WAIT_PAGE_MS, 400);
         if (me.cancelled || !btn || btn === true) {
-          if (!me.cancelled) banner(`Je n’ai pas trouvé la zone de ${label} : l’équipe n’a pas été placée.`, { autoHide: 8000 });
+          if (!me.cancelled) banner(`Je n’ai pas trouvé la zone de ${label} : l’équipe n’a pas été placée.`, { autoHide: 8000, top: true });
           return { ok: false };
         }
         await wait(300);
@@ -4959,7 +5001,7 @@ globalThis.PCEGameTeam = (() => {
       btn.click();
       const pick = await until(openPicker, 3000);
       if (!pick) {
-        banner(`La fenêtre « Composer l’équipe » de ${label} ne s’est pas ouverte. Ouvre-la, puis réessaie depuis le calculateur.`, { autoHide: 10000 });
+        banner(`La fenêtre « Composer l’équipe » de ${label} ne s’est pas ouverte. Ouvre-la, puis réessaie depuis le calculateur.`, { autoHide: 10000, top: true });
         return { ok: false };
       }
       await wait(250);

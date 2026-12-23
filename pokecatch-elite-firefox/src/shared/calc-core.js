@@ -658,6 +658,8 @@ async function start(env) {
       const b = bossByKey(bossKey);
       return {
         zoneId: b.zoneId,
+        region: b.region,
+        mega: !!b.mega,
         boss: nameOf(b.foeId),
         tier: TIER_FR[tier],
         tierNum: tier,

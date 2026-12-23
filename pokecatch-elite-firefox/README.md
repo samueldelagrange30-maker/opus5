@@ -92,8 +92,10 @@ Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 Sous chaque équipe proposée (et dans « Tester ta propre équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
 la place dans l'équipe du légendaire, dans le jeu, à ta place :
 
-1. Le calculateur se ferme. Si la page du légendaire n'est pas ouverte dans le jeu, un message en bas de l'écran te demande
-   d'ouvrir sa zone sur la carte (celle avec le bouton « Composer l'équipe »). Tu as 5 minutes, et **Annuler** arrête tout.
+1. Le calculateur se ferme et l'addon ouvre tout seul la carte du jeu, la région puis la zone du légendaire
+   (il ouvre seulement des pages : il ne lance rien). Un message en haut de l'écran dit ce qu'il fait ; **Annuler** arrête tout.
+   S'il n'y arrive pas (zone pas encore débloquée, raid Méga, autre écran ouvert), le message te demande d'ouvrir la zone
+   toi-même : l'équipe se place dès qu'elle apparaît (tu as 5 minutes). Le message laisse passer tes touches vers le jeu.
 2. L'addon ouvre « Composer l'équipe », retire l'ancienne équipe et touche les 6 Pokémon dans l'ordre proposé
    (le premier part en premier), exactement comme tu le ferais à la main. Ça prend quelques secondes.
 3. Un message dit combien de Pokémon sont placés. Vérifie l'équipe, ferme la fenêtre et lance le combat.
