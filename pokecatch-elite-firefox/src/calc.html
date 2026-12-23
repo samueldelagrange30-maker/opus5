@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Calculateur Élite PokeCatch</title>
+  <link rel="icon" href="icons/icon-32.png">
+  <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+  <header>
+    <h1>🧮 Calculateur Élite</h1>
+    <span id="save-pill" class="pill">Chargement…</span>
+    <span id="data-pill" class="pill muted"></span>
+  </header>
+  <main>
+    <p id="loading" class="card">Chargement des données du jeu…</p>
+
+    <section id="nosave" class="card warn" hidden>
+      <h2>Il me faut ta sauvegarde</h2>
+      <ol>
+        <li>Ouvre le jeu (<b>pokecatch-online.app</b>) dans ce Firefox et lance ta partie.</li>
+        <li>Clique sur le bouton <b>🧮</b> en bas à gauche de la page du jeu.</li>
+      </ol>
+      <p>Ta boîte arrive ici toute seule, et elle se met à jour pendant que tu joues. Elle reste dans ton navigateur : rien n'est envoyé sur Internet.</p>
+      <details>
+        <summary>Autre solution : coller la sauvegarde à la main</summary>
+        <p class="small">Sur la page du jeu, appuie sur <kbd>F12</kbd>, ouvre l'onglet <b>Console</b>, tape
+          <code>copy(localStorage.getItem('gachamon-save-v1'))</code> puis <kbd>Entrée</kbd>. Colle ensuite le résultat ici :</p>
+        <textarea id="paste" rows="4" placeholder="Colle ta sauvegarde ici"></textarea>
+        <button id="paste-go" type="button">Utiliser cette sauvegarde</button>
+        <p id="paste-err" class="err" hidden></p>
+      </details>
+    </section>
+
+    <div id="app" hidden>
+      <section class="card">
+        <h2>1. Choisis le légendaire</h2>
+        <div class="row">
+          <input id="boss-q" type="search" placeholder="Chercher un légendaire…" autocomplete="off">
+          <label class="check"><input type="checkbox" id="only-unl"> Seulement ceux que j'ai débloqués en Élite</label>
+        </div>
+        <div id="regions" class="seg"></div>
+        <div id="bosses" class="boss-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. Difficulté et options</h2>
+        <div id="tiers" class="seg"></div>
+        <div id="boss-info" class="info"></div>
+        <div class="row">
+          <label>Niveaux :
+            <select id="lv-mode">
+              <option value="real">réels (comme dans ta boîte)</option>
+              <option value="rank100">rangs 1 et plus comptés niveau 100</option>
+              <option value="all100">tous niveau 100 (pour savoir qui monter)</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="away"> Inclure les Pokémon en pension et au Souterrain</label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Meilleures équipes avec ta boîte</h2>
+        <button id="go" class="big" type="button">⚡ Calculer les meilleures équipes</button>
+        <div id="progress" hidden>
+          <div class="bar"><i></i></div>
+          <span class="ptxt"></span>
+          <button id="stop" class="ghost" type="button">Arrêter</button>
+        </div>
+        <div id="results"></div>
+      </section>
+
+      <section class="card">
+        <h2>4. Tester ta propre équipe</h2>
+        <div id="custom" class="slots"></div>
+        <div class="row">
+          <button id="load-team" type="button">Charger mon équipe du jeu</button>
+          <button id="clear-team" class="ghost" type="button">Vider</button>
+          <button id="sim" type="button">▶️ Simuler 1 000 combats</button>
+        </div>
+        <div id="sim-out"></div>
+      </section>
+
+      <section class="card">
+        <h2>5. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <p class="small muted" id="box-note"></p>
+        <div class="row">
+          <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
+          <div id="box-f" class="seg"></div>
+        </div>
+        <div class="table-wrap">
+          <table id="box">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <footer id="foot" class="small muted"></footer>
+  </main>
+  <div id="toast" hidden></div>
+  <script src="engine.js"></script>
+  <script src="calc.js"></script>
+</body>
+</html>
