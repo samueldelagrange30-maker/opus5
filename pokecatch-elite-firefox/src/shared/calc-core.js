@@ -76,6 +76,10 @@ function template(mode) {
       <section class="card">
         <h2>3. Meilleures équipes avec ta boîte</h2>
         <button id="go" class="big" type="button">⚡ Calculer les meilleures équipes</button>
+        <div class="row">
+          <button id="go-tiers" type="button">📊 Toutes les Élites de ce légendaire</button>
+          <button id="go-all" type="button">🌍 Tous mes légendaires d’un coup</button>
+        </div>
         <div id="progress" hidden>
           <div class="bar"><i></i></div>
           <span class="ptxt"></span>
@@ -381,9 +385,16 @@ async function start(env) {
     }
 
     // ---------- best teams ----------
-    let last = null;
-    let running = null;
-    const stageText = (p) => (p < 12 ? 'Analyse de ta boîte…' : p <= 62 ? 'Essais de remplacements dans les équipes…' : p < 74 ? 'Nouvelle vérification des 12 meilleures équipes…' : 'Recherche fine et vérification finale (600 combats par équipe)…');
+    let last = null; // detailed result shown: { boss, tier, results, ms, quick }
+    let running = null; // id of the search being computed, to cancel it
+    let busy = false;
+    // every Elite tier of one legendary, or the next tier of every legendary, computed in a row:
+    // { kind: 'tiers' | 'bosses', boss, rows: [{ boss, tier, status, results, ms }], cleared, done, stopped }
+    let sweep = null;
+    const QUICK = { fastRuns: 24, midRuns: 80, verifyRuns: 200, topK: 1 }; // lighter search for "all legendaries"
+    const stageText = (p, runs = 600) => (p < 12 ? 'Analyse de ta boîte…' : p <= 62 ? 'Essais de remplacements dans les équipes…' : p < 74 ? 'Nouvelle vérification des 12 meilleures équipes…' : `Recherche fine et vérification finale (${runs} combats par équipe)…`);
+    const bestTxt = (m) => (m.best != null ? ` Meilleure équipe pour l’instant : ${num(m.best)} %.` : '');
+    const bossByKey = (k) => BOSSES.find((x) => x.key === k);
 
     function teamCard(r, i) {
       const s = r.stats;
@@ -406,46 +417,194 @@ async function start(env) {
         <button type="button" class="ghost" data-verify="${i}">Revérifier sur 3 000 combats</button><span class="small muted" data-vout="${i}"></span></div></div>`;
     }
 
-    function renderResults() {
-      const out = $('#results');
-      if (!last) {
-        out.innerHTML = `<p class="small muted">Le calcul essaie des centaines d’équipes tirées de ta boîte et simule chaque combat avec le moteur du jeu, en respectant les règles de l’Élite. Compte entre 10 secondes et une minute${env.mode === 'overlay' ? ', un peu plus sur téléphone' : ''}${runner.kind === 'page' ? ' (le jeu peut ralentir pendant le calcul)' : ''}.</p>`;
-        return;
-      }
-      const b = BOSSES.find((x) => x.key === last.boss);
-      if (!last.results.length) {
-        out.innerHTML = '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
-        return;
-      }
-      out.innerHTML = `<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.</p>${last.results.map(teamCard).join('')}`;
+    // the summary of a sweep is shown while it matches what is on screen
+    const sweepShown = () => (sweep && (sweep.kind === 'bosses' || sweep.boss === pref.boss) ? sweep : null);
+    const winOf = (row) => (row.status === 'done' && row.results?.length ? row.results[0].stats.winRate : -1);
+    // the detailed result for the chosen legendary and tier, if a sweep already computed it
+    function fromSweep() {
+      const sw = sweepShown();
+      const row = sw && sw.rows.find((r) => r.boss === pref.boss && r.tier === pref.tier && r.status === 'done');
+      return row ? { boss: row.boss, tier: row.tier, results: row.results, ms: row.ms, quick: sw.kind === 'bosses' } : null;
     }
 
-    async function search() {
-      if (!BOX.length || running) return;
-      const b = currentBoss();
-      const tier = pref.tier;
-      $('#go').disabled = true;
-      $('#progress').hidden = false;
-      $('#progress .bar i').style.width = '3%';
-      $('#progress .ptxt').textContent = stageText(0);
+    function sweepHtml(sw) {
+      const order = { done: 0, run: 1, wait: 2, error: 3 };
+      const rows = sw.rows.slice().sort((a, b) => (sw.kind === 'bosses' ? order[a.status] - order[b.status] || winOf(b) - winOf(a) : a.tier - b.tier));
+      const tr = (r) => {
+        const b = bossByKey(r.boss);
+        const t = r.results?.[0];
+        const who = sw.kind === 'tiers'
+          ? `<b>${TIER_FR[r.tier]}</b>${doneTier(b) >= r.tier ? ' <span class="ok" title="déjà réussie">✓</span>' : ''}`
+          : `<div class="nmw">${spr(b.foeId, 30)}<span><b>${esc(nameOf(b.foeId))}</b><br><span class="small muted">${TIER_FR[r.tier]}${b.mega ? ' · le mardi' : ''}</span></span></div>`;
+        const wr = r.status === 'done'
+          ? (t ? `<span class="wr ${wrClass(t.stats.winRate)}">${pc(t.stats.winRate, 0)}</span>` : '<span class="small muted">aucune équipe possible</span>')
+          : r.status === 'run' ? '<span class="small muted">calcul…</span>'
+            : r.status === 'error' ? `<span class="err small" title="${esc(r.error || '')}">erreur</span>` : '<span class="small muted">en attente</span>';
+        const on = last && last.boss === r.boss && last.tier === r.tier ? ' class="on"' : '';
+        return `<tr${on}${t ? ` data-sw="${esc(r.boss)}|${r.tier}"` : ''}><td class="l">${who}</td><td class="l"><span class="team-s">${t ? t.mons.map((m) => spr(m.id, 24)).join('') : ''}</span></td>
+          <td>${wr}</td><td>${t ? '<button type="button">Voir</button>' : ''}</td></tr>`;
+      };
+      const done = sw.rows.filter((r) => r.status === 'done');
+      const advice = [];
+      if (sw.kind === 'tiers') {
+        const b = bossByKey(sw.boss);
+        const next = doneTier(b) + 1;
+        const nextRow = sw.rows.find((r) => r.tier === next && r.status === 'done' && r.results?.length);
+        if (nextRow) advice.push(`👉 Prochaine Élite à battre : <b>${TIER_FR[next]}</b>, ${pc(nextRow.results[0].stats.winRate)} de victoire avec la meilleure équipe.`);
+        else if (next > 5 && doneTier(b) >= 5) advice.push('✓ Tu as déjà réussi toutes les Élites de ce légendaire.');
+        const good = done.filter((r) => winOf(r) >= 0.5).sort((x, y) => y.tier - x.tier)[0];
+        if (good) advice.push(`La plus haute Élite où tu gagnes au moins une fois sur deux : <b>${TIER_FR[good.tier]}</b> (${pc(winOf(good))}).`);
+        else if (sw.done && done.length) advice.push('Aucune Élite à 50 % de victoire ou plus avec ta boîte pour l’instant.');
+      } else {
+        const best = done.filter((r) => r.results?.length).sort((x, y) => winOf(y) - winOf(x))[0];
+        if (best) advice.push(`👉 Meilleur choix : <b>${esc(nameOf(bossByKey(best.boss).foeId))}</b> en <b>${TIER_FR[best.tier]}</b>, ${pc(winOf(best))} de victoire.`);
+        const ok = done.filter((r) => winOf(r) >= 0.5).length;
+        if (sw.done) advice.push(`${ok} légendaire${ok > 1 ? 's' : ''} sur ${done.length} à 50 % de victoire ou plus à leur prochaine Élite.`);
+      }
+      const head = sw.kind === 'tiers'
+        ? `Toutes les Élites contre ${esc(nameOf(bossByKey(sw.boss).foeId))}`
+        : 'Tous tes légendaires, à la prochaine Élite à battre';
+      const notes = [];
+      if (sw.kind === 'bosses') {
+        notes.push('Calcul rapide : une équipe par légendaire, vérifiée sur 200 combats (± 7 points). Touche « Voir », puis « ⚡ Calculer les meilleures équipes » pour un résultat précis.');
+        if (sw.cleared) notes.push(sw.cleared > 1 ? `${sw.cleared} légendaires déjà réussis jusqu’en Élite V ne sont pas dans la liste.` : 'Un légendaire déjà réussi jusqu’en Élite V n’est pas dans la liste.');
+      } else {
+        notes.push('Chaque Élite : les 3 meilleures équipes, vérifiées sur 600 combats. Touche « Voir » pour les détails.');
+      }
+      if (sw.stopped) notes.push(`Calcul arrêté : ${done.length} sur ${sw.rows.length} calculés.`);
+      return `<div class="sweep"><h3>${head}</h3>${advice.map((a) => `<div class="advice">${a}</div>`).join('')}
+        <div class="table-wrap"><table><thead><tr><th class="l">${sw.kind === 'tiers' ? 'Élite' : 'Légendaire'}</th><th class="l">Meilleure équipe</th><th>Victoire</th><th></th></tr></thead>
+        <tbody>${rows.map(tr).join('')}</tbody></table></div><p class="small muted">${notes.join(' ')}</p></div>`;
+    }
+
+    function renderResults() {
+      const out = $('#results');
+      const sw = sweepShown();
+      let html = sw ? sweepHtml(sw) : '';
+      if (!last) {
+        if (!sw) html += `<p class="small muted">Le calcul essaie des centaines d’équipes tirées de ta boîte et simule chaque combat avec le moteur du jeu, en respectant les règles de l’Élite. Compte entre 10 secondes et une minute${env.mode === 'overlay' ? ', un peu plus sur téléphone' : ''}${runner.kind === 'page' ? ' (le jeu peut ralentir pendant le calcul)' : ''}.
+          « Toutes les Élites » calcule les Élites I à V du légendaire choisi ; « Tous mes légendaires » calcule la prochaine Élite à battre de chaque légendaire débloqué, et peut prendre plusieurs minutes.</p>`;
+        out.innerHTML = html;
+        return;
+      }
+      const b = bossByKey(last.boss);
+      if (sw) html += `<h3 class="details-h">Détails : ${esc(nameOf(b.foeId))} en ${TIER_FR[last.tier]}</h3>`;
+      if (!last.results.length) {
+        out.innerHTML = html + '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
+        return;
+      }
+      const how = last.quick
+        ? 'calcul rapide : la meilleure équipe, vérifiée sur 200 combats. Touche « ⚡ Calculer les meilleures équipes » pour 3 équipes vérifiées sur 600 combats.'
+        : 'les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.';
+      out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${last.results.map(teamCard).join('')}`;
+    }
+
+    function setBusy(on) {
+      busy = on;
+      for (const id of ['#go', '#go-tiers', '#go-all']) $(id).disabled = on;
+      $('#progress').hidden = !on;
+      if (on) progress(2, 'Préparation…');
+    }
+    function progress(pct, text) {
+      $('#progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
+      $('#progress .ptxt').textContent = text;
+    }
+    // one search; null if it was stopped
+    async function runOne(bossKey, tier, opts, onProgress) {
       const t0 = performance.now();
-      const p = call({ type: 'search', pool: poolMons(), boss: b.key, tier }, (m) => {
-        $('#progress .bar i').style.width = m.pct + '%';
-        $('#progress .ptxt').textContent = stageText(m.pct) + (m.best != null ? ` Meilleure équipe pour l’instant : ${num(m.best)} %.` : '');
-      });
+      const p = call({ type: 'search', pool: poolMons(), boss: bossKey, tier, opts }, onProgress);
       running = p.id;
       try {
         const r = await p;
-        if (r.results) {
-          last = { boss: b.key, tier, results: r.results, ms: performance.now() - t0 };
+        return r.results ? { results: r.results, ms: performance.now() - t0 } : null;
+      } finally {
+        running = null;
+      }
+    }
+
+    async function search() {
+      if (!BOX.length || busy) return;
+      const b = currentBoss();
+      const tier = pref.tier;
+      setBusy(true);
+      try {
+        const r = await runOne(b.key, tier, null, (m) => progress(m.pct, stageText(m.pct) + bestTxt(m)));
+        if (r) {
+          last = { boss: b.key, tier, ...r };
+          // keep the summary of a sweep in step with this more precise result
+          const row = sweepShown()?.rows.find((x) => x.boss === b.key && x.tier === tier);
+          if (row && sweep.kind === 'tiers') Object.assign(row, r, { status: 'done' });
           renderResults();
         }
       } catch (e) {
         $('#results').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
       } finally {
-        running = null;
-        $('#go').disabled = false;
-        $('#progress').hidden = true;
+        setBusy(false);
+      }
+    }
+
+    async function runSweep(kind) {
+      if (!BOX.length || busy) return;
+      let rows;
+      let cleared = 0;
+      if (kind === 'tiers') {
+        const b = currentBoss();
+        rows = tiersOf(b).filter((t) => t >= 1).map((t) => ({ boss: b.key, tier: t, status: 'wait' }));
+      } else {
+        rows = [];
+        for (const b of BOSSES) {
+          if (!unlocked(b)) continue;
+          if (doneTier(b) >= 5) { cleared++; continue; }
+          rows.push({ boss: b.key, tier: doneTier(b) + 1, status: 'wait' });
+        }
+        if (!rows.length) {
+          toast(cleared ? 'Tu as déjà réussi toutes tes Élites jusqu’en Élite V.' : 'Aucun légendaire débloqué en Élite dans ta sauvegarde.');
+          return;
+        }
+      }
+      const token = { kind, boss: pref.boss, rows, cleared, done: false, stopped: false };
+      sweep = token;
+      last = null;
+      setBusy(true);
+      renderResults();
+      $('#results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const n = rows.length;
+      const t0 = performance.now();
+      let doneN = 0;
+      try {
+        for (const row of rows) {
+          if (sweep !== token || token.stopped) break;
+          row.status = 'run';
+          renderResults();
+          const b = bossByKey(row.boss);
+          const label = kind === 'tiers' ? TIER_FR[row.tier] : `${nameOf(b.foeId)} en ${TIER_FR[row.tier]}`;
+          const eta = () => {
+            if (!doneN) return '';
+            const min = Math.round(((performance.now() - t0) / doneN) * (n - doneN) / 60000);
+            return min >= 1 ? ` · encore environ ${min} min` : ' · moins d’une minute restante';
+          };
+          try {
+            const r = await runOne(row.boss, row.tier, kind === 'bosses' ? QUICK : null, (m) => {
+              progress(((doneN + m.pct / 100) / n) * 100, `${label} (${doneN + 1}/${n})${eta()}.${bestTxt(m)}`);
+            });
+            if (!r) { row.status = 'wait'; token.stopped = true; break; }
+            Object.assign(row, r, { status: 'done' });
+          } catch (e) {
+            row.status = 'error';
+            row.error = e.message;
+          }
+          doneN++;
+          if (sweep === token) renderResults();
+        }
+      } finally {
+        token.done = true;
+        for (const r of rows) if (r.status === 'run') r.status = 'wait';
+        setBusy(false);
+        if (sweep === token) {
+          last = fromSweep();
+          renderResults();
+          if (!token.stopped) toast(kind === 'tiers' ? 'Toutes les Élites sont calculées.' : 'Tous tes légendaires sont calculés.');
+        }
       }
     }
 
@@ -509,7 +668,7 @@ async function start(env) {
     }
     function changed() {
       savePref();
-      last = null;
+      last = fromSweep();
       renderAll();
     }
     let toastT = null;
@@ -544,11 +703,28 @@ async function start(env) {
     onType($('#boss-q'), (v) => { pref.bossQ = v; savePref(); renderBosses(); });
     $('#only-unl').addEventListener('change', (e) => { pref.onlyUnl = e.target.checked; savePref(); renderBosses(); });
     $('#tiers').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; pref.tier = +b.dataset.t; changed(); });
-    $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; changed(); });
-    $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); last = null; renderResults(); });
+    // the box used for the calculation changes: earlier results no longer apply
+    $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; sweep = null; changed(); });
+    $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); sweep = null; last = null; renderResults(); });
     $('#go').addEventListener('click', search);
-    $('#stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
+    $('#go-tiers').addEventListener('click', () => runSweep('tiers'));
+    $('#go-all').addEventListener('click', () => runSweep('bosses'));
+    $('#stop').addEventListener('click', () => {
+      if (sweep && !sweep.done) sweep.stopped = true;
+      if (running) runner.postMessage({ type: 'cancel', target: running });
+    });
     $('#results').addEventListener('click', async (e) => {
+      const open = e.target.closest('[data-sw]');
+      if (open) {
+        const [bossKey, t] = open.dataset.sw.split('|');
+        pref.boss = bossKey;
+        pref.tier = +t;
+        savePref();
+        last = fromSweep();
+        renderAll();
+        $('#results .details-h')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
       const use = e.target.closest('[data-use]');
       if (use) {
         pref.custom = last.results[+use.dataset.use].mons.map((m) => m.uid);

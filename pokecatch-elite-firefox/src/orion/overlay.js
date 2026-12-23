@@ -1,4 +1,4 @@
-// Orion (and the userscript): everything runs on the game page. A 🧮 button opens the calculator in a full-screen
+// Orion (and the userscript): everything runs on the game page. A 🧮 button (right side, can be dragged) opens the calculator in a full-screen
 // panel over the game. The save is read straight from the page (browser storage, key "gachamon-save-v1") and never
 // leaves the browser. The battles run in a background Worker when the browser allows it, otherwise on the page
 // between short pauses.
@@ -81,7 +81,7 @@
   async function openPanel() {
     if (panel) {
       panel.style.display = 'block';
-      fab.style.display = 'none';
+      place();
       if (app) app.refresh();
       return;
     }
@@ -100,7 +100,7 @@
       stopEvents(panel);
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel.style.display !== 'none') closePanel(); }, true);
       (document.body || document.documentElement).appendChild(panel);
-      fab.style.display = 'none';
+      place();
       await new Promise((r) => setTimeout(r, 30)); // show "Chargement…" before parsing the data
       app = await globalThis.PCECalc.start({
         root,
@@ -117,58 +117,105 @@
         createRunner,
         onClose: closePanel,
       });
+      // where the 🧮 button sits on the game page
+      const set = document.createElement('section');
+      set.className = 'card small';
+      set.innerHTML = `<b>Bouton 🧮 sur le jeu</b> <span class="muted">· tu peux aussi le faire glisser avec le doigt</span>
+        <div class="row"><button type="button" data-fab="left">À gauche</button><button type="button" data-fab="right">À droite</button>
+        <button type="button" class="ghost" data-fab="reset">Remettre à sa place</button></div>`;
+      set.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-fab]');
+        if (b) setFab(b.dataset.fab);
+      });
+      const main = root.querySelector('.pce-main');
+      if (main) main.insertBefore(set, root.querySelector('#foot'));
     })();
     try { await opening; } finally { opening = null; }
   }
 
   function closePanel() {
     if (panel) panel.style.display = 'none';
-    fab.style.display = '';
+    place();
   }
 
-  // ---------- the 🧮 button (can be dragged up and down, and to the other side) ----------
+  // ---------- the 🧮 button ----------
+  // On the right, half-way down by default, out of the game's menu bar. It can be dragged anywhere with a finger
+  // (or the mouse); a short tap opens the calculator. The place is kept on this device.
+  const DEFAULT_POS = { side: 'right', top: 0.55 };
   const fab = document.createElement('div');
   fab.id = 'pce-fab';
-  const pos = (() => { try { return JSON.parse(ls.get('pce-fab')) || {}; } catch { return {}; } })();
-  let side = pos.side === 'right' ? 'right' : 'left';
-  let top = typeof pos.top === 'number' ? pos.top : 0.86;
+  const pos = (() => { try { return JSON.parse(ls.get('pce-fab2')) || {}; } catch { return {}; } })();
+  let side = pos.side === 'left' ? 'left' : DEFAULT_POS.side;
+  let top = typeof pos.top === 'number' ? pos.top : DEFAULT_POS.top;
+  let dragging = false;
   const place = () => {
     const t = Math.min(0.94, Math.max(0.04, top));
-    fab.style.cssText = `position:fixed;z-index:2147483646;top:calc(${(t * 100).toFixed(2)}vh - 22px);${side}:10px;`;
+    fab.style.cssText = `position:fixed;z-index:2147483646;top:calc(${(t * 100).toFixed(2)}vh - 20px);${side}:6px;display:${panel && panel.style.display !== 'none' ? 'none' : 'block'};`;
   };
-  place();
+  const savePos = () => ls.set('pce-fab2', JSON.stringify({ side, top }));
+  function setFab(where) {
+    if (where === 'reset') ({ side, top } = DEFAULT_POS);
+    else side = where;
+    place();
+    savePos();
+  }
   const fr = fab.attachShadow({ mode: 'open' });
   fr.innerHTML = `<style>:host{all:initial}
-    button{width:44px;height:44px;border-radius:13px;border:0;background:rgba(43,89,195,.92);color:#fff;font-size:22px;line-height:44px;
-      padding:0;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
-    button:hover{background:#2b59c3}</style>
-    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte">🧮</button>`;
+    button{display:block;width:40px;height:40px;border-radius:12px;border:0;background:rgba(43,89,195,.9);color:#fff;font-size:20px;line-height:40px;
+      padding:0;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.35);opacity:.85;touch-action:none;-webkit-user-select:none;user-select:none;
+      -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+    button:hover,button.drag{opacity:1;background:#2b59c3}
+    button.drag{transform:scale(1.12);box-shadow:0 6px 18px rgba(0,0,0,.45)}</style>
+    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)">🧮</button>`;
   const btn = fr.querySelector('button');
   let drag = null;
-  btn.addEventListener('pointerdown', (e) => {
-    drag = { x: e.clientX, y: e.clientY, moved: false };
-    try { btn.setPointerCapture(e.pointerId); } catch { /* old browser */ }
-    e.stopPropagation();
-  });
-  btn.addEventListener('pointermove', (e) => {
-    if (!drag) return;
-    if (!drag.moved && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 8) return;
+  const startDrag = (x, y) => { drag = { x, y, moved: false }; };
+  const moveDrag = (x, y) => {
+    if (!drag) return false;
+    if (!drag.moved && Math.hypot(x - drag.x, y - drag.y) < 8) return false;
     drag.moved = true;
-    top = e.clientY / window.innerHeight;
-    side = e.clientX < window.innerWidth / 2 ? 'left' : 'right';
+    dragging = true;
+    btn.classList.add('drag');
+    top = y / window.innerHeight;
+    side = x < window.innerWidth / 2 ? 'left' : 'right';
     place();
-    e.preventDefault();
-  });
-  const endDrag = (e) => {
+    return true;
+  };
+  const endDrag = () => {
     if (!drag) return;
     const moved = drag.moved;
     drag = null;
-    e.stopPropagation();
-    if (moved) { ls.set('pce-fab', JSON.stringify({ side, top })); return; }
-    if (e.type === 'pointerup') openPanel();
+    dragging = false;
+    btn.classList.remove('drag');
+    if (moved) savePos(); else openPanel();
   };
-  btn.addEventListener('pointerup', endDrag);
-  btn.addEventListener('pointercancel', endDrag);
+  // fingers: touch events, which iPhone browsers handle most reliably
+  btn.addEventListener('touchstart', (e) => { e.stopPropagation(); const t = e.changedTouches[0]; startDrag(t.clientX, t.clientY); }, { passive: true });
+  btn.addEventListener('touchmove', (e) => {
+    e.stopPropagation();
+    const t = e.changedTouches[0];
+    if (moveDrag(t.clientX, t.clientY) || drag) e.preventDefault(); // the page must not scroll while the button moves
+  }, { passive: false });
+  btn.addEventListener('touchend', (e) => { e.stopPropagation(); e.preventDefault(); endDrag(); }, { passive: false });
+  btn.addEventListener('touchcancel', () => { drag = null; dragging = false; btn.classList.remove('drag'); });
+  // mouse
+  btn.addEventListener('mousedown', (e) => {
+    if (e.button !== 0) return;
+    e.stopPropagation();
+    e.preventDefault();
+    startDrag(e.clientX, e.clientY);
+    const mm = (ev) => moveDrag(ev.clientX, ev.clientY);
+    const mu = () => {
+      window.removeEventListener('mousemove', mm, true);
+      window.removeEventListener('mouseup', mu, true);
+      endDrag();
+    };
+    window.addEventListener('mousemove', mm, true);
+    window.addEventListener('mouseup', mu, true);
+  });
   btn.addEventListener('click', (e) => e.stopPropagation());
+  btn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); openPanel(); } });
+  window.addEventListener('resize', () => { if (!dragging) place(); });
+  place();
   (document.body || document.documentElement).appendChild(fab);
 })();

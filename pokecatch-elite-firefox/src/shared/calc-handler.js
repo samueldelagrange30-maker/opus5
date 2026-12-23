@@ -42,12 +42,14 @@ globalThis.PCECalcHandler = function (EngineModule) {
       }
 
       if (m.type === 'search') {
+        // full search by default; a quicker one (m.opts) when every legendary is computed in a row
+        const o = m.opts || {};
         const results = await engine.findBestTeamsAsync(m.pool, boss, {
           eliteTier: m.tier,
-          fastRuns: 40,
-          midRuns: 120,
-          verifyRuns: 600,
-          topK: 3,
+          fastRuns: o.fastRuns || 40,
+          midRuns: o.midRuns || 120,
+          verifyRuns: o.verifyRuns || 600,
+          topK: o.topK || 3,
           isCancelled: () => cancelled.has(m.id),
           onProgress: (pct, text) => {
             const best = /([\d.]+)%/.exec(text || '');

@@ -5,6 +5,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - **lit toute ta boîte** depuis la sauvegarde du jeu, sans rien copier à la main, y compris les Pokémon en pension et au Souterrain ;
 - **calcule les statistiques** de chaque Pokémon telles qu'elles comptent en combat : rang (compté à 1/10 au-dessus du niveau d'Élite), bonus chromatique, goût et niveau ;
 - **trouve les 3 équipes avec le meilleur % de victoire** contre le légendaire choisi, en Normal, en Élite I à V ou en Élite ✦ chromatique. Il respecte les règles de l'Élite : 1 légendaire ou fabuleux, 1 Méga, pas deux fois la même espèce ;
+- calcule **toutes les Élites d'un coup** : les Élites I à V d'un légendaire, ou la prochaine Élite à battre de **tous tes légendaires**, pour voir où tu as le plus de chances de gagner ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 
 Les combats sont simulés par le moteur open source
@@ -31,7 +32,8 @@ Pour télécharger un fichier depuis GitHub : clique dessus, puis sur le bouton 
    puis **Installer depuis un fichier**, et choisis `pokecatch-elite-orion.zip`.
    Les noms des menus peuvent changer un peu d'une version d'Orion à l'autre.
 3. **Ouvre le jeu** dans Orion. Si Orion demande d'autoriser l'extension sur pokecatch-online.app, accepte.
-   Un bouton **🧮** apparaît en bas à gauche du jeu. Tu peux le faire glisser plus haut, plus bas ou de l'autre côté de l'écran.
+   Un bouton **🧮** apparaît sur le bord droit du jeu, à mi-hauteur. Fais-le glisser avec le doigt pour le mettre où il te gêne le moins ;
+   tu peux aussi le placer à gauche, à droite ou le remettre à sa place depuis le bas du calculateur.
 
 Si l'installation depuis un fichier ne marche pas, utilise le script : installe d'abord un gestionnaire de scripts dans Orion
 (par exemple Violentmonkey ou Tampermonkey, depuis le site des modules Firefox ou le Chrome Web Store), puis ouvre le lien du fichier
@@ -71,6 +73,18 @@ Firefox pour iOS n'accepte pas les addons. Sur iPhone, utilise la version Orion.
    Dans Firefox, il s'ouvre dans un onglet, et ta boîte s'y met à jour toute seule pendant que tu joues.
 3. Choisis le légendaire, puis la difficulté (Élite I à V).
 4. Touche **⚡ Calculer les meilleures équipes**. Le calcul prend en général 10 à 60 secondes, un peu plus sur téléphone.
+
+Pour tout calculer d'un coup :
+
+- **📊 Toutes les Élites de ce légendaire** : calcule les Élites I à V (et l'Élite ✦ chromatique) du légendaire choisi,
+  avec les 3 meilleures équipes de chacune. Un tableau montre le % de victoire de chaque Élite, la prochaine Élite à battre
+  et la plus haute Élite où tu gagnes au moins une fois sur deux. Compte environ 1 minute sur ordinateur.
+- **🌍 Tous mes légendaires d'un coup** : pour chaque légendaire débloqué en Élite, calcule la prochaine Élite à battre et
+  les classe du plus facile au plus difficile. C'est un calcul rapide (une équipe, vérifiée sur 200 combats) : environ 3 minutes
+  pour 70 légendaires sur ordinateur, plusieurs minutes de plus sur téléphone. Garde l'écran allumé pendant le calcul.
+  Le temps restant s'affiche pendant le calcul, et **Arrêter** garde ce qui est déjà calculé.
+
+Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 
 Ce que tu peux faire ensuite :
 
