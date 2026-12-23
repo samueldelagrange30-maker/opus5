@@ -8,6 +8,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - calcule **toutes les Élites d'un coup** : les Élites I à V d'un légendaire, ou la prochaine Élite à battre de **tous tes légendaires**, pour voir où tu as le plus de chances de gagner ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
+- te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
 
 Les combats sont simulés par le moteur open source
 [pokecatch-sim](https://github.com/nukoahgnay/pokecatch-sim) (licence MIT), qui reproduit au chiffre près le moteur du jeu.
@@ -86,6 +87,23 @@ Pour tout calculer d'un coup :
   Le temps restant s'affiche pendant le calcul, et **Arrêter** garde ce qui est déjà calculé.
 
 Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
+
+### Qui monter en priorité
+
+La section **4. Qui monter en priorité** répond à « quel Pokémon améliorer d'abord pour gagner plus souvent contre ce légendaire ? ».
+Touche **🚀 Trouver qui monter en priorité** après avoir choisi le légendaire et l'Élite. Le calcul :
+
+- part de ta meilleure équipe (celle affichée en 3, ou il la cherche d'abord) ;
+- essaie pour chaque membre de l'équipe : **monter au niveau max** (avec des bonbons) et **monter d'un rang** ;
+- essaie aussi les Pokémon de ta boîte qui pourraient entrer dans l'équipe une fois améliorés, à chaque place de l'équipe ;
+- rejoue 1 000 combats avec les mêmes tirages qu'avant l'amélioration, combat par combat : l'écart vient de l'amélioration,
+  pas de la chance, et « ± » donne sa marge d'erreur. Seuls les gains nets sont listés, du plus grand au plus petit.
+
+Quand tu ne gagnes pas encore (Élite trop dure), le classement se fait sur les PV que garde le boss : c'est ce qui te rapproche
+de la victoire. Compte 10 à 30 secondes sur ordinateur, davantage sur téléphone ; **Arrêter** coupe le calcul.
+
+À savoir : en Élite N, un rang au-dessus de N ne compte que pour 1/10. En Élite I, monter un Pokémon déjà R1 rapporte donc peu,
+alors qu'un R0 qui passe R1 gagne beaucoup. Après chaque amélioration, refais le calcul : l'ordre peut changer.
 
 ### Mettre une équipe dans le jeu
 

@@ -90,7 +90,19 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>4. Tester ta propre équipe</h2>
+        <h2>4. Qui monter en priorité</h2>
+        <p class="small muted" id="up-intro"></p>
+        <button id="go-up" type="button">🚀 Trouver qui monter en priorité</button>
+        <div id="up-progress" class="progress" hidden>
+          <div class="bar"><i></i></div>
+          <span class="ptxt"></span>
+          <button id="up-stop" class="ghost" type="button">Arrêter</button>
+        </div>
+        <div id="up-out"></div>
+      </section>
+
+      <section class="card">
+        <h2>5. Tester ta propre équipe</h2>
         <div id="custom" class="slots"></div>
         <div class="row">
           <button id="load-team" type="button">Charger mon équipe du jeu</button>
@@ -102,7 +114,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>5. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <h2>6. Ma boîte <span id="box-count" class="muted"></span></h2>
         <p class="small muted" id="box-note"></p>
         <div class="row">
           <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
@@ -514,7 +526,7 @@ async function start(env) {
 
     function setBusy(on) {
       busy = on;
-      for (const id of ['#go', '#go-tiers', '#go-all']) $(id).disabled = on;
+      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up']) $(id).disabled = on;
       $('#progress').hidden = !on;
       if (on) progress(2, 'Préparation…');
     }
@@ -554,6 +566,99 @@ async function start(env) {
       } finally {
         setBusy(false);
       }
+    }
+
+    // ---------- which Pokémon to level up or rank up first ----------
+    // one list per legendary, Élite and settings, for the save it was computed with: { tier, lv, res, ms }
+    const upRes = new Map();
+    const upKey = () => `${pref.boss}|${pref.tier}|${pref.lv}|${pref.away}|${savedAt}`;
+    const upShown = () => upRes.get(upKey()) || null;
+    function setUpBusy(on) {
+      busy = on;
+      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up']) $(id).disabled = on;
+      $('#up-progress').hidden = !on;
+      if (on) upProgress(1, 'Préparation…');
+    }
+    function upProgress(pct, text) {
+      $('#up-progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
+      $('#up-progress .ptxt').textContent = text;
+    }
+    async function runUpgrades() {
+      if (!BOX.length || busy) return;
+      const b = currentBoss();
+      const tier = pref.tier;
+      // the best team on screen, if it is for this boss and still in the box; else the calculation looks for it first
+      const top = last && last.boss === b.key && last.tier === tier && last.results && last.results[0];
+      const team = top && top.mons.every((m) => byUid(m.uid)) ? top.mons : null;
+      setUpBusy(true);
+      const t0 = performance.now();
+      const p = call({ type: 'upgrades', pool: poolMons(), boss: b.key, tier, cap: zoneLv(b, tier), rankMax: C.RANK_MAX, team },
+        (m) => upProgress(m.pct, m.text || ''));
+      running = p.id;
+      try {
+        const r = await p;
+        if (r.result) {
+          upRes.set(`${b.key}|${tier}|${pref.lv}|${pref.away}|${savedAt}`, { tier, lv: pref.lv, res: r.result, ms: performance.now() - t0 });
+          renderUps();
+          $('#up-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          toast('Calcul arrêté.');
+        }
+      } catch (e) {
+        $('#up-out').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
+      } finally {
+        running = null;
+        setUpBusy(false);
+      }
+    }
+    function renderUps() {
+      const b = currentBoss();
+      const tier = pref.tier;
+      const cap = zoneLv(b, tier);
+      $('#up-intro').innerHTML = `Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[tier]}</b> : quel Pokémon rapporte le plus de % de victoire
+        si tu le montes <b>au niveau ${cap}</b> (avec des bonbons) ou <b>d’un rang</b>. Chaque amélioration est essayée sur ta meilleure équipe,
+        et sur les Pokémon de ta boîte qui pourraient y entrer.`;
+      const u = upShown();
+      $('#up-out').innerHTML = u ? upsHtml(u) : '';
+    }
+    function upsHtml(u) {
+      const r = u.res;
+      const lose = r.base.winRate < 0.02; // no wins yet: what counts is the boss's HP left
+      // a clear gain: at least 0.5 point, and more than twice its error margin (from the battle pairs)
+      const clear = (g) => (g.dWin >= 0.005 && g.dWin > 2 * g.seWin) || (lose && g.dHp >= 0.005 && g.dHp > 2 * g.seHp);
+      const noteworthy = clear;
+      const good = r.list.filter(noteworthy).slice(0, 8);
+      const nameAt = (uid) => { const m = byUid(uid) || r.team.find((t) => t.uid === uid); return m ? nameOf(m.id) : '?'; };
+      const head = `<p class="small">Équipe de départ <span class="up-base">${r.team.map((m) => spr(m.id, 30)).join('')}</span>
+        ${lose ? `: le boss garde ${pc(r.base.hpLeft, 0)} de ses PV en moyenne` : `: ${pc(r.base.winRate)} de victoire`} sur ${num(r.runs, 0)} combats.
+        ${lose ? 'Comme tu ne gagnes pas encore, le classement se fait sur les PV que garde le boss.' : ''}</p>`;
+      const row = (x, i) => {
+        const m = byUid(x.uid) || { id: x.id };
+        const what = x.kind === 'level' ? `Niveau ${x.from} → ${x.to}` : `Rang ${x.from} → ${x.to}`;
+        const why = x.kind === 'level' ? 'avec des bonbons' : (u.tier && x.from >= Math.min(u.tier, 5) ? `ne compte que pour 1/10 en ${TIER_FR[u.tier]}` : '');
+        const where = (x.inTeam ? '<span class="tag">⚔️ dans l’équipe</span>' : `<span class="tag">entre à la place de ${esc(nameAt(x.replaces))}</span>`)
+          + (m._source ? whereTag(m) : '');
+        const already = x.plainGain && clear(x.plainGain)
+          ? `<div class="small">💡 Même sans l’améliorer, il fait déjà mieux que ${esc(nameAt(x.replaces))} : ${lose
+            ? `le boss garde ${num(x.plainGain.dHp * 100, 1)} % de PV en moins` : `+${num(x.plainGain.dWin * 100, 1)} pt${x.plainGain.dWin >= 0.02 ? 's' : ''} de victoire`}.</div>`
+          : '';
+        const gain = lose
+          ? `−${num(x.dHp * 100, 1)} % PV<small>± ${num(1.96 * x.seHp * 100, 1)} · le boss garde ${pc(x.before.hpLeft, 0)} → ${pc(x.after.hpLeft, 0)}${x.after.winRate > 0 ? ` · ${pc(x.after.winRate)} de victoire` : ''}</small>`
+          : `+${num(x.dWin * 100, 1)} pt${x.dWin >= 0.02 ? 's' : ''}<small>± ${num(1.96 * x.seWin * 100, 1)} · ${pc(x.before.winRate)} → ${pc(x.after.winRate)}</small>`;
+        return `<div class="up"><span class="n">${i + 1}</span>${spr(m.id, 40)}<div class="w"><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''} ${where}
+          <div><b>${what}</b>${why ? ` <span class="small muted">· ${esc(why)}</span>` : ''}</div>${already}</div><div class="g">${gain}</div></div>`;
+      };
+      const notes = [
+        `Chaque gain est mesuré sur ${num(r.runs, 0)} combats rejoués avec les mêmes tirages qu’avant l’amélioration ; « ± » est sa marge d’erreur. Seuls les gains nets sont listés.`,
+        u.tier ? `En ${TIER_FR[u.tier]}, un rang au-dessus de ${Math.min(u.tier, 5)} ne compte que pour 1/10 : au-delà, monter le rang rapporte peu.` : '',
+        u.lv === 'all100' ? 'Réglage « tous niveau 100 » : les gains de niveau ne sont pas comptés. Choisis « réels » pour les voir.' : '',
+        'Après chaque amélioration, refais le calcul : l’ordre peut changer.',
+      ].filter(Boolean);
+      const body = good.length
+        ? `<div class="ups">${good.map(row).join('')}</div>`
+        : `<p>Monter un seul Pokémon ne change presque rien contre ce boss (aucun gain net sur ${r.tried} essais) : ${lose
+          ? 'il te faut des Pokémon plus forts, ou essaie une Élite plus basse.' : 'ta meilleure équipe est déjà presque au maximum de ce qu’elle peut faire.'}</p>`;
+      return `${head}${body}<p class="small muted">${notes.map(esc).join('<br>')} · calculé en ${num(u.ms / 1000, 1)} s.</p>`;
     }
 
     async function runSweep(kind) {
@@ -699,6 +804,7 @@ async function start(env) {
       renderBosses();
       renderTiers();
       renderResults();
+      renderUps();
       renderCustom();
       renderBox();
       refreshScores();
@@ -742,10 +848,12 @@ async function start(env) {
     $('#tiers').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; pref.tier = +b.dataset.t; changed(); });
     // the box used for the calculation changes: earlier results no longer apply
     $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; sweep = null; changed(); });
-    $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); sweep = null; last = null; renderResults(); });
+    $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); sweep = null; last = null; renderResults(); renderUps(); });
     $('#go').addEventListener('click', search);
     $('#go-tiers').addEventListener('click', () => runSweep('tiers'));
     $('#go-all').addEventListener('click', () => runSweep('bosses'));
+    $('#go-up').addEventListener('click', runUpgrades);
+    $('#up-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
     $('#stop').addEventListener('click', () => {
       if (sweep && !sweep.done) sweep.stopped = true;
       if (running) runner.postMessage({ type: 'cancel', target: running });
