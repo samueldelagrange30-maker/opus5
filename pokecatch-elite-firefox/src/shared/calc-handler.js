@@ -19,30 +19,40 @@ globalThis.PCECalcHandler = function (EngineModule) {
     const breathe = () => new Promise((r) => setTimeout(r, 0));
     const N = m.runs || 1000;
     const SEED = 515131;
-    async function battles(team) {
-      const won = new Uint8Array(N);
-      const hp = new Float32Array(N);
-      for (let i = 0; i < N; i++) {
+    // n battles, one seed each: won (0/1), the boss's HP left (0 to 1, 0 when won), Pokémon still standing (when won), turns
+    async function battles(team, n = N) {
+      const won = new Uint8Array(n);
+      const hp = new Float32Array(n);
+      const sv = new Uint8Array(n);
+      const tu = new Uint16Array(n);
+      for (let i = 0; i < n; i++) {
         const r = engine.simulateTeam(team, boss, { eliteTier: tier, runs: 1, seed: SEED + i * 7919, meter: false });
         won[i] = r.wins;
         hp[i] = r.wins ? 0 : r.avgLossBossHpPct || 0;
+        sv[i] = r.wins ? Math.round(r.avgSurvivors || 0) : 0;
+        tu[i] = Math.round(r.avgTurns || 0);
         if (i % 100 === 99) { await breathe(); if (stop()) return null; }
       }
-      return { won, hp };
+      return { won, hp, sv, tu };
     }
     const mean = (a) => { let t = 0; for (let i = 0; i < a.length; i++) t += a[i]; return t / a.length; };
-    const view = (b) => ({ winRate: mean(b.won), hpLeft: mean(b.hp) });
+    const view = (b) => {
+      const w = mean(b.won);
+      return { winRate: w, hpLeft: mean(b.hp), survivors: w ? mean(b.sv) / w : 0, turns: mean(b.tu) };
+    };
     // b compared with a, pair by pair: gain in wins and in boss HP removed, with their standard errors
     function paired(a, b) {
+      const n = Math.min(a.won.length, b.won.length);
       let tw = 0, tw2 = 0, th = 0, th2 = 0;
-      for (let i = 0; i < N; i++) {
+      for (let i = 0; i < n; i++) {
         const dw = b.won[i] - a.won[i]; tw += dw; tw2 += dw * dw;
         const dh = a.hp[i] - b.hp[i]; th += dh; th2 += dh * dh;
       }
-      const se = (t, t2) => Math.sqrt(Math.max(0, t2 / N - (t / N) ** 2) / N);
-      return { dWin: tw / N, seWin: se(tw, tw2), dHp: th / N, seHp: se(th, th2) };
+      const se = (t, t2) => Math.sqrt(Math.max(0, t2 / n - (t / n) ** 2) / n);
+      return { dWin: tw / n, seWin: se(tw, tw2), dHp: th / n, seHp: se(th, th2) };
     }
-    const better = (a, b) => a.winRate - b.winRate || b.hpLeft - a.hpLeft; // > 0: a is better
+    // > 0: a is better (more wins, then less HP left to the boss, then more Pokémon standing, then fewer turns)
+    const better = (a, b) => a.winRate - b.winRate || b.hpLeft - a.hpLeft || (a.survivors ?? 0) - (b.survivors ?? 0) || (b.turns ?? 0) - (a.turns ?? 0);
     const quick = (team) => {
       const s = engine.simulateTeam(team, boss, { eliteTier: tier, runs: 150, seed: SEED + 7, meter: false });
       return { winRate: s.winRate, hpLeft: s.winRate >= 1 ? 0 : s.avgLossBossHpPct || 0 };
@@ -57,20 +67,26 @@ globalThis.PCECalcHandler = function (EngineModule) {
       if (!scores.has(k)) scores.set(k, engine.scoreMonAgainstBoss(x, boss, { eliteTier: tier }).totalScore);
       return scores.get(k);
     };
-    // a team that breaks the rules (possible in Normal): the weakest extra legendary or Méga gives its place
+    // a team that breaks the rules (possible in Normal): its best legendary and its best Méga stay, the other
+    // legendaries and Mégas give their place to the best Pokémon of the pool that keep the team within the rules
     function repair(team, pool) {
-      let t = [...team];
-      for (let guard = 0; guard < 6 && !rulesOk(t); guard++) {
-        const legs = t.filter(isLeg), megas = t.filter(isMega);
-        const extra = legs.length > 1 ? legs : megas.length > 1 ? megas : null;
-        if (!extra) return null;
-        const out = [...extra].sort((a, b) => scoreOf(a) - scoreOf(b))[0];
-        const i = t.indexOf(out);
-        const repl = pool.filter((x) => !t.some((y) => y.uid === x.uid) && !isLeg(x) && !isMega(x))
-          .sort((a, b) => scoreOf(b) - scoreOf(a)).find((x) => rulesOk(swap(t, i, x)));
-        if (!repl) return null;
-        t = swap(t, i, repl);
+      if (rulesOk(team)) return team;
+      const best = (list) => [...list].sort((a, b) => scoreOf(b) - scoreOf(a))[0] || null;
+      const keepLeg = best(team.filter(isLeg));
+      const keepMega = keepLeg && isMega(keepLeg) ? keepLeg : best(team.filter((x) => isMega(x) && !isLeg(x)));
+      const kept = team.filter((x) => (!isLeg(x) && !isMega(x)) || x === keepLeg || x === keepMega);
+      const okPart = (t) => engine.validateTeam(t, Math.max(1, tier)).ok;
+      if (!okPart(kept)) return null;
+      const out = [...kept];
+      const fill = pool.filter((x) => !isLeg(x) && !isMega(x) && !team.some((y) => y.uid === x.uid)).sort((a, b) => scoreOf(b) - scoreOf(a));
+      for (const x of fill) {
+        if (out.length >= team.length) break;
+        if (okPart([...out, x])) out.push(x);
       }
+      if (out.length < team.length) return null;
+      // the same order as before, the new Pokémon in the places that were freed
+      const added = out.slice(kept.length);
+      const t = team.map((x) => (kept.includes(x) ? x : added.shift()));
       return rulesOk(t) ? t : null;
     }
     // the best teams of the engine's search, kept only if they follow the rules (else repaired)
@@ -109,7 +125,7 @@ globalThis.PCECalcHandler = function (EngineModule) {
       if (!found.length) throw new Error('aucune équipe possible avec ta boîte');
       return found[0];
     }
-    return { tier, stop, say, breathe, N, battles, view, paired, better, quick, rulesOk, swap, scoreOf, search, bestSlot, startTeam };
+    return { tier, stop, say, breathe, N, battles, view, paired, better, quick, rulesOk, swap, scoreOf, search, bestSlot, startTeam, SEED };
   }
 
   // Which Pokémon to level up or rank up first against this boss (m.pool, m.tier, m.cap level cap, m.rankMax, m.team the
@@ -285,6 +301,112 @@ globalThis.PCECalcHandler = function (EngineModule) {
     return { uid: X0.uid, runs: K.N, steps: out, teams: shapes.size, shapes: [...shapes.values()], start: { uids: T.map((y) => y.uid), view: K.view(startB) } };
   }
 
+  // The best team possible against this boss among every Pokémon of the game (Méga included), whatever the box holds:
+  // each Pokémon at level 100, at rank m.rank (5 by default), shiny with the bonus m.shiny (+20 % when the region's
+  // shiny Pokédex is complete) and with the best taste for this boss. A taste lowers one stat by 20 % and raises one or
+  // two others by 20 % in all (the game's rule: +20 % on one stat, or +10 % on two). Teams keep 1 legendary and 1 Méga
+  // at most. The tastes are first chosen by the engine's quick estimate, then those of the best team are set again
+  // with battles; every team is then checked on 1,000 battles.
+  async function dream(m, boss, post) {
+    const K = kit(m, boss, post);
+    const { tier, stop, say, breathe } = K;
+    const DEX = DATA.pokedex;
+    const TC = DATA.tastes;
+    const STS = TC.order;
+    const rank = Math.max(0, Math.min(DATA.config.RANK_MAX, m.rank ?? DATA.config.RANK_MAX));
+    const bonus = +m.shiny || 0;
+    const level = DATA.config.MAX_LEVEL || 100;
+    // the value of a taste that gives this effect (the effect grows with the value, up to TC.max)
+    const valueFor = (e) => { let lo = 0, hi = TC.max; for (let i = 0; i < 50; i++) { const mid = (lo + hi) / 2; if (engine.tasteEff(mid) < e) lo = mid; else hi = mid; } return lo; };
+    const half = valueFor(TC.cap / 2);
+    const taste = (h, up) => ({ h, up, sw: {}, n: 0 });
+    const TASTES = [];
+    for (const h of STS) {
+      const others = STS.filter((x) => x !== h);
+      for (const x of others) TASTES.push(taste(h, { [x]: TC.max }));
+      for (let i = 0; i < others.length; i++) for (let j = i + 1; j < others.length; j++) TASTES.push(taste(h, { [others[i]]: half, [others[j]]: half }));
+    }
+    const mk = (id, t) => ({
+      uid: 'ideal-' + id, id, level, rank, taste: t, _source: 'ideal',
+      shiny: bonus > 0 && !DEX[id].noShiny, _shinyBonus: bonus > 0 && !DEX[id].noShiny ? bonus : undefined,
+    });
+    const plain = (id) => { const st = DEX[id].stats; return st.atk >= st.spa ? taste('spa', { atk: TC.max }) : taste('atk', { spa: TC.max }); };
+    const score = (mon) => engine.scoreMonAgainstBoss(mon, boss, { eliteTier: tier }).totalScore;
+
+    // 1. every Pokémon, with a plain taste (raises its better attack, lowers the other); the best 220 try every taste
+    say(1, `Préparation des ${Object.keys(DEX).length} Pokémon…`);
+    const pool = [];
+    const ids = Object.keys(DEX).map(Number);
+    for (let i = 0; i < ids.length; i++) {
+      const mon = mk(ids[i], plain(ids[i]));
+      pool.push({ mon, s: score(mon) });
+      if (i % 40 === 39) { await breathe(); if (stop()) return null; }
+    }
+    pool.sort((a, b) => b.s - a.s);
+    const TOP = Math.min(220, pool.length);
+    const topTastes = new Map(); // id → the tastes sorted by the quick estimate
+    for (let i = 0; i < TOP; i++) {
+      const it = pool[i];
+      const sc = TASTES.map((t) => ({ t, s: score({ ...it.mon, taste: t }) })).sort((a, b) => b.s - a.s);
+      it.mon = { ...it.mon, taste: sc[0].t };
+      topTastes.set(it.mon.id, sc.map((x) => x.t));
+      if (i % 10 === 9) { say(1 + 9 * i / TOP, 'Choix du meilleur goût de chaque Pokémon…'); await breathe(); if (stop()) return null; }
+    }
+    const mons = pool.map((x) => x.mon);
+    const byId = new Map(mons.map((x) => [x.id, x]));
+
+    // 2. the engine's search among all of them
+    const found = await K.search(mons, { fastRuns: 40, midRuns: 120, verifyRuns: 400, topK: 4 },
+      (pct) => say(10 + pct * 0.55, 'Recherche de la meilleure équipe parmi tous les Pokémon…'));
+    if (!found) return null;
+    if (!found.length) throw new Error('aucune équipe possible');
+    const seen = new Set();
+    const teams = found.filter((t) => { const k = t.map((x) => x.id).sort().join(); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 3);
+
+    // 3. the tastes of the best team, set again with battles (300, the same for every try), one Pokémon at a time
+    const N2 = 300;
+    let best = teams[0];
+    let bestB = await K.battles(best, N2);
+    if (!bestB) return null;
+    for (let j = 0; j < best.length; j++) {
+      const x = best[j];
+      const main = DEX[x.id].stats.atk >= DEX[x.id].stats.spa ? 'atk' : 'spa';
+      const weak = main === 'atk' ? 'spa' : 'atk';
+      const bulky = [taste(weak, { def: TC.max }), taste(weak, { spd: TC.max }), taste(weak, { spe: TC.max }), taste(weak, { def: half, spd: half }),
+        taste(weak, { [main]: half, spd: half }), taste(weak, { [main]: half, def: half }), taste(weak, { [main]: half, spe: half }), taste(weak, { [main]: TC.max })];
+      const list = [...(topTastes.get(x.id) || []).slice(0, 5), ...bulky];
+      const tried = new Set([JSON.stringify(x.taste)]);
+      for (const t of list) {
+        const k = JSON.stringify(t);
+        if (tried.has(k)) continue;
+        tried.add(k);
+        say(65 + 25 * (j + tried.size / (list.length + 1)) / best.length, `Réglage du goût de chaque Pokémon (${j + 1} sur ${best.length})…`);
+        const t2 = K.swap(best, j, { ...best[j], taste: t });
+        const b = await K.battles(t2, N2);
+        if (!b) return null;
+        if (K.better(K.view(b), K.view(bestB)) > 0) { best = t2; bestB = b; }
+      }
+    }
+    teams[0] = best;
+
+    // 4. each team on 1,000 battles, with the share of each Pokémon
+    const out = [];
+    for (let i = 0; i < teams.length; i++) {
+      say(90 + 9 * i / teams.length, 'Combats de vérification…');
+      const b = await K.battles(teams[i]);
+      if (!b) return null;
+      const s = engine.simulateTeam(teams[i], boss, { eliteTier: tier, runs: 300, seed: K.SEED + 11, meter: true });
+      out.push({
+        mons: teams[i], view: K.view(b), tuned: i === 0,
+        perMon: s.perMon.map((p) => ({ dealt: p.avgDealt + p.avgDot, ko: p.koRate })),
+        moves: teams[i].map((x) => engine.scoreMonAgainstBoss(x, boss, { eliteTier: tier }).bestMoveKey),
+      });
+    }
+    out.sort((a, b) => K.better(b.view, a.view));
+    say(100, 'Terminé');
+    return { teams: out, count: ids.length, rank, shiny: bonus, runs: K.N, byIdUsed: byId.size };
+  }
+
   return async function handle(m, post) {
     try {
       if (m.type === 'init') {
@@ -342,8 +464,8 @@ globalThis.PCECalcHandler = function (EngineModule) {
         return;
       }
 
-      if (m.type === 'upgrades' || m.type === 'ladder') {
-        const result = await (m.type === 'upgrades' ? upgrades : ladder)(m, boss, post);
+      if (m.type === 'upgrades' || m.type === 'ladder' || m.type === 'dream') {
+        const result = await ({ upgrades, ladder, dream })[m.type](m, boss, post);
         post({ type: m.type, id: m.id, result });
         cancelled.delete(m.id);
         return;

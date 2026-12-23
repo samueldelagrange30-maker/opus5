@@ -8,6 +8,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - calcule **toutes les Élites d'un coup** : les Élites I à V d'un légendaire, ou la prochaine Élite à battre de **tous tes légendaires**, pour voir où tu as le plus de chances de gagner ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
+- cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
 - détaille un Pokémon **rang par rang** (R1 → R5, et ses niveaux) : stats, meilleure équipe et % de victoire à chaque étape.
 
@@ -89,9 +90,25 @@ Pour tout calculer d'un coup :
 
 Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 
+### L'équipe idéale (tous les Pokémon du jeu)
+
+La section **4. L'équipe idéale** cherche la meilleure équipe possible contre le légendaire et l'Élite choisis parmi
+**les 909 Pokémon du jeu** (Méga compris), sans regarder ta boîte. Touche **🌟 Trouver l'équipe idéale** :
+
+- chaque Pokémon est au **niveau 100**, au **rang choisi** (R5 par défaut) et **chromatique** si tu le veux
+  (+20 % de stats quand le Pokédex chromatique de sa région est complet, +10 %, ou pas chromatique) ;
+- chacun reçoit **le meilleur goût pour ce boss**, en respectant la règle du jeu : −20 % sur une stat, et +20 % en tout
+  sur une ou deux autres (+20 % sur une, ou +10 % sur deux). Les goûts de l'équipe idéale sont ensuite réglés en combat ;
+- **1 légendaire et 1 Méga au plus**, même en mode Normal ;
+- l'équipe idéale et 2 autres très bonnes équipes sont vérifiées sur 1 000 combats. À égalité de victoires, la meilleure est
+  celle qui garde le plus de Pokémon debout, puis qui gagne le plus vite.
+
+Pour chaque Pokémon : son goût (nom et effet), son attaque principale, sa part des dégâts, et s'il est **dans ta boîte**
+(avec son rang et son niveau). Compte 5 à 20 secondes sur ordinateur, davantage sur téléphone.
+
 ### Qui monter en priorité
 
-La section **4. Qui monter en priorité** répond à « quel Pokémon améliorer d'abord pour gagner plus souvent contre ce légendaire ? ».
+La section **5. Qui monter en priorité** répond à « quel Pokémon améliorer d'abord pour gagner plus souvent contre ce légendaire ? ».
 Touche **🚀 Trouver qui monter en priorité** après avoir choisi le légendaire et l'Élite. Le calcul :
 
 - part de ta meilleure équipe (celle affichée en 3, ou il la cherche d'abord) ;

@@ -90,7 +90,27 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>4. Qui monter en priorité</h2>
+        <h2>4. L’équipe idéale (tous les Pokémon du jeu)</h2>
+        <p class="small muted" id="dr-intro"></p>
+        <div class="row dr-opts">
+          <label>Rang de chaque Pokémon : <select id="dr-rank"></select></label>
+          <label>Chromatique : <select id="dr-shiny">
+            <option value="0.2">oui, bonus max (+20 %)</option>
+            <option value="0.1">oui, +10 %</option>
+            <option value="0">non</option>
+          </select></label>
+        </div>
+        <button id="go-dream" type="button">🌟 Trouver l’équipe idéale</button>
+        <div id="dr-progress" class="progress" hidden>
+          <div class="bar"><i></i></div>
+          <span class="ptxt"></span>
+          <button id="dr-stop" class="ghost" type="button">Arrêter</button>
+        </div>
+        <div id="dr-out"></div>
+      </section>
+
+      <section class="card">
+        <h2>5. Qui monter en priorité</h2>
         <p class="small muted" id="up-intro"></p>
         <button id="go-up" type="button">🚀 Trouver qui monter en priorité</button>
         <div class="row lad-pick">
@@ -107,7 +127,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>5. Tester ta propre équipe</h2>
+        <h2>6. Tester ta propre équipe</h2>
         <div id="custom" class="slots"></div>
         <div class="row">
           <button id="load-team" type="button">Charger mon équipe du jeu</button>
@@ -119,7 +139,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>6. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <h2>7. Ma boîte <span id="box-count" class="muted"></span></h2>
         <p class="small muted" id="box-note"></p>
         <div class="row">
           <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
@@ -172,7 +192,7 @@ async function start(env) {
     const PREF_KEY = 'pce-prefs';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
-    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [] }, saved);
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2' }, saved);
     const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
 
     // ---------- data: bundled with the add-on, replaced by a newer copy from GitHub when there is one ----------
@@ -530,9 +550,10 @@ async function start(env) {
       out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${last.results.map(teamCard).join('')}`;
     }
 
+    const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream'];
     function setBusy(on) {
       busy = on;
-      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad']) $(id).disabled = on;
+      for (const id of GO_BTNS) $(id).disabled = on;
       $('#progress').hidden = !on;
       if (on) progress(2, 'Préparation…');
     }
@@ -581,7 +602,7 @@ async function start(env) {
     const upShown = () => upRes.get(upKey()) || null;
     function setUpBusy(on) {
       busy = on;
-      for (const id of ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad']) $(id).disabled = on;
+      for (const id of GO_BTNS) $(id).disabled = on;
       $('#up-progress').hidden = !on;
       if (on) upProgress(1, 'Préparation…');
     }
@@ -670,6 +691,106 @@ async function start(env) {
         : `<p>Monter un seul Pokémon ne change presque rien contre ce boss (aucun gain net sur ${r.tried} essais) : ${lose
           ? 'il te faut des Pokémon plus forts, ou essaie une Élite plus basse.' : 'ta meilleure équipe est déjà presque au maximum de ce qu’elle peut faire.'}</p>`;
       return `${head}${body}<p class="small muted">${notes.map(esc).join('<br>')} · calculé en ${num(u.ms / 1000, 1)} s.</p>`;
+    }
+
+    // ---------- the best team possible, among every Pokémon of the game ----------
+    const drRes = new Map(); // boss|tier|rank|shiny → { tier, res, ms }
+    const drKey = () => `${pref.boss}|${pref.tier}|${pref.drRank}|${pref.drShiny}`;
+    function setDrBusy(on) {
+      busy = on;
+      for (const id of GO_BTNS) $(id).disabled = on;
+      $('#dr-progress').hidden = !on;
+      if (on) drProgress(1, 'Préparation…');
+    }
+    function drProgress(pct, text) {
+      $('#dr-progress .bar i').style.width = Math.max(2, Math.min(100, pct)).toFixed(1) + '%';
+      $('#dr-progress .ptxt').textContent = text;
+    }
+    async function runDream() {
+      if (busy) return;
+      const b = currentBoss();
+      const key = drKey();
+      setDrBusy(true);
+      $('#dr-out').innerHTML = '';
+      const t0 = performance.now();
+      const p = call({ type: 'dream', boss: b.key, tier: pref.tier, rank: +pref.drRank, shiny: +pref.drShiny }, (m) => drProgress(m.pct, m.text || ''));
+      running = p.id;
+      try {
+        const r = await p;
+        if (r.result) {
+          drRes.set(key, { tier: pref.tier, res: r.result, ms: performance.now() - t0 });
+          renderDream();
+          $('#dr-out').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          toast('Calcul arrêté.');
+        }
+      } catch (e) {
+        $('#dr-out').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
+      } finally {
+        running = null;
+        setDrBusy(false);
+      }
+    }
+    function renderDream() {
+      const b = currentBoss();
+      const tier = pref.tier;
+      $('#dr-rank').innerHTML = Array.from({ length: C.RANK_MAX + 1 }, (_, r) => C.RANK_MAX - r)
+        .map((r) => `<option value="${r}"${r === +pref.drRank ? ' selected' : ''}>R${r}</option>`).join('');
+      $('#dr-shiny').value = String(pref.drShiny);
+      const over = tier && +pref.drRank > Math.min(tier, 5)
+        ? ` En ${TIER_FR[tier]}, les rangs au-dessus de ${Math.min(tier, 5)} ne comptent que pour 1/10.` : '';
+      $('#dr-intro').innerHTML = `Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[tier]}</b> : la meilleure équipe possible parmi
+        les ${Object.keys(DEX).length} Pokémon du jeu (Méga compris), <b>sans regarder ta boîte</b>. Chaque Pokémon est au niveau 100,
+        au rang choisi, chromatique si tu le veux, avec le meilleur goût pour ce boss. 1 légendaire et 1 Méga au plus.${over}`;
+      const d = drRes.get(drKey());
+      $('#dr-out').innerHTML = d ? dreamHtml(d) : '';
+    }
+    // the copies of this Pokémon in the box, the strongest first
+    const ownedOf = (id) => BOX.filter((m) => m.id === id).sort((a, c) => engine.rankOf(c) - engine.rankOf(a) || c.level - a.level || (c.shiny ? 1 : 0) - (a.shiny ? 1 : 0));
+    function tasteName(t) {
+      if (!t || !t.h) return '';
+      const up = Object.entries(t.up || {}).filter(([, v]) => v > 0).sort((a, c) => c[1] - a[1])[0];
+      return up ? DATA.tastes?.natures?.[up[0]]?.[t.h] || '' : '';
+    }
+    function dreamHtml(d) {
+      const r = d.res;
+      const tier = d.tier;
+      const b = currentBoss();
+      const card = (t, i) => {
+        const v = t.view;
+        const total = t.perMon.reduce((a, p) => a + p.dealt, 0) || 1;
+        const line = v.winRate > 0
+          ? `en ${num(v.turns, 1)} tours en moyenne, ${num(v.survivors, 1)} Pokémon encore debout quand tu gagnes`
+          : `le boss garde en moyenne ${pc(v.hpLeft, 0)} de ses PV`;
+        let have = 0;
+        const mems = t.mons.map((m, j) => {
+          const pm = t.perMon[j] || { dealt: 0, ko: 0 };
+          const own = ownedOf(m.id);
+          if (own.length) have++;
+          const o = own[0];
+          const ownTxt = o
+            ? `<span class="tag own">✅ dans ta boîte : R${engine.rankOf(o)} · Niv. ${o.level}${o.shiny ? ' ★' : ''}${o._source === 'pension' ? ' · pension' : o._source === 'under' ? ' · Souterrain' : ''}</span>`
+            : '<span class="tag miss">pas dans ta boîte</span>';
+          const tn = tasteName(m.taste);
+          return `<div class="mem">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)} ${ownTxt}
+            <div class="small">${rankTxt(engine.rankOf(m), engine.effectiveRank(m, tier))} · Niv. ${m.level} · Goût : ${tn ? `<b>${esc(tn)}</b> ` : ''}(${tasteFr(m.taste)})</div>
+            <div class="small muted">${t.moves[j] ? `Attaque : ${esc(moveFr(t.moves[j]))} · ` : ''}${pc(pm.dealt / total, 0)} des dégâts · ${pm.ko < 0.005 ? 'jamais mis K.O.' : `mis K.O. ${pc(pm.ko, 0)} du temps`}</div></div></div>`;
+        }).join('');
+        return `<div class="team dream"><div class="team-h"><b>${i ? `Autre très bonne équipe ${i}` : '🌟 L’équipe idéale'}</b>
+          <span class="wr ${wrClass(v.winRate)}">${pc(v.winRate)}</span>
+          <span class="small muted">de victoire sur ${num(r.runs, 0)} combats · ${line}</span></div>
+          <div class="mems">${mems}</div>
+          <p class="small ${have === t.mons.length ? 'ok' : 'muted'}">${have === t.mons.length ? '✅ Tu as les 6 dans ta boîte.' : `Tu en as ${have} sur ${t.mons.length} dans ta boîte.`}</p></div>`;
+      };
+      const notes = [];
+      const mine = last && last.boss === b.key && last.tier === tier && last.results && last.results[0];
+      if (mine) notes.push(`Ta meilleure équipe avec ta boîte (section 3) : <b>${pc(mine.stats.winRate)}</b> de victoire.`);
+      notes.push(`Rang ${r.rank}, niveau 100, ${r.shiny ? `chromatique (+${Math.round(r.shiny * 100)} % de stats)` : 'pas chromatique'}.
+        Les goûts de l’équipe idéale sont réglés en combat ; ceux des autres équipes par une estimation rapide.
+        Pour un goût : un Pokébloc arc-en-ciel tire au hasard le goût détesté (refais-le jusqu’à avoir le bon), puis les Pokéblocs de couleur montent le goût aimé :
+        +20 % sur une stat, ou +10 % sur deux.`);
+      notes.push(`Calculé en ${num(d.ms / 1000, 1)} s.`);
+      return `${r.teams.map(card).join('')}<p class="small muted">${notes.join(' ')}</p>`;
     }
 
     // ---------- one Pokémon, rank by rank ----------
@@ -939,6 +1060,7 @@ async function start(env) {
       renderTiers();
       renderResults();
       renderUps();
+      renderDream();
       renderCustom();
       renderBox();
       refreshScores();
@@ -987,6 +1109,10 @@ async function start(env) {
     $('#go-tiers').addEventListener('click', () => runSweep('tiers'));
     $('#go-all').addEventListener('click', () => runSweep('bosses'));
     $('#go-up').addEventListener('click', runUpgrades);
+    $('#go-dream').addEventListener('click', runDream);
+    $('#dr-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
+    $('#dr-rank').addEventListener('change', (e) => { pref.drRank = +e.target.value; savePref(); renderDream(); });
+    $('#dr-shiny').addEventListener('change', (e) => { pref.drShiny = e.target.value; savePref(); renderDream(); });
     $('#go-lad').addEventListener('click', () => runLadder($('#lad-sel').value));
     $('#up-out').addEventListener('click', (e) => { const l = e.target.closest('[data-lad]'); if (l) runLadder(l.dataset.lad); });
     $('#up-stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
