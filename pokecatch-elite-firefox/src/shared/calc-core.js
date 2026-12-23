@@ -1,0 +1,654 @@
+// Calculator: reads the game's save, shows the box with its stats in the chosen Elite tier, and asks the battle
+// engine (pokecatch-sim, MIT) for the teams with the best win rate. Shared by both versions of the add-on:
+//   - Firefox: a separate tab (calc.html, calc-page.js), battles in a Web Worker;
+//   - Orion / userscript: a full-screen panel over the game (overlay.js), battles in the page between short pauses.
+// PCECalc.start(env) with env = {
+//   root           element or shadow root to draw into
+//   mode           'page' | 'overlay'
+//   loadAssets()   -> { bundled: game data, FR: French names, SPR: sprite sheet }
+//   readSave()     -> { raw, at } or null
+//   storeSave(raw) keeps a pasted save (optional)
+//   onSaveChange(cb) calls cb(raw) when a fresher save arrives (optional)
+//   createRunner(DATA) -> object with postMessage(msg) and onmessage / onerror, answering like calc-handler.js
+//   onClose()      closes the panel (overlay only)
+// }
+'use strict';
+globalThis.PCECalc = { start };
+
+function template(mode) {
+  const overlay = mode === 'overlay';
+  return `<div class="pce${overlay ? ' overlay' : ''}">
+  <header class="pce-h">
+    <h1>🧮 <span class="long">Calculateur </span>Élite</h1>
+    <span id="save-pill" class="pill">Chargement…</span>
+    <span id="data-pill" class="pill muted"></span>
+    <span class="sp"></span>
+    ${overlay ? '<button type="button" id="reread" class="hb" title="Relire ma boîte dans le jeu">🔄</button><button type="button" id="close" class="hb" title="Fermer">✕</button>' : ''}
+  </header>
+  <div class="pce-main">
+    <p id="loading" class="card">Chargement des données du jeu…</p>
+
+    <section id="nosave" class="card warn" hidden>
+      <h2>Il me faut ta sauvegarde</h2>
+      ${overlay
+        ? `<p>Je ne trouve pas encore ta sauvegarde sur cette page. Lance ta partie, attends quelques secondes, puis touche <b>🔄</b> en haut.</p>`
+        : `<ol><li>Ouvre le jeu (<b>pokecatch-online.app</b>) dans ce navigateur et lance ta partie.</li>
+          <li>Clique sur le bouton <b>🧮</b> en bas à gauche de la page du jeu.</li></ol>
+          <p>Ta boîte arrive ici toute seule, et elle se met à jour pendant que tu joues.</p>`}
+      <p class="small muted">Ta sauvegarde reste dans ton navigateur : rien n'est envoyé sur Internet.</p>
+      <details>
+        <summary>Autre solution : coller la sauvegarde à la main</summary>
+        <p class="small">Sur un ordinateur, sur la page du jeu : touche <kbd>F12</kbd>, onglet <b>Console</b>, tape
+          <code>copy(localStorage.getItem('gachamon-save-v1'))</code> puis <kbd>Entrée</kbd>. Colle ensuite le résultat ici :</p>
+        <textarea id="paste" rows="4" placeholder="Colle ta sauvegarde ici"></textarea>
+        <button id="paste-go" type="button">Utiliser cette sauvegarde</button>
+        <p id="paste-err" class="err" hidden></p>
+      </details>
+    </section>
+
+    <div id="app" hidden>
+      <section class="card">
+        <h2>1. Choisis le légendaire</h2>
+        <div class="row">
+          <input id="boss-q" type="search" placeholder="Chercher un légendaire…" autocomplete="off">
+          <label class="check"><input type="checkbox" id="only-unl"> Seulement ceux que j'ai débloqués en Élite</label>
+        </div>
+        <div id="regions" class="seg"></div>
+        <div id="bosses" class="boss-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. Difficulté et options</h2>
+        <div id="tiers" class="seg"></div>
+        <div id="boss-info" class="info"></div>
+        <div class="row">
+          <label>Niveaux :
+            <select id="lv-mode">
+              <option value="real">réels (comme dans ta boîte)</option>
+              <option value="rank100">rangs 1 et plus comptés niveau 100</option>
+              <option value="all100">tous niveau 100 (pour savoir qui monter)</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="away"> Inclure les Pokémon en pension et au Souterrain</label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Meilleures équipes avec ta boîte</h2>
+        <button id="go" class="big" type="button">⚡ Calculer les meilleures équipes</button>
+        <div id="progress" hidden>
+          <div class="bar"><i></i></div>
+          <span class="ptxt"></span>
+          <button id="stop" class="ghost" type="button">Arrêter</button>
+        </div>
+        <div id="results"></div>
+      </section>
+
+      <section class="card">
+        <h2>4. Tester ta propre équipe</h2>
+        <div id="custom" class="slots"></div>
+        <div class="row">
+          <button id="load-team" type="button">Charger mon équipe du jeu</button>
+          <button id="clear-team" class="ghost" type="button">Vider</button>
+          <button id="sim" type="button">▶️ Simuler 1 000 combats</button>
+        </div>
+        <div id="sim-out"></div>
+      </section>
+
+      <section class="card">
+        <h2>5. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <p class="small muted" id="box-note"></p>
+        <div class="row">
+          <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
+          <div id="box-f" class="seg"></div>
+        </div>
+        <div class="table-wrap">
+          <table id="box">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <footer id="foot" class="small muted"></footer>
+  </div>
+  <div id="toast" hidden></div>
+</div>`;
+}
+
+async function start(env) {
+  const root = env.root;
+  const Engine = globalThis.PCBossEngine;
+  root.innerHTML = template(env.mode);
+  const $ = (s) => root.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (x, d = 1) => Number(x).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const pc = (x, d = 1) => `${num(x * 100, d)} %`;
+  const wrClass = (w) => (w >= 0.8 ? 'hi' : w >= 0.25 ? 'mid' : 'lo');
+  // runs fn on every change of a text field, even if the game page swallows input events
+  const onType = (input, fn) => {
+    let lastVal = input.value;
+    const check = () => { if (input.value !== lastVal) { lastVal = input.value; fn(input.value); } };
+    for (const ev of ['input', 'keyup', 'change', 'compositionend', 'search']) input.addEventListener(ev, check);
+    let t = null;
+    input.addEventListener('focus', () => { clearInterval(t); t = setInterval(() => (input.isConnected ? check() : clearInterval(t)), 250); });
+    input.addEventListener('blur', () => { check(); clearInterval(t); });
+  };
+
+  try {
+    const TIER_FR = ['Normal', 'Élite I', 'Élite II', 'Élite III', 'Élite IV', 'Élite V', 'Élite ✦ chromatique'];
+    const REGION_FR = { kanto: 'Kanto', johto: 'Johto', hoenn: 'Hoenn', sinnoh: 'Sinnoh', unova: 'Unys', kalos: 'Kalos' };
+    const WEATHER_FR = { rain: '🌧️ Pluie', storm: '⛈️ Orage', sun: '☀️ Grand soleil', sand: '🏜️ Tempête de sable', snow: '❄️ Neige', ash: '🌋 Cendres', fog: '🌫️ Brouillard', blizzard: '🌨️ Blizzard', breeze: '🍃 Brise', gale: '🌪️ Bourrasque' };
+    const TIME_FR = { night: '🌙 Nuit', day: '🌞 Jour' };
+    const MOON_FR = { full: '🌕 Pleine lune', new: '🌑 Nouvelle lune' };
+    const STAT_FR = { hp: 'PV', atk: 'Atq', def: 'Déf', spa: 'Atq Spé', spd: 'Déf Spé', spe: 'Vit' };
+    const STATS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
+
+    // ---------- settings kept between visits ----------
+    const PREF_KEY = 'pce-prefs';
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [] }, saved);
+    const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
+
+    // ---------- data: bundled with the add-on, replaced by a newer copy from GitHub when there is one ----------
+    async function getJSON(url, ms) {
+      const ctl = new AbortController();
+      const t = ms ? setTimeout(() => ctl.abort(), ms) : null;
+      try {
+        const r = await fetch(url, { signal: ctl.signal, cache: 'no-cache' });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return await r.json();
+      } finally { clearTimeout(t); }
+    }
+    const { bundled, FR, SPR } = await env.loadAssets();
+    let DATA = bundled;
+    let dataFrom = 'intégrées à l’addon';
+    let engine = Engine.createEngine(bundled);
+    try {
+      const remote = await getJSON('https://raw.githubusercontent.com/nukoahgnay/pokecatch-sim/main/src/game-data.json', 6000);
+      if (remote?.pokedex && remote.bosses?.length && remote.config && (remote.meta?.syncedAt || '') > (bundled.meta?.syncedAt || '')) {
+        engine = Engine.createEngine(remote); // throws if the new data no longer fits the engine: we keep the bundled copy
+        DATA = remote;
+        dataFrom = 'mises à jour depuis GitHub';
+      }
+    } catch { /* offline, blocked or incompatible: bundled data */ }
+    const DEX = DATA.pokedex;
+    const C = DATA.config;
+
+    // ---------- names and sprites ----------
+    const nameOf = (id) => {
+      if (FR.poke[id]) return FR.poke[id];
+      const base = DEX[id]?.base;
+      if (base && FR.poke[base]) return `${FR.poke[base]} (forme)`;
+      return `#${id}`;
+    };
+    const moveFr = (k) => FR.moves[k] || k;
+    const spr = (id, size = 32) => {
+      const p = SPR && (SPR.pos[id] || SPR.pos[DEX[id]?.base]);
+      if (!p) return `<span class="sb" style="width:${size}px;height:${size}px"></span>`;
+      const [x, y, w, h] = p;
+      const k = size / Math.max(w, h, 44);
+      const f = (n) => (n * k).toFixed(1) + 'px';
+      return `<span class="sb" style="width:${size}px;height:${size}px"><i class="spr" style="width:${f(w)};height:${f(h)};background-position:-${f(x)} -${f(y)};background-size:${f(SPR.w)} ${f(SPR.h)}"></i></span>`;
+    };
+    // the sprite sheet is set once in a style rule instead of in every sprite
+    if (SPR) {
+      const st = document.createElement('style');
+      st.textContent = `.spr{background-image:url("${SPR.url}")}`;
+      root.querySelector('.pce').appendChild(st);
+    }
+    const isLegend = (m) => !!DEX[m.id]?.legend;
+    const isMega = (m) => engine.isMegaMon(m);
+    const tasteFr = (t) => {
+      if (!t || !t.h) return '—';
+      const ups = Object.entries(t.up || {}).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1])
+        .map(([s, v]) => `+${STAT_FR[s]} ${Math.round(engine.tasteEff(v) * 100)} %`);
+      return `${ups.join(' ') || '+0'} / −${STAT_FR[t.h]} ${Math.round((DATA.tastes?.dis0 ?? 0.2) * 100)} %`;
+    };
+
+    // ---------- the runner that plays the battles ----------
+    const runner = env.createRunner(DATA);
+    let seq = 0;
+    const pending = new Map();
+    const progressCb = new Map();
+    runner.onmessage = ({ data: m }) => {
+      if (m.type === 'progress') { progressCb.get(m.id)?.(m); return; }
+      const p = pending.get(m.id);
+      if (!p) return;
+      pending.delete(m.id);
+      progressCb.delete(m.id);
+      if (m.type === 'error') p.reject(new Error(m.error)); else p.resolve(m);
+    };
+    runner.onerror = (e) => {
+      for (const p of pending.values()) p.reject(new Error(e.message || 'erreur du calcul'));
+      pending.clear();
+    };
+    function call(msg, onProgress) {
+      const id = ++seq;
+      const promise = new Promise((resolve, reject) => pending.set(id, { resolve, reject }));
+      if (onProgress) progressCb.set(id, onProgress);
+      runner.postMessage({ ...msg, id });
+      promise.id = id;
+      return promise;
+    }
+    await call({ type: 'init', data: DATA });
+
+    // ---------- the save ----------
+    let SAVE = null;
+    let BOX = [];
+    let TEAM = new Set();
+    let savedAt = 0;
+    let saveError = '';
+    let currentRaw = null; // the save text in use, to skip reloading an unchanged save
+    function loadSave(raw, at) {
+      const u = Engine.unpackSave(raw);
+      if (!u.mons.length) throw new Error('Aucun Pokémon trouvé dans cette sauvegarde.');
+      SAVE = u;
+      savedAt = at || Date.now();
+      engine.setShinyDexSave(u.raw || null);
+      runner.postMessage({ type: 'save', raw: u.raw || null });
+      BOX = u.mons.filter((m) => DEX[m.id]);
+      TEAM = new Set((u.team || []).filter(Boolean));
+      currentRaw = raw;
+    }
+    const frError = (e) => (e instanceof SyntaxError || /[^\u0000-\u024f\s]/.test(e.message) ? 'ce texte n’est pas une sauvegarde complète du jeu.' : e.message);
+    // true: a new save was loaded · 'same': unchanged since the last read · false: no readable save
+    async function readSave() {
+      const s = await env.readSave();
+      if (!s || !s.raw) return false;
+      if (s.raw === currentRaw) return 'same';
+      try { loadSave(s.raw, s.at); saveError = ''; return true; } catch (e) { saveError = frError(e); return false; }
+    }
+    await readSave();
+
+    // level rule chosen by the player; "rank100" and "all100" are what-ifs
+    function prep(m) {
+      const lv = m.level ?? 100;
+      if (lv < 100 && (pref.lv === 'all100' || (pref.lv === 'rank100' && engine.rankOf(m) > 0))) return { ...m, level: 100, _origLevel: lv };
+      return m;
+    }
+    const poolMons = () => BOX.filter((m) => pref.away || m._source === 'pc').map(prep);
+    const byUid = (uid) => BOX.find((m) => m.uid === uid);
+
+    // ---------- bosses ----------
+    const BOSSES = DATA.bosses.filter((b) => !b.noElite && !b.wb);
+    const groupOf = (b) => (b.mega ? 'mega' : b.region);
+    const GROUPS = [['all', 'Tous'], ...Object.entries(REGION_FR).filter(([k]) => BOSSES.some((b) => groupOf(b) === k)), ['mega', 'Raids Méga du mardi']];
+    const currentBoss = () => BOSSES.find((b) => b.key === pref.boss) || BOSSES.find((b) => b.key === '150:150') || BOSSES[0];
+    const unlocked = (b) => !SAVE || engine.isBossEliteUnlocked(b, SAVE);
+    const doneTier = (b) => +(SAVE?.elite?.[b.zoneId]?.t || 0);
+    const tiersOf = (b) => [0, 1, 2, 3, 4, 5, ...(b.chromaKnobs && C.ELITE?.CHROMA?.ON ? [6] : [])];
+    const zoneLv = (b, tier) => (tier ? C.MAX_LEVEL : b.level);
+
+    function renderBosses() {
+      $('#regions').innerHTML = GROUPS.map(([k, l]) => `<button type="button" data-k="${k}" class="${pref.region === k ? 'on' : ''}">${esc(l)}</button>`).join('');
+      const q = pref.bossQ.trim().toLowerCase();
+      const list = BOSSES.filter((b) => (pref.region === 'all' || groupOf(b) === pref.region)
+        && (!pref.onlyUnl || !SAVE || unlocked(b) || b.key === pref.boss)
+        && (!q || nameOf(b.foeId).toLowerCase().includes(q)));
+      $('#bosses').innerHTML = list.map((b) => {
+        const t = doneTier(b);
+        const bits = [b.mega ? 'Raid Méga' : REGION_FR[b.region], WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ');
+        const status = !unlocked(b) ? '🔒 pas débloqué en Élite' : t ? `✓ ${TIER_FR[Math.min(t, 6)]} réussie` : 'pas encore battu en Élite';
+        return `<button type="button" class="boss${b.key === pref.boss ? ' on' : ''}${unlocked(b) ? '' : ' locked'}" data-key="${esc(b.key)}">${spr(b.foeId, 40)}
+          <span><b>${esc(nameOf(b.foeId))}</b><span class="small muted">${esc(bits)}<br>${esc(status)}</span></span></button>`;
+      }).join('') || '<p class="muted">Aucun légendaire ne correspond.</p>';
+    }
+
+    function renderTiers() {
+      const b = currentBoss();
+      if (!tiersOf(b).includes(pref.tier)) pref.tier = 5;
+      $('#tiers').innerHTML = tiersOf(b).map((t) => `<button type="button" data-t="${t}" class="${t === pref.tier ? 'on' : ''}">${TIER_FR[t]}</button>`).join('');
+      const envTxt = [WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ') || 'pas de météo particulière';
+      const t = doneTier(b);
+      $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · ${esc(b.mega ? 'Raid Méga du mardi' : REGION_FR[b.region])} · ${esc(envTxt)}
+        · ${unlocked(b) ? (t ? `déjà réussi jusqu’en <b>${TIER_FR[Math.min(t, 6)]}</b>` : 'pas encore battu en Élite') : '🔒 pas encore débloqué en Élite'}
+        <div class="small muted">${pref.tier ? `Règles de l’Élite : 1 légendaire ou fabuleux et 1 Méga au maximum, pas deux fois la même espèce. Les rangs au-dessus de ${TIER_FR[Math.min(pref.tier, 5)]} ne comptent que pour 1/10.` : 'Mode normal : l’aura du boss grandit avec le niveau et le rang de ton équipe (sauf pour les chromatiques).'}</div>`;
+    }
+
+    // ---------- box table ----------
+    let scores = new Map();
+    let scoreFor = '';
+    let scoreBest = 1;
+    async function refreshScores() {
+      if (!BOX.length) return;
+      const key = `${pref.boss}|${pref.tier}|${pref.lv}|${savedAt}`;
+      if (key === scoreFor) return;
+      scoreFor = key;
+      try {
+        const r = await call({ type: 'score', pool: BOX.map(prep), boss: currentBoss().key, tier: pref.tier });
+        if (scoreFor !== key) return;
+        scores = new Map(r.out.map(([uid, s, surv, mv]) => [uid, { s, surv, mv }]));
+        scoreBest = Math.max(1e-9, ...r.out.map((x) => x[1]));
+        renderBox();
+      } catch (e) { toast('Erreur du calcul : ' + e.message); }
+    }
+
+    const BOX_F = [['all', 'Tous'], ['core', 'Non légendaires'], ['leg', 'Légendaires'], ['mega', 'Méga'], ['shiny', 'Chromatiques'], ['team', 'Mon équipe']];
+    const COLS = [
+      ['name', 'Pokémon', 'l'], ['score', 'Contre ce boss', 'l'], ['rank', 'Rang'], ['level', 'Niv.'], ['taste', 'Goût', 'l'],
+      ...STATS.map((s) => [s, STAT_FR[s]]), ['total', 'Total'],
+    ];
+    function rowsOfBox() {
+      const b = currentBoss();
+      const tier = pref.tier;
+      const q = pref.boxQ.trim().toLowerCase();
+      const rows = [];
+      for (const raw of BOX) {
+        const m = prep(raw);
+        if (pref.boxF === 'core' && (isLegend(m) || isMega(m))) continue;
+        if (pref.boxF === 'leg' && !isLegend(m)) continue;
+        if (pref.boxF === 'mega' && !isMega(m)) continue;
+        if (pref.boxF === 'shiny' && !m.shiny) continue;
+        if (pref.boxF === 'team' && !TEAM.has(m.uid)) continue;
+        const nm = nameOf(m.id);
+        if (q && !nm.toLowerCase().includes(q)) continue;
+        const st = engine.statsOf(m, zoneLv(b, tier), tier);
+        const sc = scores.get(m.uid);
+        rows.push({ m, nm, st, total: STATS.reduce((a, s) => a + st[s], 0), rank: engine.rankOf(m), eff: engine.effectiveRank(m, tier), sc: sc ? sc.s / scoreBest * 100 : -1, mv: sc?.mv });
+      }
+      const k = pref.sort, dir = pref.dir;
+      const val = (r) => (k === 'name' ? r.nm : k === 'rank' ? r.rank : k === 'level' ? r.m.level : k === 'taste' ? (r.m.taste?.n || 0) : k === 'total' ? r.total : k === 'score' ? r.sc : r.st[k]);
+      rows.sort((a, b) => {
+        const x = val(a), y = val(b);
+        return (typeof x === 'string' ? x.localeCompare(y, 'fr') : x - y) * dir || a.nm.localeCompare(b.nm, 'fr');
+      });
+      return rows;
+    }
+    const whereTag = (m) => (m._source === 'pension' ? '<span class="tag">🏠 pension</span>' : m._source === 'under' ? '<span class="tag">⛏️ Souterrain</span>' : '') + (TEAM.has(m.uid) ? '<span class="tag">⚔️ équipe</span>' : '');
+    const kindTag = (m) => (isMega(m) ? '<span class="tag mega">Méga</span>' : '') + (isLegend(m) ? '<span class="tag leg">Légendaire</span>' : '');
+    const rankTxt = (rank, eff) => (eff < rank ? `R${rank} <span class="small muted">(compte ${num(eff, 1)})</span>` : `R${rank}`);
+
+    function renderBox() {
+      const tier = pref.tier;
+      $('#box-count').textContent = `(${BOX.length} Pokémon)`;
+      $('#box-note').textContent = `Statistiques en ${TIER_FR[tier]} contre ${nameOf(currentBoss().foeId)} : rang (compté à 1/10 au-dessus du niveau d’Élite), bonus chromatique, goût et niveau inclus. « Contre ce boss » : force de chaque Pokémon seul contre ce boss, 100 = le meilleur de ta boîte.`;
+      $('#box-f').innerHTML = BOX_F.map(([k, l]) => `<button type="button" data-k="${k}" class="${pref.boxF === k ? 'on' : ''}">${l}</button>`).join('');
+      $('#box thead').innerHTML = `<tr><th></th>${COLS.map(([k, l, a]) => `<th data-k="${k}" class="${a || ''}${pref.sort === k ? ' on' : ''}">${l}${pref.sort === k ? (pref.dir < 0 ? ' ▼' : ' ▲') : ''}</th>`).join('')}</tr>`;
+      const rows = rowsOfBox();
+      const inCustom = new Set(pref.custom);
+      $('#box tbody').innerHTML = rows.map((r) => {
+        const m = r.m;
+        const lv = m._origLevel != null ? `${m.level} <span class="small muted">(${m._origLevel})</span>` : m.level;
+        const sc = r.sc < 0 ? '<span class="muted">…</span>' : `<span class="score"><i style="width:${Math.max(2, r.sc * 0.6).toFixed(0)}px"></i>${num(r.sc, 0)}</span>${r.mv ? ` <span class="small muted">${esc(moveFr(r.mv))}</span>` : ''}`;
+        return `<tr class="${TEAM.has(m.uid) ? 'inteam' : ''}"><td><button type="button" class="add" data-add="${esc(m.uid)}" title="Ajouter à « Tester ta propre équipe »" ${inCustom.has(m.uid) ? 'disabled' : ''}>＋</button></td>
+          <td class="l nm"><div class="nmw">${spr(m.id, 30)}<span>${esc(r.nm)}${m.shiny ? ' <span class="shiny" title="Chromatique : +' + Math.round(engine.shinyBonusOf(m) * 100) + ' % de stats">★</span>' : ''}${kindTag(m)}${whereTag(m)}</span></div></td>
+          <td class="l">${sc}</td><td>${rankTxt(r.rank, r.eff)}</td><td>${lv}</td><td class="l small taste">${esc(tasteFr(m.taste))}</td>
+          ${STATS.map((s) => `<td>${r.st[s]}</td>`).join('')}<td><b>${r.total}</b></td></tr>`;
+      }).join('') || `<tr><td colspan="${COLS.length + 1}" class="l muted">Aucun Pokémon ne correspond.</td></tr>`;
+    }
+
+    // ---------- best teams ----------
+    let last = null;
+    let running = null;
+    const stageText = (p) => (p < 12 ? 'Analyse de ta boîte…' : p <= 62 ? 'Essais de remplacements dans les équipes…' : p < 74 ? 'Nouvelle vérification des 12 meilleures équipes…' : 'Recherche fine et vérification finale (600 combats par équipe)…');
+
+    function teamCard(r, i) {
+      const s = r.stats;
+      const total = s.perMon.reduce((a, p) => a + p.avgDealt + p.avgDot, 0) || 1;
+      const line = s.winRate > 0
+        ? `victoire en ${num(s.avgWinTurns, 1)} tours en moyenne, ${num(s.avgSurvivors, 1)} Pokémon encore debout`
+        : `défaite : le boss garde en moyenne ${pc(s.avgLossBossHpPct, 0)} de ses PV`;
+      const mems = r.mons.map((m, j) => {
+        const pm = s.perMon[j] || { avgDealt: 0, avgDot: 0, koRate: 0 };
+        const rank = engine.rankOf(m), eff = engine.effectiveRank(m, last.tier);
+        return `<div class="mem">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
+          <div class="small">${rankTxt(rank, eff)} · Niv. ${m.level}${m._origLevel != null ? ` (vraiment ${m._origLevel})` : ''} ${whereTag(m)}</div>
+          <div class="small muted">${pc((pm.avgDealt + pm.avgDot) / total, 0)} des dégâts · mis K.O. ${pc(pm.koRate, 0)} du temps</div></div></div>`;
+      }).join('');
+      const tips = (r.banTips || []).map((t) => `<div class="tip">💡 Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
+      return `<div class="team" data-i="${i}"><div class="team-h"><b>Équipe ${i + 1}</b><span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span>
+        <span class="small muted">de victoire (± ${num(s.margin95 * 100, 1)}) · ${line}</span></div>
+        <div class="mems">${mems}</div>${tips}
+        <div class="row"><button type="button" data-use="${i}">Copier dans « Tester ta propre équipe »</button>
+        <button type="button" class="ghost" data-verify="${i}">Revérifier sur 3 000 combats</button><span class="small muted" data-vout="${i}"></span></div></div>`;
+    }
+
+    function renderResults() {
+      const out = $('#results');
+      if (!last) {
+        out.innerHTML = `<p class="small muted">Le calcul essaie des centaines d’équipes tirées de ta boîte et simule chaque combat avec le moteur du jeu, en respectant les règles de l’Élite. Compte entre 10 secondes et une minute${env.mode === 'overlay' ? ', un peu plus sur téléphone' : ''}${runner.kind === 'page' ? ' (le jeu peut ralentir pendant le calcul)' : ''}.</p>`;
+        return;
+      }
+      const b = BOSSES.find((x) => x.key === last.boss);
+      if (!last.results.length) {
+        out.innerHTML = '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
+        return;
+      }
+      out.innerHTML = `<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.</p>${last.results.map(teamCard).join('')}`;
+    }
+
+    async function search() {
+      if (!BOX.length || running) return;
+      const b = currentBoss();
+      const tier = pref.tier;
+      $('#go').disabled = true;
+      $('#progress').hidden = false;
+      $('#progress .bar i').style.width = '3%';
+      $('#progress .ptxt').textContent = stageText(0);
+      const t0 = performance.now();
+      const p = call({ type: 'search', pool: poolMons(), boss: b.key, tier }, (m) => {
+        $('#progress .bar i').style.width = m.pct + '%';
+        $('#progress .ptxt').textContent = stageText(m.pct) + (m.best != null ? ` Meilleure équipe pour l’instant : ${num(m.best)} %.` : '');
+      });
+      running = p.id;
+      try {
+        const r = await p;
+        if (r.results) {
+          last = { boss: b.key, tier, results: r.results, ms: performance.now() - t0 };
+          renderResults();
+        }
+      } catch (e) {
+        $('#results').innerHTML = `<p class="err">Le calcul a échoué : ${esc(e.message)}</p>`;
+      } finally {
+        running = null;
+        $('#go').disabled = false;
+        $('#progress').hidden = true;
+      }
+    }
+
+    // ---------- custom team ----------
+    const ERR_FR = [
+      ['超级与基础', 'Le même Pokémon ne peut pas être là en Méga et en forme normale.'],
+      ['超级宝可梦', '1 seul Pokémon Méga par équipe.'],
+      ['传说', '1 seul légendaire ou fabuleux par équipe en Élite.'],
+      ['重复', 'Pas deux fois la même espèce.'],
+      ['不可同队', 'Deux de ces Pokémon ne peuvent pas être dans la même équipe.'],
+      ['为空', 'L’équipe est vide.'],
+      ['最多', '6 Pokémon au maximum.'],
+    ];
+    const errFr = (e) => (ERR_FR.find(([k]) => e.includes(k)) || [null, e])[1];
+    const TEAM_SIZE = C.TEAM_SIZE || 6;
+    const customMons = () => pref.custom.map(byUid).filter(Boolean).map(prep);
+
+    function renderCustom() {
+      pref.custom = pref.custom.filter((u) => byUid(u)).slice(0, TEAM_SIZE);
+      const mons = customMons();
+      const slots = [];
+      for (let i = 0; i < TEAM_SIZE; i++) {
+        const m = mons[i];
+        slots.push(m
+          ? `<div class="slot full">${spr(m.id, 40)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}<div class="small muted">R${engine.rankOf(m)} · Niv. ${m.level}</div></div><button type="button" class="x" data-rm="${esc(m.uid)}" title="Retirer">✕</button></div>`
+          : '<div class="slot small muted">Vide : utilise le bouton ＋ dans « Ma boîte »</div>');
+      }
+      $('#custom').innerHTML = slots.join('');
+      const v = engine.validateTeam(mons, pref.tier);
+      $('#sim').disabled = !mons.length || !v.ok;
+      $('#sim-out').innerHTML = mons.length && !v.ok ? `<p class="err">${[...new Set(v.errors.map(errFr))].map(esc).join('<br>')}</p>` : '';
+    }
+
+    const simulate = (mons, runs, seed) => call({ type: 'simulate', team: mons, boss: currentBoss().key, tier: pref.tier, runs, seed });
+    const simLine = (s) => `<span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span> de victoire sur ${num(s.runs, 0)} combats (± ${num(s.margin95 * 100, 1)})
+      · ${s.winRate > 0 ? `victoire en ${num(s.avgWinTurns, 1)} tours en moyenne` : `le boss garde ${pc(s.avgLossBossHpPct, 0)} de ses PV`}`;
+
+    // ---------- drawing ----------
+    function renderSave() {
+      const pill = $('#save-pill');
+      if (SAVE) {
+        const when = new Date(savedAt).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
+        pill.innerHTML = `${esc(SAVE.trainer?.name || 'Ta sauvegarde')} · ${BOX.length} Pokémon<span class="when"> · lue le ${esc(when)}</span>`;
+        pill.className = 'pill ok';
+      } else {
+        pill.textContent = saveError ? `Sauvegarde illisible : ${saveError}` : 'Pas encore de sauvegarde';
+        pill.className = 'pill bad';
+      }
+      $('#nosave').hidden = !!SAVE;
+      $('#app').hidden = !SAVE;
+    }
+    function renderAll() {
+      renderSave();
+      if (!SAVE) return;
+      renderBosses();
+      renderTiers();
+      renderResults();
+      renderCustom();
+      renderBox();
+      refreshScores();
+    }
+    function changed() {
+      savePref();
+      last = null;
+      renderAll();
+    }
+    let toastT = null;
+    function toast(text) {
+      const t = $('#toast');
+      t.textContent = text;
+      t.hidden = false;
+      clearTimeout(toastT);
+      toastT = setTimeout(() => { t.hidden = true; }, 3500);
+    }
+
+    $('#loading').hidden = true;
+    $('#data-pill').textContent = `Données du jeu ${DATA.meta?.version || ''} (${dataFrom})`;
+    $('#foot').innerHTML = `Calculs faits par le moteur de combat open source <a href="https://github.com/nukoahgnay/pokecatch-sim" target="_blank" rel="noopener">pokecatch-sim</a> (licence MIT), qui reproduit les combats du jeu.
+      Données du jeu ${esc(DATA.meta?.version || '')}. ${runner.kind === 'page' ? 'Les calculs se font sur la page du jeu. ' : runner.kind === 'worker' ? 'Les calculs se font en arrière-plan. ' : ''}Ta sauvegarde reste dans ton navigateur. Addon non officiel, sans lien avec les auteurs du jeu.`;
+    $('#boss-q').value = pref.bossQ;
+    $('#box-q').value = pref.boxQ;
+    $('#only-unl').checked = pref.onlyUnl;
+    $('#away').checked = pref.away;
+    $('#lv-mode').value = pref.lv;
+
+    // ---------- events ----------
+    $('#regions').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (!b) return; pref.region = b.dataset.k; savePref(); renderBosses(); });
+    $('#bosses').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-key]');
+      if (!b || b.dataset.key === pref.boss) return;
+      pref.boss = b.dataset.key;
+      const t = doneTier(currentBoss());
+      if (t >= 1 && t < 5) pref.tier = t + 1; // next tier to beat
+      changed();
+    });
+    onType($('#boss-q'), (v) => { pref.bossQ = v; savePref(); renderBosses(); });
+    $('#only-unl').addEventListener('change', (e) => { pref.onlyUnl = e.target.checked; savePref(); renderBosses(); });
+    $('#tiers').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; pref.tier = +b.dataset.t; changed(); });
+    $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; changed(); });
+    $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); last = null; renderResults(); });
+    $('#go').addEventListener('click', search);
+    $('#stop').addEventListener('click', () => { if (running) runner.postMessage({ type: 'cancel', target: running }); });
+    $('#results').addEventListener('click', async (e) => {
+      const use = e.target.closest('[data-use]');
+      if (use) {
+        pref.custom = last.results[+use.dataset.use].mons.map((m) => m.uid);
+        savePref(); renderCustom(); renderBox();
+        $('#custom').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+      const ver = e.target.closest('[data-verify]');
+      if (ver) {
+        const i = +ver.dataset.verify;
+        const out = $(`[data-vout="${i}"]`);
+        ver.disabled = true;
+        out.textContent = 'Simulation de 3 000 combats…';
+        try { const r = await simulate(last.results[i].mons, 3000, 515151 + i); out.innerHTML = simLine(r.stats); } catch (err) { out.textContent = 'Erreur : ' + err.message; }
+        ver.disabled = false;
+      }
+    });
+    $('#custom').addEventListener('click', (e) => { const b = e.target.closest('[data-rm]'); if (!b) return; pref.custom = pref.custom.filter((u) => u !== b.dataset.rm); savePref(); renderCustom(); renderBox(); });
+    $('#load-team').addEventListener('click', () => {
+      const uids = (SAVE?.team || []).filter((u) => byUid(u));
+      if (!uids.length) { toast('Je ne trouve pas ton équipe dans la sauvegarde.'); return; }
+      pref.custom = uids.slice(0, TEAM_SIZE); savePref(); renderCustom(); renderBox();
+    });
+    $('#clear-team').addEventListener('click', () => { pref.custom = []; savePref(); renderCustom(); renderBox(); $('#sim-out').innerHTML = ''; });
+    $('#sim').addEventListener('click', async () => {
+      const mons = customMons();
+      $('#sim').disabled = true;
+      $('#sim-out').textContent = 'Simulation de 1 000 combats…';
+      try {
+        const r = await simulate(mons, 1000);
+        const s = r.stats;
+        const total = s.perMon.reduce((a, p) => a + p.avgDealt + p.avgDot, 0) || 1;
+        $('#sim-out').innerHTML = `<p>${simLine(s)} contre ${esc(nameOf(currentBoss().foeId))} en ${TIER_FR[pref.tier]}.</p>
+          <p class="small muted">${mons.map((m, j) => `${esc(nameOf(m.id))} : ${pc(((s.perMon[j]?.avgDealt || 0) + (s.perMon[j]?.avgDot || 0)) / total, 0)} des dégâts`).join(' · ')}</p>`;
+      } catch (err) { $('#sim-out').innerHTML = `<p class="err">Erreur : ${esc(err.message)}</p>`; }
+      $('#sim').disabled = false;
+    });
+    onType($('#box-q'), (v) => { pref.boxQ = v; savePref(); renderBox(); });
+    $('#box-f').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (!b) return; pref.boxF = b.dataset.k; savePref(); renderBox(); });
+    $('#box thead').addEventListener('click', (e) => {
+      const th = e.target.closest('th[data-k]');
+      if (!th) return;
+      if (pref.sort === th.dataset.k) pref.dir = -pref.dir; else { pref.sort = th.dataset.k; pref.dir = th.dataset.k === 'name' || th.dataset.k === 'taste' ? 1 : -1; }
+      savePref(); renderBox();
+    });
+    $('#box tbody').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-add]');
+      if (!b) return;
+      if (pref.custom.length >= TEAM_SIZE) { toast('L’équipe a déjà 6 Pokémon : retires-en un d’abord.'); return; }
+      pref.custom.push(b.dataset.add); savePref(); renderCustom(); renderBox();
+    });
+    $('#paste-go').addEventListener('click', async () => {
+      const raw = $('#paste').value.trim();
+      const err = $('#paste-err');
+      try {
+        loadSave(raw, Date.now());
+        saveError = '';
+        err.hidden = true;
+        if (env.storeSave) await env.storeSave(raw, savedAt);
+        renderAll();
+      } catch (e) {
+        err.textContent = 'Sauvegarde illisible : ' + frError(e);
+        err.hidden = false;
+      }
+    });
+    if (env.mode === 'overlay') {
+      $('#close').addEventListener('click', () => env.onClose && env.onClose());
+      $('#reread').addEventListener('click', async () => {
+        const r = await readSave();
+        if (r === true) { renderAll(); toast('Boîte relue depuis le jeu.'); }
+        else if (r === 'same') toast('Ta boîte n’a pas changé depuis la dernière lecture.');
+        else { if (!SAVE) renderSave(); toast(saveError ? `Sauvegarde illisible : ${saveError}` : 'Sauvegarde introuvable : lance ta partie puis réessaie.'); }
+      });
+    }
+    // a fresher save arrives from the game page
+    if (env.onSaveChange) {
+      env.onSaveChange((raw) => {
+        if (!raw || raw === currentRaw) return;
+        try {
+          loadSave(raw, Date.now());
+          saveError = '';
+          renderAll();
+          toast('Ta boîte a été mise à jour depuis le jeu.');
+        } catch { /* keep the previous save */ }
+      });
+    }
+
+    renderAll();
+    return {
+      // the overlay re-reads the save each time it is opened
+      async refresh() {
+        const r = await readSave();
+        if (r === true) renderAll(); else if (!r && !SAVE) renderSave();
+      },
+    };
+  } catch (e) {
+    const p = $('#loading');
+    p.hidden = false;
+    p.className = 'card warn';
+    p.textContent = 'Le calculateur n’a pas pu démarrer : ' + ((e && e.message) || e);
+    return null;
+  }
+}

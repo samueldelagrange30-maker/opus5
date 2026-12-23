@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "PokeCatch Élite – Calculateur d'équipe",
   "short_name": "PokeCatch Élite",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lit ta boîte PokeCatch, calcule les statistiques de tous tes Pokémon et trouve l'équipe avec le meilleur % de victoire contre un légendaire en Élite.",
   "icons": {
     "32": "icons/icon-32.png",

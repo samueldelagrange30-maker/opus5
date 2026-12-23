@@ -1,5 +1,10 @@
-// Builds the Firefox add-on: dist/extension/ (unpacked) and dist/pokecatch-elite-firefox.xpi.
-//   src/                      the add-on's own files (page, scripts, icons)
+// Builds the add-on in its three forms, from the same calculator code:
+//   dist/extension/ + dist/pokecatch-elite-firefox.xpi   Firefox: calculator in its own tab, battles in a Web Worker
+//   dist/orion/     + dist/pokecatch-elite-orion.zip      Orion: everything on the game page, in a panel over the game
+//   dist/pokecatch-elite.user.js                          the Orion version as a single userscript (Tampermonkey…)
+// Sources:
+//   src/shared/               calculator (calc-core.js), battle runner (calc-handler.js), styles
+//   src/firefox/, src/orion/  what differs between the two add-ons; icons/ the icons
 //   vendor/pokecatch-sim/     battle engine (MIT), copied unchanged
 //   ../autres-guides/brut/    game data from pokecatch-sim (refreshed daily by the repository's workflow)
 //   ../pokecatch-addon/       French Pokémon names, sprite sheet, PokeAPI French move names
@@ -11,19 +16,11 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const REPO = path.resolve(ROOT, '..');
-const OUT = path.join(ROOT, 'dist', 'extension');
-const XPI = path.join(ROOT, 'dist', 'pokecatch-elite-firefox.xpi');
+const DIST = path.join(ROOT, 'dist');
+const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 
-fs.rmSync(OUT, { recursive: true, force: true });
-fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
-fs.cpSync(path.join(ROOT, 'src'), OUT, { recursive: true });
-fs.copyFileSync(path.join(ROOT, 'vendor/pokecatch-sim/engine.js'), path.join(OUT, 'engine.js'));
-fs.copyFileSync(path.join(ROOT, 'vendor/pokecatch-sim/LICENSE'), path.join(OUT, 'LICENSE-pokecatch-sim.txt'));
-
-// game data
-const gameFile = path.join(REPO, 'autres-guides/brut/pokecatch-sim_game-data.json');
-const game = JSON.parse(fs.readFileSync(gameFile, 'utf8'));
-fs.writeFileSync(path.join(OUT, 'data/game-data.json'), JSON.stringify(game));
+// ---------- data shared by both versions ----------
+const game = JSON.parse(fs.readFileSync(path.join(REPO, 'autres-guides/brut/pokecatch-sim_game-data.json'), 'utf8'));
 
 // French names: Pokémon from the Safari add-on's data, moves from PokeAPI's French names
 const addon = JSON.parse(fs.readFileSync(path.join(REPO, 'pokecatch-addon/dist/data.json'), 'utf8'));
@@ -50,23 +47,107 @@ for (const key of Object.keys(game.moves)) {
   if (!fr) { missing++; fr = key.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' '); }
   moves[key] = fr;
 }
-fs.writeFileSync(path.join(OUT, 'data/fr.json'), JSON.stringify({ poke, moves, types: TYPE_FR }));
-fs.copyFileSync(path.join(REPO, 'pokecatch-addon/dist/sprite-sheet.json'), path.join(OUT, 'data/sprites.json'));
+const gameText = JSON.stringify(game);
+const frText = JSON.stringify({ poke, moves, types: TYPE_FR });
+const sprText = fs.readFileSync(path.join(REPO, 'pokecatch-addon/dist/sprite-sheet.json'), 'utf8');
+JSON.parse(sprText);
+const engineSrc = read('vendor/pokecatch-sim/engine.js');
+const handlerSrc = read('src/shared/calc-handler.js');
+const coreSrc = read('src/shared/calc-core.js');
+const cssText = read('src/shared/calc.css');
+const licenseText = read('vendor/pokecatch-sim/LICENSE');
 
-// .xpi = zip of the unpacked add-on, files in a fixed order with a fixed date so rebuilds give the same file
-const files = [];
-const walk = (dir) => {
-  for (const f of fs.readdirSync(dir).sort()) {
-    const p = path.join(dir, f);
-    if (fs.statSync(p).isDirectory()) walk(p); else files.push(path.relative(OUT, p));
-  }
-};
-walk(OUT);
+// ---------- helpers ----------
 const fixed = new Date('2026-01-01T00:00:00Z');
-for (const f of files) fs.utimesSync(path.join(OUT, f), fixed, fixed);
-fs.rmSync(XPI, { force: true });
-execFileSync('zip', ['-q', '-X', '-D', '-9', XPI, ...files], { cwd: OUT });
-
+function fresh(dir) {
+  fs.rmSync(dir, { recursive: true, force: true });
+  fs.mkdirSync(dir, { recursive: true });
+}
+function put(dir, name, content) {
+  const p = path.join(dir, name);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, content);
+}
+function copyIcons(dir) {
+  fs.cpSync(path.join(ROOT, 'icons'), path.join(dir, 'icons'), { recursive: true });
+}
+// zip with files in a fixed order and a fixed date, so that rebuilds give the same file
+function zipDir(dir, out) {
+  const files = [];
+  const walk = (d) => {
+    for (const f of fs.readdirSync(d).sort()) {
+      const p = path.join(d, f);
+      if (fs.statSync(p).isDirectory()) walk(p); else files.push(path.relative(dir, p));
+    }
+  };
+  walk(dir);
+  for (const f of files) fs.utimesSync(path.join(dir, f), fixed, fixed);
+  fs.rmSync(out, { force: true });
+  execFileSync('zip', ['-q', '-X', '-D', '-9', out, ...files], { cwd: dir });
+  return files.length;
+}
 const kb = (p) => `${(fs.statSync(p).size / 1024).toFixed(0)} KB`;
-console.log(`extension: ${files.length} files · game data ${game.meta?.version} · ${Object.keys(poke).length} names · ${Object.keys(moves).length} moves (${missing} without French name)`);
-console.log(`xpi: ${path.relative(REPO, XPI)} ${kb(XPI)}`);
+
+// ---------- Firefox ----------
+const FF = path.join(DIST, 'extension');
+fresh(FF);
+fs.cpSync(path.join(ROOT, 'src/firefox'), FF, { recursive: true });
+copyIcons(FF);
+put(FF, 'engine.js', engineSrc);
+put(FF, 'calc-handler.js', handlerSrc);
+put(FF, 'calc-core.js', coreSrc);
+put(FF, 'calc.css', cssText);
+put(FF, 'LICENSE-pokecatch-sim.txt', licenseText);
+put(FF, 'data/game-data.json', gameText);
+put(FF, 'data/fr.json', frText);
+put(FF, 'data/sprites.json', sprText);
+const XPI = path.join(DIST, 'pokecatch-elite-firefox.xpi');
+const nFF = zipDir(FF, XPI);
+
+// ---------- Orion ----------
+// The data are kept as text and parsed only when the calculator is first opened, so the game loads as fast as before.
+const workerSrc = `${engineSrc}\n;\n${handlerSrc}\n;\n(() => {\n  const handle = self.PCECalcHandler(self.PCBossEngine);\n  self.onmessage = ({ data }) => handle(data, (out) => self.postMessage(out));\n})();\n`;
+const dataJs = '// Generated by build/build.mjs: game data (pokecatch-sim), French names, sprites, styles and the battle Worker, as text.\n'
+  + `globalThis.__PCE_ASSETS = {\n  game: ${JSON.stringify(gameText)},\n  fr: ${JSON.stringify(frText)},\n  spr: ${JSON.stringify(sprText)},\n`
+  + `  css: ${JSON.stringify(cssText)},\n  worker: ${JSON.stringify(workerSrc)},\n};\n`;
+const overlaySrc = read('src/orion/overlay.js');
+const OR = path.join(DIST, 'orion');
+fresh(OR);
+put(OR, 'manifest.json', read('src/orion/manifest.json'));
+copyIcons(OR);
+put(OR, 'engine.js', engineSrc);
+put(OR, 'calc-handler.js', handlerSrc);
+put(OR, 'calc-core.js', coreSrc);
+put(OR, 'data.js', dataJs);
+put(OR, 'overlay.js', overlaySrc);
+put(OR, 'LICENSE-pokecatch-sim.txt', licenseText);
+const ZIP = path.join(DIST, 'pokecatch-elite-orion.zip');
+const nOR = zipDir(OR, ZIP);
+
+// ---------- userscript ----------
+const manifest = JSON.parse(read('src/orion/manifest.json'));
+const header = [
+  '// ==UserScript==',
+  `// @name         ${manifest.name}`,
+  '// @namespace    pokecatch-guide',
+  `// @version      ${manifest.version}`,
+  "// @description  Lit ta boîte PokeCatch et trouve l'équipe avec le meilleur % de victoire contre un légendaire en Élite.",
+  ...manifest.content_scripts[0].matches.map((m) => `// @match        ${m}`),
+  '// @grant        none',
+  '// @run-at       document-idle',
+  '// @noframes',
+  '// ==/UserScript==',
+  '',
+  '/* Contient le moteur de combat pokecatch-sim (https://github.com/nukoahgnay/pokecatch-sim), sous licence MIT :',
+  ...licenseText.trim().split('\n').map((l) => ` * ${l}`.trimEnd()),
+  ' */',
+  '',
+].join('\n');
+// "module" is hidden so that the engine always registers itself as a global
+const USER = path.join(DIST, 'pokecatch-elite.user.js');
+fs.writeFileSync(USER, `${header}(function () {\n  var module;\n${engineSrc}\n;\n${handlerSrc}\n;\n${coreSrc}\n;\n${dataJs}\n;\n${overlaySrc}\n})();\n`);
+
+console.log(`data: game ${game.meta?.version} · ${Object.keys(poke).length} names · ${Object.keys(moves).length} moves (${missing} without French name)`);
+console.log(`firefox: ${nFF} files · ${path.relative(REPO, XPI)} ${kb(XPI)}`);
+console.log(`orion: ${nOR} files · ${path.relative(REPO, ZIP)} ${kb(ZIP)}`);
+console.log(`userscript: ${path.relative(REPO, USER)} ${kb(USER)}`);

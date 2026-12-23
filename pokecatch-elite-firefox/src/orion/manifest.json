@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "PokeCatch Élite – Calculateur d'équipe",
+  "short_name": "PokeCatch Élite",
+  "version": "1.1.0",
+  "description": "Lit ta boîte PokeCatch, calcule les statistiques de tous tes Pokémon et trouve l'équipe avec le meilleur % de victoire contre un légendaire en Élite. Version pour Orion : tout se passe sur la page du jeu.",
+  "icons": {
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://pokecatch-online.app/*",
+        "*://*.pokecatch-online.app/*",
+        "*://pokecatch-online.com/*",
+        "*://*.pokecatch-online.com/*"
+      ],
+      "js": [
+        "engine.js",
+        "calc-handler.js",
+        "calc-core.js",
+        "data.js",
+        "overlay.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pokecatch-elite-orion@pokecatch-guide.local"
+    }
+  }
+}

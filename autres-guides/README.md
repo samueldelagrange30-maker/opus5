@@ -80,4 +80,4 @@ Fichiers JSON d’origine (licence MIT), pour les outils :
 
 ## Mise à jour
 
-Ces fichiers sont une photo du 2026-12-22. Ils ne se mettent pas à jour tout seuls, contrairement au guide d’eeeeeeeedison et aux gemmes. Seule exception : `brut/pokecatch-sim_game-data.json` est remplacé chaque jour par la dernière version (il sert au classement rang 5 de l’addon et au calculateur Élite pour Firefox).
+Ces fichiers sont une photo du 2026-12-22. Ils ne se mettent pas à jour tout seuls, contrairement au guide d’eeeeeeeedison et aux gemmes. Seule exception : `brut/pokecatch-sim_game-data.json` est remplacé chaque jour par la dernière version (il sert au classement rang 5 de l’addon et au calculateur Élite pour Orion et Firefox).
