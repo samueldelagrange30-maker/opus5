@@ -1,6 +1,6 @@
 # AFK Farming
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.311 (build 3d4b31f6fd). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 

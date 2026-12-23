@@ -1,6 +1,6 @@
 # Mega Evolution
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.31 (build 3414d6b575). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.311 (build 3d4b31f6fd). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > PokeCatch Online Mega Evolution: 50 forms and 84 color slots for 42 stones. Estimate remaining attempts from past misses and check Tuesday bosses, capture requirements, Elite rewards and official suggestions.
 
@@ -1329,8 +1329,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Official
 
-- **Version:** 0.6.31
-- **Build:** 3414d6b575
+- **Version:** 0.6.311
+- **Build:** 3d4b31f6fd
 - **Per Boss:** 12
 - **Label:** Suggested Pokémon
 - **Description:** The ones seen most often in teams that beat this Legendary in Elite.
