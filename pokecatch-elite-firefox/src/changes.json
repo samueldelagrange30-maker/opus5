@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.8.1",
+    "notes": [
+      "Fabrique de bonbons et boss des Pokéblocs : bouton « 🎮 Mettre cette équipe dans le jeu » sous chaque équipe conseillée. L’addon ouvre l’onglet Raids, puis le mode, et y place l’équipe ; seule l’équipe de ce mode change.",
+      "Si le jeu bloque le changement (course de la Fabrique en cours, boss déjà affronté aujourd’hui), un bandeau le dit."
+    ]
+  },
+  {
     "version": "1.8.0",
     "notes": [
       "Nouvelle section « Fabrique de bonbons et boss des Pokéblocs » : la meilleure équipe de ta boîte pour chacun des deux modes, calculée à part.",

@@ -153,8 +153,13 @@ légendaires, 1 Méga au plus, et le même Pokémon deux fois seulement si l'un 
 
 Limites : les dresseurs du jour de la Fabrique sont les mêmes pour tous les joueurs, mais l'addon ne peut pas les connaître :
 il les tire au hasard parmi les Pokémon possibles du type. Dans le jeu, environ 3 combats sur 10 de la Fabrique se jouent à
-2 contre 2 ; ils sont simulés en 1 contre 1. Pour mettre une de ces équipes dans le jeu, passe par l'écran « Équipe » du mode
-(le bouton 🎮 ne sait remplir que l'équipe d'un légendaire).
+2 contre 2 ; ils sont simulés en 1 contre 1.
+
+**🎮 Mettre cette équipe dans le jeu** (sous chaque équipe conseillée, séparément pour chaque mode) : le panneau se ferme et l'addon
+fait comme toi : il ouvre l'onglet **Raids**, puis la carte de la Fabrique de Bonbons ou du boss des Pokéblocs, ouvre la fenêtre
+de l'équipe du mode, retire les anciens Pokémon et touche les nouveaux dans l'ordre. Seule l'équipe de ce mode change. Le jeu ne
+laisse pas changer l'équipe pendant une course de la Fabrique, ni celle du boss une fois qu'il a été affronté dans la journée :
+un bandeau le dit, et rien n'est placé. Un Pokémon en pension ou au Souterrain ne peut pas être placé : reprends-le d'abord.
 
 ### Pokédex chromatique
 

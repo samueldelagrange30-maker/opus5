@@ -1125,6 +1125,11 @@ async function start(env) {
     const blKey = () => `${blBoss()}|${blTaste()}|${pref.lv}|${pref.away}|${boxFp}`;
     // the team set for the mode in the game (its own team screen)
     const evTeam = (key) => (SAVE?.eventTeams?.[key] || []).filter((uid) => byUid(uid));
+    // with linked regions, the game keeps the linked side's Pokémon out of both modes
+    const evPool = () => {
+      const to = SAVE?.raw?.link?.to;
+      return poolMons().filter((m) => !to || (m.reg || 'kanto') !== to);
+    };
     const dayFr = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d || '') ? d.split('-').reverse().join('/') : '');
     function setEvBusy(which, on) {
       busy = on;
@@ -1142,8 +1147,8 @@ async function start(env) {
       if (!BOX.length || busy || (which === 'bl' && !BL) || (which === 'cr' && !CR_TYPES.length)) return;
       const key = which === 'cr' ? crKey() : blKey();
       const msg = which === 'cr'
-        ? { type: 'candy', pool: poolMons(), ctype: crType(), team: evTeam('candy') }
-        : { type: 'bloc', pool: poolMons(), boss: blBoss(), taste: blTaste(), team: evTeam('bloc') };
+        ? { type: 'candy', pool: evPool(), ctype: crType(), team: evTeam('candy') }
+        : { type: 'bloc', pool: evPool(), boss: blBoss(), taste: blTaste(), team: evTeam('bloc') };
       setEvBusy(which, true);
       $(`#${which}-out`).innerHTML = '';
       const t0 = performance.now();
@@ -1163,12 +1168,35 @@ async function start(env) {
         setEvBusy(which, false);
       }
     }
-    const evChip = (m, extra = '') => `<div class="mem">${spr(m.id, 40)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
+    const evChip = (m, extra = '') => `<div class="mem" data-uid="${esc(m.uid)}">${spr(m.id, 40)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
       <div class="small">R${engine.rankOf(m)} · Niv. ${Math.min(100, m.level)} ${whereTag(m)}</div>${extra}</div></div>`;
+    // the 🎮 button of a team: placed in the mode's own team window, in the game
+    const evPut = (which, i, mons) => (env.applyTeam
+      ? `${awayNote(mons)}<div class="row"><button type="button" class="game" data-evput="${which}|${i}">🎮 Mettre cette équipe dans le jeu</button></div>`
+      : '');
+    async function putEvent(which, i) {
+      const u = which === 'cr' ? crRes.get(crKey()) : blRes.get(blKey());
+      const t = u?.res.teams[i];
+      if (!t) return;
+      const mons = t.uids.map(byUid).filter(Boolean);
+      const job = {
+        kind: which === 'cr' ? 'candy' : 'bloc',
+        size: which === 'cr' ? 6 : 10,
+        boss: which === 'cr' ? 'Fabrique de Bonbons' : 'Boss des Pokéblocs',
+        tier: '',
+        mons: mons.map((m) => ({ uid: m.uid, id: m.id, num: DEX[m.id]?.num ?? m.id, name: nameOf(m.id), where: m._source || 'pc' })),
+      };
+      try {
+        const msg = await env.applyTeam(job);
+        if (msg) toast(msg);
+      } catch (e) {
+        toast('Impossible d’envoyer l’équipe au jeu : ' + e.message);
+      }
+    }
     function crHtml(u) {
       const r = u.res;
       const few = (list) => (list.length > 8 ? list.filter((_, i) => i % Math.ceil(list.length / 8) === 0) : list);
-      const teamHtml = (t, title, mineToo) => {
+      const teamHtml = (t, title, mineToo, i) => {
         const ms = t.uids.map(byUid).filter(Boolean);
         const marks = few(t.marks).map(([f, p]) => `${f} : <b>${pc(p, 0)}</b>`).join(' · ');
         const got = Object.entries(t.got).filter(([, v]) => v >= 0.5).map(([k, v]) => `${num(v, 0)} ${ITEM_FR[k] || k}`).join(', ');
@@ -1176,9 +1204,9 @@ async function start(env) {
           <span class="small muted">en moyenne</span></div>
           <div class="mems">${ms.map((m) => evChip(m)).join('')}</div>
           <p class="small">${marks ? `Chances de passer l’étage ${marks}` : `La course s’arrête presque toujours vers l’étage ${Math.round(t.floor)}.`}</p>
-          ${got ? `<p class="small">Gagné en moyenne par course : ${got}.</p>` : ''}</div>`;
+          ${got ? `<p class="small">Gagné en moyenne par course : ${got}.</p>` : ''}${mineToo ? '' : evPut('cr', i, ms)}</div>`;
       };
-      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🍬 Équipe conseillée')).join('');
+      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🍬 Équipe conseillée', false, i)).join('');
       const mine = r.mine
         ? teamHtml(r.mine, 'Ton équipe de la Fabrique dans le jeu', true)
         : '<p class="small muted">Tu n’as pas encore d’équipe pour la Fabrique dans le jeu.</p>';
@@ -1192,7 +1220,7 @@ async function start(env) {
         Tous les 5 étages, les bonbons sont donnés et toute l’équipe est soignée ; entre deux, les PV restent d’un combat à l’autre.
         ${num(r.runs, 0)} courses par équipe (${num(r.fights, 0)} combats simulés en tout, ${num(u.ms / 1000, 1)} s).
         Dans le jeu, environ 3 combats sur 10 se jouent à 2 contre 2 : ils sont simulés ici en 1 contre 1.
-        Pour mettre l’équipe dans le jeu : Fabrique de Bonbons → Équipe.</p>`;
+        ${env.applyTeam ? 'Le bouton 🎮 ouvre l’onglet Raids, puis la Fabrique de Bonbons, et y place l’équipe (pas pendant une course).' : 'Pour mettre l’équipe dans le jeu : Raids → Fabrique de Bonbons → Équipe.'}</p>`;
     }
     function blHtml(u) {
       const r = u.res;
@@ -1204,7 +1232,7 @@ async function start(env) {
         return { g, rb };
       };
       const color = r.multi ? 'de toutes les couleurs' : BLOC_COLOR[r.taste] || '';
-      const teamHtml = (t, title, mineToo) => {
+      const teamHtml = (t, title, mineToo, i) => {
         const total = t.per.reduce((a, x) => a + x.dealt, 0) || 1;
         const chips = t.per.map((x) => {
           const m = byUid(x.uid);
@@ -1217,9 +1245,10 @@ async function start(env) {
           <span class="small muted">palier atteint le plus souvent</span></div>
           <div class="mems">${chips}</div>
           <p class="small">Palier atteint : ${dist}.</p>
-          <p class="small">Gagné en moyenne : <b>${num(g, 1)} Pokéblocs ${esc(color)}</b>${rb ? ` et ${num(rb, 1)} Pokéblocs arc-en-ciel` : ''}.</p></div>`;
+          <p class="small">Gagné en moyenne : <b>${num(g, 1)} Pokéblocs ${esc(color)}</b>${rb ? ` et ${num(rb, 1)} Pokéblocs arc-en-ciel` : ''}.</p>
+          ${mineToo ? '' : evPut('bl', i, t.per.map((x) => byUid(x.uid)).filter(Boolean))}</div>`;
       };
-      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🧁 Équipe conseillée')).join('');
+      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🧁 Équipe conseillée', false, i)).join('');
       const mine = r.mine
         ? teamHtml(r.mine, 'Ton équipe des Pokéblocs dans le jeu', true)
         : '<p class="small muted">Tu n’as pas encore d’équipe pour le boss des Pokéblocs dans le jeu.</p>';
@@ -1232,7 +1261,7 @@ async function start(env) {
         contre le boss (celle affichée), plus une attaque spéciale (×3) toutes les 12 s ; le boss frappe toutes les 5 s un Pokémon au hasard, ou tous à la fois
         (dégâts ÷ 2) avec ${esc(['earthquake', 'heat-wave', 'hyper-voice', 'water-spout'].map(moveFr).join(', '))}. Chaque barre de PV vidée fait passer le boss
         au palier suivant. ${num(r.runs, 0)} combats par équipe (${num(u.ms / 1000, 1)} s). Dans le jeu, le résultat d’une équipe est fixé pour la journée.
-        Pour mettre l’équipe dans le jeu : Boss des Pokéblocs → Équipe.</p>`;
+        ${env.applyTeam ? 'Le bouton 🎮 ouvre l’onglet Raids, puis le boss des Pokéblocs, et y place l’équipe (seulement avant de l’affronter : ensuite, le jeu la bloque jusqu’au prochain boss).' : 'Pour mettre l’équipe dans le jeu : Raids → Boss des Pokéblocs → Équipe.'}</p>`;
     }
     function renderEvents() {
       if (!SAVE) return;
@@ -1646,6 +1675,14 @@ async function start(env) {
     $('#go-cr').addEventListener('click', () => runEvent('cr'));
     $('#go-bl').addEventListener('click', () => runEvent('bl'));
     $('#cr-stop').addEventListener('click', cancelAll);
+    for (const id of ['#cr-out', '#bl-out']) {
+      $(id).addEventListener('click', (e) => {
+        const b = e.target.closest('[data-evput]');
+        if (!b) return;
+        const [which, i] = b.dataset.evput.split('|');
+        putEvent(which, +i);
+      });
+    }
     $('#bl-stop').addEventListener('click', cancelAll);
     for (const [sel, key] of [['#cr-type', 'crType'], ['#bl-boss', 'blBoss'], ['#bl-taste', 'blTaste']]) {
       $(sel).addEventListener('change', (e) => { pref[key] = e.target.value; savePref(); renderEvents(); });
