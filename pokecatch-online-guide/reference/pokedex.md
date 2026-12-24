@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.313 (build 9e78ef7b17). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
@@ -789,12 +789,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 | 201 | Unown (!) | Johto | Unown | uncommon | Psychic | 48 | 72 | 48 | 72 | 48 | 48 | 336 | 52.94 | wild |
 | 201 | Unown (?) | Johto | Unown | uncommon | Psychic | 48 | 72 | 48 | 72 | 48 | 48 | 336 | 52.94 | wild |
 
-**Category: Form** (111)
+**Category: Form** (112)
 
 | # | Name | Region | Category | Rarity | Types | HP | Atk | Def | Sp A | Sp D | Spe | BST | Catch % | Obtain |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 25 | Pikachu (Special) | Kanto | Form | unique | Electric | 35 | 55 | 40 | 50 | 50 | 90 | 320 | 44.71 | wild |
 | 25 | Pikachu Illustrator | Kanto | Form | unique | Electric | 35 | 55 | 40 | 50 | 50 | 90 | 320 | 44.71 | wild |
+| 25 | Holiday Pikachu | Kanto | Form | unique | Electric / Ice | 45 | 60 | 50 | 70 | 60 | 95 | 380 | 0 | gift |
 | 351 | Castform (Sunny Form) | Hoenn | Form | rare | Fire | 70 | 70 | 70 | 70 | 70 | 70 | 420 | 10.59 | wild |
 | 351 | Castform (Rainy Form) | Hoenn | Form | rare | Water | 70 | 70 | 70 | 70 | 70 | 70 | 420 | 10.59 | wild |
 | 351 | Castform (Snowy Form) | Hoenn | Form | rare | Ice | 70 | 70 | 70 | 70 | 70 | 70 | 420 | 10.59 | wild |
@@ -11195,6 +11196,20 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Where to find:** Discord Emote Contest winner exclusive (Unique special form; no wild spawns, breeding, or trading)
 - **Top moves:** Thunder (Electric, 110, Lv.65), Iron Tail (Steel, 100, Lv.56), Thunderbolt (Electric, 90, Lv.40), Discharge (Electric, 80, Lv.35)
 - **Form note:** Emote Contest Exclusive (cannot evolve, shiny-locked, untradeable)
+- **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
+- **Genus:** Mouse Pokémon
+- **Flavor:** Possesses cheek sacs in which it stores electricity. This clever forest-dweller roasts tough berries with an electric shock before consuming them.
+- **Height:** 0.4
+- **Weight:** 6
+
+### #25 Holiday Pikachu (id 90125)
+
+- **Types:** Electric / Ice · **Region:** Kanto · **Category:** Form · **Rarity:** unique
+- **Stats:** HP 45 / Atk 60 / Def 50 / SpA 70 / SpD 60 / Spe 95 (BST 380) · Base EXP 112 · Capture rate 190 (0%)
+- **Where to find:** Christmas Gifts, day 25. Reload the game from midnight on Dec 25, 2026 and claim the non-Shiny Lv. 30 gift before midnight on Jan 1, 2027 (Paris time).
+- **Top moves:** Thunder (Electric, 110, Lv.65), Blizzard (Ice, 110, Lv.69), Iron Tail (Steel, 100, Lv.60), Thunderbolt (Electric, 90, Lv.41)
+- **Form note:** Christmas gift only. Cannot be caught in the wild, evolved, bred or traded. Shiny-locked.
+- **Learnset:** Lv: 1 · Key: thunder-shock · Source Id: 90125 · Name: Thunder Shock; Lv: 5 · Key: powder-snow · Source Id: 90125 · Name: Powder Snow; Lv: 9 · Key: thunder-wave · Source Id: 90125 · Name: Thunder Wave; Lv: 14 · Key: quick-attack · Source Id: 90125 · Name: Quick Attack; Lv: 19 · Key: electro-ball · Source Id: 90125 · Name: Electro Ball; Lv: 23 · Key: icy-wind · Source Id: 90125 · Name: Icy Wind; Lv: 27 · Key: spark · Source Id: 90125 · Name: Spark; Lv: 32 · Key: aurora-beam · Source Id: 90125 · Name: Aurora Beam; Lv: 37 · Key: discharge · Source Id: 90125 · Name: Discharge; Lv: 41 · Key: thunderbolt · Source Id: 90125 · Name: Thunderbolt; Lv: 45 · Key: ice-beam · Source Id: 90125 · Name: Ice Beam; Lv: 60 · Key: iron-tail · Source Id: 90125 · Name: Iron Tail; Lv: 65 · Key: thunder · Source Id: 90125 · Name: Thunder; Lv: 69 · Key: blizzard · Source Id: 90125 · Name: Blizzard
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Mouse Pokémon
 - **Flavor:** Possesses cheek sacs in which it stores electricity. This clever forest-dweller roasts tough berries with an electric shock before consuming them.

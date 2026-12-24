@@ -1,6 +1,6 @@
 # Legendary & Mythical Obtaining Guide
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/legendary-obtaining — game data version 0.6.313 (build 9e78ef7b17). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/legendary-obtaining — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 
 # Legendary & Mythical Obtaining Guide

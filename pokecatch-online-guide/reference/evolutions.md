@@ -1,6 +1,6 @@
 # Evolutions & Special Forms
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/evolutions — game data version 0.6.313 (build 9e78ef7b17). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/evolutions — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 
 # Evolutions & Special Forms
@@ -550,4 +550,4 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/evo
 
 ## 3. Unown & Special Forms
 - Unown Forms: 28 (A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ! ?)
-- Special Form IDs: Pikachu (Special) (#90025), Pikachu Illustrator (#90225)
+- Special Form IDs: Pikachu (Special) (#90025), Pikachu Illustrator (#90225), Holiday Pikachu (#90125)
