@@ -6,7 +6,7 @@
 //   src/shared/               calculator (calc-core.js), battle runner (calc-handler.js), styles,
 //                             placing a team in the game (game-team.js)
 //   src/firefox/, src/orion/  what differs between the two add-ons; icons/ the icons
-//   vendor/pokecatch-sim/     battle engine (MIT), copied unchanged
+//   vendor/pokecatch-sim/     battle engine (MIT), copied unchanged (two small additions at build time: patchEngine)
 //   ../autres-guides/brut/    game data from pokecatch-sim (refreshed daily by the repository's workflow)
 //   ../pokecatch-addon/       French Pokémon names, sprite sheet, PokeAPI French move names
 import fs from 'node:fs';
@@ -71,7 +71,43 @@ const changes = JSON.parse(read('src/changes.json'));
 if (changes[0].version !== VERSION) throw new Error(`src/changes.json starts with ${changes[0].version}, the manifests say ${VERSION}`);
 const sprText = fs.readFileSync(path.join(REPO, 'pokecatch-addon/dist/sprite-sheet.json'), 'utf8');
 JSON.parse(sprText);
-const engineSrc = read('vendor/pokecatch-sim/engine.js');
+// Two small additions to the engine's league battle (simulateLeagueGym), used by the Fabrique de bonbons, where the
+// HP left after a battle carry to the next one: a Pokémon may start with less HP (startHp), and the result gives the
+// HP each one has left (hpLeft). Nothing else changes; vendor/pokecatch-sim/engine.js itself stays as published.
+function patchEngine(src) {
+  const swap = (from, to) => {
+    const n = src.split(from).length - 1;
+    if (n !== 1) throw new Error(`engine patch: ${n} matches for ${JSON.stringify(from.slice(0, 60))}`);
+    src = src.replace(from, to);
+  };
+  swap(`          hpMult: src.hpMult || 1,
+          hp: mh,
+          _maxHp: mh,
+          _lv: lv,
+          _st: st,
+          _types: DEX[src.id].types,
+          _dmg: compiled.dmg.filter((x) => x.lv <= lv),
+          _sts: compiled.sts.filter((x) => x.lv <= lv),
+          _slotIdx: idx,`, `          hpMult: src.hpMult || 1,
+          hp: src.startHp != null ? Math.max(0, Math.min(mh, src.startHp)) : mh,
+          _maxHp: mh,
+          _lv: lv,
+          _st: st,
+          _types: DEX[src.id].types,
+          _dmg: compiled.dmg.filter((x) => x.lv <= lv),
+          _sts: compiled.sts.filter((x) => x.lv <= lv),
+          _slotIdx: idx,`);
+  swap(`        survivors: live.length,
+        enemiesLeft,
+        meter,
+      };`, `        survivors: live.length,
+        enemiesLeft,
+        meter,
+        hpLeft: allies.map((a) => Math.max(0, a.hp)),
+      };`);
+  return src;
+}
+const engineSrc = patchEngine(read('vendor/pokecatch-sim/engine.js'));
 const handlerSrc = read('src/shared/calc-handler.js');
 const coreSrc = read('src/shared/calc-core.js');
 const gameTeamSrc = read('src/shared/game-team.js');

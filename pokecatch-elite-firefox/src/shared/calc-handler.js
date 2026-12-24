@@ -519,6 +519,505 @@ globalThis.PCECalcHandler = function (EngineModule) {
     };
   }
 
+
+  // ---------- event modes: Fabrique de bonbons and boss de Pokéblocs ----------
+  // Their team rules in the game: no limit on legendaries, 1 Méga at most, the same Pokémon twice only if one is shiny
+  // and not the other (forms that count as one count once), and the pairs that cannot be in the same team.
+  function beingKey(mon) {
+    const d = DATA.pokedex[mon.id];
+    if (d?.mega) return 'mega';
+    if (d?.single) return d.single;
+    return (mon.shiny ? 'shiny:' : 'mon:') + mon.id;
+  }
+  const apart = (a, b) => (DATA.config.TEAM_APART || []).some(([l, g]) => (a.id === l && g.includes(b.id)) || (b.id === l && g.includes(a.id)));
+  const fitsWith = (team, mon, skip = -1) => team.every((x, i) => i === skip || !x || (beingKey(x) !== beingKey(mon) && !apart(x, mon)));
+  // FNV-1a and the Park–Miller generator, as the game seeds its own event draws
+  const fnv = (str) => { let h = 2166136261; for (const c of String(str)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+  const parkMiller = (seed) => { let x = seed % 2147483647 || 1; return () => (x = (x * 16807) % 2147483647) / 2147483647; };
+  const sleep0 = () => new Promise((r) => setTimeout(r, 0));
+  // the best of a few teams kept during a search, without the same team twice
+  function keepBest(list, team, score, n) {
+    const key = team.map((x) => x.uid).sort().join();
+    if (list.some((t) => t.key === key)) return;
+    list.push({ key, team: team.slice(), score });
+    list.sort((a, b) => b.score - a.score);
+    list.length = Math.min(list.length, n);
+  }
+  // the damaging moves a Pokémon can use (level, banned moves and the game's black list respected)
+  function attacksOf(mon) {
+    const black = new Set(DATA.config.MOVE_BLACKLIST || []);
+    const types = DATA.pokedex[mon.id].types;
+    const out = [];
+    for (const [lv, key] of engine.learnOf(mon)) {
+      if (lv > mon.level || black.has(key)) continue;
+      const mv = DATA.moves[key];
+      const pw = engine.movePower(key);
+      if (!mv || pw <= 0) continue;
+      out.push({ key, type: mv.type, cat: mv.cat, pw, acc: engine.moveAcc(key) / 100, stab: types.includes(mv.type) ? 1.5 : 1 });
+    }
+    return out;
+  }
+
+  // --- Fabrique de bonbons ---
+  // Each floor is a trainer battle against 6 Pokémon of the type of the day; every 5th floor gives the candies and heals
+  // the whole team (fainted ones too). So a run is a series of independent blocks of 4 battles (floors 5k+1 to 5k+4),
+  // where the HP left after a battle carry to the next one. The battles are those of pokecatch-sim (single battles).
+  function candyRules() {
+    const CR = DATA.candyRun || {};
+    const CURVE = CR.CURVE || [[1, 80], [56, 100]];
+    const RF = CR.RANK_FROM ?? 60, RE = CR.RANK_EVERY ?? 5, OA = CR.OVER_AFTER ?? 0.04;
+    const RMAX = DATA.config.RANK_MAX || 5;
+    const lvAt = (f) => {
+      for (let i = 1; i < CURVE.length; i++) {
+        const [a, x] = CURVE[i - 1], [b, y] = CURVE[i];
+        if (f <= b) return x + ((y - x) * (f - a)) / (b - a);
+      }
+      return 100;
+    };
+    return {
+      STEP: CR.STEP || 5, SIZE: CR.SIZE || 6, TEAM: CR.TEAM || 6,
+      level: (f) => Math.min(100, Math.floor(lvAt(f))),
+      rank: (f) => (f < RF ? 0 : Math.min(RMAX, 1 + Math.floor((f - RF) / RE))),
+      mult: (f) => 1 + OA * Math.max(0, f - (RF + (RMAX - 1) * RE)),
+      rewards: CR.stepRewards || {},
+    };
+  }
+  async function candy(m, post) {
+    const R = candyRules();
+    const stop = () => cancelled.has(m.id);
+    const say = (pct, text) => post({ type: 'progress', id: m.id, pct, text });
+    const foePool = (DATA.candyRun?.pools || {})[m.ctype] || [];
+    if (foePool.length < 1) throw new Error('type inconnu : ' + m.ctype);
+    const KMAX = 40; // floor 200
+    const dmgMult = DATA.config.ENEMY_DAMAGE?.trainer ?? 0.9;
+    const pool = m.pool.map((x) => ({ ...x, level: Math.min(100, x.level ?? 100) }));
+    // one block of 4 battles; returns how many were won. Draws depend only on (seed, block, battle): every team meets
+    // the same trainers with the same luck, so two teams are compared on the same runs.
+    let fights = 0;
+    function block(team, k, seed) {
+      const hp = new Map();
+      for (let j = 0; j < 4; j++) {
+        const f = 5 * k + j + 1;
+        const alive = team.filter((x) => !hp.has(x.uid) || hp.get(x.uid) > 0);
+        if (!alive.length) return j;
+        const pick = parkMiller(fnv(`candy|${m.ctype}|${seed}|${f}`));
+        const enemyMons = Array.from({ length: R.SIZE }, (_, i) => ({
+          uid: `cf${i}`, id: foePool[Math.floor(pick() * foePool.length)], level: R.level(f), shiny: false, foe: true,
+          rank: R.rank(f), statMult: R.mult(f), hpMult: 1,
+        }));
+        const allies = alive.map((x) => (hp.has(x.uid) ? { ...x, startHp: hp.get(x.uid) } : x));
+        // eliteTier 5: the ranks of your Pokémon count in full, as in the game outside the Élite (ranks stop at 5)
+        const r = engine.simulateLeagueGym(allies, null, { eliteTier: 5, rng: engine.createRng(fnv(`cb|${seed}|${f}`)), _cfg: { enemyDamageMult: dmgMult, enemyMons } });
+        fights++;
+        if (!r.won) return j;
+        r.hpLeft.forEach((h, i) => hp.set(alive[i].uid, h));
+      }
+      return 4;
+    }
+    // first block where a run can fail (6 tries per block)
+    function frontier(team) {
+      for (let k = 0; k < KMAX; k++) for (let s = 0; s < 6; s++) if (block(team, k, 900 + s) < 4) return k;
+      return KMAX;
+    }
+    // expected floor reached, with the blocks before "from" taken as always cleared
+    function evaluate(team, n, from, seed0 = 0) {
+      let reach = 1, floor = 0;
+      const blocks = [];
+      for (let k = Math.max(0, from); k < KMAX; k++) {
+        const fails = [0, 0, 0, 0];
+        let ok = 0;
+        for (let s = 0; s < n; s++) {
+          const w = block(team, k, seed0 + s);
+          if (w === 4) ok++; else fails[w]++;
+        }
+        for (let i = 0; i < 4; i++) floor += (reach * fails[i] / n) * (5 * k + i);
+        blocks.push({ k, ok: ok / n, fails: fails.map((x) => x / n) });
+        reach *= ok / n;
+        if (reach < 0.002) { reach = 0; break; }
+      }
+      floor += reach * 5 * KMAX;
+      return { floor, blocks, from: Math.max(0, from) };
+    }
+
+    // 1. a first guess for each Pokémon: against the trainers of the floors that decide the run (level 100, rank 5),
+    //    how much of a foe's HP it takes away for each life of its own (best move each way, 1 against 1)
+    say(2, 'Analyse de ta boîte…');
+    const fRef = 85;
+    const foes = [...new Set(foePool)].map((id) => {
+      const f = { uid: 'x' + id, id, level: 100, foe: true, rank: R.rank(fRef), statMult: R.mult(fRef), hpMult: 1 };
+      return { st: engine.statsOf(f, null, 0), hp: engine.maxHpOf(f, null, false, 0), types: DATA.pokedex[id].types, moves: attacksOf(f) };
+    });
+    const hit = (lv, pw, a, d) => ((2 * lv) / 5 + 2) * pw * (a / Math.max(1, d)) / 50 + 2;
+    const best = (moves, lv, ast, dst, dtypes) => {
+      let top = 0;
+      for (const mv of moves) {
+        const v = hit(lv, mv.pw, mv.cat === 'phys' ? ast.atk : ast.spa, mv.cat === 'phys' ? dst.def : dst.spd) * mv.stab * engine.typeEff(mv.type, dtypes) * mv.acc;
+        if (v > top) top = v;
+      }
+      return top;
+    };
+    const guess = new Map();
+    for (let i = 0; i < pool.length; i++) {
+      const x = pool[i];
+      const st = engine.statsOf(x, null, 0);
+      const hpx = engine.maxHpOf(x, null, false, 0);
+      const mv = attacksOf(x);
+      const types = DATA.pokedex[x.id].types;
+      const gap = 1.06 ** (x.level - 100);
+      let sum = 0;
+      for (const f of foes) {
+        const out = best(mv, x.level, st, f.st, f.types) * gap;
+        const inc = best(f.moves, 100, f.st, st, types) * dmgMult / gap;
+        const toKo = out > 0 ? Math.ceil(f.hp / out) : 99;
+        const lives = inc > 0 ? Math.ceil(hpx / inc) : 99;
+        sum += Math.min(3, (lives + (st.spe > f.st.spe ? 1 : 0)) / toKo);
+      }
+      guess.set(x.uid, sum / foes.length);
+      if (i % 40 === 39) { await sleep0(); if (stop()) return null; }
+    }
+    // the best of each "being" (the same Pokémon cannot be twice), then the 18 best of them
+    const byGuess = [...pool].sort((a, b) => guess.get(b.uid) - guess.get(a.uid));
+    const seen = new Set();
+    const cands = [];
+    for (const x of byGuess) {
+      const k = beingKey(x);
+      if (k !== 'mega' && seen.has(k)) continue;
+      seen.add(k);
+      cands.push(x);
+      if (cands.length >= 18) break;
+    }
+    const current = (m.team || []).map((uid) => pool.find((x) => x.uid === uid)).filter(Boolean).slice(0, R.TEAM);
+    for (const x of current) if (!cands.includes(x)) cands.push(x);
+    const greedy = [];
+    for (const x of cands) if (greedy.length < R.TEAM && fitsWith(greedy, x)) greedy.push(x);
+    if (!greedy.length) throw new Error('aucun Pokémon utilisable');
+
+    // 2. better teams by swapping one Pokémon at a time, each try on the same runs
+    let team = greedy;
+    let kf = frontier(team);
+    const NS = 12;
+    let cur = evaluate(team, NS, kf - 2);
+    if (current.length) {
+      const kc = frontier(current);
+      const c = evaluate(current, NS, Math.min(kf, kc) - 2);
+      if (c.floor > cur.floor) { team = current.slice(); kf = kc; cur = c; }
+    }
+    const kept = [];
+    keepBest(kept, team, cur.floor, 4);
+    const passes = 3;
+    for (let pass = 0; pass < passes; pass++) {
+      let bestTry = null;
+      const tries = [];
+      for (let s = 0; s < R.TEAM; s++) for (const c of cands) {
+        if (team.includes(c)) continue;
+        if (s >= team.length && team.length < R.TEAM) { if (fitsWith(team, c)) tries.push([s, c]); continue; }
+        if (s < team.length && fitsWith(team, c, s)) tries.push([s, c]);
+      }
+      for (let i = 0; i < tries.length; i++) {
+        const [s, c] = tries[i];
+        const t = team.slice();
+        if (s < t.length) t[s] = c; else t.push(c);
+        const e = evaluate(t, NS, kf - 2);
+        keepBest(kept, t, e.floor, 4);
+        if (!bestTry || e.floor > bestTry.e.floor) bestTry = { t, e };
+        if (i % 4 === 3) {
+          say(5 + (85 * (pass + (i + 1) / tries.length)) / passes, `Essai d’autres équipes (tour ${pass + 1}) : étage ${cur.floor.toFixed(1)} en moyenne pour l’instant…`);
+          await sleep0();
+          if (stop()) return null;
+        }
+      }
+      if (!bestTry || bestTry.e.floor < cur.floor + 0.3) break;
+      // the swap must hold on new runs, and from where the new team itself starts to lose
+      const k2 = frontier(bestTry.t);
+      const a = evaluate(bestTry.t, NS * 2, Math.min(k2, kf) - 2, 5000 + pass * 100);
+      const b = evaluate(team, NS * 2, Math.min(k2, kf) - 2, 5000 + pass * 100);
+      if (a.floor <= b.floor) break;
+      team = bestTry.t; kf = k2; cur = evaluate(team, NS, kf - 2);
+    }
+
+    // 3. the final numbers: the 3 best teams (and the one set in the game), on 60 new runs each
+    say(92, 'Vérification des meilleures équipes…');
+    const finals = [];
+    const order = [team, ...kept.map((x) => x.team).filter((t) => t.map((x) => x.uid).sort().join() !== team.map((x) => x.uid).sort().join())].slice(0, 3);
+    const NF = m.runs || 60;
+    const report = (t, e) => {
+      // chance to reach each floor (to clear it), and the candies earned on average
+      const reachOf = [];
+      let p = 1;
+      for (let k = 0; k < e.from; k++) for (let j = 1; j <= 5; j++) reachOf[5 * k + j] = 1;
+      for (const bl of e.blocks) {
+        let q = p;
+        for (let j = 1; j <= 4; j++) { q -= p * bl.fails[j - 1]; reachOf[5 * bl.k + j] = q; }
+        p *= bl.ok;
+        reachOf[5 * bl.k + 5] = p;
+      }
+      const got = {};
+      for (const [fl, r] of Object.entries(R.rewards)) {
+        const pr = reachOf[+fl] ?? 0;
+        if (!pr) continue;
+        got[r.item] = (got[r.item] || 0) + pr * r.qty;
+        if (r.sb) got['rare-candy'] = (got['rare-candy'] || 0) + pr * r.sb;
+      }
+      // the floors where the run may stop (a floor that ends in 0 or 5 is reached with the one before)
+      const marks = [];
+      for (let f = 1; f < reachOf.length; f++) if (f % 5 && reachOf[f] < 0.99 && reachOf[f] > 0.01) marks.push([f, reachOf[f]]);
+      return { uids: t.map((x) => x.uid), floor: e.floor, marks, got };
+    };
+    for (let i = 0; i < order.length; i++) {
+      const t = order[i];
+      const e = evaluate(t, NF, frontier(t) - 3, 20000);
+      finals.push(report(t, e));
+      say(92 + (6 * (i + 1)) / (order.length + 1), 'Vérification des meilleures équipes…');
+      await sleep0();
+      if (stop()) return null;
+    }
+    finals.sort((a, b) => b.floor - a.floor);
+    let mine = null;
+    if (current.length) mine = report(current, evaluate(current, NF, frontier(current) - 3, 20000));
+    say(100, 'Terminé');
+    return { ctype: m.ctype, teams: finals, mine, runs: NF, fights, pool: foePool.length };
+  }
+
+  // --- boss de Pokéblocs ---
+  // The game's own calculation, rewritten: 150 seconds against a boss that goes up one step each time its HP bar is
+  // emptied; each Pokémon hits about every 1.1 s with its best move against the boss, plus a special attack (×3) every
+  // 12 s; the boss attacks every 5 s, one Pokémon at random or all of them (half damage) with Séisme, Canicule, etc.
+  function blocRules(taste) {
+    const B = DATA.blocBoss;
+    const multi = taste === (B.MULTI?.TASTE || 'all');
+    return { B, multi, steps: multi ? B.MULTI.STEPS : B.STEPS };
+  }
+  function blocBossAt(B, steps, id, i, taste) {
+    const s = steps[i];
+    const base = DATA.pokedex[id].stats;
+    const tot = Object.values(base).reduce((a, b) => a + b, 0);
+    const A = B.BST / tot, k = s.lv, Rm = (DATA.config.RANK_STAT || 1.15) ** (s.r || 0);
+    const st = (x) => Math.floor((Math.floor((2 * base[x] * A * k) / 100) + 5) * Rm * (x === taste ? 1 + B.LIKE : 1));
+    const hp = Math.floor((Math.floor((2 * base.hp * A * k) / 100) + k + 10) * Rm);
+    return { id, level: k, types: DATA.pokedex[id].types, stats: { atk: st('atk'), def: st('def'), spa: st('spa'), spd: st('spd'), spe: st('spe') }, hp: Math.round(hp * B.HP_K * (s.hp ?? 1)) };
+  }
+  const blocEff = (type, types) => types.reduce((g, t) => g * (DATA.typeChart[type]?.[t] ?? 1), 1);
+  const blocDmg = (L, P, A, D) => Math.floor(Math.floor(Math.floor((2 * L) / 5 + 2) * P * A / Math.max(1, D)) / 50) + 2;
+  // the move the game picks against the boss: power × accuracy × STAB × type, with the species' base Atk or Atk Spé
+  function blocMove(mon, types) {
+    const d = DATA.pokedex[mon.id];
+    let top = null, val = -1;
+    for (const mv of attacksOf(mon)) {
+      const v = mv.pw * mv.acc * mv.stab * blocEff(mv.type, types) * (mv.cat === 'phys' ? d.stats.atk : d.stats.spa);
+      if (v > val) { val = v; top = mv; }
+    }
+    return top || { key: 'struggle', type: 'normal', cat: 'phys', pw: engine.movePower('struggle') || 50, stab: 1 };
+  }
+  function blocFighter(mon, types) {
+    const st = engine.statsOf(mon, null, 0);
+    const mv = blocMove(mon, types);
+    return {
+      uid: mon.uid, id: mon.id, st, hp: engine.maxHpOf(mon, null, false, 0), mv, L: Math.min(100, mon.level),
+      stab: DATA.pokedex[mon.id].types.includes(mv.type) ? 1.5 : 1, eff: Math.max(0.25, blocEff(mv.type, types)), cat: mv.cat === 'spec' ? 'spa' : 'atk',
+      _base: [], _take: [],
+    };
+  }
+  // one fight, as the game plays it (same order of draws); rnd is a Park–Miller generator. What does not depend on the
+  // draws (boss at each step, base damage each way) is computed once and kept on the fighters (one boss per search).
+  function blocFight(fighters, bossId, taste, rnd, meter, ctx) {
+    const { B, steps, bosses, moves, every } = ctx;
+    const n = fighters.length;
+    let step = 0, boss = bosses[0], left = boss.hp, dealt = 0;
+    const hp = fighters.map((f) => f.hp);
+    const ko = new Array(n).fill(null);
+    let alive = fighters.map((_, i) => i);
+    let next = every, mi = Math.floor(rnd() * moves.length);
+    const hitAt = fighters.map((_, i) => 0.3 + (i * B.HIT_S) / n);
+    const spAt = fighters.map((_, i) => B.SPECIAL_S * (0.35 + (0.65 * i) / n));
+    const base = (f) => (f._base[step] ??= blocDmg(f.L, f.mv.pw, f.st[f.cat], f.cat === 'atk' ? boss.stats.def : boss.stats.spd) * f.stab * f.eff);
+    const strike = (i, mult) => {
+      const f = fighters[i];
+      const crit = rnd() < 1 / 16;
+      const roll = 0.85 + 0.15 * rnd();
+      const dmg = Math.round(base(f) * roll * (crit ? 1.5 : 1) * mult * B.TEAM_K);
+      dealt += dmg;
+      if (meter) meter[f.uid] = (meter[f.uid] || 0) + dmg;
+      let rest = dmg;
+      while (rest >= left && step < steps.length - 1) { rest -= left; step++; boss = bosses[step]; left = boss.hp; }
+      left = Math.max(0, left - rest);
+    };
+    for (let guard = 0; guard < 20000 && alive.length; guard++) {
+      let at = next, who = -1, kind = 0; // 0 boss, 1 special, 2 hit
+      for (const i of alive) {
+        if (spAt[i] < at) { at = spAt[i]; who = i; kind = 1; }
+        if (hitAt[i] < at) { at = hitAt[i]; who = i; kind = 2; }
+      }
+      if (at >= B.RIPOSTE_S) break;
+      if (kind === 2) {
+        strike(who, 1);
+        hitAt[who] = at + B.HIT_S * (0.92 + 0.16 * rnd());
+      } else if (kind === 1) {
+        strike(who, B.SPECIAL_X);
+        spAt[who] = at + B.SPECIAL_S;
+        hitAt[who] = Math.max(hitAt[who], at + 1);
+      } else {
+        const j = mi++ % moves.length;
+        const mv = moves[j];
+        let down = false;
+        for (const i of mv.spread ? alive : [alive[Math.floor(rnd() * alive.length)]]) {
+          const f = fighters[i];
+          const row = (f._take[step] ??= []);
+          const b0 = (row[j] ??= blocDmg(boss.level, mv.pw, mv.cat === 'spec' ? boss.stats.spa : boss.stats.atk, mv.cat === 'spec' ? f.st.spd : f.st.def) * mv.stab * blocEff(mv.type, DATA.pokedex[f.id].types));
+          const dmg = Math.round(b0 * (0.85 + 0.15 * rnd()) * (mv.spread ? B.SPREAD_X : 1) * B.BOSS_K);
+          hp[i] = Math.max(0, hp[i] - dmg);
+          if (!hp[i]) { ko[i] = at; down = true; }
+        }
+        if (down) alive = alive.filter((i) => ko[i] == null);
+        next = at + every;
+      }
+    }
+    return { step, pct: left / boss.hp, dealt, ko };
+  }
+  function blocContext(bossId, taste) {
+    const { B, steps } = blocRules(taste);
+    const types = DATA.pokedex[bossId].types;
+    return {
+      B, steps,
+      bosses: steps.map((_, i) => blocBossAt(B, steps, bossId, i, taste)),
+      every: B.BOSS_S / (taste === 'spe' ? 1 + B.LIKE : 1),
+      moves: B.MOVES[bossId].map((key) => {
+        const mv = DATA.moves[key];
+        return { key, type: mv.type, cat: mv.cat, pw: engine.movePower(key), spread: B.SPREAD.includes(key), stab: types.includes(mv.type) ? 1.5 : 1 };
+      }),
+    };
+  }
+  async function bloc(m, post) {
+    const stop = () => cancelled.has(m.id);
+    const say = (pct, text) => post({ type: 'progress', id: m.id, pct, text });
+    const { B, steps } = blocRules(m.taste);
+    if (!B.BOSSES.includes(m.boss)) throw new Error('boss inconnu : ' + m.boss);
+    const types = DATA.pokedex[m.boss].types;
+    const pool = m.pool.map((x) => ({ ...x, level: Math.min(100, x.level ?? 100) }));
+    const F = new Map(pool.map((x) => [x.uid, blocFighter(x, types)]));
+    const ctx = blocContext(m.boss, m.taste);
+    const size = B.TEAM || 10;
+    const progressOf = (r) => r.step + (1 - r.pct);
+    const roman = (r) => ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][Math.floor(r) - 1] + (r % 1 ? '+' : '');
+    const stepTxt = (v) => { const st = steps[Math.min(steps.length - 1, Math.floor(v))]; return st.r ? `rang ${roman(st.r)}` : `niveau ${st.lv}`; };
+    // the average over n fights, the same n draws for every team
+    const run = (team, n, seed0 = 0, meter = null) => {
+      const fs = team.map((x) => F.get(x.uid));
+      let sum = 0;
+      const stepsHit = new Array(steps.length).fill(0);
+      let dealt = 0;
+      for (let i = 0; i < n; i++) {
+        const r = blocFight(fs, m.boss, m.taste, parkMiller(fnv(`bloc|${seed0 + i}`)), meter, ctx);
+        sum += progressOf(r);
+        dealt += r.dealt;
+        stepsHit[r.step]++;
+      }
+      return { v: sum / n, stepsHit: stepsHit.map((x) => x / n), dealt: dealt / n };
+    };
+    // 1. a first guess: damage a Pokémon deals before the boss knocks it out, in a team of 10, at a given step
+    say(2, 'Analyse de ta boîte…');
+    const guessAt = (si) => {
+      const boss = blocBossAt(B, steps, m.boss, si, m.taste);
+      const every = B.BOSS_S / (m.taste === 'spe' ? 1 + B.LIKE : 1);
+      const out = new Map();
+      for (const x of pool) {
+        const f = F.get(x.uid);
+        const def = f.cat === 'atk' ? boss.stats.def : boss.stats.spd;
+        const per = blocDmg(f.L, f.mv.pw, f.st[f.cat], def) * f.stab * Math.max(0.25, blocEff(f.mv.type, boss.types)) * 0.925 * (1 + 0.5 / 16);
+        let taken = 0;
+        for (const key of B.MOVES[m.boss]) {
+          const mv = DATA.moves[key];
+          const spread = B.SPREAD.includes(key);
+          const atk = mv.cat === 'spec' ? boss.stats.spa : boss.stats.atk;
+          const d = blocDmg(boss.level, engine.movePower(key), atk, mv.cat === 'spec' ? f.st.spd : f.st.def) * (types.includes(mv.type) ? 1.5 : 1) * blocEff(mv.type, DATA.pokedex[x.id].types) * 0.925;
+          taken += spread ? d * B.SPREAD_X : d / size;
+        }
+        taken /= B.MOVES[m.boss].length;
+        const lives = taken > 0 ? (f.hp / taken) * every : B.RIPOSTE_S;
+        out.set(x.uid, per * (1 / B.HIT_S + B.SPECIAL_X / B.SPECIAL_S) * Math.min(B.RIPOSTE_S, lives));
+      }
+      return out;
+    };
+    const pickTop = (g, n) => {
+      const sorted = [...pool].sort((a, b) => g.get(b.uid) - g.get(a.uid));
+      const out = [];
+      for (const x of sorted) if (out.length < n && fitsWith(out, x)) out.push(x);
+      return out;
+    };
+    let g = guessAt(0);
+    let team = pickTop(g, size);
+    if (!team.length) throw new Error('aucun Pokémon utilisable');
+    // the guess again at the step this team reaches
+    const reached = Math.min(steps.length - 1, Math.floor(run(team, 30).v));
+    g = guessAt(reached);
+    team = pickTop(g, size);
+    const sorted = [...pool].sort((a, b) => g.get(b.uid) - g.get(a.uid));
+    const seenB = new Set();
+    const cands = [];
+    for (const x of sorted) {
+      const k = beingKey(x);
+      if (k !== 'mega' && seenB.has(k)) continue;
+      seenB.add(k);
+      cands.push(x);
+      if (cands.length >= 26) break;
+    }
+    const current = (m.team || []).map((uid) => pool.find((x) => x.uid === uid)).filter(Boolean).slice(0, size);
+    for (const x of current) if (!cands.includes(x)) cands.push(x);
+    // 2. swaps, one at a time, each try on the same 100 fights; only the 3 Pokémon that deal the least damage are
+    //    replaced (the damage of the others hardly depends on them)
+    const NS = 100;
+    let cur = run(team, NS).v;
+    if (current.length) { const c = run(current, NS).v; if (c > cur) { team = current.slice(); cur = c; } }
+    const kept = [];
+    keepBest(kept, team, cur, 4);
+    for (let pass = 0; pass < 6; pass++) {
+      let bestTry = null;
+      const tries = [];
+      const meter = {};
+      run(team, NS, 0, meter);
+      const weak = team.map((x, i) => [i, meter[x.uid] || 0]).sort((a, b) => a[1] - b[1]).slice(0, 3).map(([i]) => i);
+      if (team.length < size) weak.push(team.length);
+      for (const s of weak) for (const c of cands) {
+        if (team.includes(c)) continue;
+        if (s >= team.length) { if (fitsWith(team, c)) tries.push([s, c]); continue; }
+        if (fitsWith(team, c, s)) tries.push([s, c]);
+      }
+      for (let i = 0; i < tries.length; i++) {
+        const [s, c] = tries[i];
+        const t = team.slice();
+        if (s < t.length) t[s] = c; else t.push(c);
+        const v = run(t, NS).v;
+        keepBest(kept, t, v, 4);
+        if (!bestTry || v > bestTry.v) bestTry = { t, v };
+        if (i % 10 === 9) {
+          say(Math.min(90, 5 + 15 * (pass + (i + 1) / tries.length)), `Essai d’autres équipes (tour ${pass + 1}) : ${stepTxt(cur)} en moyenne pour l’instant…`);
+          await sleep0();
+          if (stop()) return null;
+        }
+      }
+      if (!bestTry || bestTry.v <= cur + 0.005) break;
+      const a = run(bestTry.t, NS * 2, 7000 + pass * 1000).v, b = run(team, NS * 2, 7000 + pass * 1000).v;
+      if (a <= b) break;
+      team = bestTry.t;
+      cur = run(team, NS).v;
+    }
+    // 3. the final numbers on 1000 new fights
+    say(93, 'Vérification…');
+    const NF = m.runs || 1000;
+    const report = (t) => {
+      const meter = {};
+      const r = run(t, NF, 50000, meter);
+      return {
+        uids: t.map((x) => x.uid), v: r.v, stepsHit: r.stepsHit, dealt: r.dealt,
+        per: t.map((x) => ({ uid: x.uid, dealt: (meter[x.uid] || 0) / NF, move: F.get(x.uid).mv.key })),
+      };
+    };
+    const order = [team, ...kept.map((x) => x.team).filter((t) => t.map((x) => x.uid).sort().join() !== team.map((x) => x.uid).sort().join())].slice(0, 3);
+    const teams = order.map(report).sort((a, b) => b.v - a.v);
+    const mine = current.length ? report(current) : null;
+    say(100, 'Terminé');
+    return { boss: m.boss, taste: m.taste, multi: blocRules(m.taste).multi, teams, mine, runs: NF, steps: steps.map((s) => ({ lv: s.lv, r: s.r || 0, g: s.g || 0, rb: s.rb || 0 })) };
+  }
+
   return async function handle(m, post) {
     try {
       if (m.type === 'init') {
@@ -533,6 +1032,12 @@ globalThis.PCECalcHandler = function (EngineModule) {
       }
       if (m.type === 'cancel') {
         cancelled.add(m.target);
+        return;
+      }
+      if (m.type === 'candy' || m.type === 'bloc') {
+        const result = await (m.type === 'candy' ? candy : bloc)(m, post);
+        post({ type: m.type, id: m.id, result });
+        cancelled.delete(m.id);
         return;
       }
       const boss = bossOf(m.boss);

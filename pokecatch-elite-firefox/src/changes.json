@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.8.0",
+    "notes": [
+      "Nouvelle section « Fabrique de bonbons et boss des Pokéblocs » : la meilleure équipe de ta boîte pour chacun des deux modes, calculée à part.",
+      "Fabrique de bonbons : choisis le type du jour ; l’étage atteint en moyenne, tes chances de passer chaque étage et les bonbons gagnés par course.",
+      "Boss des Pokéblocs : choisis le boss et le goût du jour ; le palier atteint, les Pokéblocs gagnés et les dégâts de chaque Pokémon.",
+      "Ton équipe actuelle de chaque mode (dans le jeu) est comparée à l’équipe conseillée."
+    ]
+  },
+  {
     "version": "1.7.0",
     "date": "2026-12-23",
     "notes": [
@@ -14,21 +23,29 @@
   {
     "version": "1.6.0",
     "date": "2026-12-23",
-    "notes": ["Nouvelle section « L’équipe idéale » parmi tous les Pokémon du jeu, avec le meilleur goût de chacun."]
+    "notes": [
+      "Nouvelle section « L’équipe idéale » parmi tous les Pokémon du jeu, avec le meilleur goût de chacun."
+    ]
   },
   {
     "version": "1.5.0",
     "date": "2026-12-23",
-    "notes": ["« 📈 Rang par rang » : un Pokémon détaillé du rang actuel au rang 5, avec la meilleure équipe à chaque étape."]
+    "notes": [
+      "« 📈 Rang par rang » : un Pokémon détaillé du rang actuel au rang 5, avec la meilleure équipe à chaque étape."
+    ]
   },
   {
     "version": "1.4.0",
     "date": "2026-12-22",
-    "notes": ["Nouvelle section « Qui monter en priorité »."]
+    "notes": [
+      "Nouvelle section « Qui monter en priorité »."
+    ]
   },
   {
     "version": "1.3.1",
     "date": "2026-12-22",
-    "notes": ["La zone du légendaire s’ouvre toute seule pour placer l’équipe."]
+    "notes": [
+      "La zone du légendaire s’ouvre toute seule pour placer l’équipe."
+    ]
   }
 ]

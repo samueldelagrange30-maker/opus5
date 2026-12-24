@@ -76,6 +76,9 @@ h3.sub{margin:16px 0 4px;font-size:15px}
 .sdmiss{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px;padding:4px 0;text-align:left}
 .sdm{display:flex;gap:6px;align-items:flex-start;background:var(--soft);border-radius:8px;padding:4px 6px;min-width:0}
 .sdm .where{padding-left:14px}
+.team.ev{border-color:#7c4dff}
+.team.ev.mine{border-style:dashed;border-color:var(--line)}
+.wr.ev{color:#7c4dff;font-size:19px}
 .lad-b{margin-top:5px;font-size:12.5px;padding:4px 9px}
 .lad{border-top:1px solid var(--line);margin-top:14px;padding-top:8px}
 .lad h3{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
@@ -170,6 +173,7 @@ h3.sub{margin:16px 0 4px;font-size:15px}
   .lad-pick select{max-width:100%}
 }
 @media (prefers-color-scheme:dark){
+  .wr.ev{color:#b39dff}.team.ev{border-color:#8f6bff}
   .pce{--bg:#141823;--card:#1d2231;--ink:#e8ecf4;--mute:#9aa3b8;--line:#323a4f;--soft:#262d40}
   .pce .boss.on{background:#2a3a66}.tip{background:#3a3320}.tag{background:#323a4f;color:#dfe5f2}
   .tag.leg{background:#5a4613;color:#ffe7a8}.tag.mega{background:#3d2d6b;color:#e2d6ff}.pce tr.inteam td{background:#1f3526}.pce .sweep tr.on td{background:#2a3a66}.advice{background:#1f3526}.tag.own{background:#1f3526;color:#9fe3b6}.tag.miss{background:#2b2f3a;color:#a3a9b6}p.ok{color:#9fe3b6}.lad-team span.me{background:#5a4613}

@@ -11,6 +11,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
 - te dit **quels Pokémon aller chercher** : ceux qui te manquent et qui feraient le plus monter ton %, avec où les trouver ;
 - suit ton **Pokédex chromatique** région par région : le bonus de stats qu'il te donne et combien il en manque pour le suivant ;
+- calcule à part la meilleure équipe pour la **Fabrique de bonbons** (type du jour) et pour le **boss des Pokéblocs** (boss et goût du jour) ;
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
 - détaille un Pokémon **rang par rang** (R1 → R5, et ses niveaux) : stats, meilleure équipe et % de victoire à chaque étape.
 
@@ -133,9 +134,31 @@ feraient le plus monter ton % contre le légendaire et l'Élite choisis :
 
 Compte 10 à 20 secondes sur ordinateur.
 
+### Fabrique de bonbons et boss des Pokéblocs
+
+La section **6** calcule ces deux modes séparément, avec toute ta boîte et leurs propres règles d'équipe : pas de limite de
+légendaires, 1 Méga au plus, et le même Pokémon deux fois seulement si l'un est chromatique et pas l'autre.
+
+- **🍬 Fabrique de bonbons** : choisis le **type du jour** (l'addon propose celui de ta dernière course). Le calculateur simule des
+  courses entières, étage par étage, avec les règles du jeu : 6 dresseurs du type du jour par étage, niveau 80 au 1er étage puis
+  100 dès l'étage 56, rang 1 à 5 de l'étage 60 à 80, puis +4 % de stats à chaque étage ; tous les 5 étages, les bonbons et un soin
+  de toute l'équipe ; entre deux, les PV restent d'un combat à l'autre. Il donne les 6 Pokémon qui montent le plus haut,
+  l'étage atteint en moyenne, tes chances de passer chaque étage et les bonbons gagnés par course, et compare avec ton
+  équipe actuelle de la Fabrique. Compte 5 à 10 secondes sur ordinateur.
+- **🧁 Boss des Pokéblocs** : choisis le **boss et le goût du jour** (le week-end : tous les goûts). Le calcul reprend celui du jeu :
+  150 secondes, chaque Pokémon frappe environ toutes les 1,1 s avec son attaque la plus forte contre le boss, plus une
+  attaque spéciale (×3) toutes les 12 s, et le boss frappe toutes les 5 s. Il donne les 10 Pokémon qui amènent le boss le plus
+  loin, le palier atteint, les Pokéblocs gagnés et la part des dégâts de chacun, et compare avec ton équipe actuelle.
+  Compte 5 secondes sur ordinateur.
+
+Limites : les dresseurs du jour de la Fabrique sont les mêmes pour tous les joueurs, mais l'addon ne peut pas les connaître :
+il les tire au hasard parmi les Pokémon possibles du type. Dans le jeu, environ 3 combats sur 10 de la Fabrique se jouent à
+2 contre 2 ; ils sont simulés en 1 contre 1. Pour mettre une de ces équipes dans le jeu, passe par l'écran « Équipe » du mode
+(le bouton 🎮 ne sait remplir que l'équipe d'un légendaire).
+
 ### Pokédex chromatique
 
-La section **6. Pokédex chromatique** montre, pour chaque région : combien de chromatiques différents tu as attrapés,
+La section **7. Pokédex chromatique** montre, pour chaque région : combien de chromatiques différents tu as attrapés,
 le **bonus de stats** que ça donne à tous tes Pokémon chromatiques de cette région (+2 % par tranche de 10 % du Pokédex,
 jusqu'à +20 %), **combien il en manque pour le palier suivant**, et combien de tes chromatiques en profitent (dont ceux de ta
 meilleure équipe). Un conseil indique la région la plus rentable. **Voir les … qui manquent** liste les espèces à attraper en
@@ -233,7 +256,7 @@ src/shared/               calculateur (calc-core.js), simulation des combats (ca
 src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, manifest
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes
-vendor/pokecatch-sim/     moteur de combat (MIT), copié sans modification : voir SOURCE.md
+vendor/pokecatch-sim/     moteur de combat (MIT), copié tel quel (deux petits ajouts à la construction) : voir SOURCE.md
 src/changes.json          nouveautés de chaque version (dist/version.json, lu par l'annonce de mise à jour)
 build/build.mjs           assemble dist/extension/, dist/orion/, les fichiers à installer et dist/version.json
 ```
