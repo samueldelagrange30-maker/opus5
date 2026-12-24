@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.9.1",
+    "notes": [
+      "Correction : avec des Pokémon prêtés par tes amis, le calcul pouvait trouver une équipe moins bonne qu’avec ta boîte seule (les nombreux Pokémon prêtés prenaient la place des tiens dans la présélection, alors qu’un seul peut servir).",
+      "Maintenant, l’addon cherche d’abord la meilleure équipe avec ta boîte seule, puis essaie chaque Pokémon prêté à chaque place : l’emprunt ne peut que faire monter le %.",
+      "Sous l’équipe, il affiche aussi le % sans emprunt, pour voir ce que l’ami t’apporte. Si aucun Pokémon prêté ne fait mieux, il le dit."
+    ]
+  },
+  {
     "version": "1.9.0",
     "notes": [
       "Pokémon prêtés par tes amis : le calcul des légendaires et des Élites peut en emprunter un par équipe, comme le jeu le permet.",

@@ -526,7 +526,8 @@ async function start(env) {
         const str = `${x.uid}|${x.id}|${x.level}|${x.rank}|${x.shiny ? 1 : 0}|${lentWhy(x) ? 0 : 1};`;
         for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
       }
-      return (h >>> 0).toString(36);
+      // "2.": the teams found with friends' Pokémon before 1.9.1 (a worse search) are shown as to compute again
+      return '2.' + (h >>> 0).toString(36);
     }
 
     // ---------- bosses ----------
@@ -674,7 +675,8 @@ async function start(env) {
           <div class="small muted">${pc((pm.avgDealt + pm.avgDot) / total, 0)} des dégâts · mis K.O. ${pc(pm.koRate, 0)} du temps</div></div></div>`;
       }).join('');
       const lentIn = r.mons.find((m) => m.lent);
-      const lendTip = lentIn ? `<div class="tip">🤝 <b>${esc(nameOf(lentIn.id))}</b> est prêté par ${esc(lentIn.lent.name || 'un ami')} : dans le jeu, il est pris jusqu’au lendemain dès qu’il te fait gagner (point d’amitié). Garde-le pour le combat le plus dur de ta journée.</div>` : '';
+      const own = last.ownBest != null ? ` Sans emprunt, ta meilleure équipe fait ${pc(last.ownBest)}.` : '';
+      const lendTip = lentIn ? `<div class="tip">🤝 <b>${esc(nameOf(lentIn.id))}</b> est prêté par ${esc(lentIn.lent.name || 'un ami')}.${own} Dans le jeu, il est pris jusqu’au lendemain dès qu’il te fait gagner (point d’amitié) : garde-le pour le combat le plus dur de ta journée.</div>` : '';
       const tips = lendTip + (r.banTips || []).map((t) => `<div class="tip">💡 Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
       return `<div class="team" data-i="${i}"><div class="team-h"><b>Équipe ${i + 1}</b><span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span>
         <span class="small muted">de victoire (± ${num(s.margin95 * 100, 1)}) · ${line}</span></div>
@@ -767,7 +769,9 @@ async function start(env) {
       const how = last.quick
         ? 'calcul rapide : la meilleure équipe, vérifiée sur 200 combats. Touche « ⚡ Calculer les meilleures équipes » pour 3 équipes vérifiées sur 600 combats.'
         : 'les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.';
-      out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${last.results.map(teamCard).join('')}`;
+      const noLend = last.ownBest != null && !last.results.some((r) => r.mons.some((m) => m.lent))
+        ? '<p class="small muted">🤝 Aucun Pokémon prêté par tes amis ne fait mieux que ta boîte contre ce boss : ces équipes n’en prennent pas.</p>' : '';
+      out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${noLend}${last.results.map(teamCard).join('')}`;
     }
 
     const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream', '#go-miss', '#go-cr', '#go-bl'];
@@ -790,7 +794,7 @@ async function start(env) {
       running = p.id;
       try {
         const r = await p;
-        return r.results ? { results: r.results, ms: performance.now() - t0 } : null;
+        return r.results ? { results: r.results, ms: performance.now() - t0, ownBest: r.ownBest ?? null } : null;
       } finally {
         running = null;
       }

@@ -8,6 +8,105 @@ globalThis.PCECalcHandler = function (EngineModule) {
   const cancelled = new Set();
   const bossOf = (key) => DATA.bosses.find((b) => b.key === key);
 
+  // ---------- the best teams with a Pokémon lent by a friend (one per team, as in the game) ----------
+  // Put all at once in the engine's search, many strong borrowed Pokémon fill its shortlist although a team can take
+  // only one: the other places then go to weak Pokémon, and the result can be worse than with the box alone. So:
+  //   1. the best teams of the box alone;
+  //   2. each borrowed Pokémon (the strongest of each species) tried in each place of the best of them, on the same
+  //      battles (paired), and the teams it makes better verified like the others;
+  // and the best teams of all are kept: borrowing can only add. (Also searching the box with the 3 strongest borrowed
+  // Pokémon took as long again and found nothing better in tests.)
+  async function searchLend(m, boss, post) {
+    const o = m.opts || {};
+    const full = !m.opts;
+    const tier = m.tier;
+    const verifyRuns = o.verifyRuns || 600;
+    const topK = o.topK || 3;
+    const stop = () => cancelled.has(m.id);
+    const breathe = () => new Promise((r) => setTimeout(r, 0));
+    const own = m.pool.filter((x) => !x.lent);
+    const score = new Map();
+    for (const x of m.pool) if (x.lent) score.set(x.uid, engine.scoreMonAgainstBoss(x, boss, { eliteTier: tier }).totalScore);
+    // the strongest borrowed Pokémon of each species, best first
+    const bySp = new Map();
+    for (const x of m.pool.filter((y) => y.lent).sort((a, b) => score.get(b.uid) - score.get(a.uid))) if (!bySp.has(x.id)) bySp.set(x.id, x);
+    const lent = [...bySp.values()];
+    let best = 0;
+    const say = (pct) => post({ type: 'progress', id: m.id, pct, best: best ? best * 100 : null });
+    const part = (from, span) => (pct, text) => {
+      const b = /([\d.]+)%/.exec(text || '');
+      if (b) best = Math.max(best, +b[1] / 100);
+      say(from + (span * pct) / 100);
+    };
+    const run = (pool, onP) => engine.findBestTeamsAsync(pool, boss, {
+      eliteTier: tier, fastRuns: o.fastRuns || 40, midRuns: o.midRuns || 120, verifyRuns, topK: Math.max(3, topK), isCancelled: stop, onProgress: onP,
+    });
+    const found = [];
+    const A = own.length ? await run(own, part(0, 70)) : [];
+    if (stop()) return null;
+    found.push(...A);
+    // 2. each borrowed Pokémon in each place of the best teams
+    const byWin = (a, b) => b.stats.winRate - a.stats.winRate || (a.stats.avgLossBossHpPct || 0) - (b.stats.avgLossBossHpPct || 0);
+    const sigOf = (mons) => mons.map((x) => x.uid).sort().join('|');
+    const bases = [];
+    for (const r of [...found].sort(byWin)) if (bases.length < (full ? 2 : 1) && !bases.some((b) => sigOf(b) === sigOf(r.mons))) bases.push(r.mons);
+    const tryLent = lent.slice(0, full ? 8 : 5);
+    const Q = full ? 60 : 40, QSEED = 626261;
+    const quick = (team) => {
+      const s = engine.simulateTeam(team, boss, { eliteTier: tier, runs: Q, seed: QSEED, meter: false });
+      return { w: s.winRate, hp: s.winRate >= 1 ? 0 : s.avgLossBossHpPct || 0 };
+    };
+    const better = (a, b) => a.w - b.w || b.hp - a.hp;
+    const picks = [];
+    const total = bases.length * tryLent.length || 1;
+    let done = 0;
+    const from = 70;
+    for (const base of bases) {
+      const q0 = quick(base);
+      for (const x of tryLent) {
+        for (let i = 0; i < base.length; i++) {
+          const t = base.map((y, j) => (j === i ? x : y));
+          if (!engine.validateTeam(t, Math.max(1, tier)).ok) continue;
+          const q = quick(t);
+          if (better(q, q0) > 0) picks.push({ t, q });
+        }
+        done++;
+        say(from + (22 * done) / total);
+        await breathe();
+        if (stop()) return null;
+      }
+    }
+    picks.sort((a, b) => better(b.q, a.q));
+    const seen = new Set(found.map((r) => sigOf(r.mons)));
+    let k = 0;
+    for (const p of picks) {
+      if (k >= 3) break;
+      const sig = sigOf(p.t);
+      if (seen.has(sig)) continue;
+      seen.add(sig);
+      found.push({ mons: p.t, stats: engine.simulateTeam(p.t, boss, { eliteTier: tier, runs: verifyRuns, seed: 777001 + k * 97, meter: true }) });
+      k++;
+      say(92 + k * 2);
+      await breathe();
+      if (stop()) return null;
+    }
+    // the best teams of all, once each
+    const out = [];
+    const kept = new Set();
+    for (const r of found.sort(byWin)) {
+      const sig = sigOf(r.mons);
+      if (kept.has(sig)) continue;
+      kept.add(sig);
+      out.push(r);
+      if (out.length >= topK) break;
+    }
+    for (const r of out) {
+      if (!r.banTips) r.banTips = engine.suggestTeamMoveBans(r.mons, boss, r.stats, { eliteTier: tier, runs: Math.min(160, verifyRuns) }) || [];
+    }
+    const ownBest = A.length ? Math.max(...A.map((r) => r.stats.winRate)) : null;
+    return { results: out.map((r) => ({ mons: r.mons, stats: r.stats, banTips: r.banTips || [] })), ownBest };
+  }
+
   // ---------- shared by "who to upgrade first" (upgrades) and "rank by rank" (ladder) ----------
   // Battles are compared pair by pair: battle i of one team uses the same random draws as battle i of another (one seed
   // per battle), so a gap comes from the teams and not from luck, and its error margin is computed from the pairs.
@@ -1057,6 +1156,12 @@ globalThis.PCECalcHandler = function (EngineModule) {
         return;
       }
 
+      if (m.type === 'search' && m.pool.some((x) => x.lent)) {
+        const r = await searchLend(m, boss, post);
+        post({ type: 'search', id: m.id, results: cancelled.has(m.id) ? null : r && r.results, ownBest: r && r.ownBest });
+        cancelled.delete(m.id);
+        return;
+      }
       if (m.type === 'search') {
         // full search by default; a quicker one (m.opts) when every legendary is computed in a row
         const o = m.opts || {};

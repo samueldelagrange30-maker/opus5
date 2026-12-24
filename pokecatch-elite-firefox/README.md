@@ -218,6 +218,10 @@ Le calculateur en tient compte : dans « 2. Difficulté et options », la case *
 - **Les règles du jeu sont respectées** : jamais de légendaire ; il faut avoir gagné la Ligue de la région du légendaire
   et celle de la région du Pokémon emprunté ; un Pokémon déjà emprunté aujourd'hui ne revient que le lendemain. Ceux qui
   ne peuvent pas servir sont grisés, avec la raison.
+- **Comment il cherche** : d'abord les meilleures équipes avec ta boîte seule, puis chaque Pokémon prêté (le plus fort
+  de chaque espèce, les 8 meilleurs contre ce boss) est essayé à chaque place de tes 2 meilleures équipes, sur les mêmes
+  combats ; ceux qui font mieux sont vérifiés sur 600 combats. L'emprunt ne peut donc que faire monter le %, et le
+  calculateur affiche aussi le % sans emprunt. Si aucun ne fait mieux, il le dit. Ça prend un peu plus de temps.
 - Les résultats montrent l'emprunté avec l'étiquette **🤝 prêté par …**. Dans le jeu, il est pris jusqu'au lendemain dès
   qu'il te fait gagner : garde-le pour le combat le plus dur de ta journée.
 - **🎮 Mettre cette équipe dans le jeu** va le chercher dans l'onglet « Prêtés par tes amis ». S'il a déjà été emprunté ou

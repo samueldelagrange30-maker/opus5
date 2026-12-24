@@ -1,11 +1,19 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "files": {
     "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-orion.zip",
     "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite.user.js"
   },
   "changes": [
+    {
+      "version": "1.9.1",
+      "notes": [
+        "Correction : avec des Pokémon prêtés par tes amis, le calcul pouvait trouver une équipe moins bonne qu’avec ta boîte seule (les nombreux Pokémon prêtés prenaient la place des tiens dans la présélection, alors qu’un seul peut servir).",
+        "Maintenant, l’addon cherche d’abord la meilleure équipe avec ta boîte seule, puis essaie chaque Pokémon prêté à chaque place : l’emprunt ne peut que faire monter le %.",
+        "Sous l’équipe, il affiche aussi le % sans emprunt, pour voir ce que l’ami t’apporte. Si aucun Pokémon prêté ne fait mieux, il le dit."
+      ]
+    },
     {
       "version": "1.9.0",
       "notes": [
@@ -62,13 +70,6 @@
       "date": "2026-12-22",
       "notes": [
         "Nouvelle section « Qui monter en priorité »."
-      ]
-    },
-    {
-      "version": "1.3.1",
-      "date": "2026-12-22",
-      "notes": [
-        "La zone du légendaire s’ouvre toute seule pour placer l’équipe."
       ]
     }
   ]
