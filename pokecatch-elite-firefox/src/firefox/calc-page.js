@@ -21,6 +21,16 @@
       return s.save ? { raw: s.save, at: s.savedAt } : null;
     },
     storeSave: (raw, at) => api.storage.local.set({ save: raw, savedAt: at, from: 'collée' }),
+    // the Pokémon lent by friends, as last seen in the game's "Prêtés par tes amis" tab
+    async readLend() {
+      const s = await api.storage.local.get(['lend']);
+      return s.lend || null;
+    },
+    onLendChange(cb) {
+      api.storage.onChanged.addListener((ch, area) => {
+        if (area === 'local' && ch.lend?.newValue) cb(ch.lend.newValue);
+      });
+    },
     // a fresher save arrives from the game page
     onSaveChange(cb) {
       api.storage.onChanged.addListener((ch, area) => {

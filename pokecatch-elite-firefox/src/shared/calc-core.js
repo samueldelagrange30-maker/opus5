@@ -9,6 +9,8 @@
 //   readSave()     -> { raw, at } or null
 //   storeSave(raw) keeps a pasted save (optional)
 //   onSaveChange(cb) calls cb(raw) when a fresher save arrives (optional)
+//   readLend()     -> the Pokémon lent by friends as last read in the game (JSON text, see PCELend in game-team.js)
+//   onLendChange(cb) calls cb(text) when that list changes (optional)
 //   createRunner(DATA) -> object with postMessage(msg) and onmessage / onerror, answering like calc-handler.js
 //   onClose()      closes the panel (overlay only)
 //   applyTeam(job) puts a team into the game (optional; see game-team.js) and returns a message for the player, if any
@@ -73,6 +75,7 @@ function template(mode) {
           </label>
           <label class="check"><input type="checkbox" id="away"> Inclure les Pokémon en pension et au Souterrain</label>
         </div>
+        <div id="lend" class="lend"></div>
       </section>
 
       <section class="card">
@@ -241,7 +244,7 @@ async function start(env) {
     const PREF_KEY = 'pce-prefs';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
-    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, crType: null, blBoss: null, blTaste: null }, saved);
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, crType: null, blBoss: null, blTaste: null, lend: true, lendHide: [], lendAdd: [] }, saved);
     const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
 
     // ---------- data: bundled with the add-on, replaced by a newer copy from GitHub when there is one ----------
@@ -418,8 +421,8 @@ async function start(env) {
       return min < 1 ? 'à l’instant' : min < 60 ? `il y a ${min} min` : min < 48 * 60 ? `il y a ${Math.round(min / 60)} h` : `il y a ${Math.round(min / 1440)} jours`;
     };
     // a result computed with another box (or other settings) than the one on screen
-    const staleOf = (r) => !!r && (r.fp !== boxFp || r.lv !== pref.lv || r.away !== pref.away);
-    const stamp = () => ({ fp: boxFp, lv: pref.lv, away: pref.away, at: Date.now() });
+    const staleOf = (r) => !!r && (r.fp !== boxFp || r.lv !== pref.lv || r.away !== pref.away || (r.lend || 'off') !== lendFp());
+    const stamp = () => ({ fp: boxFp, lv: pref.lv, away: pref.away, lend: lendFp(), at: Date.now() });
 
     // ---------- the save ----------
     let SAVE = null;
@@ -461,15 +464,70 @@ async function start(env) {
       try { loadSave(s.raw, s.at); saveError = ''; return true; } catch (e) { saveError = frError(e); return false; }
     }
     await readSave();
+    async function readLend() {
+      if (!env.readLend) return false;
+      const before = lendFp();
+      setLend(await env.readLend());
+      return lendFp() !== before;
+    }
 
     // level rule chosen by the player; "rank100" and "all100" are what-ifs
     function prep(m) {
+      if (m.lent) return m; // a friend's Pokémon stays as it is
       const lv = m.level ?? 100;
       if (lv < 100 && (pref.lv === 'all100' || (pref.lv === 'rank100' && engine.rankOf(m) > 0))) return { ...m, level: 100, _origLevel: lv };
       return m;
     }
     const poolMons = () => BOX.filter((m) => pref.away || m._source === 'pc').map(prep);
     const byUid = (uid) => BOX.find((m) => m.uid === uid);
+
+    // ---------- Pokémon lent by friends ----------
+    // Read in the game's "Prêtés par tes amis" tab (PCELend), or added here by hand. The game's rules: one borrowed
+    // Pokémon per team; never a legendary; the League of the region where it is used must be won, and the one of its
+    // own region; once it has brought a friendship point (a win), it is taken until the next day.
+    let LEND = { at: 0, list: [] };
+    function setLend(text) {
+      try {
+        const v = typeof text === 'string' ? JSON.parse(text) : text;
+        LEND = v && v.v === 1 && Array.isArray(v.list) ? { at: v.at || 0, list: v.list.filter((x) => x && DEX[x.id]) } : { at: 0, list: [] };
+      } catch { LEND = { at: 0, list: [] }; }
+    }
+    const parisDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const lendAll = () => [...LEND.list.filter((x) => !pref.lendHide.includes(x.uid)), ...pref.lendAdd.filter((x) => DEX[x.id])];
+    const lentMon = (x) => ({ uid: x.uid, id: x.id, level: Math.max(1, Math.min(100, x.level || 100)), rank: Math.max(0, Math.min(5, x.rank || 0)), shiny: !!x.shiny,
+      lent: { from: x.friend || '', name: x.name || 'un ami' }, _source: 'lent' });
+    const leagueWon = (r) => {
+      if (!r || !SAVE) return true;
+      const lg = (DATA.leagues || []).find((l) => l.region === r);
+      return !lg || engine.isLeagueEliteUnlocked(lg, SAVE);
+    };
+    const regFr = (r) => REGION_FR[r] || r;
+    const deWho = (n) => (!n ? 'd’un ami' : /^[aeiouyâàéèêîïôûAEIOUYÂÀÉÈÊÎÏÔÛ]/.test(n) ? `d’${n}` : `de ${n}`);
+    // why a borrowed Pokémon cannot be used now (null: it can)
+    function lentWhy(x) {
+      if (DEX[x.id]?.legend) return 'les légendaires ne se prêtent pas';
+      if (x.lock === 'today' && x.day === parisDay()) return 'déjà emprunté aujourd’hui : de retour demain';
+      const r = shinyRegion(x.id);
+      if (!leagueWon(r) || (x.lock === 'region' && x.day === parisDay())) return `il faut d’abord gagner la Ligue de ${regFr(r)}`;
+      return null;
+    }
+    // can a friend's Pokémon be borrowed against this boss (the League of its region won)?
+    const lendHere = (b) => !b || leagueWon(b.region);
+    const lentFor = (b) => (pref.lend && lendHere(b) ? lendAll().filter((x) => !lentWhy(x)).map(lentMon) : []);
+    const poolFor = (b) => [...poolMons(), ...lentFor(b)];
+    const lentByUid = (uid) => { const x = lendAll().find((y) => y.uid === uid); return x ? lentMon(x) : null; };
+    const anyUid = (uid) => byUid(uid) || lentByUid(uid);
+    // what the search results depend on, beyond the box: the friends' Pokémon that can be borrowed today
+    function lendFp() {
+      const all = pref.lend ? lendAll() : [];
+      if (!all.length) return 'off';
+      let h = 2166136261;
+      for (const x of all) {
+        const str = `${x.uid}|${x.id}|${x.level}|${x.rank}|${x.shiny ? 1 : 0}|${lentWhy(x) ? 0 : 1};`;
+        for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+      }
+      return (h >>> 0).toString(36);
+    }
 
     // ---------- bosses ----------
     const BOSSES = DATA.bosses.filter((b) => !b.noElite && !b.wb);
@@ -557,7 +615,8 @@ async function start(env) {
       });
       return rows;
     }
-    const whereTag = (m) => (m._source === 'pension' ? '<span class="tag">🏠 pension</span>' : m._source === 'under' ? '<span class="tag">⛏️ Souterrain</span>' : '') + (TEAM.has(m.uid) ? '<span class="tag">⚔️ équipe</span>' : '');
+    const whereTag = (m) => (m._source === 'pension' ? '<span class="tag">🏠 pension</span>' : m._source === 'under' ? '<span class="tag">⛏️ Souterrain</span>'
+      : m.lent ? `<span class="tag lent">🤝 prêté par ${esc(m.lent.name || 'un ami')}</span>` : '') + (TEAM.has(m.uid) ? '<span class="tag">⚔️ équipe</span>' : '');
     const kindTag = (m) => (isMega(m) ? '<span class="tag mega">Méga</span>' : '') + (isLegend(m) ? '<span class="tag leg">Légendaire</span>' : '');
     const rankTxt = (rank, eff) => (eff < rank ? `R${rank} <span class="small muted">(compte ${num(eff, 1)})</span>` : `R${rank}`);
 
@@ -614,7 +673,9 @@ async function start(env) {
           <div class="small">${rankTxt(rank, eff)} · Niv. ${m.level}${m._origLevel != null ? ` (vraiment ${m._origLevel})` : ''} ${whereTag(m)}</div>
           <div class="small muted">${pc((pm.avgDealt + pm.avgDot) / total, 0)} des dégâts · mis K.O. ${pc(pm.koRate, 0)} du temps</div></div></div>`;
       }).join('');
-      const tips = (r.banTips || []).map((t) => `<div class="tip">💡 Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
+      const lentIn = r.mons.find((m) => m.lent);
+      const lendTip = lentIn ? `<div class="tip">🤝 <b>${esc(nameOf(lentIn.id))}</b> est prêté par ${esc(lentIn.lent.name || 'un ami')} : dans le jeu, il est pris jusqu’au lendemain dès qu’il te fait gagner (point d’amitié). Garde-le pour le combat le plus dur de ta journée.</div>` : '';
+      const tips = lendTip + (r.banTips || []).map((t) => `<div class="tip">💡 Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
       return `<div class="team" data-i="${i}"><div class="team-h"><b>Équipe ${i + 1}</b><span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span>
         <span class="small muted">de victoire (± ${num(s.margin95 * 100, 1)}) · ${line}</span></div>
         <div class="mems">${mems}</div>${tips}
@@ -631,7 +692,7 @@ async function start(env) {
     function fromSweep() {
       const sw = sweepShown();
       const row = sw && sw.rows.find((r) => r.boss === pref.boss && r.tier === pref.tier && r.status === 'done');
-      return row ? { boss: row.boss, tier: row.tier, results: row.results, ms: row.ms, quick: sw.kind === 'bosses', fp: sw.fp, lv: sw.lv, away: sw.away, at: sw.at } : null;
+      return row ? { boss: row.boss, tier: row.tier, results: row.results, ms: row.ms, quick: sw.kind === 'bosses', fp: sw.fp, lv: sw.lv, away: sw.away, lend: sw.lend, at: sw.at } : null;
     }
 
     function sweepHtml(sw) {
@@ -698,7 +759,7 @@ async function start(env) {
       }
       const b = bossByKey(last.boss);
       if (sw) html += `<h3 class="details-h">Détails : ${esc(nameOf(b.foeId))} en ${TIER_FR[last.tier]}</h3>`;
-      if (staleOf(last)) html += `<p class="tip">⚠️ Calculé ${last.at ? agoTxt(last.at) : 'plus tôt'} avec ta boîte d’avant : tes Pokémon ont changé depuis. Relance le calcul pour le mettre à jour.</p>`;
+      if (staleOf(last)) html += `<p class="tip">⚠️ Calculé ${last.at ? agoTxt(last.at) : 'plus tôt'} avec ta boîte d’avant : tes Pokémon (ou ceux que tes amis te prêtent) ont changé depuis. Relance le calcul pour le mettre à jour.</p>`;
       if (!last.results.length) {
         out.innerHTML = html + '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
         return;
@@ -725,7 +786,7 @@ async function start(env) {
     // one search; null if it was stopped
     async function runOne(bossKey, tier, opts, onProgress) {
       const t0 = performance.now();
-      const p = call({ type: 'search', pool: poolMons(), boss: bossKey, tier, opts }, onProgress);
+      const p = call({ type: 'search', pool: poolFor(bossByKey(bossKey)), boss: bossKey, tier, opts }, onProgress);
       running = p.id;
       try {
         const r = await p;
@@ -1490,7 +1551,6 @@ async function start(env) {
       let doneN = 0;
       // several rows at once when there are several runners; each takes the next row when it is free
       const chans = await lanes(n);
-      const pool = poolMons();
       const frac = new Map();
       const eta = () => {
         if (!doneN) return '';
@@ -1512,7 +1572,7 @@ async function start(env) {
           if (sweep === token) renderResults();
           const t1 = performance.now();
           try {
-            const p = ch.call({ type: 'search', pool, boss: row.boss, tier: row.tier, opts: kind === 'bosses' ? QUICK : null }, (m) => { frac.set(row, m.pct / 100); show(m); });
+            const p = ch.call({ type: 'search', pool: poolFor(bossByKey(row.boss)), boss: row.boss, tier: row.tier, opts: kind === 'bosses' ? QUICK : null }, (m) => { frac.set(row, m.pct / 100); show(m); });
             const r = await p;
             if (!r.results) { row.status = 'wait'; token.stopped = true; break; }
             Object.assign(row, { results: r.results, ms: performance.now() - t1, status: 'done' });
@@ -1542,6 +1602,7 @@ async function start(env) {
 
     // ---------- custom team ----------
     const ERR_FR = [
+      ['借用', 'Un seul Pokémon prêté par un ami par équipe.'],
       ['超级与基础', 'Le même Pokémon ne peut pas être là en Méga et en forme normale.'],
       ['超级宝可梦', '1 seul Pokémon Méga par équipe.'],
       ['传说', '1 seul légendaire ou fabuleux par équipe en Élite.'],
@@ -1552,10 +1613,10 @@ async function start(env) {
     ];
     const errFr = (e) => (ERR_FR.find(([k]) => e.includes(k)) || [null, e])[1];
     const TEAM_SIZE = C.TEAM_SIZE || 6;
-    const customMons = () => pref.custom.map(byUid).filter(Boolean).map(prep);
+    const customMons = () => pref.custom.map(anyUid).filter(Boolean).map(prep);
 
     function renderCustom() {
-      pref.custom = pref.custom.filter((u) => byUid(u)).slice(0, TEAM_SIZE);
+      pref.custom = pref.custom.filter((u) => anyUid(u)).slice(0, TEAM_SIZE);
       const mons = customMons();
       const slots = [];
       for (let i = 0; i < TEAM_SIZE; i++) {
@@ -1582,7 +1643,9 @@ async function start(env) {
         boss: nameOf(b.foeId),
         tier: TIER_FR[tier],
         tierNum: tier,
-        mons: mons.map((m) => ({ uid: m.uid, id: m.id, num: DEX[m.id]?.num ?? m.id, name: nameOf(m.id), where: (byUid(m.uid) || m)._source || 'pc' })),
+        mons: mons.map((m) => (m.lent || lentByUid(m.uid)
+          ? { uid: m.uid, id: m.id, num: DEX[m.id]?.num ?? m.id, name: nameOf(m.id), where: 'lent', level: m.level, rank: engine.rankOf(m), shiny: !!m.shiny }
+          : { uid: m.uid, id: m.id, num: DEX[m.id]?.num ?? m.id, name: nameOf(m.id), where: (byUid(m.uid) || m)._source || 'pc' })),
       };
     }
     async function applyTeam(mons, bossKey, tier) {
@@ -1612,11 +1675,54 @@ async function start(env) {
       $('#nosave').hidden = !!SAVE;
       $('#app').hidden = !SAVE;
     }
+    // the "Prêtés par tes amis" block of the options
+    let lendNames = null;
+    function renderLend() {
+      const b = currentBoss();
+      const all = lendAll();
+      const chip = (x) => {
+        const why = lentWhy(x);
+        return `<span class="lchip${why ? ' off' : ''}"${why ? ` title="${esc(why)}"` : ''}>${spr(x.id, 28)}<span><b>${esc(nameOf(x.id))}</b>${x.shiny ? ' <span class="shiny">★</span>' : ''}
+          <span class="small">Niv. ${x.level} · R${x.rank || 0}</span><br><span class="small muted">${x.manual ? 'ajouté à la main' : esc(deWho(x.name))}${why ? ` · ${esc(why)}` : ''}</span></span>
+          <button type="button" class="x" data-lend-rm="${esc(x.uid)}" title="Ne plus le compter">✕</button></span>`;
+      };
+      const seen = LEND.at ? `Vus dans le jeu ${agoTxt(LEND.at)}.` : '';
+      const how = `Pour que l’addon les connaisse : dans le jeu, ouvre l’équipe d’un légendaire, puis l’onglet « Prêtés par tes amis ». La liste est lue toute seule${env.mode === 'overlay' ? ' (rouvre ensuite ce panneau)' : ''}. Refais-le quand un ami change ses prêts.`;
+      const here = !lendHere(b) ? `<p class="tip">Contre ${esc(nameOf(b.foeId))}, pas d’emprunt possible : il faut d’abord gagner la Ligue de ${esc(regFr(b.region))}.</p>` : '';
+      $('#lend').innerHTML = `<label class="check"><input type="checkbox" id="lend-on"${pref.lend ? ' checked' : ''}> 🤝 Emprunter un Pokémon prêté par mes amis (un seul par équipe, comme dans le jeu)</label>
+        ${pref.lend ? `${all.length ? `<div class="lend-list">${all.map(chip).join('')}</div>` : '<p class="small muted">Aucun Pokémon prêté connu pour l’instant.</p>'}
+        ${here}<p class="small muted">${seen} ${how} Leur goût ne s’affiche pas dans le jeu : ils sont comptés sans bonus de goût.</p>
+        <details class="lend-add"><summary>Ajouter à la main un Pokémon prêté</summary>
+          <div class="row"><input id="lend-name" list="lend-names" placeholder="Espèce (ex. Carchacrok)" autocomplete="off">
+          <label>Niv. <input id="lend-lv" type="number" min="1" max="100" value="100"></label>
+          <label>Rang <select id="lend-rk">${[0, 1, 2, 3, 4, 5].map((r) => `<option value="${r}">${r}</option>`).join('')}</select></label>
+          <label class="check"><input type="checkbox" id="lend-sh"> ★ chromatique</label>
+          <button type="button" id="lend-add">Ajouter</button></div><datalist id="lend-names"></datalist></details>` : ''}`;
+    }
+    function lendNameList() {
+      if (!lendNames) {
+        lendNames = new Map();
+        for (const id of Object.keys(DEX).map(Number).sort((a, c) => a - c)) {
+          if (DEX[id].legend) continue;
+          const n = nameOf(id);
+          if (n && !lendNames.has(n.toLowerCase())) lendNames.set(n.toLowerCase(), id);
+        }
+      }
+      return lendNames;
+    }
+    function lendChanged() {
+      savePref();
+      renderLend();
+      renderResults();
+      renderCustom();
+    }
+
     function renderAll() {
       renderSave();
       if (!SAVE) return;
       renderBosses();
       renderTiers();
+      renderLend();
       renderResults();
       renderUps();
       renderDream();
@@ -1665,6 +1771,31 @@ async function start(env) {
     $('#tiers').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; pref.tier = +b.dataset.t; changed(); });
     // the box used for the calculation changes: earlier results no longer apply
     $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; sweep = null; changed(); });
+    $('#lend').addEventListener('change', (e) => {
+      if (e.target.id === 'lend-on') { pref.lend = e.target.checked; lendChanged(); }
+    });
+    $('#lend').addEventListener('toggle', (e) => {
+      const dl = $('#lend-names');
+      if (e.target.open && dl && !dl.children.length) dl.innerHTML = [...lendNameList().keys()].map((n) => `<option value="${esc(nameOf(lendNameList().get(n)))}">`).join('');
+    }, true);
+    $('#lend').addEventListener('click', (e) => {
+      const rm = e.target.closest('[data-lend-rm]');
+      if (rm) {
+        const uid = rm.dataset.lendRm;
+        if (pref.lendAdd.some((x) => x.uid === uid)) pref.lendAdd = pref.lendAdd.filter((x) => x.uid !== uid);
+        else pref.lendHide = [...new Set([...pref.lendHide, uid])].slice(-60);
+        lendChanged();
+        return;
+      }
+      if (e.target.id === 'lend-add') {
+        const id = lendNameList().get(($('#lend-name').value || '').trim().toLowerCase());
+        if (!id) { toast('Espèce inconnue (ou légendaire : les légendaires ne se prêtent pas).'); return; }
+        const lv = Math.max(1, Math.min(100, Math.round(+$('#lend-lv').value || 100)));
+        pref.lendAdd = [...pref.lendAdd, { uid: 'm:' + Date.now().toString(36), id, level: lv, rank: +$('#lend-rk').value || 0, shiny: $('#lend-sh').checked, manual: true }].slice(-20);
+        lendChanged();
+        toast(`${nameOf(id)} ajouté aux Pokémon prêtés.`);
+      }
+    });
     $('#away').addEventListener('change', (e) => { pref.away = e.target.checked; savePref(); sweep = null; last = null; renderResults(); renderUps(); });
     $('#go').addEventListener('click', search);
     $('#go-tiers').addEventListener('click', () => runSweep('tiers'));
@@ -1811,6 +1942,14 @@ async function start(env) {
       });
     }
 
+    if (env.onLendChange) {
+      env.onLendChange((text) => {
+        setLend(text);
+        if (SAVE) { renderLend(); renderResults(); }
+      });
+    }
+
+    await readLend();
     await restore();
     renderAll();
     checkUpdate();
@@ -1818,7 +1957,8 @@ async function start(env) {
       // the overlay re-reads the save each time it is opened
       async refresh() {
         const r = await readSave();
-        if (r === true) renderAll(); else if (!r && !SAVE) renderSave();
+        const l = await readLend();
+        if (r === true || (l && SAVE)) renderAll(); else if (!r && !SAVE) renderSave();
       },
     };
   } catch (e) {

@@ -9,7 +9,18 @@
   const KEY = 'gachamon-save-v1';
   let last = '';
 
+  // the friends' Pokémon read on the game page (game-team.js, PCELend), copied the same way
+  let lastLend = '';
+  async function syncLend() {
+    let lend = null;
+    try { lend = localStorage.getItem('pce-lend'); } catch { /* storage blocked */ }
+    if (!lend || lend === lastLend) return;
+    try { await api.storage.local.set({ lend }); lastLend = lend; } catch { /* retried at the next sync */ }
+  }
+  document.addEventListener('pce-lend', syncLend);
+
   async function sync() {
+    syncLend();
     let raw = null;
     try { raw = localStorage.getItem(KEY); } catch { /* storage blocked */ }
     if (!raw) return false;

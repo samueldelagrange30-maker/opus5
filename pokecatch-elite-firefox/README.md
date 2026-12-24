@@ -6,6 +6,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - **calcule les statistiques** de chaque Pokémon telles qu'elles comptent en combat : rang (compté à 1/10 au-dessus du niveau d'Élite), bonus chromatique, goût et niveau ;
 - **trouve les 3 équipes avec le meilleur % de victoire** contre le légendaire choisi, en Normal, en Élite I à V ou en Élite ✦ chromatique. Il respecte les règles de l'Élite : 1 légendaire ou fabuleux, 1 Méga, pas deux fois la même espèce ;
 - calcule **toutes les Élites d'un coup** : les Élites I à V d'un légendaire, ou la prochaine Élite à battre de **tous tes légendaires**, pour voir où tu as le plus de chances de gagner ;
+- peut **emprunter un Pokémon prêté par tes amis** dans chaque équipe (un seul, comme dans le jeu) ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
 - cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
@@ -204,6 +205,29 @@ puis toutes les étapes choisissent parmi les mêmes équipes, rejouées sur les
 l'amélioration, pas d'une équipe trouvée par chance. Toutes les équipes respectent **1 légendaire et 1 Méga au plus**,
 même en mode Normal. Compte 20 à 50 secondes sur ordinateur, davantage sur téléphone.
 
+### Pokémon prêtés par tes amis
+
+Dans le jeu, tes amis peuvent te prêter leurs Pokémon, et une équipe de légendaire peut en prendre **un seul**.
+Le calculateur en tient compte : dans « 2. Difficulté et options », la case **🤝 Emprunter un Pokémon prêté par mes amis**
+(cochée par défaut) ajoute les Pokémon prêtés à ta boîte pour le calcul, avec au plus un emprunt par équipe.
+
+- **Comment l'addon les connaît** : la liste des prêts ne fait pas partie de ta sauvegarde (le jeu la reçoit de son serveur).
+  Dans le jeu, ouvre l'équipe d'un légendaire, puis l'onglet **« Prêtés par tes amis »** : l'addon lit ce qui s'affiche
+  (espèce, niveau, rang, chromatique, nom de l'ami) et le garde. Refais-le quand un ami change ses prêts.
+  Il ne touche à rien dans le jeu et ne contacte aucun serveur.
+- **Les règles du jeu sont respectées** : jamais de légendaire ; il faut avoir gagné la Ligue de la région du légendaire
+  et celle de la région du Pokémon emprunté ; un Pokémon déjà emprunté aujourd'hui ne revient que le lendemain. Ceux qui
+  ne peuvent pas servir sont grisés, avec la raison.
+- Les résultats montrent l'emprunté avec l'étiquette **🤝 prêté par …**. Dans le jeu, il est pris jusqu'au lendemain dès
+  qu'il te fait gagner : garde-le pour le combat le plus dur de ta journée.
+- **🎮 Mettre cette équipe dans le jeu** va le chercher dans l'onglet « Prêtés par tes amis ». S'il a déjà été emprunté ou
+  n'est plus prêté, les autres sont placés et un bandeau te le dit.
+- Le goût d'un Pokémon prêté ne s'affiche pas dans le jeu : il est compté sans bonus de goût (le % réel peut être un peu meilleur).
+- Tu peux aussi **ajouter un Pokémon prêté à la main** (espèce, niveau, rang, chromatique), et retirer de la liste ceux
+  que tu ne veux pas utiliser (✕). Décoche la case pour calculer avec ta boîte seule.
+- Ils ne servent qu'aux légendaires et aux Élites : pas à la Fabrique de bonbons, au boss des Pokéblocs, ni à
+  « Qui monter en priorité ».
+
 ### Mettre une équipe dans le jeu
 
 Sous chaque équipe proposée (et dans « Tester ta propre équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
@@ -241,6 +265,7 @@ Ce que tu peux faire ensuite :
 ## Vie privée
 
 La sauvegarde est lue dans la page du jeu et reste dans ton navigateur. Elle n'est jamais envoyée sur Internet.
+La liste des Pokémon prêtés par tes amis, lue dans l'onglet « Prêtés par tes amis », reste elle aussi dans ton navigateur.
 L'addon se connecte seulement à GitHub (`raw.githubusercontent.com`), pour deux fichiers publics : la dernière version
 des données du jeu publiée par pokecatch-sim (s'il échoue, l'addon utilise les données qu'il contient), et
 `dist/version.json` de ce dépôt (au plus deux fois par jour), pour savoir si une nouvelle version de l'addon existe.
@@ -261,7 +286,7 @@ src/shared/               calculateur (calc-core.js), simulation des combats (ca
 src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, manifest
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes
-vendor/pokecatch-sim/     moteur de combat (MIT), copié tel quel (deux petits ajouts à la construction) : voir SOURCE.md
+vendor/pokecatch-sim/     moteur de combat (MIT), copié tel quel (petits ajouts à la construction) : voir SOURCE.md
 src/changes.json          nouveautés de chaque version (dist/version.json, lu par l'annonce de mise à jour)
 build/build.mjs           assemble dist/extension/, dist/orion/, les fichiers à installer et dist/version.json
 ```

@@ -107,10 +107,46 @@ globalThis.PCEGameTeam = (() => {
     return null;
   }
 
+  // the two tabs of the window: the player's box, the Pokémon lent by friends
+  async function showTab(pick, tab) {
+    const box = pick.querySelector(tab === 'lend' ? '#evt-lend' : '#evt-pc');
+    const btn = pick.querySelector(`#evt-seg [data-tab="${tab}"]`);
+    if (box && !box.hidden) return true;
+    if (!btn || !btn.getClientRects().length) return false;
+    btn.click();
+    return !!(await until(() => { const b = pick.querySelector(tab === 'lend' ? '#evt-lend' : '#evt-pc'); return b && !b.hidden; }, 1500, 50));
+  }
+  // a friend's Pokémon: its cell in the "Prêtés par tes amis" tab, by its id, else the same species, level and rank
+  // (a Pokémon added by hand in the calculator); null with a reason when it cannot be borrowed here
+  async function findLent(pick, mon) {
+    if (!(await showTab(pick, 'lend'))) return { why: 'ne peut pas être emprunté ici (pas d’onglet « Prêtés par tes amis »)' };
+    setSearch(pick, '');
+    await wait(150);
+    const box = pick.querySelector('#evt-lend');
+    const cells = () => [...box.querySelectorAll('.pc-cell[data-uid^="f:"]')];
+    await until(() => cells().length || box.querySelector('.pg-empty'), 1500, 60);
+    globalThis.PCELend?.capture(); // the calculator learns at once what changed (borrowed today, no longer lent)
+    let cell = box.querySelector(`.pc-cell[data-uid="${CSS.escape(mon.uid)}"]`);
+    if (!cell) {
+      const same = cells().filter((c) => Number(c.querySelector('img[data-id]')?.dataset.id) === mon.id);
+      const info = (c) => globalThis.PCELend?.parse?.(c) || {};
+      cell = same.find((c) => !c.classList.contains('evt-lock') && info(c).level === mon.level && info(c).rank === (mon.rank || 0))
+        || same.find((c) => !c.classList.contains('evt-lock')) || same[0] || null;
+    }
+    if (!cell) {
+      const empty = box.querySelector('.pg-empty');
+      return { why: empty && /Ligue/i.test(empty.textContent) ? 'ne peut pas être emprunté ici : il faut d’abord gagner la Ligue de cette région' : 'n’est plus prêté par ton ami' };
+    }
+    if (cell.classList.contains('evt-lock')) {
+      const t = (cell.getAttribute('title') || '').split('·').slice(1).join('·').trim();
+      return { why: t ? `ne peut pas être emprunté : ${t.replace(/[.\s]+$/, '')}` : 'est déjà emprunté aujourd’hui' };
+    }
+    return { cell };
+  }
+
   async function fill(pick, job, step) {
-    // the player's own box, not the friends' Pokémon, with no filter left on
-    const pcTab = pick.querySelector('#evt-seg [data-tab="pc"]');
-    if (pcTab && pick.querySelector('#evt-pc')?.hidden) { pcTab.click(); await wait(200); }
+    // the player's own box, with no filter left on
+    await showTab(pick, 'pc');
     for (let i = 0; i < 8; i++) {
       const pill = pick.querySelector('#evt-active:not([hidden]) [data-clear]');
       if (!pill) break;
@@ -120,7 +156,7 @@ globalThis.PCEGameTeam = (() => {
     const want = job.mons.map((m) => m.uid);
     const size = job.size || 6;
     // already in place (but for the Pokémon away from the PC, which the game cannot take)
-    const here = job.mons.filter((m) => !m.where || m.where === 'pc');
+    const here = job.mons.filter((m) => !m.where || m.where === 'pc' || m.where === 'lent');
     if (teamUids(pick).join() === here.map((m) => m.uid).join()) {
       return { placed: here, missing: job.mons.filter((m) => !here.includes(m)), already: here.length === job.mons.length };
     }
@@ -145,6 +181,16 @@ globalThis.PCEGameTeam = (() => {
       if (teamUids(pick).length >= size && extra.length) {
         const slot = pick.querySelector(`#evt-team .slot.filled[data-uid="${CSS.escape(extra[0])}"]`);
         if (slot) { tap(slot); await wait(250); }
+      }
+      if (m.where === 'lent') {
+        const f = await findLent(pick, m);
+        if (!f.cell) { missing.push({ ...m, why: f.why }); await showTab(pick, 'pc'); continue; }
+        const uid = f.cell.dataset.uid;
+        if (uid !== m.uid) want.push(uid);
+        tap(f.cell);
+        if (await until(() => teamUids(pick).includes(uid), 1200, 60)) placed.push(m); else missing.push({ ...m, refused: true });
+        await showTab(pick, 'pc');
+        continue;
       }
       const cell = await findCell(pick, m);
       if (!cell) { missing.push(m); continue; }
@@ -227,7 +273,7 @@ globalThis.PCEGameTeam = (() => {
     return !!(await until(() => me.cancelled || teamButton(job), 3500)) && !me.cancelled;
   }
 
-  const whereTxt = (m) => (m.refused ? 'a été refusé par le jeu (regarde son message)'
+  const whereTxt = (m) => (m.why ? m.why : m.refused ? 'a été refusé par le jeu (regarde son message)'
     : m.where === 'pension' ? 'est en pension' : m.where === 'under' ? 'est au Souterrain' : 'est introuvable dans le PC du jeu');
 
   async function start(job) {
@@ -293,7 +339,12 @@ globalThis.PCEGameTeam = (() => {
       } else if (!r.missing.length) {
         banner(`✓ Équipe placée ${pour} : ${r.placed.length} / ${job.mons.length}. Vérifie-la puis ${ev ? 'lance-toi' : 'lance le combat'}.`, { autoHide: 9000 });
       } else {
-        banner(`${r.placed.length} / ${job.mons.length} placés ${pour}. ${r.missing.map((m) => `<b>${esc(m.name)}</b> ${whereTxt(m)}`).join(', ')} : ${r.missing.length > 1 ? 'ajoute-les' : 'ajoute-le'} à la main une fois ${r.missing.length > 1 ? 'qu’ils sont' : 'qu’il est'} dans le PC.`, { autoHide: 20000 });
+        const own = r.missing.filter((m) => m.where !== 'lent');
+        const lent = r.missing.filter((m) => m.where === 'lent');
+        const parts = [];
+        if (own.length) parts.push(`${own.map((m) => `<b>${esc(m.name)}</b> ${whereTxt(m)}`).join(', ')} : ${own.length > 1 ? 'ajoute-les' : 'ajoute-le'} à la main une fois ${own.length > 1 ? 'qu’ils sont' : 'qu’il est'} dans le PC.`);
+        if (lent.length) parts.push(`${lent.map((m) => `🤝 <b>${esc(m.name)}</b> ${esc(whereTxt(m))}`).join(', ')} : prends un autre Pokémon à sa place, ou relance le calcul.`);
+        banner(`${r.placed.length} / ${job.mons.length} placés ${pour}. ${parts.join(' ')}`, { autoHide: 20000 });
       }
       return { ok: true, ...r };
     } catch (e) {
@@ -305,4 +356,81 @@ globalThis.PCEGameTeam = (() => {
   }
 
   return { start };
+})();
+
+// The Pokémon that friends lend. The game gets them from its server and keeps them in memory only, but it shows them
+// in the "Prêtés par tes amis" tab of its team windows: each cell has the borrowed Pokémon's id (f:friend:n), its
+// sprite (species, shiny), its level, its rank and the friend's name, or a lock (borrowed today, region not done).
+// While such a tab is on screen, the list is read and kept in the page's storage under "pce-lend" (a few lines);
+// nothing in the game is touched. The calculator reads it from there.
+globalThis.PCELend = (() => {
+  const KEY = 'pce-lend';
+  const KEEP_DAYS = 7;
+  const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5 };
+  const dayFmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' });
+  const today = () => dayFmt.format(new Date());
+  function read() {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && v.v === 1 && Array.isArray(v.list)) return v;
+    } catch { /* unreadable: start again */ }
+    return { v: 1, at: 0, list: [] };
+  }
+  function parseCell(c) {
+    const m = /^f:([^:]+):(.+)$/.exec(c.dataset.uid || '');
+    const img = c.querySelector('img[data-id]');
+    const id = img ? Number(img.dataset.id) : NaN;
+    if (!m || !Number.isFinite(id)) return null;
+    const title = c.getAttribute('title') || '';
+    const lv = /(?:Nv|Lv|Niv)\.?\s*(\d+)/i.exec(title) || /(\d+)/.exec(c.querySelector('.lvl')?.textContent || '');
+    const by = /·\s*[^·]*?\b(?:par|by)\s+([^·]+)$/i.exec(title);
+    const locked = c.classList.contains('evt-lock');
+    return {
+      uid: c.dataset.uid,
+      friend: m[1],
+      id,
+      level: lv ? Math.max(1, Math.min(100, +lv[1])) : 100,
+      rank: ROMAN[(c.querySelector('.rk-n')?.textContent || '').trim()] || 0,
+      shiny: /\/shiny\//.test(img.getAttribute('src') || ''),
+      name: by ? by[1].split('#')[0].trim() : null,
+      // borrowed today (a clock on the cell), or not usable yet (the name of a region to finish)
+      lock: !locked ? null : /⏱/.test(c.querySelector('.evt-cd')?.textContent || '') ? 'today' : 'region',
+    };
+  }
+  let lastSig = '';
+  function capture() {
+    const pick = document.querySelector('#evt-pick.open');
+    const box = pick && pick.querySelector('#evt-lend');
+    if (!box || box.hidden || !box.getClientRects().length) return;
+    const cells = [...box.querySelectorAll('.pc-cell[data-uid^="f:"]')].map(parseCell).filter(Boolean);
+    if (!cells.length) return;
+    const st = read();
+    const now = Date.now();
+    const day = today();
+    const map = new Map(st.list.map((x) => [x.uid, x]));
+    // with no search or filter on, a friend's cells are all there (but those in the team): the others are no longer lent
+    const filtered = !!pick.querySelector('#evt-search')?.value || !!pick.querySelector('#evt-active:not([hidden]) [data-clear]');
+    if (!filtered) {
+      const inTeam = new Set([...pick.querySelectorAll('#evt-team .slot.filled[data-uid^="f:"]')].map((s) => s.dataset.uid));
+      const friends = new Set(cells.map((c) => c.friend));
+      const here = new Set(cells.map((c) => c.uid));
+      for (const [uid, x] of map) if (friends.has(x.friend) && !here.has(uid) && !inTeam.has(uid)) map.delete(uid);
+    }
+    for (const c of cells) {
+      const old = map.get(c.uid);
+      map.set(c.uid, { ...c, name: c.name || old?.name || null, seen: now, day });
+    }
+    for (const [uid, x] of map) if (now - (x.seen || 0) > KEEP_DAYS * 864e5) map.delete(uid);
+    const list = [...map.values()];
+    const sig = JSON.stringify(list.map((x) => [x.uid, x.id, x.level, x.rank, x.shiny, x.lock, x.day, x.name]));
+    if (sig === lastSig) return;
+    lastSig = sig;
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ v: 1, at: now, list }));
+      document.dispatchEvent(new CustomEvent('pce-lend'));
+    } catch { /* storage full or blocked */ }
+  }
+  // a cheap look twice a second, only while a team window is open
+  setInterval(() => { if (document.querySelector('#evt-pick.open')) capture(); }, 500);
+  return { KEY, read, today, capture, parse: parseCell };
 })();

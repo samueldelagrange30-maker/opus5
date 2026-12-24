@@ -71,9 +71,11 @@ const changes = JSON.parse(read('src/changes.json'));
 if (changes[0].version !== VERSION) throw new Error(`src/changes.json starts with ${changes[0].version}, the manifests say ${VERSION}`);
 const sprText = fs.readFileSync(path.join(REPO, 'pokecatch-addon/dist/sprite-sheet.json'), 'utf8');
 JSON.parse(sprText);
-// Two small additions to the engine's league battle (simulateLeagueGym), used by the Fabrique de bonbons, where the
-// HP left after a battle carry to the next one: a Pokémon may start with less HP (startHp), and the result gives the
-// HP each one has left (hpLeft). Nothing else changes; vendor/pokecatch-sim/engine.js itself stays as published.
+// Small additions to the engine, in the built copy only:
+// - the league battle (simulateLeagueGym), used by the Fabrique de bonbons, where the HP left after a battle carry to
+//   the next one: a Pokémon may start with less HP (startHp), and the result gives the HP each one has left (hpLeft);
+// - the game's rule for friends' Pokémon: one borrowed Pokémon at most in a team (validateTeam and canAdd).
+// Nothing else changes; vendor/pokecatch-sim/engine.js itself stays as published.
 function patchEngine(src) {
   const swap = (from, to) => {
     const n = src.split(from).length - 1;
@@ -105,6 +107,19 @@ function patchEngine(src) {
         meter,
         hpLeft: allies.map((a) => Math.max(0, a.hp)),
       };`);
+  // the game lets a team borrow one Pokémon from a friend at most (a Pokémon with "lent" set): the team rules
+  // (validateTeam) and the team search (canAdd) count them
+  swap(`      return { ok: errors.length === 0, errors, legends, megas };`,
+    `      if (teamMons.filter((x) => x && x.lent).length > 1) errors.push('每支队伍最多借用 1 只好友的宝可梦');
+      return { ok: errors.length === 0, errors, legends, megas };`);
+  for (const k of ['elite', 'true']) {
+    swap(`      function canAdd(team, item) {
+        if (team.length >= teamSize) return false;
+        const k = speciesKey(item.mon, ${k});`, `      function canAdd(team, item) {
+        if (team.length >= teamSize) return false;
+        if (item.mon.lent && team.some((t) => t.mon.lent)) return false;
+        const k = speciesKey(item.mon, ${k});`);
+  }
   return src;
 }
 const engineSrc = patchEngine(read('vendor/pokecatch-sim/engine.js'));

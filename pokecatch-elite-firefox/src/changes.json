@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.9.0",
+    "notes": [
+      "Pokémon prêtés par tes amis : le calcul des légendaires et des Élites peut en emprunter un par équipe, comme le jeu le permet.",
+      "Pour que l’addon les connaisse, ouvre une fois dans le jeu l’onglet « Prêtés par tes amis » d’une équipe de légendaire : la liste est lue toute seule (espèce, niveau, rang, chromatique, ami).",
+      "Il respecte les règles du jeu : jamais de légendaire, Ligue de sa région et de celle du légendaire gagnées, pas celui déjà emprunté aujourd’hui.",
+      "« 🎮 Mettre cette équipe dans le jeu » va le chercher dans l’onglet des amis ; s’il n’est plus disponible, un bandeau le dit."
+    ]
+  },
+  {
     "version": "1.8.1",
     "notes": [
       "Fabrique de bonbons et boss des Pokéblocs : bouton « 🎮 Mettre cette équipe dans le jeu » sous chaque équipe conseillée. L’addon ouvre l’onglet Raids, puis le mode, et y place l’équipe ; seule l’équipe de ce mode change.",

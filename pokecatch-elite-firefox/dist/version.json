@@ -1,11 +1,20 @@
 {
-  "version": "1.8.1",
+  "version": "1.9.0",
   "files": {
     "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-orion.zip",
     "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite.user.js"
   },
   "changes": [
+    {
+      "version": "1.9.0",
+      "notes": [
+        "Pokémon prêtés par tes amis : le calcul des légendaires et des Élites peut en emprunter un par équipe, comme le jeu le permet.",
+        "Pour que l’addon les connaisse, ouvre une fois dans le jeu l’onglet « Prêtés par tes amis » d’une équipe de légendaire : la liste est lue toute seule (espèce, niveau, rang, chromatique, ami).",
+        "Il respecte les règles du jeu : jamais de légendaire, Ligue de sa région et de celle du légendaire gagnées, pas celui déjà emprunté aujourd’hui.",
+        "« 🎮 Mettre cette équipe dans le jeu » va le chercher dans l’onglet des amis ; s’il n’est plus disponible, un bandeau le dit."
+      ]
+    },
     {
       "version": "1.8.1",
       "notes": [

@@ -115,6 +115,9 @@
           return pasted;
         },
         storeSave(raw, at) { pasted = { raw, at }; },
+        // the Pokémon lent by friends, read on this page (game-team.js, PCELend)
+        readLend() { return ls.get('pce-lend'); },
+        onLendChange(cb) { document.addEventListener('pce-lend', () => cb(ls.get('pce-lend'))); },
         createRunner,
         version: A.version,
         flavor: A.flavor,

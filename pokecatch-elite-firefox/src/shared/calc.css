@@ -76,6 +76,11 @@ h3.sub{margin:16px 0 4px;font-size:15px}
 .sdmiss{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px;padding:4px 0;text-align:left}
 .sdm{display:flex;gap:6px;align-items:flex-start;background:var(--soft);border-radius:8px;padding:4px 6px;min-width:0}
 .sdm .where{padding-left:14px}
+.lend{margin-top:8px}.lend-list{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.lchip{display:flex;align-items:center;gap:5px;background:var(--soft);border-radius:10px;padding:4px 6px;line-height:1.25}
+.lchip.off{opacity:.55}.lchip .x{border:0;background:none;color:var(--mute);padding:2px 4px;cursor:pointer}
+.lend-add summary{cursor:pointer;color:var(--mute);font-size:13px}.lend-add input[type=number]{width:62px}
+.tag.lent{background:#fde7f3;color:#9b1c5a}
 .team.ev{border-color:#7c4dff}
 .team.ev.mine{border-style:dashed;border-color:var(--line)}
 .wr.ev{color:#7c4dff;font-size:19px}
@@ -173,6 +178,7 @@ h3.sub{margin:16px 0 4px;font-size:15px}
   .lad-pick select{max-width:100%}
 }
 @media (prefers-color-scheme:dark){
+  .tag.lent{background:#4a2238;color:#ffc2e0}
   .wr.ev{color:#b39dff}.team.ev{border-color:#8f6bff}
   .pce{--bg:#141823;--card:#1d2231;--ink:#e8ecf4;--mute:#9aa3b8;--line:#323a4f;--soft:#262d40}
   .pce .boss.on{background:#2a3a66}.tip{background:#3a3320}.tag{background:#323a4f;color:#dfe5f2}
