@@ -1,6 +1,6 @@
 # Game Corner (Casino)
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/casino — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/casino — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > PokeCatch Online Game Corner: 32 regular prizes at six locations, Coin budgets and five shiny Pachinko tiers. Eligible drop 3,300 releases Alakazite. Only the second and fourth bottom slots pay out.
 

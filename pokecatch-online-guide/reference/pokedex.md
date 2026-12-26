@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
@@ -936,9 +936,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 | 260 | Mega Swampert | Hoenn | Mega | rare | Water / Ground | 100 | 150 | 110 | 95 | 110 | 70 | 635 | 0 | mega |
 | 282 | Mega Gardevoir | Hoenn | Mega | rare | Psychic / Fairy | 68 | 85 | 65 | 165 | 135 | 100 | 618 | 0 | mega |
 | 302 | Mega Sableye | Hoenn | Mega | uncommon | Dark / Ghost | 50 | 85 | 125 | 85 | 115 | 20 | 480 | 0 | mega |
-| 303 | Mega Mawile | Hoenn | Mega | uncommon | Steel / Fairy | 50 | 105 | 125 | 55 | 95 | 50 | 480 | 0 | mega |
+| 303 | Mega Mawile | Hoenn | Mega | uncommon | Steel / Fairy | 50 | 147 | 125 | 55 | 95 | 50 | 522 | 0 | mega |
 | 306 | Mega Aggron | Hoenn | Mega | rare | Steel | 70 | 140 | 230 | 60 | 80 | 50 | 630 | 0 | mega |
-| 308 | Mega Medicham | Hoenn | Mega | uncommon | Fighting / Psychic | 60 | 100 | 85 | 80 | 85 | 100 | 510 | 0 | mega |
+| 308 | Mega Medicham | Hoenn | Mega | uncommon | Fighting / Psychic | 60 | 140 | 85 | 80 | 85 | 100 | 550 | 0 | mega |
 | 310 | Mega Manectric | Hoenn | Mega | uncommon | Electric | 70 | 75 | 80 | 135 | 80 | 135 | 575 | 0 | mega |
 | 319 | Mega Sharpedo | Hoenn | Mega | uncommon | Water / Dark | 70 | 140 | 70 | 110 | 65 | 105 | 560 | 0 | mega |
 | 323 | Mega Camerupt | Hoenn | Mega | uncommon | Fire / Ground | 70 | 120 | 100 | 145 | 105 | 20 | 560 | 0 | mega |
@@ -2342,7 +2342,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Stats:** HP 55 / Atk 130 / Def 115 / SpA 50 / SpD 50 / Spe 75 (BST 475) · Base EXP 166 · Capture rate 60 (14.12%)
 - **Evolves from:** Id: 98 · Name: Krabby · Cond: Lv.28
 - **Where to find:** Ch.7 Seafoam Islands; Ch.3 Route 11 (Wild evolved form, Rain or Storm); Ch.5 Route 12-13 (Wild evolved form); Ch.5 Safari Zone (Wild evolved form, Rain); Ch.6 Cycling Road (Wild evolved form); Ch.9 Route 23 (Rain); Ch.20 Whirl Islands; Ch.19 Routes 40-41 (Wild evolved form); Ch.20 Glitter Lighthouse (Wild evolved form); Ch.84 Route 13 (Wild evolved form); Ch.102 Friend Safari (Wild evolved form, Daily rotation: Water, Day)
-- **Top moves:** Crabhammer (Water, 100, Lv.62), Dive (Water, 80, Lv.32), Slam (Normal, 80, Lv.42), Brine (Water, 65, Lv.24)
+- **Top moves:** Crabhammer (Water, 100, Lv.62), Hammer Arm (Fighting, 100, Lv.52), Dive (Water, 80, Lv.32), Slam (Normal, 80, Lv.42)
 - **Encounter Windows:** Region: Kanto · Chapter: 3 · Location: Route 11 · Location Key: Route 11|kanto-route-11-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: rain, storm; Region: Kanto · Chapter: 5 · Location: Route 12-13 · Location Key: Route 12-13|kanto-route-12-area+kanto-route-13-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, storm; Region: Kanto · Chapter: 5 · Location: Parc Safari · Location Key: Parc Safari|kanto-safari-zone-middle+kanto-safari-zone-area-1-east+kanto-safari-zone-area-2-north+kanto-safari-zone-area-3-west · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: rain; Region: Kanto · Chapter: 6 · Location: Piste Cyclable · Location Key: Piste Cyclable|kanto-route-16-area+kanto-route-17-area+kanto-route-18-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, storm; Region: Kanto · Chapter: 7 · Location: Îles Écume · Location Key: Îles Écume|seafoam-islands-1f+seafoam-islands-b1f+seafoam-islands-b2f+seafoam-islands-b3f+seafoam-islands-b4f · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Kanto · Chapter: 9 · Location: Route 23 · Location Key: Route 23|kanto-route-23-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: rain; Region: Johto · Chapter: 19 · Location: Routes 40-41 · Location Key: Routes 40-41|gsc:johto-sea-route-40-area+gsc:johto-sea-route-41-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, storm; Region: Johto · Chapter: 20 · Location: Îles Tourbillon · Location Key: Îles Tourbillon|gsc:whirl-islands-1f+gsc:whirl-islands-b1f+gsc:whirl-islands-b2f+gsc:whirl-islands-b3f · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 20 · Location: Phare d'Oliville · Location Key: Phare d'Oliville|species · Indoor: true · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Unova · Chapter: 84 · Location: Route 13 · Location Key: Route 13|bw:unova-route-13-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, sun, rain, storm; Region: Unova · Chapter: 84 · Location: Route 13 · Location Key: Route 13|bw:unova-route-13-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: evolved · Requires:  · Rotation: water · Phase: morning, day · Weather: clear, rain, sun, storm
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Pincer Pokémon
@@ -2493,7 +2493,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Stats:** HP 65 / Atk 90 / Def 120 / SpA 85 / SpD 70 / Spe 60 (BST 490) · Base EXP 172 · Capture rate 60 (14.12%)
 - **Evolves from:** Id: 109 · Name: Koffing · Cond: Lv.35
 - **Where to find:** Ch.7 Pokémon Mansion; Ch.23 Radio Tower; Ch.18 Burned Tower (Wild evolved form); Ch.22 Rocket Hideout (Wild evolved form); Ch.22 Rocket Hideout B2F (Wild evolved form); Ch.23 Goldenrod City (Wild evolved form); Ch.66 Route 227; Ch.66 Stark Mountain
-- **Top moves:** Gunk Shot (Poison, 120, Lv.65), Sludge Wave (Poison, 95, Lv.47), Sludge Bomb (Poison, 90, Lv.37), Double Hit (Normal, 70, Lv.15)
+- **Top moves:** Gunk Shot (Poison, 120, Lv.65), Sludge Wave (Poison, 95, Lv.47), Heat Wave (Fire, 95, Lv.55), Sludge Bomb (Poison, 90, Lv.37)
 - **Encounter Windows:** Region: Kanto · Chapter: 7 · Location: Manoir Pokémon · Location Key: Manoir Pokémon|pokemon-mansion-1f+pokemon-mansion-2f+pokemon-mansion-3f+pokemon-mansion-b1f · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 18 · Location: Tour Cendrée · Location Key: Tour Cendrée|gsc:burned-tower-1f+gsc:burned-tower-b1f · Indoor: true · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 22 · Location: Repaire Rocket · Location Key: Repaire Rocket|gsc:team-rocket-hq-area · Indoor: true · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 22 · Location: Repaire Rocket B2 · Location Key: Repaire Rocket B2|gsc:team-rocket-hq-area · Indoor: true · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 23 · Location: Doublonville · Location Key: Doublonville|species · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain; Region: Johto · Chapter: 23 · Location: Tour Radio · Location Key: Tour Radio|species · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Sinnoh · Chapter: 66 · Location: Route 227 · Location Key: sinnoh-route-227 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, ash, sun; Region: Sinnoh · Chapter: 66 · Location: Route 227 · Location Key: sinnoh-route-227 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, ash; Region: Sinnoh · Chapter: 66 · Location: Mont Abrupt · Location Key: sinnoh-mont-abrupt · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Poison Gas Pokémon
@@ -2534,7 +2534,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Normal · **Region:** Kanto · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 250 / Atk 5 / Def 5 / SpA 35 / SpD 105 / Spe 50 (BST 450) · Base EXP 395 · Capture rate 30 (7.06%)
-- **Evolves from:** Id: 440 · Name: Happiny · Cond: Item: Oval Stone · Item Source: Id: oval-stone · Price: 500000 · Requires: oval-stone · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
+- **Evolves from:** Id: 440 · Name: Happiny · Cond: Item: Oval Stone · Daytime · Item Source: Id: oval-stone · Price: 500000 · Requires: oval-stone · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
 - **Evolves to:** Blissey (Item: Soothe Bell)
 - **Where to find:** Ch.5 Safari Zone; Ch.52 Route 209; Ch.52 Route 210 (south); Ch.53 Trophy Garden; Ch.102 Friend Safari (Daily rotation: Normal, Night, Rain)
 - **Top moves:** Uproar (Normal, 90, Lv.45), Tera Blast (Normal, 80, Lv.37), Covet (Normal, 60, Lv.6), Hidden Power (Normal, 60, Lv.24)
@@ -2812,7 +2812,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Normal · **Region:** Kanto · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 55 / Atk 55 / Def 50 / SpA 45 / SpD 65 / Spe 55 (BST 325) · Base EXP 65 · Capture rate 45 (10.59%)
-- **Evolves to:** Vaporeon (Item: Water Stone), Jolteon (Item: Thunder Stone), Flareon (Item: Fire Stone), Espeon (Item: Soothe Bell), Umbreon (Item: Soothe Bell), Leafeon (Item: Leaf Stone), Glaceon (Item: Ice Stone), Sylveon (Item: Shiny Stone)
+- **Evolves to:** Vaporeon (Item: Water Stone), Jolteon (Item: Thunder Stone), Flareon (Item: Fire Stone), Espeon (Item: Soothe Bell · Daytime), Umbreon (Item: Soothe Bell · Nighttime), Leafeon (Item: Leaf Stone), Glaceon (Item: Ice Stone), Sylveon (Item: Shiny Stone)
 - **Where to find:** Ch.4 Celadon Mansion (Story Gift); Ch.17 Bill's House (Story Gift); Ch.51 Hearthome City (Story Gift); Ch.89 Route 10; Lumiose Game Corner (600 Coins); Ch.102 Friend Safari (Daily rotation: Normal, Day)
 - **Top moves:** Skull Bash (Normal, 130, Lv.80), Double-Edge (Normal, 120, Lv.60), Take Down (Normal, 90, Lv.40), Headbutt (Normal, 70, Lv.30)
 - **Encounter Windows:** Region: Kalos · Chapter: 89 · Location: Route 10 · Location Key: Route 10|xy:kalos-route-10-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Kalos · Chapter: 89 · Location: Route 10 · Location Key: Route 10|xy:kalos-route-10-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: direct · Requires:  · Rotation: normal · Phase: morning, day · Weather: clear, rain, sun, storm
@@ -3660,7 +3660,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Psychic · **Region:** Johto · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 65 / Atk 65 / Def 60 / SpA 130 / SpD 95 / Spe 110 (BST 525) · Base EXP 184 · Capture rate 45 (10.59%)
-- **Evolves from:** Id: 133 · Name: Eevee · Cond: Item: Soothe Bell · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
+- **Evolves from:** Id: 133 · Name: Eevee · Cond: Item: Soothe Bell · Daytime · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
 - **Top moves:** Skull Bash (Normal, 130, Lv.80), Future Sight (Psychic, 120, Lv.60), Psychic (Psychic, 90, Lv.46), Psyshock (Psychic, 80, Lv.42)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Sun Pokémon
@@ -3672,7 +3672,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Dark · **Region:** Johto · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 95 / Atk 65 / Def 110 / SpA 60 / SpD 130 / Spe 65 (BST 525) · Base EXP 184 · Capture rate 45 (10.59%)
-- **Evolves from:** Id: 133 · Name: Eevee · Cond: Item: Soothe Bell · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
+- **Evolves from:** Id: 133 · Name: Eevee · Cond: Item: Soothe Bell · Nighttime · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
 - **Top moves:** Skull Bash (Normal, 130, Lv.85), Double-Edge (Normal, 120, Lv.65), Foul Play (Dark, 95, Lv.48), Take Down (Normal, 90, Lv.44)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Bitter (SpD) · Hate: Dry (SpA -20%)
 - **Genus:** Moonlight Pokémon
@@ -3805,7 +3805,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Ground / Flying · **Region:** Johto · **Category:** Regular · **Rarity:** common
 - **Stats:** HP 65 / Atk 75 / Def 105 / SpA 35 / SpD 65 / Spe 85 (BST 430) · Base EXP 86 · Capture rate 60 (14.12%)
-- **Evolves to:** Gliscor (Item: Razor Fang)
+- **Evolves to:** Gliscor (Item: Razor Fang · Nighttime)
 - **Where to find:** Ch.24 Routes 45-46; Ch.51 Route 206; Ch.84 Route 11; Ch.84 Route 15; Ch.95 Route 19; Ch.95 Route 19 (west)
 - **Top moves:** Earthquake (Ground, 100, Lv.73), Crabhammer (Water, 100, Lv.68), Sky Uppercut (Fighting, 85, Lv.64), Dig (Ground, 80, Lv.50)
 - **Encounter Windows:** Region: Johto · Chapter: 24 · Location: Routes 45-46 · Location Key: Routes 45-46|gsc:johto-route-45-area+gsc:johto-route-46-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, snow, storm; Region: Sinnoh · Chapter: 51 · Location: Route 206 · Location Key: sinnoh-route-206 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, snow, storm; Region: Sinnoh · Chapter: 51 · Location: Route 206 · Location Key: sinnoh-route-206 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, snow, storm; Region: Unova · Chapter: 84 · Location: Route 11 · Location Key: Route 11|bw:unova-route-11-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Unova · Chapter: 84 · Location: Route 11 · Location Key: Route 11|bw:unova-route-11-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Unova · Chapter: 84 · Location: Route 15 · Location Key: Route 15|bw:unova-route-15-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Unova · Chapter: 84 · Location: Route 15 · Location Key: Route 15|bw:unova-route-15-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 95 · Location: Route 19 · Location Key: Route 19|xy:kalos-route-19-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, fog, snow; Region: Kalos · Chapter: 95 · Location: Route 19 (ouest) · Location Key: Route 19|xy:kalos-route-19-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, rain, fog, snow
@@ -3912,7 +3912,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Dark / Ice · **Region:** Johto · **Category:** Regular · **Rarity:** common
 - **Stats:** HP 55 / Atk 95 / Def 55 / SpA 35 / SpD 75 / Spe 115 (BST 430) · Base EXP 86 · Capture rate 60 (14.12%)
-- **Evolves to:** Weavile (Item: Razor Claw)
+- **Evolves to:** Weavile (Item: Razor Claw · Nighttime)
 - **Where to find:** Ch.31 Mt. Silver; Ch.31 Summit; Ch.21 Route 42 (Snow); Ch.24 Route 44 (Snow); Ch.24 Routes 45-46 (Snow); Ch.25 Route 26 (Snow); Ch.25 Route 27 (Snow); Ch.31 Route 28 (Day, Snow); Ch.31 Route 28 (Night); Ch.56 Route 216; Ch.56 Route 217; Ch.56 Acuity Lakefront; Ch.56 Lake Acuity; Ch.84 Giant Chasm; Ch.93 Route 17; Ch.102 Friend Safari (Daily rotation: Ice or Dark, Night)
 - **Top moves:** Triple Axel (Ice, 120, Lv.80), Foul Play (Dark, 95, Lv.58), Throat Chop (Dark, 80, Lv.48), Icicle Spear (Ice, 77.5, Lv.44)
 - **Encounter Windows:** Region: Johto · Chapter: 21 · Location: Route 42 · Location Key: Route 42|gsc:johto-route-42-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: snow; Region: Johto · Chapter: 24 · Location: Route 44 · Location Key: Route 44|gsc:johto-route-44-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: snow; Region: Johto · Chapter: 24 · Location: Routes 45-46 · Location Key: Routes 45-46|gsc:johto-route-45-area+gsc:johto-route-46-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: snow; Region: Johto · Chapter: 25 · Location: Route 26 · Location Key: Route 26|gsc:kanto-route-26-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: snow; Region: Johto · Chapter: 25 · Location: Route 27 · Location Key: Route 27|gsc:kanto-route-27-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: snow; Region: Johto · Chapter: 31 · Location: Route 28 · Location Key: k2:Route 28 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: snow; Region: Johto · Chapter: 31 · Location: Route 28 · Location Key: k2:Route 28 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, snow, storm; Region: Johto · Chapter: 31 · Location: Mont Argenté · Location Key: k2:Mont Argenté · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Johto · Chapter: 31 · Location: Sommet · Location Key: k2:Sommet · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, snow, storm; Region: Sinnoh · Chapter: 56 · Location: Route 216 · Location Key: sinnoh-route-216 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, snow, blizzard; Region: Sinnoh · Chapter: 56 · Location: Route 217 · Location Key: sinnoh-route-217 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, blizzard, snow; Region: Sinnoh · Chapter: 56 · Location: Rive du Lac Savoir · Location Key: sinnoh-rive-lac-savoir · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, blizzard, snow; Region: Sinnoh · Chapter: 56 · Location: Lac Savoir · Location Key: sinnoh-lac-savoir · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, blizzard, snow; Region: Unova · Chapter: 84 · Location: Grotte Cyclopéenne · Location Key: Grotte Cyclopéenne|bw:giant-chasm-outside+bw:giant-chasm-area+bw:giant-chasm-forest+bw:giant-chasm-forest-cave · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Kalos · Chapter: 93 · Location: Route 17 · Location Key: Route 17|xy:kalos-route-17-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, snow, blizzard; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: direct · Requires:  · Rotation: ice, dark · Phase: night · Weather: clear, rain, storm
@@ -5277,7 +5277,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Grass / Poison · **Region:** Hoenn · **Category:** Regular · **Rarity:** common
 - **Stats:** HP 50 / Atk 60 / Def 45 / SpA 100 / SpD 80 / Spe 65 (BST 400) · Base EXP 140 · Capture rate 150 (35.29%)
-- **Evolves from:** Id: 406 · Name: Budew · Cond: Item: Soothe Bell · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
+- **Evolves from:** Id: 406 · Name: Budew · Cond: Item: Soothe Bell · Daytime · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
 - **Evolves to:** Roserade (Item: Shiny Stone)
 - **Where to find:** Ch.35 Route 117 (Day); Ch.38 Route 123 (Day, Sunny); Ch.50 Route 204; Ch.50 Floaroma Meadow; Ch.50 Eterna Forest; Ch.50 Route 205 (east); Ch.51 Route 208; Ch.52 Route 209; Ch.52 Route 210 (south); Ch.53 Route 212 (south); Ch.53 Trophy Garden; Ch.53 Route 212 (north); Ch.59 Route 221; Ch.66 Route 225; Ch.84 White Forest (Day); Ch.87 Route 7 (Day)
 - **Top moves:** Leaf Storm (Grass, 130, Lv.85), Petal Dance (Grass, 120, Lv.65), Sludge Bomb (Poison, 90, Lv.45), Energy Ball (Grass, 90, Lv.50)
@@ -5866,7 +5866,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Psychic · **Region:** Hoenn · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 75 / Atk 50 / Def 80 / SpA 95 / SpD 90 / Spe 65 (BST 455) · Base EXP 159 · Capture rate 45 (10.59%)
-- **Evolves from:** Id: 433 · Name: Chingling · Cond: Item: Soothe Bell · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
+- **Evolves from:** Id: 433 · Name: Chingling · Cond: Item: Soothe Bell · Nighttime · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
 - **Where to find:** Ch.39 Mt. Pyre Summit; Ch.51 Mt. Coronet; Ch.54 Route 211; Ch.55 Drained Lake Valor; Ch.56 Lake Acuity; Ch.58 Mt. Coronet; Ch.58 Snowy Mt. Coronet; Ch.58 Sendoff Spring
 - **Top moves:** Future Sight (Psychic, 120, Lv.65), Psychic (Psychic, 90, Lv.45), Take Down (Normal, 90, Lv.20), Uproar (Normal, 90, Lv.32)
 - **Encounter Windows:** Region: Hoenn · Chapter: 39 · Location: Sommet du Mont Mémoria · Location Key: hoenn-sommet-mont-memoria · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, fog, rain, snow; Region: Sinnoh · Chapter: 51 · Location: Mont Couronné · Location Key: sinnoh-mont-couronne-interieur · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Sinnoh · Chapter: 54 · Location: Route 211 · Location Key: sinnoh-route-211 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, snow, storm; Region: Sinnoh · Chapter: 54 · Location: Route 211 · Location Key: sinnoh-route-211 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, snow, storm; Region: Sinnoh · Chapter: 55 · Location: Lac Courage asséché · Location Key: sinnoh-lac-courage-asseche · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Sinnoh · Chapter: 55 · Location: Lac Courage asséché · Location Key: sinnoh-lac-courage-asseche · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Sinnoh · Chapter: 56 · Location: Lac Savoir · Location Key: sinnoh-lac-savoir · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, blizzard, snow; Region: Sinnoh · Chapter: 58 · Location: Mont Couronné · Location Key: sinnoh-mont-couronne-interieur · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Sinnoh · Chapter: 58 · Location: Mont Couronné enneigé · Location Key: sinnoh-mont-couronne-neige · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear, snow, blizzard, fog; Region: Sinnoh · Chapter: 58 · Location: Source Adieu · Location Key: sinnoh-source-adieu · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Sinnoh · Chapter: 58 · Location: Source Adieu · Location Key: sinnoh-source-adieu · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm
@@ -6284,7 +6284,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Stats:** HP 95 / Atk 109 / Def 105 / SpA 75 / SpD 85 / Spe 56 (BST 525) · Base EXP 236 · Capture rate 45 (10.59%)
 - **Evolves from:** Id: 388 · Name: Grotle · Cond: Lv.32
 - **Where to find:** Ch.59 Route 221 (Day)
-- **Top moves:** Leaf Storm (Grass, 130, Lv.85), Headlong Rush (Ground, 120, Lv.90), Earthquake (Ground, 100, Lv.65), Seed Bomb (Grass, 80, Lv.35)
+- **Top moves:** Leaf Storm (Grass, 130, Lv.70), Wood Hammer (Grass, 120, Lv.75), Headlong Rush (Ground, 120, Lv.90), Earthquake (Ground, 100, Lv.65)
 - **Encounter Windows:** Region: Sinnoh · Chapter: 59 · Location: Route 221 · Location Key: sinnoh-route-221 · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, sun, rain, storm
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Continent Pokémon
@@ -6522,7 +6522,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Grass / Poison · **Region:** Sinnoh · **Category:** Regular · **Rarity:** common
 - **Stats:** HP 40 / Atk 30 / Def 35 / SpA 50 / SpD 70 / Spe 55 (BST 280) · Base EXP 56 · Capture rate 255 (60%)
-- **Evolves to:** Roselia (Item: Soothe Bell)
+- **Evolves to:** Roselia (Item: Soothe Bell · Daytime)
 - **Where to find:** Day Care Egg Hatch (bring evolved parent)
 - **Top moves:** Leaf Storm (Grass, 130, Lv.85), Solar Beam (Grass, 120, Lv.65), Sludge Bomb (Poison, 90, Lv.45), Energy Ball (Grass, 90, Lv.49)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
@@ -6884,7 +6884,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Psychic · **Region:** Sinnoh · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 45 / Atk 30 / Def 50 / SpA 65 / SpD 50 / Spe 45 (BST 285) · Base EXP 57 · Capture rate 120 (28.24%)
-- **Evolves to:** Chimecho (Item: Soothe Bell)
+- **Evolves to:** Chimecho (Item: Soothe Bell · Nighttime)
 - **Where to find:** Day Care Egg Hatch (bring evolved parent)
 - **Top moves:** Future Sight (Psychic, 120, Lv.65), Psychic (Psychic, 90, Lv.45), Uproar (Normal, 90, Lv.38), Psyshock (Psychic, 80, Lv.34)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sour (Def) · Hate: Spicy (Atk -20%)
@@ -6979,7 +6979,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Normal · **Region:** Sinnoh · **Category:** Regular · **Rarity:** common
 - **Stats:** HP 100 / Atk 5 / Def 5 / SpA 15 / SpD 65 / Spe 30 (BST 220) · Base EXP 110 · Capture rate 130 (30.59%)
-- **Evolves to:** Chansey (Item: Oval Stone)
+- **Evolves to:** Chansey (Item: Oval Stone · Daytime)
 - **Where to find:** Day Care Egg Hatch (bring evolved parent)
 - **Top moves:** Uproar (Normal, 90, Lv.45), Tera Blast (Normal, 80, Lv.30), Hidden Power (Normal, 60, Lv.22), Pound (Normal, 40, Lv.1)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
@@ -7079,7 +7079,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Fighting · **Region:** Sinnoh · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 40 / Atk 70 / Def 40 / SpA 35 / SpD 40 / Spe 60 (BST 285) · Base EXP 57 · Capture rate 75 (17.65%)
-- **Evolves to:** Lucario (Item: Soothe Bell)
+- **Evolves to:** Lucario (Item: Soothe Bell · Daytime)
 - **Where to find:** Ch.55 Iron Island (Story Egg Gift); Veilstone Game Corner (2,000 Coins)
 - **Top moves:** Close Combat (Fighting, 120, Lv.70), Brick Break (Fighting, 75, Lv.30), Low Sweep (Fighting, 65, Lv.24), Low Kick (Fighting, 60, Lv.20)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
@@ -7092,7 +7092,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Fighting / Steel · **Region:** Sinnoh · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 70 / Atk 110 / Def 70 / SpA 115 / SpD 70 / Spe 90 (BST 525) · Base EXP 184 · Capture rate 45 (10.59%)
-- **Evolves from:** Id: 447 · Name: Riolu · Cond: Item: Soothe Bell · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
+- **Evolves from:** Id: 447 · Name: Riolu · Cond: Item: Soothe Bell · Daytime · Item Source: Id: soothe-bell · Price: 500000 · Requires: soothe-bell · Unit: fixed · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · First: Zh: Ch.17 Goldenrod City 固定拾取. · En: Fixed pickup at Ch.17 Goldenrod City.
 - **Where to find:** Ch.90 Tower of Mastery (Story Gift)
 - **Top moves:** Close Combat (Fighting, 120, Lv.85), Focus Blast (Fighting, 120, Lv.90), Iron Tail (Steel, 100, Lv.70), Meteor Mash (Steel, 90, Lv.48)
 - **Taste Rec:** Role: Mixed (SpA-lean) · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
@@ -7271,7 +7271,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Dark / Ice · **Region:** Sinnoh · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 70 / Atk 120 / Def 65 / SpA 45 / SpD 85 / Spe 125 (BST 510) · Base EXP 179 · Capture rate 45 (10.59%)
-- **Evolves from:** Id: 215 · Name: Sneasel · Cond: Item: Razor Claw · Item Source: Id: razor-claw · Price: 500000 · Requires: razor-claw · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
+- **Evolves from:** Id: 215 · Name: Sneasel · Cond: Item: Razor Claw · Nighttime · Item Source: Id: razor-claw · Price: 500000 · Requires: razor-claw · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
 - **Top moves:** Triple Axel (Ice, 120, Lv.80), Foul Play (Dark, 95, Lv.66), Ice Spinner (Ice, 80, Lv.48), Throat Chop (Dark, 80, Lv.53)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Sharp Claw Pokémon
@@ -7360,7 +7360,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Types:** Fairy / Flying · **Region:** Sinnoh · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 85 / Atk 50 / Def 95 / SpA 120 / SpD 115 / Spe 80 (BST 545) · Base EXP 245 · Capture rate 30 (7.06%)
 - **Evolves from:** Id: 176 · Name: Togetic · Cond: Item: Shiny Stone · Item Source: Id: shiny-stone · Price: 100000 · Requires: sinnoh · Unit: shop · Underground: Floor: 25 · Pool: stone2 · Guard: true · First: Zh: 解锁 Sinnoh 后, Shop 售价 100,000. 有拾取 pts 的 Normal 路线有 70% Odds 触发 Item 事件. 未被 Special Item Replace 时, 抽到 Evolution 石的 Odds 随 Badges Progress Status, 约为 10.47%–14.76%. 抽中 Evolution 石后, 指定石的 Odds 为: Sinnoh / Unova / Kalos 1/10. 同一 Region Duplicate 拾取同种随机石改得 Coins. 城镇随机 Item 也可能 Yes Evolution 石. 也可在 Underground 第 25 F 起的墙壁和守卫 Payouts 中找到. · En: Unlock Sinnoh first. Shop price: 100,000. Regular routes with pickups have a 70% item event chance. Unless a special drop takes priority, the stone chance per event is about 10.47%–14.76%, depending on badge progress. Given a stone, the share by route is Sinnoh/Unova/Kalos 1/10. Repeat random finds of the same stone in that region give money instead. Town item events can also roll stones. Underground walls and guards can drop it from floor 25.
-- **Top moves:** Double-Edge (Normal, 120, Lv.70), Fly (Flying, 90, Lv.45), Dazzling Gleam (Fairy, 80, Lv.30), Air Slash (Flying, 75, Lv.50)
+- **Top moves:** Double-Edge (Normal, 120, Lv.70), Fly (Flying, 90, Lv.45), Dazzling Gleam (Fairy, 80, Lv.30), Aura Sphere (Fighting, 80, Lv.40)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
 - **Genus:** Jubilee Pokémon
 - **Flavor:** Scant few have ever sighted this Pokémon. After studying what literature remains, I am certain Togekiss will reveal itself when peace reigns in the land.
@@ -7409,7 +7409,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Ground / Flying · **Region:** Sinnoh · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 75 / Atk 95 / Def 125 / SpA 45 / SpD 75 / Spe 95 (BST 510) · Base EXP 179 · Capture rate 30 (7.06%)
-- **Evolves from:** Id: 207 · Name: Gligar · Cond: Item: Razor Fang · Item Source: Id: razor-fang · Price: 500000 · Requires: razor-fang · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
+- **Evolves from:** Id: 207 · Name: Gligar · Cond: Item: Razor Fang · Nighttime · Item Source: Id: razor-fang · Price: 500000 · Requires: razor-fang · Unit: underground · Repeat: Zh: 首 times 取得后可在 Shop 补购, 售价 500,000. · En: After the first pickup, buy more in the shop for 500,000. · Underground: Floor: 25 · Pool: evo-item-sinnoh · Guard: true · First: Zh: 取得 Sinnoh Forest Badge 后, Underground 第 25 F 起的墙壁和守卫 Payouts 中有机会找到, Take 探索 Payouts 后解锁补购. · En: Earn the Sinnoh Forest Badge. Underground walls and guards can drop it from floor 25. Collect the expedition rewards to unlock the shop.
 - **Top moves:** Earthquake (Ground, 100, Lv.80), Crabhammer (Water, 100, Lv.75), Sky Uppercut (Fighting, 85, Lv.70), Dig (Ground, 80, Lv.57)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Fang Scorpion Pokémon
@@ -7448,7 +7448,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Types:** Psychic / Fighting · **Region:** Sinnoh · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 68 / Atk 125 / Def 65 / SpA 65 / SpD 115 / Spe 80 (BST 518) · Base EXP 233 · Capture rate 45 (10.59%)
 - **Evolves from:** Id: 281 · Name: Kirlia · Cond: Item: Dawn Stone · Item Source: Id: dawn-stone · Price: 100000 · Requires: sinnoh · Unit: shop · Underground: Floor: 25 · Pool: stone2 · Guard: true · First: Zh: 解锁 Sinnoh 后, Shop 售价 100,000. 有拾取 pts 的 Normal 路线有 70% Odds 触发 Item 事件. 未被 Special Item Replace 时, 抽到 Evolution 石的 Odds 随 Badges Progress Status, 约为 10.47%–14.76%. 抽中 Evolution 石后, 指定石的 Odds 为: Sinnoh / Unova / Kalos 1/10. 同一 Region Duplicate 拾取同种随机石改得 Coins. 城镇随机 Item 也可能 Yes Evolution 石. 也可在 Underground 第 25 F 起的墙壁和守卫 Payouts 中找到. · En: Unlock Sinnoh first. Shop price: 100,000. Regular routes with pickups have a 70% item event chance. Unless a special drop takes priority, the stone chance per event is about 10.47%–14.76%, depending on badge progress. Given a stone, the share by route is Sinnoh/Unova/Kalos 1/10. Repeat random finds of the same stone in that region give money instead. Town item events can also roll stones. Underground walls and guards can drop it from floor 25.
-- **Top moves:** Future Sight (Psychic, 120, Lv.58), Close Combat (Fighting, 120, Lv.62), Psychic (Psychic, 90, Lv.38), Zen Headbutt (Psychic, 80, Lv.51)
+- **Top moves:** Future Sight (Psychic, 120, Lv.58), Close Combat (Fighting, 120, Lv.62), Psychic (Psychic, 90, Lv.38), Leaf Blade (Grass, 90, Lv.50)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Bitter (SpD) · Hate: Dry (SpA -20%)
 - **Genus:** Blade Pokémon
 - **Flavor:** The blades extending from its elbows are sharper than the finest swords. Its swordsmanship, albeit self-taught, is astonishingly impressive.
@@ -7816,7 +7816,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Stats:** HP 95 / Atk 100 / Def 85 / SpA 108 / SpD 70 / Spe 70 (BST 528) · Base EXP 238 · Capture rate 45 (10.59%)
 - **Evolves from:** Id: 502 · Name: Dewott · Cond: Lv.36
 - **Where to find:** Ch.77 Victory Road
-- **Top moves:** Hydro Pump (Water, 110, Lv.65), Aqua Tail (Water, 90, Lv.52), Waterfall (Water, 80, Lv.42), Scald (Water, 80, Lv.47)
+- **Top moves:** Megahorn (Bug, 120, Lv.75), Hydro Pump (Water, 110, Lv.65), Aqua Tail (Water, 90, Lv.52), Waterfall (Water, 80, Lv.42)
 - **Encounter Windows:** Region: Unova · Chapter: 77 · Location: Route Victoire · Location Key: Route Victoire|bw:unova-victory-road-outside+bw:unova-victory-road-1f-unknown-room+bw:unova-victory-road-4f-middle-room+bw:unova-victory-road-unknown-area-53 · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear; Region: Unova · Chapter: 77 · Location: Route Victoire · Location Key: Route Victoire|bw:unova-victory-road-outside+bw:unova-victory-road-1f-unknown-room+bw:unova-victory-road-4f-middle-room+bw:unova-victory-road-unknown-area-53 · Indoor: true · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: morning, day, night · Weather: clear
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sour (Def) · Hate: Spicy (Atk -20%)
 - **Genus:** Formidable Pokémon
@@ -8852,7 +8852,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Stats:** HP 110 / Atk 65 / Def 75 / SpA 125 / SpD 85 / Spe 30 (BST 490) · Base EXP 221 · Capture rate 50 (11.76%)
 - **Evolves from:** Id: 578 · Name: Duosion · Cond: Lv.41
 - **Where to find:** Ch.76 Route 9 (Wild evolved form, Day); Ch.76 Route 9 (east) (Wild evolved form, Day); Ch.84 Route 16 (Wild evolved form, Day); Ch.102 Friend Safari (Wild evolved form, Daily rotation: Psychic, Day, Storm); Ch.102 Friend Safari (Wild evolved form, Daily rotation: Psychic, Night, Rain)
-- **Top moves:** Future Sight (Psychic, 120, Lv.81), Hammer Arm (Fighting, 100, Lv.61), Psychic (Psychic, 90, Lv.40), Psyshock (Psychic, 80, Lv.21)
+- **Top moves:** Future Sight (Psychic, 120, Lv.60), Hammer Arm (Fighting, 100, Lv.68), Psychic (Psychic, 90, Lv.40), Psyshock (Psychic, 80, Lv.21)
 - **Encounter Windows:** Region: Unova · Chapter: 76 · Location: Route 9 · Location Key: Route 9|bw:unova-route-9-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Unova · Chapter: 76 · Location: Route 9 (est) · Location Key: Route 9|bw:unova-route-9-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Unova · Chapter: 84 · Location: Route 16 · Location Key: Route 16|bw:unova-route-16-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: morning, day · Weather: clear, rain, sun, storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: evolved · Requires:  · Rotation: psychic · Phase: morning, day · Weather: storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: evolved · Requires:  · Rotation: psychic · Phase: night · Weather: rain
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
 - **Genus:** Multiplying Pokémon
@@ -10766,9 +10766,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Dark / Flying · **Region:** Kalos · **Category:** Legendary · **Rarity:** legendary
 - **Stats:** HP 126 / Atk 131 / Def 95 / SpA 131 / SpD 98 / Spe 99 (BST 680) · Base EXP 306 · Capture rate 45 (1.18%)
-- **Top moves:** Sky Attack (Flying, 140, Lv.94), Focus Blast (Fighting, 120, Lv.89), Hurricane (Flying, 110, Lv.73), Dragon Rush (Dragon, 100, Lv.68)
+- **Top moves:** Oblivion Wing (Flying, 150, Lv.45), Sky Attack (Flying, 140, Lv.94), Focus Blast (Fighting, 120, Lv.89), Hurricane (Flying, 110, Lv.73)
 - **Legendary info:** Place: Kalos · Team Flare Secret HQ · Env: Night · Cond: Clear the Kalos League and defeat 30,000 Pokémon in total. Earlier KOs count. · Elite: -
-- **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
+- **Taste Rec:** Role: Mixed (SpA-lean) · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Destruction Pokémon
 - **Flavor:** When its life comes to an end, it absorbs the life energy of every living thing and turns into a cocoon once more.
 - **Height:** 5.8
@@ -10779,7 +10779,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Dragon / Ground · **Region:** Kalos · **Category:** Legendary · **Rarity:** legendary
 - **Stats:** HP 108 / Atk 100 / Def 121 / SpA 81 / SpD 95 / Spe 95 (BST 600) · Base EXP 270 · Capture rate 3 (1.18%)
-- **Top moves:** Outrage (Dragon, 120, Lv.92), Core Enforcer (Dragon, 100, Lv.65), Earthquake (Ground, 100, Lv.80), High Horsepower (Ground, 95, Lv.49)
+- **Top moves:** Core Enforcer (Dragon, 130, Lv.65), Outrage (Dragon, 120, Lv.92), Thousand Arrows (Ground, 110, Lv.19), Thousand Waves (Ground, 110, Lv.23)
 - **Legendary info:** Place: Kalos · Terminus Cave · Env: No restriction · Cond: Own Xerneas and Yveltal together, not necessarily in your party. Each regular wild win in Kalos gives a 5% chance of one Cell, once per entire horde. Take 100 Cells to Terminus Cave. Static, Trainer, Gym, event, Tower, Elite, Legend Zone and roaming battles do not count. Try Ch.85 or visit Ch.89 at night. · Elite: -
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Order Pokémon
@@ -10792,9 +10792,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Rock / Fairy · **Region:** Kalos · **Category:** Mythical · **Rarity:** legendary
 - **Stats:** HP 50 / Atk 100 / Def 150 / SpA 100 / SpD 150 / Spe 50 (BST 600) · Base EXP 270 · Capture rate 3 (1.18%)
-- **Top moves:** Meteor Beam (Rock, 120, Lv.85), Diamond Storm (Rock, 100, Lv.68), Moonblast (Fairy, 95, Lv.77), Play Rough (Fairy, 90, Lv.45)
+- **Top moves:** Diamond Storm (Rock, 130, Lv.68), Meteor Beam (Rock, 120, Lv.85), Moonblast (Fairy, 95, Lv.77), Play Rough (Fairy, 90, Lv.45)
 - **Legendary info:** Place: Kalos · Reflection Cave · Env: No restriction · Cond: Catch and keep Carbink first. Ch.89 Reflection Cave: Carbink appears only in hordes. 2.5% is the horde chance per eligible wild encounter, not the chance of finding Carbink. · Elite: -
-- **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sour (Def) · Hate: Spicy (Atk -20%)
+- **Taste Rec:** Role: Mixed (Atk-lean) · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Jewel Pokémon
 - **Flavor:** It can instantly create many diamonds by compressing the carbon in the air between its hands.
 - **Height:** 0.7
@@ -10805,7 +10805,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Psychic / Ghost · **Region:** Kalos · **Category:** Mythical · **Rarity:** legendary
 - **Stats:** HP 80 / Atk 110 / Def 60 / SpA 150 / SpD 130 / Spe 70 (BST 600) · Base EXP 270 · Capture rate 3 (1.18%)
-- **Top moves:** Future Sight (Psychic, 120, Lv.90), Phantom Force (Ghost, 90, Lv.39), Psychic (Psychic, 90, Lv.85), Psyshock (Psychic, 80, Lv.34)
+- **Top moves:** Hyperspace Hole (Psychic, 130, Lv.75), Future Sight (Psychic, 120, Lv.90), Phantom Force (Ghost, 90, Lv.39), Psychic (Psychic, 90, Lv.85)
 - **Legendary info:** Place: Kalos · Kiloude City · Env: No restriction · Cond: Complete Kalos Pokédex · Elite: -
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
 - **Genus:** Mischief Pokémon
@@ -11962,7 +11962,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 
 - **Types:** Psychic / Dark · **Region:** Kalos · **Category:** Form · **Rarity:** legendary
 - **Stats:** HP 80 / Atk 160 / Def 60 / SpA 170 / SpD 130 / Spe 80 (BST 680) · Base EXP 270 · Capture rate 3 (1.18%)
-- **Top moves:** Future Sight (Psychic, 120, Lv.90), Psychic (Psychic, 90, Lv.85), Phantom Force (Ghost, 90, Lv.40), Psyshock (Psychic, 80, Lv.35)
+- **Top moves:** Hyperspace Hole (Psychic, 130, Lv.75), Future Sight (Psychic, 120, Lv.89), Hyperspace Fury (Dark, 105, Lv.65), Psychic (Psychic, 90, Lv.85)
 - **Form note:** Own Hoopa and obtain the Prison Bottle by defeating Elite I Hoopa to unlock a separate legendary encounter in Kiloude City.
 - **Legendary info:** Place: Kalos · Kiloude City · Env: No restriction · Cond: Own Hoopa; Defeat Elite I Hoopa for the Prison Bottle (guaranteed) · Elite: -
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
@@ -12816,11 +12816,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Grass / Poison · **Region:** Kanto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 80 / Atk 100 / Def 123 / SpA 122 / SpD 120 / Spe 80 (BST 625) · Base EXP 236 · Capture rate 45 (0%)
-- **Where to find:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore; After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Viridian Forest (daytime, including morning); Ch.8 Kanto · Viridian Forest (daytime, including morning)
+- **Where to find:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore; After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Viridian Forest (daytime, including morning); Ch.8 Kanto · Viridian Forest (daytime, including morning)
 - **Top moves:** Leaf Storm (Grass, 130, Lv.99), Power Whip (Grass, 120, Lv.71), Petal Dance (Grass, 120, Lv.90), Solar Beam (Grass, 120, Lv.95)
 - **Form note:** Use Venusaurite to Mega Evolve Venusaur. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: venusaurite · Stone: Venusaurite · Sources: Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.1 Kanto · Viridian Forest (daytime, including morning), Ch.8 Kanto · Viridian Forest (daytime, including morning)
+- **Mega Info:** Stone Key: venusaurite · Stone: Venusaurite · Sources: Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.1 Kanto · Viridian Forest (daytime, including morning), Ch.8 Kanto · Viridian Forest (daytime, including morning)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sour (Def) · Hate: Spicy (Atk -20%)
 - **Genus:** Seed Pokémon
 - **Flavor:** A bewitching aroma wafts from its flower. The fragrance becalms those engaged in a battle.
@@ -12831,11 +12831,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Fire / Dragon · **Region:** Kanto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 78 / Atk 130 / Def 111 / SpA 130 / SpD 85 / Spe 100 (BST 634) · Base EXP 240 · Capture rate 45 (0%)
-- **Where to find:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y); After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.2 Kanto · Route 3 (Night); Ch.4 Kanto · Route 9 (Night)
+- **Where to find:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y); After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.2 Kanto · Route 3 (Night); Ch.4 Kanto · Route 9 (Night)
 - **Top moves:** Overheat (Fire, 130, Lv.94), Flare Blitz (Fire, 120, Lv.85), Outrage (Dragon, 120, Lv.89), Fire Blast (Fire, 110, Lv.78)
 - **Form note:** Use Charizardite X to Mega Evolve Charizard. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** MX
-- **Mega Info:** Stone Key: charizardite-x · Stone: Charizardite X · Sources: Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.2 Kanto · Route 3 (Night), Ch.4 Kanto · Route 9 (Night)
+- **Mega Info:** Stone Key: charizardite-x · Stone: Charizardite X · Sources: Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.2 Kanto · Route 3 (Night), Ch.4 Kanto · Route 9 (Night)
 - **Taste Rec:** Role: Mixed (SpA-lean) · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Flame Pokémon
 - **Flavor:** Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures.
@@ -12846,11 +12846,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Fire / Flying · **Region:** Kanto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 78 / Atk 104 / Def 78 / SpA 159 / SpD 115 / Spe 100 (BST 634) · Base EXP 240 · Capture rate 45 (0%)
-- **Where to find:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y); After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.2 Kanto · Route 3 (Night); Ch.4 Kanto · Route 9 (Night)
+- **Where to find:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y); After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.2 Kanto · Route 3 (Night); Ch.4 Kanto · Route 9 (Night)
 - **Top moves:** Overheat (Fire, 130, Lv.85), Hurricane (Flying, 110, Lv.69), Fire Blast (Fire, 110, Lv.73), Inferno (Fire, 100, Lv.65)
 - **Form note:** Use Charizardite Y to Mega Evolve Charizard. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** MY
-- **Mega Info:** Stone Key: charizardite-y · Stone: Charizardite Y · Sources: Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.2 Kanto · Route 3 (Night), Ch.4 Kanto · Route 9 (Night)
+- **Mega Info:** Stone Key: charizardite-y · Stone: Charizardite Y · Sources: Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.2 Kanto · Route 3 (Night), Ch.4 Kanto · Route 9 (Night)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Flame Pokémon
 - **Flavor:** Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures.
@@ -12861,11 +12861,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Water · **Region:** Kanto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 79 / Atk 103 / Def 120 / SpA 135 / SpD 115 / Spe 78 (BST 630) · Base EXP 239 · Capture rate 45 (0%)
-- **Where to find:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore; After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Route 1 (Rain); Ch.2 Kanto · Nugget Bridge (Rain); Ch.8 Kanto · Route 1 (Rain)
+- **Where to find:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore; After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Route 1 (Rain); Ch.2 Kanto · Nugget Bridge (Rain); Ch.8 Kanto · Route 1 (Rain)
 - **Top moves:** Skull Bash (Normal, 130, Lv.76), Hydro Pump (Water, 110, Lv.56), Aqua Tail (Water, 90, Lv.32), Flash Cannon (Steel, 80, Lv.0)
 - **Form note:** Use Blastoisinite to Mega Evolve Blastoise. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: blastoisinite · Stone: Blastoisinite · Sources: Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.1 Kanto · Route 1 (Rain), Ch.2 Kanto · Nugget Bridge (Rain), Ch.8 Kanto · Route 1 (Rain)
+- **Mega Info:** Stone Key: blastoisinite · Stone: Blastoisinite · Sources: Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.1 Kanto · Route 1 (Rain), Ch.2 Kanto · Nugget Bridge (Rain), Ch.8 Kanto · Route 1 (Rain)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sour (Def) · Hate: Spicy (Atk -20%)
 - **Genus:** Shellfish Pokémon
 - **Flavor:** The rocket cannons on its shell fire jets of water capable of punching holes through thick steel.
@@ -12876,11 +12876,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Bug / Poison · **Region:** Kanto · **Category:** Mega · **Rarity:** uncommon
 - **Stats:** HP 65 / Atk 150 / Def 40 / SpA 15 / SpD 80 / Spe 145 (BST 495) · Base EXP 178 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Viridian Forest (daytime, including morning); Ch.8 Kanto · Viridian Forest (daytime, including morning)
+- **Where to find:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.1 Kanto · Viridian Forest (daytime, including morning); Ch.8 Kanto · Viridian Forest (daytime, including morning)
 - **Top moves:** Outrage (Dragon, 120, Lv.55), X-Scissor (Bug, 80, Lv.35), Poison Jab (Poison, 80, Lv.40), U-turn (Bug, 70, Lv.30)
 - **Form note:** Use Beedrillite to Mega Evolve Beedrill. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: beedrillite · Stone: Beedrillite · Sources: After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.1 Kanto · Viridian Forest (daytime, including morning), Ch.8 Kanto · Viridian Forest (daytime, including morning)
+- **Mega Info:** Stone Key: beedrillite · Stone: Beedrillite · Sources: After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.1 Kanto · Viridian Forest (daytime, including morning), Ch.8 Kanto · Viridian Forest (daytime, including morning)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Poison Bee Pokémon
 - **Flavor:** It has three poisonous stingers on its forelegs and its tail. They are used to jab its enemy repeatedly.
@@ -12966,11 +12966,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Bug / Flying · **Region:** Kanto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 65 / Atk 155 / Def 120 / SpA 65 / SpD 90 / Spe 105 (BST 600) · Base EXP 175 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.; Ch.5 Kanto · Safari Zone (daytime, including morning); Ch.18 Johto · National Park (daytime, including morning); Ch.39 Hoenn · Safari Zone (daytime, including morning)
+- **Where to find:** After the Kalos League, defeat eligible wild Pinsir on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.; Ch.5 Kanto · Safari Zone (daytime, including morning); Ch.18 Johto · National Park (daytime, including morning); Ch.39 Hoenn · Safari Zone (daytime, including morning)
 - **Top moves:** Brave Bird (Flying, 120, Lv.88), Thrash (Normal, 120, Lv.64), Superpower (Fighting, 120, Lv.84), X-Scissor (Bug, 80, Lv.39)
 - **Form note:** Use Pinsirite to Mega Evolve Pinsir. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: pinsirite · Stone: Pinsirite · Sources: After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter., Ch.5 Kanto · Safari Zone (daytime, including morning), Ch.18 Johto · National Park (daytime, including morning), Ch.39 Hoenn · Safari Zone (daytime, including morning)
+- **Mega Info:** Stone Key: pinsirite · Stone: Pinsirite · Sources: After the Kalos League, defeat eligible wild Pinsir on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter., Ch.5 Kanto · Safari Zone (daytime, including morning), Ch.18 Johto · National Park (daytime, including morning), Ch.39 Hoenn · Safari Zone (daytime, including morning)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Stag Beetle Pokémon
 - **Flavor:** This Pokémon clamps its pincers down on its prey and then either splits the prey in half or flings it away.
@@ -13071,11 +13071,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Bug / Steel · **Region:** Johto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 70 / Atk 150 / Def 140 / SpA 65 / SpD 100 / Spe 75 (BST 600) · Base EXP 175 · Capture rate 25 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.; Ch.18 Johto · National Park (daytime, including morning)
+- **Where to find:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.; Ch.18 Johto · National Park (daytime, including morning)
 - **Top moves:** Lunge (Bug, 80, Lv.55), Iron Head (Steel, 80, Lv.65), Dual Wingbeat (Flying, 80, Lv.60), Steel Wing (Steel, 70, Lv.47)
 - **Form note:** Use Scizorite to Mega Evolve Scizor. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: scizorite · Stone: Scizorite · Sources: After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter., Ch.18 Johto · National Park (daytime, including morning)
+- **Mega Info:** Stone Key: scizorite · Stone: Scizorite · Sources: After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter., Ch.18 Johto · National Park (daytime, including morning)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Pincer Pokémon
 - **Flavor:** Evolved by way of a curious item. The shell covering its body has been shown to be stronger than forged steel.
@@ -13086,11 +13086,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Bug / Fighting · **Region:** Johto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 80 / Atk 185 / Def 115 / SpA 40 / SpD 105 / Spe 75 (BST 600) · Base EXP 175 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.; Ch.16 Johto · Route 33 (daytime, including morning); Ch.21 Johto · Route 42 (daytime, including morning)
+- **Where to find:** After the Kalos League, defeat eligible wild Heracross on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.; Ch.16 Johto · Route 33 (daytime, including morning); Ch.21 Johto · Route 42 (daytime, including morning)
 - **Top moves:** Megahorn (Bug, 120, Lv.80), Close Combat (Fighting, 120, Lv.85), Thrash (Normal, 120, Lv.73), Take Down (Normal, 90, Lv.64)
 - **Form note:** Use Heracronite to Mega Evolve Heracross. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: heracronite · Stone: Heracronite · Sources: After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter., Ch.16 Johto · Route 33 (daytime, including morning), Ch.21 Johto · Route 42 (daytime, including morning)
+- **Mega Info:** Stone Key: heracronite · Stone: Heracronite · Sources: After the Kalos League, defeat eligible wild Heracross on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter., Ch.16 Johto · Route 33 (daytime, including morning), Ch.21 Johto · Route 42 (daytime, including morning)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Single Horn Pokémon
 - **Flavor:** This Pokémon has an unparalleled horn. Heracross itself demonstrates tremendous power—it's capable of throwing several people trained in the traditional arts of war at once.
@@ -13101,11 +13101,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Dark / Fire · **Region:** Johto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 75 / Atk 90 / Def 90 / SpA 140 / SpD 90 / Spe 115 (BST 600) · Base EXP 175 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter.; Ch.53 Sinnoh · Route 214 (Night); Ch.53 Sinnoh · Valor Lakefront (Night); Ch.89 Kalos · Route 10 (Night); Ch.89 Kalos · Route 11 (Night); Ch.91 Kalos · Route 13 (Night); Ch.91 Kalos · Route 13 (north) (Night); Ch.93 Kalos · Route 16 (Night); Ch.96 Kalos · Route 21 (Night)
+- **Where to find:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1.5%. Add 0.5 percentage points per roll from roll 75. A stone drops after 49.74 rolls on average, by roll 271 at the latest. A drop resets the counter.; Ch.23 Johto · Basement (Night); Ch.23 Johto · Radio Tower (Night); Ch.53 Sinnoh · Route 214 (Night); Ch.53 Sinnoh · Valor Lakefront (Night); Ch.89 Kalos · Route 10 (Night); Ch.89 Kalos · Route 11 (Night); Ch.91 Kalos · Route 13 (Night); Ch.91 Kalos · Route 13 (north) (Night); Ch.93 Kalos · Route 16 (Night); Ch.96 Kalos · Route 21 (Night)
 - **Top moves:** Overheat (Fire, 130, Lv.85), Fire Blast (Fire, 110, Lv.70), Inferno (Fire, 100, Lv.65), Heat Wave (Fire, 95, Lv.45)
 - **Form note:** Use Houndoominite to Mega Evolve Houndoom. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: houndoominite · Stone: Houndoominite · Sources: After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter., Ch.53 Sinnoh · Route 214 (Night), Ch.53 Sinnoh · Valor Lakefront (Night), Ch.89 Kalos · Route 10 (Night), Ch.89 Kalos · Route 11 (Night), Ch.91 Kalos · Route 13 (Night), Ch.91 Kalos · Route 13 (north) (Night), Ch.93 Kalos · Route 16 (Night), Ch.96 Kalos · Route 21 (Night)
+- **Mega Info:** Stone Key: houndoominite · Stone: Houndoominite · Sources: After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1.5%. Add 0.5 percentage points per roll from roll 75. A stone drops after 49.74 rolls on average, by roll 271 at the latest. A drop resets the counter., Ch.23 Johto · Basement (Night), Ch.23 Johto · Radio Tower (Night), Ch.53 Sinnoh · Route 214 (Night), Ch.53 Sinnoh · Valor Lakefront (Night), Ch.89 Kalos · Route 10 (Night), Ch.89 Kalos · Route 11 (Night), Ch.91 Kalos · Route 13 (Night), Ch.91 Kalos · Route 13 (north) (Night), Ch.93 Kalos · Route 16 (Night), Ch.96 Kalos · Route 21 (Night)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Dark Pokémon
 - **Flavor:** Identifiable by its eerie howls, people a long time ago thought it was the grim reaper and feared it.
@@ -13116,11 +13116,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Rock / Dark · **Region:** Johto · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 100 / Atk 164 / Def 150 / SpA 95 / SpD 120 / Spe 71 (BST 700) · Base EXP 270 · Capture rate 45 (0%)
-- **Where to find:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar; After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.; Ch.31 Johto · Mt. Silver; Ch.31 Johto · Summit; Ch.84 Unova · Route 15; Ch.95 Kalos · Route 18 (Night); Ch.102 Kalos · Friend Safari (Night; Rock or Ground rotation)
+- **Where to find:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar; After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.; Ch.31 Johto · Mt. Silver; Ch.31 Johto · Summit; Ch.84 Unova · Route 15; Ch.95 Kalos · Route 18 (Night); Ch.102 Kalos · Friend Safari (Night; Rock or Ground rotation)
 - **Top moves:** Thrash (Normal, 120, Lv.91), Stone Edge (Rock, 100, Lv.87), Earthquake (Ground, 100, Lv.83), Foul Play (Dark, 95, Lv.69)
 - **Form note:** Use Tyranitarite to Mega Evolve Tyranitar. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: tyranitarite · Stone: Tyranitarite · Sources: Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter., Ch.31 Johto · Mt. Silver, Ch.31 Johto · Summit, Ch.84 Unova · Route 15, Ch.95 Kalos · Route 18 (Night), Ch.102 Kalos · Friend Safari (Night; Rock or Ground rotation)
+- **Mega Info:** Stone Key: tyranitarite · Stone: Tyranitarite · Sources: Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter., Ch.31 Johto · Mt. Silver, Ch.31 Johto · Summit, Ch.84 Unova · Route 15, Ch.95 Kalos · Route 18 (Night), Ch.102 Kalos · Friend Safari (Night; Rock or Ground rotation)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Armor Pokémon
 - **Flavor:** The quakes caused when it walks make even great mountains crumble and change the surrounding terrain.
@@ -13131,11 +13131,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Grass / Dragon · **Region:** Hoenn · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 70 / Atk 110 / Def 75 / SpA 145 / SpD 85 / Spe 145 (BST 630) · Base EXP 239 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Route 101 (daytime, including morning); Ch.38 Hoenn · Route 119 (daytime, including morning)
+- **Where to find:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Route 101 (daytime, including morning); Ch.38 Hoenn · Route 119 (daytime, including morning)
 - **Top moves:** Leaf Storm (Grass, 130, Lv.65), Draco Meteor (Dragon, 130, Lv.83), Leaf Blade (Grass, 90, Lv.29), Energy Ball (Grass, 90, Lv.43)
 - **Form note:** Use Sceptilite to Mega Evolve Sceptile. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: sceptilite · Stone: Sceptilite · Sources: After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Route 101 (daytime, including morning), Ch.38 Hoenn · Route 119 (daytime, including morning)
+- **Mega Info:** Stone Key: sceptilite · Stone: Sceptilite · Sources: After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Route 101 (daytime, including morning), Ch.38 Hoenn · Route 119 (daytime, including morning)
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Forest Pokémon
 - **Flavor:** Sceptile has seeds growing on its back. They are said to be bursting with nutrients that revitalize trees. This Pokémon raises the trees in a forest with loving care.
@@ -13146,11 +13146,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Fire / Fighting · **Region:** Hoenn · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 80 / Atk 160 / Def 80 / SpA 130 / SpD 80 / Spe 100 (BST 630) · Base EXP 239 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Routes 102-103 (Night)
+- **Where to find:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Routes 102-103 (Night)
 - **Top moves:** Overheat (Fire, 130, Lv.85), Flare Blitz (Fire, 120, Lv.90), Close Combat (Fighting, 120, Lv.99), Brave Bird (Flying, 120, Lv.95)
 - **Form note:** Use Blazikenite to Mega Evolve Blaziken. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: blazikenite · Stone: Blazikenite · Sources: After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Routes 102-103 (Night)
+- **Mega Info:** Stone Key: blazikenite · Stone: Blazikenite · Sources: After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Routes 102-103 (Night)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Blaze Pokémon
 - **Flavor:** Blaziken has incredibly strong legs—it can easily clear a 30-story building in one leap. This Pokémon’s blazing punches leave its foes scorched and blackened.
@@ -13161,11 +13161,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Water / Ground · **Region:** Hoenn · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 100 / Atk 150 / Def 110 / SpA 95 / SpD 110 / Spe 70 (BST 635) · Base EXP 241 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Route 104 (Rain); Ch.37 Hoenn · Route 104 (Rain)
+- **Where to find:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.32 Hoenn · Route 104 (Rain); Ch.37 Hoenn · Route 104 (Rain)
 - **Top moves:** Earthquake (Ground, 100, Lv.77), Hammer Arm (Fighting, 100, Lv.73), High Horsepower (Ground, 95, Lv.68), Take Down (Normal, 90, Lv.59)
 - **Form note:** Use Swampertite to Mega Evolve Swampert. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: swampertite · Stone: Swampertite · Sources: After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Route 104 (Rain), Ch.37 Hoenn · Route 104 (Rain)
+- **Mega Info:** Stone Key: swampertite · Stone: Swampertite · Sources: After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.32 Hoenn · Route 104 (Rain), Ch.37 Hoenn · Route 104 (Rain)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Mud Fish Pokémon
 - **Flavor:** Swampert predicts storms by sensing subtle differences in the sounds of waves and tidal winds with its fins. If a storm is approaching, it piles up boulders to protect itself.
@@ -13205,12 +13205,12 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 ### #303 Mega Mawile (id 73031)
 
 - **Types:** Steel / Fairy · **Region:** Hoenn · **Category:** Mega · **Rarity:** uncommon
-- **Stats:** HP 50 / Atk 105 / Def 125 / SpA 55 / SpD 95 / Spe 50 (BST 480) · Base EXP 133 · Capture rate 45 (0%)
-- **Where to find:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile; After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.; Ch.33 Hoenn · Granite Cave; Ch.42 Hoenn · Cave of Origin; Ch.43 Hoenn · Victory Road; Ch.88 Kalos · Glittering Cave; Ch.102 Kalos · Friend Safari (Night; Fairy or Steel rotation)
+- **Stats:** HP 50 / Atk 147 / Def 125 / SpA 55 / SpD 95 / Spe 50 (BST 522) · Base EXP 133 · Capture rate 45 (0%)
+- **Where to find:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile; After the Kalos League, defeat eligible wild Mawile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.; Ch.33 Hoenn · Granite Cave; Ch.42 Hoenn · Cave of Origin; Ch.43 Hoenn · Victory Road; Ch.88 Kalos · Glittering Cave; Ch.102 Kalos · Friend Safari (Night; Fairy or Steel rotation)
 - **Top moves:** Play Rough (Fairy, 90, Lv.48), Flash Cannon (Steel, 80, Lv.35), Iron Head (Steel, 80, Lv.40), Crunch (Dark, 80, Lv.30)
 - **Form note:** Use Mawilite to Mega Evolve Mawile. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: mawilite · Stone: Mawilite · Sources: Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter., Ch.33 Hoenn · Granite Cave, Ch.42 Hoenn · Cave of Origin, Ch.43 Hoenn · Victory Road, Ch.88 Kalos · Glittering Cave, Ch.102 Kalos · Friend Safari (Night; Fairy or Steel rotation)
+- **Mega Info:** Stone Key: mawilite · Stone: Mawilite · Sources: Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, defeat eligible wild Mawile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter., Ch.33 Hoenn · Granite Cave, Ch.42 Hoenn · Cave of Origin, Ch.43 Hoenn · Victory Road, Ch.88 Kalos · Glittering Cave, Ch.102 Kalos · Friend Safari (Night; Fairy or Steel rotation)
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Deceiver Pokémon
 - **Flavor:** It chomps with its gaping mouth. Its huge jaws are actually steel horns that have been transformed.
@@ -13221,11 +13221,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Steel · **Region:** Hoenn · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 70 / Atk 140 / Def 230 / SpA 60 / SpD 80 / Spe 50 (BST 630) · Base EXP 239 · Capture rate 45 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.33 Hoenn · Granite Cave
+- **Where to find:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.33 Hoenn · Granite Cave
 - **Top moves:** Double-Edge (Normal, 120, Lv.85), Iron Tail (Steel, 100, Lv.60), Stone Edge (Rock, 100, Lv.65), Take Down (Normal, 90, Lv.40)
 - **Form note:** Use Aggronite to Mega Evolve Aggron. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: aggronite · Stone: Aggronite · Sources: After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.33 Hoenn · Granite Cave
+- **Mega Info:** Stone Key: aggronite · Stone: Aggronite · Sources: After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.33 Hoenn · Granite Cave
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sour (Def) · Hate: Dry (SpA -20%)
 - **Genus:** Iron Armor Pokémon
 - **Flavor:** Long ago, there was a king who wore a helmet meant to resemble the head of an Aggron. He was trying to channel the Pokémon’s strength.
@@ -13235,7 +13235,7 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 ### #308 Mega Medicham (id 73081)
 
 - **Types:** Fighting / Psychic · **Region:** Hoenn · **Category:** Mega · **Rarity:** uncommon
-- **Stats:** HP 60 / Atk 100 / Def 85 / SpA 80 / SpD 85 / Spe 100 (BST 510) · Base EXP 144 · Capture rate 90 (0%)
+- **Stats:** HP 60 / Atk 140 / Def 85 / SpA 80 / SpD 85 / Spe 100 (BST 550) · Base EXP 144 · Capture rate 90 (0%)
 - **Where to find:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Top moves:** High Jump Kick (Fighting, 130, Lv.79), Axe Kick (Fighting, 120, Lv.59), Zen Headbutt (Psychic, 80, Lv.30), Low Sweep (Fighting, 65, Lv.15)
 - **Form note:** Use Medichamite to Mega Evolve Medicham. Normal and shiny stones match normal and shiny Pokémon respectively.
@@ -13461,11 +13461,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 
 - **Types:** Normal / Fighting · **Region:** Sinnoh · **Category:** Mega · **Rarity:** uncommon
 - **Stats:** HP 65 / Atk 136 / Def 94 / SpA 54 / SpD 96 / Spe 135 (BST 580) · Base EXP 168 · Capture rate 60 (0%)
-- **Where to find:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.; Ch.50 Sinnoh · Floaroma Meadow; Ch.51 Sinnoh · Amity Square
+- **Where to find:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.; Ch.50 Sinnoh · Floaroma Meadow; Ch.51 Sinnoh · Amity Square
 - **Top moves:** High Jump Kick (Fighting, 130, Lv.90), Mega Kick (Normal, 120, Lv.85), Jump Kick (Fighting, 100, Lv.65), Bounce (Flying, 85, Lv.48)
 - **Form note:** Use Lopunnite to Mega Evolve Lopunny. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
-- **Mega Info:** Stone Key: lopunnite · Stone: Lopunnite · Sources: After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter., Ch.50 Sinnoh · Floaroma Meadow, Ch.51 Sinnoh · Amity Square
+- **Mega Info:** Stone Key: lopunnite · Stone: Lopunnite · Sources: After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter., Ch.50 Sinnoh · Floaroma Meadow, Ch.51 Sinnoh · Amity Square
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Rabbit Pokémon
 - **Flavor:** Its fur is warm and yet remarkably light. This Pokémon kicks as though it were a master of karate, driving back its opponents with ease.
@@ -13522,7 +13522,7 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 - **Types:** Psychic / Fighting · **Region:** Sinnoh · **Category:** Mega · **Rarity:** rare
 - **Stats:** HP 68 / Atk 165 / Def 95 / SpA 65 / SpD 115 / Spe 110 (BST 618) · Base EXP 233 · Capture rate 45 (0%)
 - **Where to find:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
-- **Top moves:** Close Combat (Fighting, 120, Lv.79), Zen Headbutt (Psychic, 80, Lv.74), Dazzling Gleam (Fairy, 80, Lv.66), Brick Break (Fighting, 75, Lv.70)
+- **Top moves:** Close Combat (Fighting, 120, Lv.79), Leaf Blade (Grass, 90, Lv.50), Zen Headbutt (Psychic, 80, Lv.74), Dazzling Gleam (Fairy, 80, Lv.66)
 - **Form note:** Use Galladite to Mega Evolve Gallade. Normal and shiny stones match normal and shiny Pokémon respectively.
 - **Mega Tag:** M
 - **Mega Info:** Stone Key: galladite · Stone: Galladite · Sources: After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
@@ -13552,11 +13552,11 @@ Day Care: hatch a Cherrim Egg in sunny weather.
 - **Types:** Rock / Fairy · **Region:** Kalos · **Category:** Mega · **Rarity:** supreme
 - **Stats:** HP 50 / Atk 160 / Def 110 / SpA 160 / SpD 110 / Spe 110 (BST 700) · Base EXP 270 · Capture rate 3 (1%)
 - **Where to find:** Clear the Kalos League and own Diancie. On Tuesday (Paris time), check the event page for this boss before joining the Legendary Mega Raid at Reflection Cave. Win the separate normal-form capture battle (Elite I battle stats) for one throw with a 1% catch rate. Retry the capture battle after a miss. Only a successful catch unlocks Elite I. Defeat Elite V to unlock the Shiny capture battle.
-- **Top moves:** Meteor Beam (Rock, 120, Lv.85), Diamond Storm (Rock, 100, Lv.68), Moonblast (Fairy, 95, Lv.77), Play Rough (Fairy, 90, Lv.45)
+- **Top moves:** Diamond Storm (Rock, 130, Lv.68), Meteor Beam (Rock, 120, Lv.85), Moonblast (Fairy, 95, Lv.77), Play Rough (Fairy, 90, Lv.45)
 - **Form note:** Clear the Kalos League and own Diancie. On Tuesday (Paris time), check the event page for this boss before joining the Legendary Mega Raid at Reflection Cave. Win the separate normal-form capture battle (Elite I battle stats) for one throw with a 1% catch rate. Retry the capture battle after a miss. Only a successful catch unlocks Elite I. Defeat Elite V to unlock the Shiny capture battle.
 - **Mega Tag:** M
 - **Mega Info:** Stone: Diancite · Raid: true · Normal Capture: Stage: 7 · Battle Tier: 1 · Balls Per Win: 1 · Rate: 0.01 · Unlocks Tier: 1 · Sources: Clear the Kalos League and own Diancie. On Tuesday (Paris time), check the event page for this boss before joining the Legendary Mega Raid at Reflection Cave. Win the separate normal-form capture battle (Elite I battle stats) for one throw with a 1% catch rate. Retry the capture battle after a miss. Only a successful catch unlocks Elite I. Defeat Elite V to unlock the Shiny capture battle.
-- **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
+- **Taste Rec:** Role: Mixed (Atk-lean) · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Jewel Pokémon
 - **Flavor:** It can instantly create many diamonds by compressing the carbon in the air between its hands.
 - **Height:** 1.1

@@ -1,6 +1,6 @@
 # Mega Evolution
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > PokeCatch Online Mega Evolution: 50 forms and 84 color slots for 42 stones. Estimate remaining attempts from past misses and check Tuesday bosses, capture requirements, Elite rewards and official suggestions.
 
@@ -10,7 +10,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Each Elite ‹tier› win gives you ‹balls› throw with a ‹rate› chance to catch the normal form. If it fails, beat Elite ‹retry› again.
 - The 8 Legendary/Primal Megas also use the 1-Legendary slot in Elite modes
 - Sign in and beat the League in both the battle region and the borrowed Pokémon’s home region. Legendary zones and their Elite tiers, Elite Leagues, chapter and Legendary Mega Raids, and Underground trips allow 1 loan per team. Daily Shiny Raids have 4 support slots.
-- Note: In Chapter Mega Raids, Mega Slowbro, Mega Gyarados, Mega Absol, and Mega Abomasnow also play dedicated intro cutscenes on the first encounter of each hourly window.
+- Note: In Chapter Mega Raids, Mega Slowbro, Mega Gyarados, Mega Absol, and Mega Abomasnow also play dedicated intro cutscenes on the first encounter of each continuous raid window.
 - All 50 Megas do not inflate regular or Shiny Dex denominators (Shiny denominators Kanto→Kalos: 146 / 94 / 125 / 91 / 138 / 66).
 - Registering a Shiny Mega credits its base species in that base species’ regional Shiny Dex.
 - Once Kalos opens, each Mega sits right after its base species in that species’ regional Pokédex. A Shiny Mega’s stat bonus uses its base species’ regional Shiny Dex (+2% per 10%, up to +20%; e.g., Kanto for Shiny Mega Charizard, Hoenn for Shiny Mega Metagross, Kalos for Shiny Mega Diancie).
@@ -29,19 +29,20 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Weather raids count wins by boss and color. Team spots count checks per stone. In Tuesday raids, catch the normal form before challenging Elite I.
 - Weather raids track wins by boss and color. Team spots track eligible checks per stone. Catch the normal form in a Tuesday raid to unlock Elite II.
 - Shiny Mega combat bonus and Pokédex placement now follow the base species’ region (listed right after their base form). Chapter weather Mega Raids progress offline and resume the origin chapter after weather ends. Removed Supreme Gems from the Underground Counter and fixed ranked Megas resetting in expeditions. Audino alone with Ditto lays its own eggs again (watches over births only with another parent). Raised 9 base species to match their Megas’ rarities.
-- For each 100 loops, divide the expected eligible defeats by the average defeats per drop, including pity. This estimates long-run yields.
-- These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll only on the final defeat.
+- Estimated yields per 100 loops assume one foe per battle and include pity. Extra horde rolls are excluded.
+- These estimates assume every candidate still lacks at least one color. X and Y split one shared roll. Berries change encounters, not stone rates or color odds. Hordes roll once per foe after victory, stopping at the first stone.
 - Friend Safari rotates one type per day, so Larvitar/Pupitar (Rock/Ground) and Mawile (Steel/Fairy) never spawn on the same day; Houndour only spawns during daytime there, so Houndoominite (Night) cannot drop.
 - Bring Medicham and Banette on foggy nights. Each stone has its own counter. A pending Medichamite pickup does not block Banettite checks.
 - After the Kalos League · Lv.100 · 6 slots, up to 1 loan · No capture · Offline progress supported
-- 7.5% is an hourly hash threshold (not per-battle); the raid opens only when consecutive hits are odd (~6.98% uptime). Since v0.6.21, chapter Mega Raids progress while offline; when the window/weather ends, the raid stops and any remaining away time resumes on your origin chapter.
+- The regular hourly check uses a 7.5% threshold. Odd streaks open a raid. Outside storm and blizzard raid windows, those conditions ease to rain and snow at the designated sites. Consecutive hours can form a single window. A Rowap extension alone cannot trigger another. Offline battles return to the original chapter when the window ends.
 - In Chapter Mega Raids, higher contributions from non-Shiny teammates raise boss HP and the damage multiplier. Each Shiny teammate always contributes 1.
-- Windows are client predictions. Only at the specified sites in unlocked raid chapters, natural storms become rain and blizzards become snow outside the window. Other sites are unaffected.
+- At the listed locations, natural rain can bring out Mega Slowbro or Mega Sharpedo, and natural snow can bring out Mega Glalie. These hours are included below.
+- A Rowap Berry active at any point during a listed hour can extend that raid through the next hour. Personal extensions are omitted. Chapter raids are separate from Daily Shiny Raids.
 - Drops start at ‹p› per matching win, with separate counters for normal and shiny.
 - 90 / 10 Missing-Color Fill (Wild, Spots, Coin Pusher, Supreme Geodes):
 - When missing both colors: 90% Normal / 10% Shiny. Owning one guarantees the other next; owning both removes it from the pool. Independent of foe/team shininess.
 - A loss also advances the next boss color roll. Once you own the normal stone, the boss is always Shiny. Only wins against the matching color count toward a missing stone’s guarantee.
-- Wild drops count eligible defeats. Spots count eligible checks. Each source tracks both colors together.
+- Count eligible rolls. Hordes roll once per foe after victory until the first drop. Spots count eligible checks. Each source tracks both colors together.
 - Each eligible wild defeat rolls independently, with no pity. Team spots count eligible checks per stone across both colors.
 - Story grants normal stones only; post-League Korrina guarantees shiny Lucarionite; Battle Tower 165F/200F; Rank 5 and Day Care match the Pokémon’s color.
 - From zero, each miss adds one and a drop resets the count. Wild groups track misses separately even at the same rate. Charizard X and Y share one roll and counter. The three Supreme Geode stones share a separate counter. A guarantee covers the next stone, not a specific stone or color.
@@ -51,6 +52,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Once you own the normal stone, the boss is always shiny. Owning both colors stops drops. Stones in use count as owned.
 - Only wins against a matching boss while missing that color count. A miss increments that color alone. A drop resets only that color. Losses, other colors and waiting do not count.
 - Each of the first ‹after› matching wins has a ‹base› drop chance. From win ‹start›, it rises by ‹step› percentage point per win. Average: ‹avg› wins. Guaranteed by win ‹last›.
+- No raids scheduled this hour. Check in-game for Rowap Berry extensions.
 - Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
 - Check the in-game event page for this week’s boss. The roster does not indicate event dates.
 - The separate capture battle for the normal form uses Elite I battle stats. Retry it after a failed throw. Winning gives no stone and does not clear Elite I.
@@ -1329,8 +1331,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Official
 
-- **Version:** 0.6.32
-- **Build:** d26d21e3d6
+- **Version:** 0.6.332
+- **Build:** e2057e16bb
 - **Per Boss:** 12
 - **Label:** Suggested Pokémon
 - **Description:** The ones seen most often in teams that beat this Legendary in Elite.
@@ -1423,8 +1425,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** 
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Bulbasaur and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Bulbasaur / Ivysaur / Venusaur on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** A bulb guards it under the tall trees where Kanto's trainers take their first steps.
 - **Hint Fr:** Un bulbe la garde sous les grands arbres où les dresseurs de Kanto font leurs premiers pas.
 
@@ -1516,8 +1518,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** night
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** A dark flame shines at night, on the paths that lead to Kanto's mountains.
 - **Hint Fr:** Une flamme sombre brille la nuit, sur les chemins qui mènent aux montagnes de Kanto.
 
@@ -1609,8 +1611,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** night
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Charmander and defeat Prof. Sycamore (choose X or Y), After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Charmander / Charmeleon / Charizard on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1% (shared roll for X & Y; picks evenly among incomplete stones). Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** Its twin shines on the same paths at night; the flame chooses which one it leaves you.
 - **Hint Fr:** Sa jumelle brille sur les mêmes chemins de nuit ; la flamme choisit laquelle elle te laisse.
 
@@ -1702,8 +1704,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, kanto
 - **Weather:** Rain
-- **Normal Sources:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.86 Sycamore Lab: pick Squirtle and defeat Prof. Sycamore, After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Squirtle / Wartortle / Blastoise on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** The water cannons come out in the rain, from the very first path to the golden bridge.
 - **Hint Fr:** Les canons à eau sortent sous la pluie, du tout premier chemin jusqu'au pont doré.
 
@@ -1797,8 +1799,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kanto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Weedle / Kakuna / Beedrill on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** It buzzes in the forest, as long as the sun is high.
 - **Hint Fr:** Elle bourdonne dans la forêt, tant que le soleil est haut.
 
@@ -1961,8 +1963,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.5 Kanto · Pokémon Tower with Gengar. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** Where Lavender Town's Pokémon rest, a prankster shadow guards it.
-- **Hint Fr:** Là où reposent les Pokémon de Lavanville, une ombre farceuse la garde.
+- **Hint:** Where Lavender Town's Pokémon rest: come with a prankster shadow in your team.
+- **Hint Fr:** Là où reposent les Pokémon de Lavanville : viens avec une ombre farceuse dans ton équipe.
 
 #### Sources
 
@@ -2022,8 +2024,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kanto, johto, hoenn
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Pinsir on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
 - **Hint:** Two big pincers grip it, in the parks where people hunt in broad daylight.
 - **Hint Fr:** Deux grandes pinces la serrent, dans les parcs où l'on chasse en plein jour.
 
@@ -2159,8 +2161,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.20 Johto · Glitter Lighthouse with Ampharos. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** It guides the boats, with the light that keeps watch at the top of the tower.
-- **Hint Fr:** Elle guide les bateaux, avec la lumière qui veille en haut de la tour.
+- **Hint:** In the tower that guides the boats: come with a living light in your team.
+- **Hint Fr:** Dans la tour qui guide les bateaux : viens avec une lumière vivante dans ton équipe.
 
 #### Sources
 
@@ -2220,8 +2222,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** johto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Scyther / Scizor on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
 - **Hint:** Green blades hide it, in the park where people compete in broad daylight.
 - **Hint Fr:** Des lames vertes la cachent, dans le parc où l'on concourt en plein jour.
 
@@ -2254,8 +2256,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** johto
 - **Weather:** day
-- **Normal Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Heracross on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
 - **Hint:** A horn guards it, in Johto's trees in broad daylight.
 - **Hint Fr:** Une corne la garde, sur les arbres de Johto en plein jour.
 
@@ -2326,10 +2328,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Categories:** wild
 - **Primary Category:** wild
 - **Dual Rule:** split_90_10
-- **Regions:** sinnoh, kalos
+- **Regions:** johto, sinnoh, kalos
 - **Weather:** night
-- **Normal Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Base chance: 1.5%. Add 0.5 percentage points per defeat from defeat 75. A stone drops after 49.74 defeats on average, by defeat 271 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1.5%. Add 0.5 percentage points per roll from roll 75. A stone drops after 49.74 rolls on average, by roll 271 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Houndour / Houndoom on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1.5%. Add 0.5 percentage points per roll from roll 75. A stone drops after 49.74 rolls on average, by roll 271 at the latest. A drop resets the counter.
 - **Hint:** When night falls, hellhounds howl; one of them wears it on its collar.
 - **Hint Fr:** Quand la nuit tombe, des chiens de l'enfer hurlent ; l'un d'eux la porte à son collier.
 
@@ -2358,6 +2360,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Chapter | Region | Name | Windows |
 |---|---|---|---|
+| 23 | Johto | Sous-sol | Id: Houndour (#228) · Phase: night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild |
+| 23 | Johto | Tour Radio | Id: Houndour (#228) · Phase: night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear · Rotation:  · Requires:  · Source Kind: wild |
 | 53 | Sinnoh | Route 214 | Id: Houndour (#228) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 53 | Sinnoh | Rive du Lac Courage | Id: Houndour (#228) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
 | 89 | Kalos | Route 10 | Id: Houndour (#228) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild; Id: Houndoom (#229) · Phase: night · Weather: clear, rain, storm · Rotation:  · Requires:  · Source Kind: wild |
@@ -2388,6 +2392,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Chapter | Region | Zh | En |
 |---|---|---|---|
+| 23 | Johto | Ch.23 Johto · Basement (Night) | Ch.23 Johto · Basement (Night) |
+| 23 | Johto | Ch.23 Johto · Radio Tower (Night) | Ch.23 Johto · Radio Tower (Night) |
 | 53 | Sinnoh | Ch.53 Sinnoh · Route 214 (Night) | Ch.53 Sinnoh · Route 214 (Night) |
 | 53 | Sinnoh | Ch.53 Sinnoh · Valor Lakefront (Night) | Ch.53 Sinnoh · Valor Lakefront (Night) |
 | 89 | Kalos | Ch.89 Kalos · Route 10 (Night) | Ch.89 Kalos · Route 10 (Night) |
@@ -2414,8 +2420,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, johto, unova
 - **Weather:** 
-- **Normal Sources:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.96 Victory Road: defeat mandatory boss Mega Tyranitar, After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Larvitar / Pupitar / Tyranitar on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
 - **Hint:** A raging Mega leaves it behind, somewhere in Kalos.
 - **Hint Fr:** Une Méga en furie la laisse derrière elle, quelque part dans Kalos.
 
@@ -2577,8 +2583,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Treecko / Grovyle / Sceptile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** Sharp leaves hide it, from Hoenn's first grass to its great forest.
 - **Hint Fr:** Des feuilles tranchantes la cachent, des premières herbes de Hoenn à sa grande forêt.
 
@@ -2672,8 +2678,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** night
-- **Normal Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Torchic / Combusken / Blaziken on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** A fire chick broods over it at night, close to where Hoenn begins.
 - **Hint Fr:** Un poussin de feu la couve, la nuit, tout près du départ de Hoenn.
 
@@ -2706,8 +2712,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** Rain
-- **Normal Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Mudkip / Marshtomp / Swampert on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** It comes up with the rain, at the edge of Hoenn's woods.
 - **Hint Fr:** Elle remonte avec la pluie, au bord des bois de Hoenn.
 
@@ -2838,8 +2844,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** kalos, hoenn
 - **Weather:** 
-- **Normal Sources:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Mawile on these routes. Base chance: 3%. Add 0.5 percentage points per defeat from defeat 50. A stone drops after 28.73 defeats on average, by defeat 243 at the latest. A drop resets the counter.
+- **Normal Sources:** Ch.87 Connecting Cave: defeat mandatory boss Mega Mawile, After the Kalos League, defeat eligible wild Mawile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Mawile on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 3%. Add 0.5 percentage points per roll from roll 50. A stone drops after 28.73 rolls on average, by roll 243 at the latest. A drop resets the counter.
 - **Hint:** A giant jaw leaves it behind, somewhere in Kalos.
 - **Hint Fr:** Une mâchoire géante la laisse derrière elle, quelque part dans Kalos.
 
@@ -2938,8 +2944,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** hoenn
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Aron / Lairon / Aggron on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** Little iron eaters guard it, deep in a cave on the island.
 - **Hint Fr:** Des petits mangeurs de fer la gardent, au fond d'une grotte de l'île.
 
@@ -2975,8 +2981,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Fog) with Medicham. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** It comes to whoever meditates in the mist, on the summit where souls rest.
-- **Hint Fr:** Elle vient à qui médite dans la brume, au sommet où reposent les âmes.
+- **Hint:** In the mist, on the summit where souls rest: come with a master of meditation in your team.
+- **Hint Fr:** Dans la brume, au sommet où reposent les âmes : viens avec un maître de la méditation dans ton équipe.
 
 #### Sources
 
@@ -3068,8 +3074,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.35 Hoenn · Route 112 (Sun) with Camerupt. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** At the foot of the volcano, under a blazing sun, a burning back draws it in.
-- **Hint Fr:** Au pied du volcan, sous un soleil de plomb, un dos brûlant l'attire.
+- **Hint:** At the foot of the volcano, under a blazing sun: come with a burning back in your team.
+- **Hint Fr:** Au pied du volcan, sous un soleil de plomb : viens avec un dos brûlant dans ton équipe.
 
 #### Sources
 
@@ -3132,8 +3138,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.39 Hoenn · Mt. Pyre Summit (Night) with Banette. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** A forgotten doll looks for it at night, above the graves.
-- **Hint Fr:** Une poupée oubliée la cherche, la nuit, au-dessus des tombes.
+- **Hint:** At night, above the graves: come with a forgotten doll in your team.
+- **Hint Fr:** La nuit, au-dessus des tombes : viens avec une poupée oubliée dans ton équipe.
 
 #### Sources
 
@@ -3281,8 +3287,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Dual Rule:** split_90_10
 - **Regions:** sinnoh
 - **Weather:** 
-- **Normal Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
-- **Shiny Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Base chance: 1%. Add 0.5 percentage points per defeat from defeat 100. A stone drops after 68.81 defeats on average, by defeat 297 at the latest. A drop resets the counter.
+- **Normal Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
+- **Shiny Sources:** After the Kalos League, defeat eligible wild Buneary / Lopunny on these routes. Hordes roll once per foe after victory until a stone drops. Base chance: 1%. Add 0.5 percentage points per roll from roll 100. A stone drops after 68.81 rolls on average, by roll 297 at the latest. A drop resets the counter.
 - **Hint:** Long ears hide it, in Sinnoh's flower meadows.
 - **Hint Fr:** De longues oreilles la cachent, dans les prés fleuris de Sinnoh.
 
@@ -3446,8 +3452,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Normal Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Shiny Sources:** After the Kalos League, battle at Ch.52 Sinnoh · Route 209 with Gallade + Gardevoir. The first eligible battle counts immediately. Later checks for this stone are at least 15 battles apart. The first 34 checks have a 1% chance each, rising by 0.5 percentage points per check from check 35. A pickup appears after 40.06 checks on average and by check 232 at the latest. Both colors share a counter. It resets on spawn and pauses only for this stone until pickup.
 - **Wild Locations:** 
-- **Hint:** Kirlia's two paths, together on a peaceful route in Sinnoh.
-- **Hint Fr:** Les deux chemins de Kirlia, réunis sur une route paisible de Sinnoh.
+- **Hint:** On a peaceful route in Sinnoh: come with Kirlia's two paths in your team.
+- **Hint Fr:** Sur une route paisible de Sinnoh : viens avec les deux chemins de Kirlia dans ton équipe.
 
 #### Sources
 
@@ -3911,6 +3917,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 70181
 - **Base Id:** 18
 - **Name:** Mega Pidgeot
@@ -4324,6 +4331,27 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Shiny Hp:** 29403
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch4
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 8 | true |
+| 2 | false |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 8 | true |
+| 2 | false |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -4707,6 +4735,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 71301
 - **Base Id:** 130
 - **Name:** Mega Gyarados
@@ -5105,6 +5134,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73101
 - **Base Id:** 310
 - **Name:** Mega Manectric
@@ -5503,6 +5533,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73341
 - **Base Id:** 334
 - **Name:** Mega Altaria
@@ -5901,6 +5932,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73591
 - **Base Id:** 359
 - **Name:** Mega Absol
@@ -6314,6 +6346,32 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Shiny Hp:** 37525
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch38
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 8 | false |
+| 5 | false |
+| 2 | false |
+| 3 | false |
+| 1 | true |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 8 | false |
+| 2 | false |
+| 3 | false |
+| 1 | true |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -6712,6 +6770,28 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Shiny Hp:** 41484
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch39
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 6 | true |
+| 5 | false |
+| 1.5 | false |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 6 | true |
+| 1.5 | false |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -7095,6 +7175,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 74601
 - **Base Id:** 460
 - **Name:** Mega Abomasnow
@@ -7493,6 +7574,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Threshold:** 0.075
 - **Drop Rate:** 1
 - **Drop Policy:** fixed
+- **Natural Weather:** 
 - **Migration:** 
 - **Pity:** 
 - **Mega Id:** 74481
@@ -7516,16 +7598,16 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 ## Legendary Mega Raids
 
-| Official Tips | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Id: 249 · Name: Lugia; Id: 72821 · Name: Mega Gardevoir; Id: 655 · Name: Delphox; Id: 518 · Name: Musharna; Id: 671 · Name: Florges; Id: 700 · Name: Sylveon; Id: 282 · Name: Gardevoir; Id: 637 · Name: Volcarona; Id: 628 · Name: Braviary; Id: 521 · Name: Unfezant; Id: 715 · Name: Noivern; Id: 576 · Name: Gothitelle | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | fighting | 3.6 | 0.95 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
-| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 655 · Name: Delphox; Id: 376 · Name: Metagross; Id: 212 · Name: Scizor; Id: 282 · Name: Gardevoir; Id: 615 · Name: Cryogonal; Id: 518 · Name: Musharna; Id: 691 · Name: Dragalge; Id: 248 · Name: Tyranitar; Id: 635 · Name: Hydreigon | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | mist-ball | Mist Ball | dragon | psychic | 4.5 | 0.83 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| Id: 644 · Name: Zekrom; Id: 74601 · Name: Mega Abomasnow; Id: 154 · Name: Meganium; Id: 709 · Name: Trevenant; Id: 598 · Name: Ferrothorn; Id: 706 · Name: Goodra; Id: 673 · Name: Gogoat; Id: 3 · Name: Venusaur; Id: 70031 · Name: Mega Venusaur; Id: 591 · Name: Amoonguss; Id: 73 · Name: Tentacruel; Id: 569 · Name: Garbodor | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | origin-pulse | Origin Pulse | water | water | 4.5 | 0.71 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
-| Id: 72081 · Name: Mega Steelix; Id: 385 · Name: Jirachi; Id: 376 · Name: Metagross; Id: 530 · Name: Excadrill; Id: 598 · Name: Ferrothorn; Id: 601 · Name: Klinklang; Id: 34 · Name: Nidoking; Id: 208 · Name: Steelix; Id: 625 · Name: Bisharp; Id: 3 · Name: Venusaur; Id: 591 · Name: Amoonguss; Id: 589 · Name: Escavalier | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Any weather | diamond-storm | Diamond Storm | rock | fairy | 6 | 1.68 | 1: 16267 · 2: 18697 · 3: 21532 · 4: 24772 · 5: 28485 · Chroma: 31320 |
-| Id: 250 · Name: Ho-Oh; Id: 589 · Name: Escavalier; Id: 73761 · Name: Mega Metagross; Id: 212 · Name: Scizor; Id: 687 · Name: Malamar; Id: 655 · Name: Delphox; Id: 376 · Name: Metagross; Id: 197 · Name: Umbreon; Id: 553 · Name: Krookodile; Id: 717 · Name: Yveltal; Id: 709 · Name: Trevenant; Id: 73021 · Name: Mega Sableye | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Any weather | psystrike | Psystrike | psychic | psychic | 4.5 | 0.75 | 1: 18731 · 2: 21515 · 3: 24755 · 4: 28501 · 5: 32754 · Chroma: 36045 |
-| Id: 72481 · Name: Mega Tyranitar; Id: 483 · Name: Dialga; Id: 699 · Name: Aurorus; Id: 713 · Name: Avalugg; Id: 614 · Name: Beartic; Id: 526 · Name: Gigalith; Id: 248 · Name: Tyranitar; Id: 584 · Name: Vanilluxe; Id: 615 · Name: Cryogonal; Id: 569 · Name: Garbodor; Id: 282 · Name: Gardevoir; Id: 703 · Name: Carbink | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | dragon-ascent | Dragon Ascent | dragon | flying | 4.5 | 0.68 | 1: 18630 · 2: 21414 · 3: 24603 · 4: 28299 · 5: 32551 · Chroma: 35791 |
-| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 212 · Name: Scizor; Id: 282 · Name: Gardevoir; Id: 518 · Name: Musharna; Id: 615 · Name: Cryogonal; Id: 561 · Name: Sigilyph; Id: 248 · Name: Tyranitar; Id: 691 · Name: Dragalge | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | luster-purge | Luster Purge | dragon | psychic | 4.5 | 0.87 | 1: 15693 · 2: 18073 · 3: 20756 · 4: 23895 · 5: 27489 · Chroma: 30223 |
-| Id: 70801 · Name: Mega Slowbro; Id: 382 · Name: Kyogre; Id: 130 · Name: Gyarados; Id: 503 · Name: Samurott; Id: 693 · Name: Clawitzer; Id: 581 · Name: Swanna; Id: 154 · Name: Meganium; Id: 549 · Name: Lilligant; Id: 576 · Name: Gothitelle; Id: 9 · Name: Blastoise; Id: 547 · Name: Whimsicott; Id: 537 · Name: Seismitoad | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | precipice-blades | Precipice Blades | ground | fire | 4.5 | 0.79 | 1: 18022 · 2: 20705 · 3: 23844 · 4: 27438 · 5: 31539 · Chroma: 34678 |
+| Official Tips | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Weather Damage | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Id: 249 · Name: Lugia; Id: 72821 · Name: Mega Gardevoir; Id: 655 · Name: Delphox; Id: 579 · Name: Reuniclus; Id: 518 · Name: Musharna; Id: 376 · Name: Metagross; Id: 606 · Name: Beheeyem; Id: 720 · Name: Hoopa; Id: 282 · Name: Gardevoir; Id: 73021 · Name: Mega Sableye; Id: 250 · Name: Ho-Oh; Id: 150 · Name: Mewtwo | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Flying: 0.75 · Fairy: 0.75 | psystrike | Psystrike | psychic | fighting | 3 | 0.925 | 1: 12487 · 2: 14343 · 3: 16503 · 4: 19001 · 5: 21836 · Chroma: 24030 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 625 · Name: Bisharp; Id: 706 · Name: Goodra; Id: 248 · Name: Tyranitar; Id: 646 · Name: Kyurem; Id: 282 · Name: Gardevoir; Id: 720 · Name: Hoopa; Id: 385 · Name: Jirachi | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | mist-ball | Mist Ball | dragon | psychic | 3.9 | 0.89 | 1: 13601 · 2: 15663 · 3: 17988 · 4: 20709 · 5: 23824 · Chroma: 26193 |
+| Id: 644 · Name: Zekrom; Id: 74601 · Name: Mega Abomasnow; Id: 154 · Name: Meganium; Id: 709 · Name: Trevenant; Id: 598 · Name: Ferrothorn; Id: 706 · Name: Goodra; Id: 70031 · Name: Mega Venusaur; Id: 673 · Name: Gogoat; Id: 3 · Name: Venusaur; Id: 621 · Name: Druddigon; Id: 71811 · Name: Mega Ampharos; Id: 73341 · Name: Mega Altaria | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | Water: 1.1 · Fire: 0.9 · Grass: 0.75 | origin-pulse | Origin Pulse | water | water | 3.9 | 0.64 | 1: 15619 · 2: 17944 · 3: 20665 · 4: 23780 · 5: 27334 · Chroma: 30054 |
+| Id: 72081 · Name: Mega Steelix; Id: 383 · Name: Groudon; Id: 530 · Name: Excadrill; Id: 376 · Name: Metagross; Id: 34 · Name: Nidoking; Id: 598 · Name: Ferrothorn; Id: 385 · Name: Jirachi; Id: 260 · Name: Swampert; Id: 382 · Name: Kyogre; Id: 73061 · Name: Mega Aggron; Id: 70031 · Name: Mega Venusaur; Id: 464 · Name: Rhyperior | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Sandstorm | Steel: 0.5 | diamond-storm | Diamond Storm | rock | fairy | 4.5 | 1.225 | 1: 12200 · 2: 14023 · 3: 16149 · 4: 18579 · 5: 21363 · Chroma: 23490 |
+| Id: 717 · Name: Yveltal; Id: 71301 · Name: Mega Gyarados; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 687 · Name: Malamar; Id: 197 · Name: Umbreon; Id: 675 · Name: Pangoro; Id: 250 · Name: Ho-Oh; Id: 655 · Name: Delphox; Id: 72821 · Name: Mega Gardevoir; Id: 73021 · Name: Mega Sableye; Id: 630 · Name: Mandibuzz | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Bug: 0.75 · Ghost: 0.75 | psystrike | Psystrike | psychic | psychic | 3.6 | 0.87 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 28836 |
+| Id: 72481 · Name: Mega Tyranitar; Id: 483 · Name: Dialga; Id: 699 · Name: Aurorus; Id: 526 · Name: Gigalith; Id: 464 · Name: Rhyperior; Id: 376 · Name: Metagross; Id: 289 · Name: Slaking; Id: 73031 · Name: Mega Mawile; Id: 73341 · Name: Mega Altaria; Id: 74451 · Name: Mega Garchomp; Id: 73061 · Name: Mega Aggron; Id: 248 · Name: Tyranitar | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | Flying: 1.1 · Ice: 0.5 · Rock: 0.75 | dragon-ascent | Dragon Ascent | dragon | flying | 3.6 | 0.615 | 1: 14904 · 2: 17131 · 3: 19683 · 4: 22639 · 5: 26041 · Chroma: 28633 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 706 · Name: Goodra; Id: 248 · Name: Tyranitar; Id: 625 · Name: Bisharp; Id: 720 · Name: Hoopa; Id: 643 · Name: Reshiram; Id: 716 · Name: Xerneas; Id: 282 · Name: Gardevoir | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | luster-purge | Luster Purge | dragon | psychic | 4.2 | 0.875 | 1: 14647 · 2: 16868 · 3: 19372 · 4: 22302 · 5: 25656 · Chroma: 28208 |
+| Id: 70801 · Name: Mega Slowbro; Id: 382 · Name: Kyogre; Id: 154 · Name: Meganium; Id: 130 · Name: Gyarados; Id: 503 · Name: Samurott; Id: 693 · Name: Clawitzer; Id: 149 · Name: Dragonite; Id: 593 · Name: Jellicent; Id: 581 · Name: Swanna; Id: 70091 · Name: Mega Blastoise; Id: 9 · Name: Blastoise; Id: 384 · Name: Rayquaza | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | Fire: 1.1 · Water: 0.5 | precipice-blades | Precipice Blades | ground | fire | 3.6 | 0.55 | 1: 14418 · 2: 16564 · 3: 19075 · 4: 21951 · 5: 25231 · Chroma: 27742 |
 
 ## Forms
 
@@ -7557,9 +7639,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 72601 | 260 | M | stone | swampertite | Rare | #a855f7 | rare | false | hoenn | 2 | Id: Mudkip (#258) · Zh: Mudkip · En: Mudkip; Id: Marshtomp (#259) · Zh: Marshtomp · En: Marshtomp; Id: Swampert (#260) · Zh: Swampert · En: Swampert | Extra: 1 | 2 | Rare Gem | Mega Swampert | Swampert | water, ground | Water, Ground | false | 100, 110, 90, 85, 90, 60 | 100, 150, 110, 95, 110, 70 | 0, 40, 20, 10, 20, 10 | 535 | 635 | 100 | false |  |  | Key: surf · Zh: Surf · En: Surf | true |
 | 72821 | 282 | M | stone | gardevoirite | Rare | #a855f7 | rare | false | hoenn | 2 | Id: Ralts (#280) · Zh: Ralts · En: Ralts; Id: Kirlia (#281) · Zh: Kirlia · En: Kirlia; Id: Gardevoir (#282) · Zh: Gardevoir · En: Gardevoir; Id: Gallade (#475) · Zh: Gallade · En: Gallade | Extra: 2 | 2 | Rare Gem | Mega Gardevoir | Gardevoir | psychic, fairy | Psychic, Fairy | false | 68, 65, 65, 125, 115, 80 | 68, 85, 65, 165, 135, 100 | 0, 20, 0, 40, 20, 20 | 518 | 618 | 100 | false |  |  |  | false |
 | 73021 | 302 | M | stone | sablenite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Sableye (#302) · Zh: Sableye · En: Sableye | Extra: 1 | 1 | Uncommon Gem | Mega Sableye | Sableye | dark, ghost | Dark, Ghost | false | 50, 75, 75, 65, 65, 50 | 50, 85, 125, 85, 115, 20 | 0, 10, 50, 20, 50, -30 | 380 | 480 | 100 | true | Key: spe · Diff: -30 | Key: shadow-ball · Lv: 73 · Zh: Shadow Ball · En: Shadow Ball |  | true |
-| 73031 | 303 | M | stone | mawilite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Mawile (#303) · Zh: Mawile · En: Mawile | Extra: 1 | 1 | Uncommon Gem | Mega Mawile | Mawile | steel, fairy | Steel, Fairy | false | 50, 85, 85, 55, 55, 50 | 50, 105, 125, 55, 95, 50 | 0, 20, 40, 0, 40, 0 | 380 | 480 | 100 | false |  |  |  | false |
+| 73031 | 303 | M | stone | mawilite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Mawile (#303) · Zh: Mawile · En: Mawile | Extra: 1 | 1 | Uncommon Gem | Mega Mawile | Mawile | steel, fairy | Steel, Fairy | false | 50, 85, 85, 55, 55, 50 | 50, 147, 125, 55, 95, 50 | 0, 62, 40, 0, 40, 0 | 380 | 522 | 142 | false |  |  |  | false |
 | 73061 | 306 | M | stone | aggronite | Rare | #a855f7 | rare | false | hoenn | 2 | Id: Aron (#304) · Zh: Aron · En: Aron; Id: Lairon (#305) · Zh: Lairon · En: Lairon; Id: Aggron (#306) · Zh: Aggron · En: Aggron | Extra: 1 | 2 | Rare Gem | Mega Aggron | Aggron | steel, rock | Steel | true | 70, 110, 180, 60, 60, 50 | 70, 140, 230, 60, 80, 50 | 0, 30, 50, 0, 20, 0 | 530 | 630 | 100 | false |  |  |  | false |
-| 73081 | 308 | M | stone | medichamite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Meditite (#307) · Zh: Meditite · En: Meditite; Id: Medicham (#308) · Zh: Medicham · En: Medicham | Extra: 1 | 1 | Uncommon Gem | Mega Medicham | Medicham | fighting, psychic | Fighting, Psychic | false | 60, 60, 75, 60, 75, 80 | 60, 100, 85, 80, 85, 100 | 0, 40, 10, 20, 10, 20 | 410 | 510 | 100 | false |  |  | Key: psychic · Zh: Psychic · En: Psychic | true |
+| 73081 | 308 | M | stone | medichamite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Meditite (#307) · Zh: Meditite · En: Meditite; Id: Medicham (#308) · Zh: Medicham · En: Medicham | Extra: 1 | 1 | Uncommon Gem | Mega Medicham | Medicham | fighting, psychic | Fighting, Psychic | false | 60, 60, 75, 60, 75, 80 | 60, 140, 85, 80, 85, 100 | 0, 80, 10, 20, 10, 20 | 410 | 550 | 140 | false |  |  | Key: psychic · Zh: Psychic · En: Psychic | true |
 | 73101 | 310 | M | stone | manectite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Electrike (#309) · Zh: Electrike · En: Electrike; Id: Manectric (#310) · Zh: Manectric · En: Manectric | Extra: 1 | 1 | Uncommon Gem | Mega Manectric | Manectric | electric | Electric | false | 70, 75, 60, 105, 60, 105 | 70, 75, 80, 135, 80, 135 | 0, 0, 20, 30, 20, 30 | 475 | 575 | 100 | false |  |  |  | false |
 | 73191 | 319 | M | stone | sharpedonite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Carvanha (#318) · Zh: Carvanha · En: Carvanha; Id: Sharpedo (#319) · Zh: Sharpedo · En: Sharpedo | Extra: 1 | 1 | Uncommon Gem | Mega Sharpedo | Sharpedo | water, dark | Water, Dark | false | 70, 120, 40, 95, 40, 95 | 70, 140, 70, 110, 65, 105 | 0, 20, 30, 15, 25, 10 | 460 | 560 | 100 | false |  |  |  | false |
 | 73231 | 323 | M | stone | cameruptite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Numel (#322) · Zh: Numel · En: Numel; Id: Camerupt (#323) · Zh: Camerupt · En: Camerupt | Extra: 1 | 1 | Uncommon Gem | Mega Camerupt | Camerupt | fire, ground | Fire, Ground | false | 70, 100, 70, 105, 75, 40 | 70, 120, 100, 145, 105, 20 | 0, 20, 30, 40, 30, -20 | 460 | 560 | 100 | true | Key: spe · Diff: -20 |  | Key: earthquake · Zh: Earthquake · En: Earthquake; Key: flare-blitz · Zh: Flare Blitz · En: Flare Blitz | true |

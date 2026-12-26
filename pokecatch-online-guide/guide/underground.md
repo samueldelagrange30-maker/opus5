@@ -1,12 +1,12 @@
 # Underground
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
-- Use numbered slots · Automatic lead and switching · All moves enabled · Daytime simulation
-- Match all caves before dispatch. Collect together after the slowest team finishes. Collecting early can cost you trips.
-- Clearing only affects this page. Restart only with four idle slots and ten trips left.
+- Check active teams first. Start again only with four idle bays and all ten trips left.
+- Wait for both teams, collect in dispatch order, then send the next wave.
+- Clearing only affects this page. Restart only with four idle bays and ten trips left.
 
 ## Generated From
 

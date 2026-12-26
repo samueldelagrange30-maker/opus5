@@ -1,10 +1,12 @@
 # PokeCatch Online Guide — Home
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.32 (build d26d21e3d6). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Today’s raids are pending. Retrying every minute. History runs through ‹date›.
+- Local time · Hourly slots may run back to back · Clear the Kalos League first
+- Includes Mega Slowbro and Mega Sharpedo in natural rain and Mega Glalie in snow. A Rowap Berry active during a listed hour can extend that raid through the next hour. Personal extensions are not shown.
 
 ## Daily Shiny Raids (archive)
 
@@ -121,6 +123,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 70181
 - **Base Id:** 18
 - **Name:** Mega Pidgeot
@@ -534,6 +537,27 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Shiny Hp:** 29403
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch4
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 8 | true |
+| 2 | false |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 8 | true |
+| 2 | false |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -917,6 +941,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 71301
 - **Base Id:** 130
 - **Name:** Mega Gyarados
@@ -1315,6 +1340,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73101
 - **Base Id:** 310
 - **Name:** Mega Manectric
@@ -1713,6 +1739,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73341
 - **Base Id:** 334
 - **Name:** Mega Altaria
@@ -2111,6 +2138,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 73591
 - **Base Id:** 359
 - **Name:** Mega Absol
@@ -2524,6 +2552,32 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Shiny Hp:** 37525
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch38
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 8 | false |
+| 5 | false |
+| 2 | false |
+| 3 | false |
+| 1 | true |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 8 | false |
+| 2 | false |
+| 3 | false |
+| 1 | true |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -2922,6 +2976,28 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Shiny Hp:** 41484
 - **Has Intro Cutscene:** false
 
+#### Natural Weather
+
+- **Key:** ch39
+- **Chance:** 0.54
+- **Dawn:** 8
+- **Dusk:** 20
+
+##### Day
+
+| Weight | Opens |
+|---|---|
+| 6 | true |
+| 5 | false |
+| 1.5 | false |
+
+##### Night
+
+| Weight | Opens |
+|---|---|
+| 6 | true |
+| 1.5 | false |
+
 #### Boss Color Rule
 
 - **Shiny Only:** false
@@ -3305,6 +3381,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 0.03
 - **Drop Policy:** perColor
+- **Natural Weather:** 
 - **Mega Id:** 74601
 - **Base Id:** 460
 - **Name:** Mega Abomasnow
@@ -3703,6 +3780,7 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Threshold:** 0.075
 - **Drop Rate:** 1
 - **Drop Policy:** fixed
+- **Natural Weather:** 
 - **Migration:** 
 - **Pity:** 
 - **Mega Id:** 74481
