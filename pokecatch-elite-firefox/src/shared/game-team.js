@@ -20,6 +20,10 @@ globalThis.PCEGameTeam = (() => {
       la: 'la Fabrique de Bonbons (onglet Raids)', busy: 'Une course de la Fabrique est en cours : son équipe ne peut pas changer avant la fin de la course.' },
     bloc: { page: 'bloc', root: '#bloc-root', team: '[data-bb-team]', de: 'du <b>boss des Pokéblocs</b>', go: 'Ouverture du <b>boss des Pokéblocs</b> (onglet Raids)…', pour: 'pour le <b>boss des Pokéblocs</b>',
       la: 'le boss des Pokéblocs (onglet Raids)', busy: 'Le boss des Pokéblocs a déjà été affronté aujourd’hui (ou une attaque est en cours) : le jeu ne laisse changer son équipe qu’au prochain boss.' },
+    // Arceus, the world boss: its banner on the Raids tab opens its page; the capture team (key zone:493) has its button
+    // there only once the shield has fallen, until Arceus is caught
+    wb: { card: '[data-wb-go]', root: '.wb-view', team: '[data-wbz-team]', de: 'de capture d’<b>Arceus</b>', go: 'Ouverture du <b>world boss</b> (onglet Raids)…', pour: 'pour capturer <b>Arceus</b>',
+      la: 'le world boss (onglet Raids)', busy: 'Arceus n’est pas capturable en ce moment : le jeu ne montre son équipe de capture qu’après la chute du bouclier, jusqu’à sa capture.' },
   };
   const seen = (el) => !!el && el.getClientRects().length > 0;
 
@@ -260,7 +264,7 @@ globalThis.PCEGameTeam = (() => {
       await wait(300);
     }
     if (seen(document.querySelector(ev.root))) return !!(await until(() => me.cancelled || teamButton(job), 2500)) && !me.cancelled;
-    const card = () => [...document.querySelectorAll(`#screen-raid.active [data-raid-page="${ev.page}"]`)].find(seen);
+    const card = () => [...document.querySelectorAll(`#screen-raid.active ${ev.card || `[data-raid-page="${ev.page}"]`}`)].find(seen);
     if (!card()) {
       const close = [...document.querySelectorAll('#screen-raid.active [data-raid-close]')].find(seen);
       if (!close) return false;

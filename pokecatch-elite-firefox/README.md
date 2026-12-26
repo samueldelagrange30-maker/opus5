@@ -13,6 +13,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - te dit **quels Pokémon aller chercher** : ceux qui te manquent et qui feraient le plus monter ton %, avec où les trouver ;
 - suit ton **Pokédex chromatique** région par région : le bonus de stats qu'il te donne et combien il en manque pour le suivant ;
 - calcule à part la meilleure équipe pour la **Fabrique de bonbons** (type du jour) et pour le **boss des Pokéblocs** (boss et goût du jour) ;
+- prépare **Arceus, le world boss** : tes 3 attaques du bouclier avec leurs dégâts, qui monter pour taper plus fort, et la meilleure équipe pour le combat de capture ;
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
 - détaille un Pokémon **rang par rang** (R1 → R5, et ses niveaux) : stats, meilleure équipe et % de victoire à chaque étape.
 
@@ -161,6 +162,28 @@ fait comme toi : il ouvre l'onglet **Raids**, puis la carte de la Fabrique de Bo
 de l'équipe du mode, retire les anciens Pokémon et touche les nouveaux dans l'ordre. Seule l'équipe de ce mode change. Le jeu ne
 laisse pas changer l'équipe pendant une course de la Fabrique, ni celle du boss une fois qu'il a été affronté dans la journée :
 un bandeau le dit, et rien n'est placé. Un Pokémon en pension ou au Souterrain ne peut pas être placé : reprends-le d'abord.
+
+### Arceus (world boss)
+
+Section 7 du calculateur. Arceus a deux temps :
+
+- **🛡️ L'attaque du bouclier** (3 jours, tous les joueurs ensemble) : chaque jour, 3 attaques de 6 Pokémon du PC, et un Pokémon
+  n'attaque qu'une fois par jour. Il n'y a **pas de combat** : d'après le code du jeu, chaque Pokémon fait sa puissance × la
+  durée de l'attaque. Sa puissance est la plus haute de son Attaque et de son Attaque Spé., avec son niveau, son rang
+  (× 1,15 par rang) et + 10 % s'il est chromatique ; les types, les attaques, les goûts et le Pokédex chromatique ne comptent
+  pas. La durée va de 20 à 80 s et grandit avec la puissance de toute l'équipe (80 s dès 2 311 de puissance), puis ± 10 % de
+  hasard et le bonus du jour. Le calculateur montre tes 3 attaques du jour (les 6 plus puissants, puis les 6 suivants…,
+  ce que le jeu choisit déjà tout seul), les dégâts de chacune, du jour et des 3 jours, et **« Pour taper plus fort »** :
+  les rangs ou niveaux qui ajoutent le plus de dégâts par jour. Choisis le bonus du jour (× 1,5 ou × 2) s'il y en a un.
+  Seuls les Pokémon du PC attaquent : il te prévient si un Pokémon en pension ou au Souterrain y aurait sa place.
+- **🎯 La capture** (24 h après la chute du bouclier) : un vrai combat contre Arceus, en mode normal, niveau 100, sans
+  Pokémon prêté. Chaque victoire lance une Ball à 1 % : il faut en moyenne 100 victoires (69 pour une chance sur deux,
+  230 pour 9 sur 10). Le bouton **🎯 Meilleure équipe pour capturer Arceus** choisit Arceus en haut et lance le calcul :
+  l'équipe qui gagne à coup sûr, puis le plus vite (plus de Balls par heure). En mode normal, l'aura d'Arceus grandit
+  avec le niveau et le rang de ton équipe : la meilleure équipe n'est pas toujours celle des plus hauts rangs.
+  Le combat continue hors du jeu, jusqu'à 8 h. Pendant les 24 h de capture, **🎮 Mettre dans le jeu** ouvre l'onglet
+  Raids, puis le world boss, et y place l'équipe de capture (avant la chute du bouclier, le jeu ne montre pas cette
+  équipe : le bandeau le dit).
 
 ### Pokédex chromatique
 

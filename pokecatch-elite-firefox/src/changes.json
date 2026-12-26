@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.10.0",
+    "notes": [
+      "Nouvelle section « Arceus (world boss) ».",
+      "Attaque du bouclier : tes 3 attaques du jour (6 Pokémon chacune), les dégâts de chacune et du jour, avec le bonus du jour si tu le choisis. Le calcul est celui du jeu : pas de combat, seule compte la puissance (Attaque ou Attaque Spé. la plus haute, niveau, rang, chromatique).",
+      "« Pour taper plus fort » : les rangs ou niveaux qui ajoutent le plus de dégâts par jour.",
+      "Capture d’Arceus : la meilleure équipe pour le combat de capture (mode normal, niveau 100, sans emprunt), qui gagne à coup sûr et le plus vite. Arceus est aussi dans la liste des légendaires (Sinnoh). Pendant les 24 h de capture, « 🎮 » place l’équipe toute seule dans la page du world boss (onglet Raids)."
+    ]
+  },
+  {
     "version": "1.9.1",
     "notes": [
       "Correction : avec des Pokémon prêtés par tes amis, le calcul pouvait trouver une équipe moins bonne qu’avec ta boîte seule (les nombreux Pokémon prêtés prenaient la place des tiens dans la présélection, alors qu’un seul peut servir).",

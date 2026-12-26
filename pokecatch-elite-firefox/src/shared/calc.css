@@ -81,7 +81,8 @@ h3.sub{margin:16px 0 4px;font-size:15px}
 .lchip.off{opacity:.55}.lchip .x{border:0;background:none;color:var(--mute);padding:2px 4px;cursor:pointer}
 .lend-add summary{cursor:pointer;color:var(--mute);font-size:13px}.lend-add input[type=number]{width:62px}
 .tag.lent{background:#fde7f3;color:#9b1c5a}
-.team.ev{border-color:#7c4dff}
+.team.ev{border-color:#7c4dff}.team.wb{border-color:#c9a227}.wr.wbd{color:#b8860b;font-size:20px}
+.wb-ups{list-style:none;padding:0;margin:4px 0}.wb-ups li{display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:3px 0}
 .team.ev.mine{border-style:dashed;border-color:var(--line)}
 .wr.ev{color:#7c4dff;font-size:19px}
 .lad-b{margin-top:5px;font-size:12.5px;padding:4px 9px}

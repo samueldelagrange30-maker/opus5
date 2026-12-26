@@ -173,13 +173,24 @@ function template(mode) {
         <div id="bl-out"></div>
       </section>
 
+      <section class="card" id="wb">
+        <h2>7. Arceus (world boss)</h2>
+        <h3 class="sub">🛡️ Attaque du bouclier</h3>
+        <p class="small muted" id="wb-intro"></p>
+        <div class="row dr-opts"><label>Bonus du jour : <select id="wb-boost"><option value="1">aucun</option><option value="1.5">× 1,5</option><option value="2">× 2</option></select></label></div>
+        <div id="wb-out"></div>
+        <h3 class="sub">🎯 Capture d’Arceus</h3>
+        <p class="small muted" id="wb-cap-intro"></p>
+        <div class="row"><button id="go-wb" type="button">🎯 Meilleure équipe pour capturer Arceus</button></div>
+      </section>
+
       <section class="card">
-        <h2>7. Pokédex chromatique</h2>
+        <h2>8. Pokédex chromatique</h2>
         <div id="sd-out"></div>
       </section>
 
       <section class="card">
-        <h2>8. Tester ta propre équipe</h2>
+        <h2>9. Tester ta propre équipe</h2>
         <div id="custom" class="slots"></div>
         <div class="row">
           <button id="load-team" type="button">Charger mon équipe du jeu</button>
@@ -191,7 +202,7 @@ function template(mode) {
       </section>
 
       <section class="card">
-        <h2>9. Ma boîte <span id="box-count" class="muted"></span></h2>
+        <h2>10. Ma boîte <span id="box-count" class="muted"></span></h2>
         <p class="small muted" id="box-note"></p>
         <div class="row">
           <input id="box-q" type="search" placeholder="Chercher dans ma boîte…" autocomplete="off">
@@ -244,7 +255,7 @@ async function start(env) {
     const PREF_KEY = 'pce-prefs';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
-    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, crType: null, blBoss: null, blTaste: null, lend: true, lendHide: [], lendAdd: [] }, saved);
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, crType: null, blBoss: null, blTaste: null, lend: true, lendHide: [], lendAdd: [], wbBoost: 1 }, saved);
     const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
 
     // ---------- data: bundled with the add-on, replaced by a newer copy from GitHub when there is one ----------
@@ -512,7 +523,7 @@ async function start(env) {
       return null;
     }
     // can a friend's Pokémon be borrowed against this boss (the League of its region won)?
-    const lendHere = (b) => !b || leagueWon(b.region);
+    const lendHere = (b) => !b || (!b.wb && leagueWon(b.region));
     const lentFor = (b) => (pref.lend && lendHere(b) ? lendAll().filter((x) => !lentWhy(x)).map(lentMon) : []);
     const poolFor = (b) => [...poolMons(), ...lentFor(b)];
     const lentByUid = (uid) => { const x = lendAll().find((y) => y.uid === uid); return x ? lentMon(x) : null; };
@@ -531,13 +542,14 @@ async function start(env) {
     }
 
     // ---------- bosses ----------
-    const BOSSES = DATA.bosses.filter((b) => !b.noElite && !b.wb);
+    // the legendaries with an Élite, and Arceus, the world boss: no Élite, but a capture fight in Normal (section 7)
+    const BOSSES = DATA.bosses.filter((b) => !b.noElite || b.wb);
     const groupOf = (b) => (b.mega ? 'mega' : b.region);
     const GROUPS = [['all', 'Tous'], ...Object.entries(REGION_FR).filter(([k]) => BOSSES.some((b) => groupOf(b) === k)), ['mega', 'Raids Méga du mardi']];
     const currentBoss = () => BOSSES.find((b) => b.key === pref.boss) || BOSSES.find((b) => b.key === '150:150') || BOSSES[0];
-    const unlocked = (b) => !SAVE || engine.isBossEliteUnlocked(b, SAVE);
-    const doneTier = (b) => +(SAVE?.elite?.[b.zoneId]?.t || 0);
-    const tiersOf = (b) => [0, 1, 2, 3, 4, 5, ...(b.chromaKnobs && C.ELITE?.CHROMA?.ON ? [6] : [])];
+    const unlocked = (b) => !SAVE || (b.wb ? leagueWon('sinnoh') : engine.isBossEliteUnlocked(b, SAVE));
+    const doneTier = (b) => (b.wb ? 0 : +(SAVE?.elite?.[b.zoneId]?.t || 0));
+    const tiersOf = (b) => (b.wb ? [0] : [0, 1, 2, 3, 4, 5, ...(b.chromaKnobs && C.ELITE?.CHROMA?.ON ? [6] : [])]);
     const zoneLv = (b, tier) => (tier ? C.MAX_LEVEL : b.level);
 
     function renderBosses() {
@@ -548,8 +560,9 @@ async function start(env) {
         && (!q || nameOf(b.foeId).toLowerCase().includes(q)));
       $('#bosses').innerHTML = list.map((b) => {
         const t = doneTier(b);
-        const bits = [b.mega ? 'Raid Méga' : REGION_FR[b.region], WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ');
-        const status = !unlocked(b) ? '🔒 pas débloqué en Élite' : t ? `✓ ${TIER_FR[Math.min(t, 6)]} réussie` : 'pas encore battu en Élite';
+        const bits = [b.mega ? 'Raid Méga' : b.wb ? 'World boss' : REGION_FR[b.region], WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ');
+        const status = b.wb ? (unlocked(b) ? 'capture après la chute du bouclier' : '🔒 gagne la Ligue de Sinnoh')
+          : !unlocked(b) ? '🔒 pas débloqué en Élite' : t ? `✓ ${TIER_FR[Math.min(t, 6)]} réussie` : 'pas encore battu en Élite';
         return `<button type="button" class="boss${b.key === pref.boss ? ' on' : ''}${unlocked(b) ? '' : ' locked'}" data-key="${esc(b.key)}">${spr(b.foeId, 40)}
           <span><b>${esc(nameOf(b.foeId))}</b><span class="small muted">${esc(bits)}<br>${esc(status)}</span></span></button>`;
       }).join('') || '<p class="muted">Aucun légendaire ne correspond.</p>';
@@ -557,10 +570,15 @@ async function start(env) {
 
     function renderTiers() {
       const b = currentBoss();
-      if (!tiersOf(b).includes(pref.tier)) pref.tier = 5;
+      if (!tiersOf(b).includes(pref.tier)) pref.tier = tiersOf(b).includes(5) ? 5 : tiersOf(b)[0];
       $('#tiers').innerHTML = tiersOf(b).map((t) => `<button type="button" data-t="${t}" class="${t === pref.tier ? 'on' : ''}">${TIER_FR[t]}</button>`).join('');
       const envTxt = [WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ') || 'pas de météo particulière';
       const t = doneTier(b);
+      if (b.wb) {
+        $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · world boss · ${esc(REGION_FR[b.region])}
+          <div class="small muted">Le combat de capture, après la chute du bouclier : mode normal, niveau 100, sans Pokémon prêté. Chaque victoire lance une Ball (1 % de chance). L’aura d’Arceus grandit avec le niveau et le rang de ton équipe (sauf pour les chromatiques). Pour les attaques du bouclier, voir la section 7.</div>`;
+        return;
+      }
       $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · ${esc(b.mega ? 'Raid Méga du mardi' : REGION_FR[b.region])} · ${esc(envTxt)}
         · ${unlocked(b) ? (t ? `déjà réussi jusqu’en <b>${TIER_FR[Math.min(t, 6)]}</b>` : 'pas encore battu en Élite') : '🔒 pas encore débloqué en Élite'}
         <div class="small muted">${pref.tier ? `Règles de l’Élite : 1 légendaire ou fabuleux et 1 Méga au maximum, pas deux fois la même espèce. Les rangs au-dessus de ${TIER_FR[Math.min(pref.tier, 5)]} ne comptent que pour 1/10.` : 'Mode normal : l’aura du boss grandit avec le niveau et le rang de ton équipe (sauf pour les chromatiques).'}</div>`;
@@ -774,7 +792,7 @@ async function start(env) {
       out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[last.tier]}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${noLend}${last.results.map(teamCard).join('')}`;
     }
 
-    const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream', '#go-miss', '#go-cr', '#go-bl'];
+    const GO_BTNS = ['#go', '#go-tiers', '#go-all', '#go-up', '#go-lad', '#go-dream', '#go-miss', '#go-cr', '#go-bl', '#go-wb'];
     function setBusy(on) {
       busy = on;
       if (!on) activity({ busy: false });
@@ -1532,10 +1550,11 @@ async function start(env) {
       if (kind === 'tiers') {
         const b = currentBoss();
         rows = tiersOf(b).filter((t) => t >= 1).map((t) => ({ boss: b.key, tier: t, status: 'wait' }));
+        if (!rows.length) { toast(`${nameOf(b.foeId)} n’a pas d’Élite : touche « ⚡ Calculer les meilleures équipes ».`); return; }
       } else {
         rows = [];
         for (const b of BOSSES) {
-          if (!unlocked(b)) continue;
+          if (b.wb || !unlocked(b)) continue;
           if (doneTier(b) >= 5) { cleared++; continue; }
           rows.push({ boss: b.key, tier: doneTier(b) + 1, status: 'wait' });
         }
@@ -1641,6 +1660,7 @@ async function start(env) {
     function jobOf(mons, bossKey, tier) {
       const b = bossByKey(bossKey);
       return {
+        ...(b.wb ? { kind: 'wb' } : {}), // Arceus: its capture team is on the world boss page (Raids tab)
         zoneId: b.zoneId,
         region: b.region,
         mega: !!b.mega,
@@ -1679,6 +1699,95 @@ async function start(env) {
       $('#nosave').hidden = !!SAVE;
       $('#app').hidden = !SAVE;
     }
+    // ---------- Arceus, the world boss ----------
+    // The shield, as the game's code computes it (WorldBoss): each day 3 attacks of 1 to 6 Pokémon of the PC, each
+    // Pokémon once a day. No battle: each Pokémon deals its power × the attack's duration. Power = its higher Attack or
+    // Sp. Attack at its level, × 1.15 per rank, + 10 % if shiny (no type, move, taste or shiny Pokédex bonus); duration =
+    // 60 s × √(power of the team / 1300), from 20 to 80 s; then ± 10 % of luck and the boost of the day. The game fills the
+    // attack team with the strongest by itself: this shows the damage, and what to raise to deal more.
+    const WB = { TEAM: 6, PER_DAY: 3, DAYS: 3, RUN_S: 60, REF: 1300, EXP: 0.5, MIN_S: 20, MAX_S: 80, DPS: 1, SPREAD: 0.1 };
+    const WB_BOSS = BOSSES.find((b) => b.wb) || null;
+    function wbPower(m) {
+      const st = DEX[m.id]?.stats;
+      if (!st) return 0;
+      const mult = (m.shiny ? 1 + (C.SHINY_STAT_BONUS ?? 0.1) : 1) * (C.RANK_STAT ?? 1.15) ** engine.rankOf(m);
+      const f = (b) => Math.floor((Math.floor((2 * b * m.level) / 100) + 5) * mult);
+      return Math.max(f(st.atk), f(st.spa));
+    }
+    const wbDur = (sum) => (sum ? Math.min(WB.MAX_S, Math.max(WB.MIN_S, WB.RUN_S * (sum / WB.REF) ** WB.EXP)) : 0);
+    // the game's rules for a team: one Méga, the same Pokémon twice only if one is shiny, Reshiram / Zekrom apart from Kyurem
+    const beingOf = (m) => (isMega(m) ? 'mega' : DEX[m.id]?.single || (m.shiny ? 'shiny:' : 'mon:') + m.id);
+    const apart = (a, b) => (C.TEAM_APART || []).some(([x, ys]) => (a.id === x && ys.includes(b.id)) || (b.id === x && ys.includes(a.id)));
+    // the day's attacks: each time the 6 strongest that have not attacked yet (what the game picks). With the damage
+    // growing faster than the power of the team, putting the strongest together is also what deals the most in a day.
+    function wbPlan(list) {
+      const used = new Set();
+      const attacks = [];
+      for (let k = 0; k < WB.PER_DAY; k++) {
+        const team = [];
+        const keys = new Set();
+        for (const x of list) {
+          if (team.length >= WB.TEAM) break;
+          const key = beingOf(x.m);
+          if (used.has(x.m.uid) || keys.has(key) || team.some((y) => apart(x.m, y.m))) continue;
+          keys.add(key);
+          team.push(x);
+        }
+        if (!team.length) break;
+        for (const x of team) used.add(x.m.uid);
+        const sum = team.reduce((a, x) => a + x.p, 0);
+        const dur = wbDur(sum);
+        attacks.push({ team, sum, dur, dmg: team.reduce((a, x) => a + Math.round(x.p * WB.DPS * dur), 0) });
+      }
+      return { attacks, day: attacks.reduce((a, t) => a + t.dmg, 0) };
+    }
+    // the rank or level up that adds the most damage in a day
+    function wbUps(list, base) {
+      const pool = list.slice(0, 150);
+      const ups = [];
+      for (const x of list.slice(0, 60)) {
+        const r = engine.rankOf(x.m);
+        const tries = [];
+        if (r < C.RANK_MAX) tries.push({ kind: 'rank', from: r, to: r + 1, m: { ...x.m, rank: r + 1 } });
+        if (x.m.level < C.MAX_LEVEL) tries.push({ kind: 'level', from: x.m.level, to: C.MAX_LEVEL, m: { ...x.m, level: C.MAX_LEVEL } });
+        for (const t of tries) {
+          const y = { m: t.m, p: wbPower(t.m) };
+          const gain = wbPlan(pool.map((z) => (z === x ? y : z)).sort((a, b) => b.p - a.p)).day - base;
+          if (gain > 0) ups.push({ ...t, x, gain });
+        }
+      }
+      return ups.sort((a, b) => b.gain - a.gain).slice(0, 6);
+    }
+    function renderWB() {
+      const out = $('#wb-out');
+      $('#wb').hidden = !WB_BOSS;
+      if (!WB_BOSS) return;
+      $('#wb-boost').value = String(pref.wbBoost || 1);
+      $('#wb-intro').innerHTML = `Chaque jour du bouclier (3 jours), 3 attaques de 6 Pokémon du PC ; un Pokémon n’attaque qu’une fois par jour. Il n’y a pas de combat : chaque Pokémon fait <b>sa puissance × la durée de l’attaque</b>. Sa puissance, c’est la plus haute de son Attaque et de son Attaque Spé., avec son niveau, son rang (× 1,15 par rang) et + 10 % s’il est chromatique. Les types, les attaques et les goûts ne comptent pas. La durée va de 20 à 80 s et grandit avec la puissance de toute l’équipe : mettre les plus forts ensemble rapporte le plus. Le jeu remplit déjà l’équipe tout seul avec les plus forts ; ici tu vois les dégâts et qui monter.`;
+      $('#wb-cap-intro').innerHTML = `Quand le bouclier tombe, Arceus peut être capturé pendant 24 h. Là, c’est un vrai combat : niveau 100, mode normal, sans Pokémon prêté. Chaque victoire lance une Ball avec <b>1 % de chance</b> : il faut en moyenne 100 victoires (69 pour une chance sur deux, 230 pour 9 chances sur 10). La meilleure équipe gagne à coup sûr, puis le plus vite possible : plus les combats sont courts, plus tu lances de Balls. Le combat continue tout seul hors du jeu, jusqu’à 8 h. Le bouton choisit Arceus en haut et lance le calcul ; pendant la capture, « 🎮 » met l’équipe toute seule dans la page du world boss (onglet Raids).`;
+      if (!SAVE) { out.innerHTML = ''; return; }
+      if (!unlocked(WB_BOSS)) { out.innerHTML = '<p class="tip">🔒 Gagne la Ligue de Sinnoh pour participer au world boss.</p>'; return; }
+      const boost = +pref.wbBoost || 1;
+      const list = BOX.filter((m) => (m._source || 'pc') === 'pc').map((m) => ({ m, p: wbPower(m) })).filter((x) => x.p > 0).sort((a, b) => b.p - a.p);
+      if (!list.length) { out.innerHTML = '<p class="muted">Aucun Pokémon dans ton PC.</p>'; return; }
+      const plan = wbPlan(list);
+      const ups = wbUps(list, plan.day);
+      const n0 = (v) => num(Math.round(v), 0);
+      const mem = (x, dur) => `<div class="mem" data-uid="${esc(x.m.uid)}">${spr(x.m.id, 40)}<div><b>${esc(nameOf(x.m.id))}</b>${x.m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(x.m)}
+        <div class="small">R${engine.rankOf(x.m)} · Niv. ${x.m.level}</div><div class="small muted">puissance ${n0(x.p)} · ${n0(x.p * dur * boost)} dégâts</div></div></div>`;
+      const card = (a, i) => `<div class="team wb"><div class="team-h"><b>Attaque ${i + 1}</b><span class="wr wbd">${n0(a.dmg * boost)}</span>
+        <span class="small muted">dégâts (± 10 %) · ${num(a.dur, 1)} s · puissance ${n0(a.sum)}</span></div><div class="mems">${a.team.map((x) => mem(x, a.dur)).join('')}</div></div>`;
+      const upTxt = (u) => `<li>${spr(u.x.m.id, 28)} <b>${esc(nameOf(u.x.m.id))}</b>${u.x.m.shiny ? ' <span class="shiny">★</span>' : ''} :
+        ${u.kind === 'rank' ? `rang ${u.from} → ${u.to}` : `niveau ${u.from} → ${u.to}`} · <b>+${n0(u.gain * boost)}</b> dégâts par jour (+${num((u.gain / plan.day) * 100, 1)} %)</li>`;
+      const away = BOX.filter((m) => m._source === 'pension' || m._source === 'under').map((m) => ({ m, p: wbPower(m) })).sort((a, b) => b.p - a.p)[0];
+      const awayTip = away && plan.attacks.length && away.p > Math.min(...plan.attacks[0].team.map((x) => x.p))
+        ? `<p class="tip">💡 ${esc(nameOf(away.m.id))} (${away.m._source === 'pension' ? 'en pension' : 'au Souterrain'}) serait dans ta première attaque : seuls les Pokémon du PC peuvent attaquer.</p>` : '';
+      out.innerHTML = `<div class="advice">Par jour : <b>${n0(plan.day * boost)}</b> dégâts en ${plan.attacks.length} attaque${plan.attacks.length > 1 ? 's' : ''}${boost > 1 ? ` (bonus × ${num(boost, boost % 1 ? 1 : 0)} compris)` : ''} · sur les 3 jours du bouclier : environ <b>${n0(plan.day * WB.DAYS * boost)}</b>.</div>
+        ${awayTip}${plan.attacks.map(card).join('')}
+        ${ups.length ? `<h4>📈 Pour taper plus fort</h4><ul class="wb-ups">${ups.map(upTxt).join('')}</ul>
+        <p class="small muted">Gain sur les 3 attaques d’une journée, l’équipe de chaque attaque refaite avec le Pokémon amélioré.</p>` : ''}`;
+    }
+
     // the "Prêtés par tes amis" block of the options
     let lendNames = null;
     function renderLend() {
@@ -1692,7 +1801,7 @@ async function start(env) {
       };
       const seen = LEND.at ? `Vus dans le jeu ${agoTxt(LEND.at)}.` : '';
       const how = `Pour que l’addon les connaisse : dans le jeu, ouvre l’équipe d’un légendaire, puis l’onglet « Prêtés par tes amis ». La liste est lue toute seule${env.mode === 'overlay' ? ' (rouvre ensuite ce panneau)' : ''}. Refais-le quand un ami change ses prêts.`;
-      const here = !lendHere(b) ? `<p class="tip">Contre ${esc(nameOf(b.foeId))}, pas d’emprunt possible : il faut d’abord gagner la Ligue de ${esc(regFr(b.region))}.</p>` : '';
+      const here = !lendHere(b) ? `<p class="tip">Contre ${esc(nameOf(b.foeId))}, pas d’emprunt possible : ${b.wb ? 'le jeu ne le permet pas contre le world boss' : `il faut d’abord gagner la Ligue de ${esc(regFr(b.region))}`}.</p>` : '';
       $('#lend').innerHTML = `<label class="check"><input type="checkbox" id="lend-on"${pref.lend ? ' checked' : ''}> 🤝 Emprunter un Pokémon prêté par mes amis (un seul par équipe, comme dans le jeu)</label>
         ${pref.lend ? `${all.length ? `<div class="lend-list">${all.map(chip).join('')}</div>` : '<p class="small muted">Aucun Pokémon prêté connu pour l’instant.</p>'}
         ${here}<p class="small muted">${seen} ${how} Leur goût ne s’affiche pas dans le jeu : ils sont comptés sans bonus de goût.</p>
@@ -1731,6 +1840,7 @@ async function start(env) {
       renderUps();
       renderDream();
       renderEvents();
+      renderWB();
       renderShiny();
       renderCustom();
       renderBox();
@@ -1775,6 +1885,15 @@ async function start(env) {
     $('#tiers').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; pref.tier = +b.dataset.t; changed(); });
     // the box used for the calculation changes: earlier results no longer apply
     $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; sweep = null; changed(); });
+    $('#wb-boost').addEventListener('change', (e) => { pref.wbBoost = +e.target.value || 1; savePref(); renderWB(); });
+    $('#go-wb').addEventListener('click', () => {
+      if (!WB_BOSS || busy) return;
+      pref.boss = WB_BOSS.key;
+      pref.tier = 0;
+      changed();
+      $('#results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      search();
+    });
     $('#lend').addEventListener('change', (e) => {
       if (e.target.id === 'lend-on') { pref.lend = e.target.checked; lendChanged(); }
     });
